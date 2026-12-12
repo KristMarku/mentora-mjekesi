@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import Home from "./pages/Home";
 import LandingPage from "./pages/LandingPage";
 import AdminUsersPanel from "./components/AdminUsersPanel";
@@ -10,40 +10,28 @@ import { supabase } from "./lib/supabaseClient";
 function App() {
   const [selectedField, setSelectedField] = useState(null);
   const [initialNodeType, setInitialNodeType] = useState(null);
-  const [structure, setStructure] = useState(null);
-  const [structureError, setStructureError] = useState("");
+  const [structureState, setStructureState] = useState({ key: null, data: null, error: "" });
   const [session, setSession] = useState(null);
   const [isAuthReady, setIsAuthReady] = useState(false);
   const [isSignInOpen, setIsSignInOpen] = useState(false);
   const [isResultsDashboardOpen, setIsResultsDashboardOpen] = useState(false);
-  const [isAdmin, setIsAdmin] = useState(false);
-  const [isAdminReady, setIsAdminReady] = useState(false);
-  const [username, setUsername] = useState("");
-  const [accessFields, setAccessFields] = useState([]);
+  const [profileState, setProfileState] = useState(null);
   const [theme, setTheme] = useState(
     () => window.localStorage.getItem("mentora-theme") ?? "dark",
   );
-  const authUserId = useRef(null);
 
   useEffect(() => {
     let isMounted = true;
     supabase.auth.getSession().then(({ data }) => {
       if (isMounted) {
-        authUserId.current = data.session?.user?.id ?? null;
         setSession(data.session);
         setIsAuthReady(true);
-        setIsAdminReady(!data.session?.user);
       }
     });
 
     const { data: authListener } = supabase.auth.onAuthStateChange((event, nextSession) => {
-      const nextUserId = nextSession?.user?.id ?? null;
-      const userChanged = authUserId.current !== nextUserId;
-      authUserId.current = nextUserId;
       setSession(nextSession);
       setIsAuthReady(true);
-      if (!nextSession?.user) setIsAdminReady(true);
-      else if (userChanged) setIsAdminReady(false);
       if (event === "SIGNED_IN") setIsSignInOpen(false);
     });
 
@@ -57,54 +45,42 @@ function App() {
     window.localStorage.setItem("mentora-theme", theme);
   }, [theme]);
 
+  const user = session?.user ?? null;
+  const structureKey = selectedField ? `${selectedField}:${user?.id ?? "guest"}` : null;
+
   useEffect(() => {
-    if (!selectedField) {
-      setStructure(null);
-      setStructureError("");
-      return undefined;
-    }
+    if (!selectedField || !structureKey) return undefined;
 
     let isCurrent = true;
-    setStructure(null);
-    setStructureError("");
     loadFieldStructure(selectedField, { includeTrial: true })
-      .then((fieldStructure) => isCurrent && setStructure(fieldStructure))
-      .catch((error) => isCurrent && setStructureError(error.message || "Fusha nuk u ngarkua."));
+      .then((data) => isCurrent && setStructureState({ key: structureKey, data, error: "" }))
+      .catch((error) => isCurrent && setStructureState({ key: structureKey, data: null, error: error.message || "Fusha nuk u ngarkua." }));
 
     return () => { isCurrent = false; };
-  }, [selectedField, session?.user?.id]);
+  }, [selectedField, structureKey]);
 
   useEffect(() => {
-    const user = session?.user;
-    if (!user) {
-      setIsAdmin(false);
-      setUsername("");
-      setAccessFields([]);
-      setIsAdminReady(true);
-      return undefined;
-    }
+    if (!user) return undefined;
 
     let isCurrent = true;
-    setIsAdminReady(false);
     Promise.all([
       supabase.from("profiles").select("is_admin, username").eq("id", user.id).maybeSingle(),
       supabase.from("user_field_access").select("field_id, expires_at").eq("user_id", user.id),
     ]).then(([profileResult, accessResult]) => {
       if (!isCurrent) return;
-      setIsAdmin(Boolean(profileResult.data?.is_admin));
-      setUsername(profileResult.data?.username || user.user_metadata?.username || user.email?.split("@")[0] || "Përdorues");
-      setAccessFields((accessResult.data ?? [])
+      const username = profileResult.data?.username || user.user_metadata?.username || user.email?.split("@")[0] || "user";
+      const accessFields = (accessResult.data ?? [])
         .filter((item) => !item.expires_at || new Date(item.expires_at).getTime() > Date.now())
-        .map((item) => item.field_id));
-      setIsAdminReady(true);
+        .map((item) => item.field_id);
+      setProfileState({ userId: user.id, isAdmin: Boolean(profileResult.data?.is_admin), username, accessFields });
     });
 
     return () => { isCurrent = false; };
-  }, [session?.user?.id]);
+  }, [user]);
 
   useEffect(() => {
-    const user = session?.user;
-    if (!user) return undefined;
+    const userId = user?.id;
+    if (!userId) return undefined;
 
     const heartbeat = () => {
       supabase.rpc("heartbeat_presence").then(({ error }) => {
@@ -118,9 +94,15 @@ function App() {
       window.clearInterval(interval);
       window.removeEventListener("focus", heartbeat);
     };
-  }, [session?.user?.id]);
+  }, [user?.id]);
 
-  const user = session?.user ?? null;
+  const currentProfile = profileState?.userId === user?.id ? profileState : null;
+  const isAdminReady = !user || currentProfile !== null;
+  const isAdmin = currentProfile?.isAdmin ?? false;
+  const username = currentProfile?.username ?? "";
+  const accessFields = currentProfile?.accessFields ?? [];
+  const structure = structureState.key === structureKey ? structureState.data : null;
+  const structureError = structureState.key === structureKey ? structureState.error : "";
   const hasFullAccess = Boolean(isAdmin || accessFields.includes(selectedField));
 
   async function signOut() {

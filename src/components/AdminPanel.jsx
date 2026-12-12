@@ -12,8 +12,6 @@ function AdminPanel({ onClose }) {
   const [busyUserId, setBusyUserId] = useState(null);
 
   async function loadAccessData() {
-    setIsLoading(true);
-    setErrorMessage("");
     const [profilesResult, fieldsResult, grantsResult] = await Promise.all([
       supabase.from("profiles").select("id, email, created_at").order("created_at", { ascending: false }),
       supabase.from("fields").select("id, title").order("sort_order"),
@@ -28,7 +26,10 @@ function AdminPanel({ onClose }) {
     setIsLoading(false);
   }
 
-  useEffect(() => { loadAccessData(); }, []);
+  useEffect(() => {
+    const initialLoad = window.setTimeout(() => { void loadAccessData(); }, 0);
+    return () => window.clearTimeout(initialLoad);
+  }, []);
 
   async function grantAllFields(userId) {
     setBusyUserId(userId);

@@ -31,7 +31,7 @@ function Home({ structure, initialNodeType, user, username, hasFullAccess, onCha
   const [quiz, setQuiz] = useState(null);
   const [quizMessage, setQuizMessage] = useState("");
   const [isPackageModalOpen, setIsPackageModalOpen] = useState(false);
-  const [isLoadingQuiz, setIsLoadingQuiz] = useState(false);
+  const [isLoadingQuiz, setIsLoadingQuiz] = useState(initialNodeType === "trial");
   const trialNode = structure.children?.find((item) => item.type === "trial");
   const examNode = structure.children?.find((item) => item.type === "exam");
   const topicFolder = structure.children?.find((item) => item.type === "folder");
@@ -48,7 +48,6 @@ function Home({ structure, initialNodeType, user, username, hasFullAccess, onCha
     if (!trialNode) return undefined;
 
     let isCurrent = true;
-    setIsLoadingQuiz(true);
     generateQuiz(trialNode, structure)
       .then((generatedQuiz) => {
         if (!isCurrent) return;

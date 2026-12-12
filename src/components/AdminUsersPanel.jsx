@@ -51,9 +51,9 @@ export default function AdminUsersPanel({ onClose, isPage = false }) {
   const [errorMessage, setErrorMessage] = useState("");
   const [isLoading, setIsLoading] = useState(true);
   const [busyUserId, setBusyUserId] = useState(null);
+  const [now, setNow] = useState(() => Date.now());
 
   async function loadUsers() {
-    setIsLoading(true);
     const [usersResult, fieldsResult, grantsResult] = await Promise.all([
       supabase.from("profiles").select("id, email, username, is_admin, created_at").order("created_at", { ascending: false }),
       supabase.from("fields").select("id, title").order("sort_order"),
@@ -83,14 +83,25 @@ export default function AdminUsersPanel({ onClose, isPage = false }) {
     setPresence(data ?? []);
   }
 
-  useEffect(() => { loadUsers(); }, []);
+  useEffect(() => {
+    const initialLoad = window.setTimeout(() => { void loadUsers(); }, 0);
+    return () => window.clearTimeout(initialLoad);
+  }, []);
 
   useEffect(() => {
     if (activeTab !== "online") return undefined;
-    loadPresence();
+    const initialLoad = window.setTimeout(() => { void loadPresence(); }, 0);
     const interval = window.setInterval(loadPresence, 20_000);
-    return () => window.clearInterval(interval);
+    return () => {
+      window.clearTimeout(initialLoad);
+      window.clearInterval(interval);
+    };
   }, [activeTab]);
+
+  useEffect(() => {
+    const interval = window.setInterval(() => setNow(Date.now()), 30_000);
+    return () => window.clearInterval(interval);
+  }, []);
 
   async function callAdmin(action, payload = {}) {
     const { data, error } = await supabase.functions.invoke("admin-users", {
@@ -175,7 +186,6 @@ export default function AdminUsersPanel({ onClose, isPage = false }) {
     }
   }
 
-  const now = Date.now();
   const managedUsers = users.map((account) => {
     const userGrants = grants.filter((grant) => grant.user_id === account.id);
     const singleGrant = userGrants.length === 1 ? userGrants[0] : null;
@@ -204,7 +214,7 @@ export default function AdminUsersPanel({ onClose, isPage = false }) {
   const presenceByUser = new Map(presence.map((entry) => [entry.user_id, entry.last_seen]));
   const onlineUsers = users.filter((account) => {
     const lastSeen = presenceByUser.get(account.id);
-    return !account.is_admin && lastSeen && new Date(lastSeen).getTime() >= Date.now() - 90_000;
+    return !account.is_admin && lastSeen && new Date(lastSeen).getTime() >= now - 90_000;
   });
 
   return (
@@ -297,7 +307,7 @@ export default function AdminUsersPanel({ onClose, isPage = false }) {
                   const userGrants = grants.filter((grant) => grant.user_id === account.id);
                   const packageTitle = userGrants.length === 1 ? fields.find((field) => field.id === userGrants[0].field_id)?.title : null;
                   const expiration = userGrants.length === 1 ? userGrants[0].expires_at : null;
-                  const expired = expiration && new Date(expiration).getTime() < Date.now();
+                  const expired = expiration && new Date(expiration).getTime() < now;
                   const status = account.is_admin ? "Administrator" : userGrants.length > 1 ? "Disa paketa - rishiko" : !userGrants.length ? "Pa pakete" : `${packageTitle}${expired ? " - skaduar" : expiration ? ` - deri me ${localDate(expiration)}` : " - pa afat"}`;
                   return <tr key={account.id}><td>{account.username || "—"}</td><td>{status}</td><td>{account.is_admin ? "Admin" : "Përdorues"}</td><td>{localDate(account.created_at)}</td></tr>;
                 })}</tbody>
