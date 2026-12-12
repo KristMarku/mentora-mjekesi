@@ -1,0 +1,23 @@
+.userMenu { position: relative; z-index: 30; }
+.userMenuTrigger { max-width: 260px; min-height: 38px; padding: 0 12px; display: flex; align-items: center; gap: 5px; overflow: hidden; border: 1px solid var(--border); border-radius: 10px; color: var(--ink); background: var(--surface); cursor: pointer; font: 600 13px/1.2 ui-rounded, "Nunito", "Trebuchet MS", var(--sans); }
+.userMenuTrigger strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.userMenuChevron { margin-left: 2px; color: var(--muted); }
+.userMenuDropdown { position: absolute; top: calc(100% + 7px); right: 0; z-index: 50; min-width: 180px; padding: 6px; display: grid; gap: 3px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); box-shadow: var(--shadow); }
+.userMenuDropdown button { width: 100%; min-height: 38px; padding: 0 10px; border: 0; border-radius: 8px; color: var(--ink); background: transparent; cursor: pointer; text-align: left; font: 600 13px/1.2 var(--sans); }
+.userMenuDropdown button:hover { background: var(--accent-soft); }
+.landingHeader .userMenuTrigger { min-height: 40px; }
+.fieldStudyActions .userMenuTrigger { min-height: 40px; padding: 0 11px; font-size: 12px; }
+@media (max-width: 768px) {
+  .userMenuTrigger { max-width: 160px; min-height: 34px; padding: 0 9px; font-size: 11px; }
+  .userMenuWelcome { display: none; }
+  .fieldStudyActions .userMenuTrigger { min-height: 34px; padding: 0 8px; font-size: 11px; }
+}.fieldStudyActions .userMenuDropdown button {
+  min-height: 38px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 8px;
+  color: var(--ink);
+  background: transparent;
+  text-align: left;
+  font: 600 13px/1.2 var(--sans);
+}

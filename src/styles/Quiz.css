@@ -1,0 +1,215 @@
+.answerButton,
+.correct,
+.incorrect {
+  display: block;
+  width: 100%;
+  margin: 12px 0;
+  padding: 18px;
+  border-radius: 14px;
+  cursor: pointer;
+  font: inherit;
+  text-align: center;
+  transition: background-color 0.2s, color 0.2s, transform 0.2s,
+    box-shadow 0.2s;
+}
+
+.answerButton {
+  background-color: var(--surface-raised);
+  border: 1px solid var(--border);
+  color: var(--ink);
+}
+
+.answerButton:hover {
+  background:var(--accent-hover);
+  border-color: var(--accent);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(2, 132, 199, 0.25);
+}
+
+.appShell[data-theme="dark"] .answerButton:hover,
+.appShell[data-theme="dark"] .randomButton:hover,
+.appShell[data-theme="dark"] .startButton:hover,
+.appShell[data-theme="dark"] .examButton:hover,
+.appShell[data-theme="dark"] .shuffleButton:hover,
+.appShell[data-theme="dark"] .navButton:hover,
+.appShell[data-theme="dark"] .backButton:not(:disabled):hover {
+  border-color:#c2baff;
+  background:#e8e5ff;
+  color:#3f348f;
+}
+
+.correct {
+  background-color: #4caf50;
+  color: white;
+  border: 1px solid #4caf50;
+  opacity: 1;
+}
+
+.incorrect {
+  background-color: #e74c3c;
+  color: white;
+  border: 1px solid #e74c3c;
+  opacity: 1;
+}
+
+.infoPanel .explanation {
+  margin-top: 14px;
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+.questionImage {
+  display: block;
+  width: min(100%, 460px);
+  max-height: 240px;
+  margin: 16px auto;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background-color: var(--surface-raised);
+  object-fit: contain;
+}
+
+.quizNavigation {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.exitQuizButton,
+.quizNavigation button,
+.modalActions button {
+  padding: 10px 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-raised);
+  color: var(--ink);
+  cursor: pointer;
+  font: inherit;
+}
+
+.quizNavigation button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.exitModal {
+  width: min(100%, 380px);
+  padding: 24px;
+  border-radius: 12px;
+  background-color: var(--surface);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.25);
+}
+
+.exitModal h2 {
+  margin-top: 0;
+}
+
+.modalActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.quitButton {
+  background-color: #e74c3c;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .infoPanel .explanation {
+    font-size: 12px;
+    line-height: 1.35;
+  }
+}
+
+.quizTopBar { margin: 0 0 18px; padding: 8px 0; }
+.quizProgressInfo p { margin: 0; color: var(--ink); font-size: 14px; font-weight: 700; }
+.quizProgressInfo span { color: var(--muted); font-size: 12px; }
+.stopQuizButton {
+  flex: 0 0 auto;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  color: var(--ink);
+  background: var(--surface-raised);
+  cursor: pointer;
+  font: 650 13px/1.2 ui-rounded, "Nunito", "Trebuchet MS", var(--sans);
+}
+.stopQuizButton:hover { border-color: var(--accent); color: var(--accent); }
+.stopQuizModal h2 { margin: 0 0 16px; color: var(--ink); }
+.stopQuizScore { margin: 0 0 10px; color: var(--ink); }
+.stopQuizProgress { margin: 0; color: var(--muted); }
+.stopQuizActions { flex-wrap: wrap; }
+.stopQuizActions .quitButton { border-color: var(--accent); background: var(--accent); color: #fff; }
+@media (max-width: 768px) {
+  .stopQuizButton { padding: 8px 10px; font-size: 12px; }
+  .stopQuizActions { display: grid; grid-template-columns: 1fr; }
+}
+.stopQuizSaveNote { margin: 9px 0 0; color: var(--muted); font-size: 12px; }
+
+
+.quizNavigation { align-items: center; flex-wrap: wrap; }
+.quizNavigation .stopQuizButton {
+  margin-left: auto;
+  padding: 10px 16px;
+  border-color: var(--accent-hover);
+  color: #fff;
+  background: var(--accent-hover);
+  font: inherit;
+}
+.quizNavigation .stopQuizButton:hover {
+  border-color: var(--accent);
+  color: #fff;
+  background: var(--accent);
+}
+.examResultPanel { width: min(100%, 760px); margin: 0 auto; box-sizing: border-box; }
+.examResultSummary { padding: 30px 18px; border-radius: 18px; background: var(--surface-raised); text-align: center; }
+.examResultEyebrow { margin: 0 0 8px; color: var(--muted); font-size: 12px; font-weight: 800; letter-spacing: 1.4px; }
+.examResultSummary h1 { margin: 0; color: var(--ink); font-size: clamp(42px, 8vw, 64px); line-height: 1.1; }
+.examResultSummary > p:not(.examResultEyebrow) { margin: 8px 0 0; color: var(--muted); }
+.examResultSummary h2 { margin: 20px 0 0; color: var(--ink); font-size: clamp(20px, 3vw, 27px); }
+.examResultSummary--passed { border: 2px solid #27a879; background: rgba(39, 168, 121, .08); }
+.examResultSummary--passed h1,
+.examResultSummary--passed h2 { color: #16855e; }
+.examResultSummary--retry { border: 1px solid var(--border); }
+.examResultActions { margin-top: 24px; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.examResultActions button { min-height: 46px; padding: 0 18px; border: 1px solid var(--border); border-radius: 10px; cursor: pointer; font: 650 14px/1.2 ui-rounded, "Nunito", "Trebuchet MS", var(--sans); }
+.saveExamResultButton { border-color: var(--accent-hover) !important; color: #fff; background: var(--accent-hover); }
+.saveExamResultButton:disabled { opacity: .6; cursor: wait; }
+.discardExamResultButton { color: var(--ink); background: var(--surface-raised); }
+@media (max-width: 620px) {
+  .examResultPanel { padding: 20px; }
+  .examResultSummary { padding: 25px 15px; }
+  .examResultActions { display: grid; grid-template-columns: 1fr; }
+}
+@media (max-width: 380px) {
+  .quizNavigation { flex-wrap: nowrap; gap: 6px; }
+  .quizNavigation > button:not(.stopQuizButton) {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 8px 5px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+  .quizNavigation > .stopQuizButton {
+    flex: 0 1 auto;
+    min-width: 0;
+    margin-left: 0;
+    padding: 8px;
+    font-size: 11px;
+    white-space: nowrap;
+  }
+}

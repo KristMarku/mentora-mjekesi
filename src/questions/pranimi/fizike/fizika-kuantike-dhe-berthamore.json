@@ -1,0 +1,488 @@
+[
+  {
+    "id": "fizika-kuantike-berthamore-001",
+    "question": "Spektri i rrezatimit termik është një spektër:",
+    "answers": [
+      "Me vija",
+      "Me shirita",
+      "I vazhduar",
+      "I ndërprerë"
+    ],
+    "correct": 2,
+    "explanation": "Rrezatimi termik përfshin të gjitha gjatësitë e valës në mënyrë të vazhdueshme, ndryshe nga spektrat atomikë me vija të veçanta."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-002",
+    "question": "Rrezatimi termik është karakteristik:",
+    "answers": [
+      "I trupave të ngurtë",
+      "I trupave të lëngët",
+      "I trupave të gaztë",
+      "I të gjithë trupave"
+    ],
+    "correct": 3,
+    "explanation": "Çdo trup me temperaturë mbi zero absolute rrezaton energji termike, pavarësisht gjendjes së agregatit."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-003",
+    "question": "Intensiteti i rrezatimit termik varet:",
+    "answers": [
+      "Nga trysnia në të cilën ndodhet trupi që rrezaton",
+      "Nga vëllimi në të cilën ndodhet trupi që rrezaton",
+      "Nga temperatura në të cilën ndodhet trupi që rrezaton",
+      "Nuk është e lidhur me parametrat në të cilën ndodhet trupi"
+    ],
+    "correct": 2,
+    "explanation": "Sipas ligjit Stefan-Boltzmann, intensiteti i rrezatimit termik rritet me rritjen e temperaturës (∝T⁴)."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-004",
+    "question": "Fotoefekti është dukuria:",
+    "answers": [
+      "E rrezatimit të dritës nga një trup që ndodhet në një temperaturë",
+      "E shkëputjes së elektroneve nga një pllakë metalike kur mbi të bie dritë",
+      "E daljes së fotoneve të dritës nga sipërfaqja e një pllake metalike",
+      "Që ndodh vetëm me gjatësitë e valëve të dritës së dukshme"
+    ],
+    "correct": 1,
+    "explanation": "Fotoefekti është shkëputja e elektroneve nga sipërfaqja e një metali nën veprimin e dritës rënëse."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-005",
+    "question": "Frekuenca e pragut të fotoefektit është:",
+    "answers": [
+      "Frekuenca më e vogël në të cilën ndodh fotoefekti për një pllakë metalike",
+      "Frekuenca më e madhe në të cilën ndodh fotoefekti për një pllakë metalike",
+      "Frekuenca e zonës së kuqe të dritës së dukshme në të cilën ndodh fotoefekti",
+      "Frekuenca e zonës vjollcë të dritës së dukshme në të cilën ndodh fotoefekti"
+    ],
+    "correct": 0,
+    "explanation": "Nën frekuencën e pragut fotoefekti nuk ndodh fare, pavarësisht intensitetit të dritës; kjo është frekuenca minimale e nevojshme."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-006",
+    "question": "Konstantja e zbërthimit radioaktiv të një bërthame është 6,93·10⁻⁵s⁻¹. Perioda e gjysmëzbërthimit ka vlerën:",
+    "answers": [
+      "100s",
+      "10³s",
+      "10⁴s",
+      "10⁵s"
+    ],
+    "correct": 2,
+    "explanation": "T½=ln2/λ=0,693/6,93·10⁻⁵=10⁴s."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-007",
+    "question": "Energjia e fotonit rënës \"kapet\" nga elektronet e një pllake metalike dhe ndodh dukuria e fotoefektit. Energjia kinetike e elektroneve të shkëputura nga kjo pllakë:",
+    "answers": [
+      "Do të jetë më e madhe sa më në brendësi të pllakës metalike të ndodhen elektronet",
+      "Do të jetë më e madhe sa më afër sipërfaqes së pllakës metalike të ndodhen elektronet",
+      "Do të jetë më e madhe, sa më e madhe të jetë puna e daljes së elektroneve",
+      "Është e njëjtë për të gjitha elektronet e pllakës që i kapin fotonet rënëse"
+    ],
+    "correct": 1,
+    "explanation": "Elektronet më afër sipërfaqes humbasin më pak energji gjatë rrugës drejt jashtë, prandaj dalin me energji kinetike më të madhe."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-008",
+    "question": "Mbi një pllakë metalike të dhënë bie rrezatim me një frekuencë f, i cili shkakton dukurinë e fotoefektit. Nëse e rritim frekuencën e rrezatimit rënës mbi këtë pllakë:",
+    "answers": [
+      "Do të rritet energjia kinetike e elektroneve që do të dalin nga pllaka",
+      "Do të rritet puna e daljes së elektroneve nga pllaka metalike",
+      "Do të rritet edhe energjia kinetike e elektroneve edhe puna e daljes",
+      "Energjia kinetike e elektroneve dhe puna e daljes nuk do të ndryshojnë"
+    ],
+    "correct": 0,
+    "explanation": "Nga Ek=hf−A, meqë puna e daljes A është konstante e materialit, rritja e f rrit vetëm energjinë kinetike të fotoelektroneve."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-009",
+    "question": "Energjia kinetike maksimale e fotoelektroneve që dalin nga një pllakë metalike është 2,5eV dhe puna e daljes është 3eV. Energjia më e vogël e fotonit rënës që shkakton këtë fotoefekt është:",
+    "answers": [
+      "0.5eV",
+      "1eV",
+      "3eV",
+      "5.5eV"
+    ],
+    "correct": 2,
+    "explanation": ""
+  },
+  {
+    "id": "fizika-kuantike-berthamore-010",
+    "question": "Mbi një pllakë metalike bie një rrezatim elektromagnetik me gjatësi vale λ. Puna e daljes së elektroneve nga kjo pllakë është A. Shpejtësia maksimale e fotoelektroneve do të shprehet me formulën:",
+    "answers": [
+      "hc/λ",
+      "hc/λ – A",
+      "√(2/m·(hc/λ − A))",
+      "√(2/m)·√(hc/f − A)"
+    ],
+    "correct": 2,
+    "explanation": "Nga Ek=hc/λ−A dhe Ek=½mv² del v=√(2/m·(hc/λ−A))."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-011",
+    "question": "Në atomin hidrogjenit, elektroni kalon nga niveli i dytë energjitik në nivelin e parë. Gjatësia e valës së rrezatuar gjatë këtij kalimi është e shprehur:",
+    "answers": [
+      "(E2−E1)/hf",
+      "hc/(E2−E1)",
+      "(E2−E1)/hc",
+      "hf/(E2−E1)"
+    ],
+    "correct": 1,
+    "explanation": "Energjia e fotonit të lëshuar E2−E1=hc/λ, pra λ=hc/(E2−E1)."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-012",
+    "question": "Rrezatimi X është rrezatim elektromagnetik. Spektri i këtij rrezatimi X është:",
+    "answers": [
+      "I vazhduar sepse elektronet frenohen në mënyra të ndryshme",
+      "Me shirita sepse elektronet frenohen grupe-grupe",
+      "Me vija sepse elektronet frenohen të gjitha njëherësh",
+      "Me dy shirita sepse elektronet gjatë frenimit humbasin gjysmën e Ek"
+    ],
+    "correct": 0,
+    "explanation": "Elektronet e përshpejtuara frenohen në mënyra të ndryshme (bremsstrahlung), duke prodhuar një spektër të vazhduar frenimi."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-013",
+    "question": "Një elektron i cili është përshpejtuar në një fushë elektrike me tension U, ka fituar një energji kinetike e cila shndërrohet e gjitha në energji të fotonit X. Frekuenca maksimale e fotonit X është:",
+    "answers": [
+      "hc/eU",
+      "he/U",
+      "eU/c",
+      "eU/h"
+    ],
+    "correct": 3,
+    "explanation": "eU=hf_max, pra f_max=eU/h."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-014",
+    "question": "Neutronet janë grimca që gjatë lëvizjes së tyre:",
+    "answers": [
+      "Devijohen nga fushat elektrike",
+      "Devijohen nga fushat magnetike",
+      "Depërtojnë deri në bërthamë",
+      "Jonizojnë mjedisin ku kalojnë"
+    ],
+    "correct": 3,
+    "explanation": ""
+  },
+  {
+    "id": "fizika-kuantike-berthamore-015",
+    "question": "Gjatë procesit të gama zbërthimit të një bërthame radioaktive:",
+    "answers": [
+      "Numri i masës A dhe numri atomik Z nuk ndryshojnë",
+      "Numri i masës A rritet dhe numri atomik Z rritet",
+      "Numri i masës A zvogëlohet dhe numri atomik Z rritet",
+      "Numri i masës A zvogëlohet dhe numri atomik Z zvogëlohet"
+    ],
+    "correct": 0,
+    "explanation": "Zbërthimi gama është vetëm lëshim energjie si foton, pa ndryshim të përbërjes bërthamore — A dhe Z mbeten të pandryshuara."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-016",
+    "question": "Një bërthamë radioaktive e poloniumit e ka intensitetin e rrezatimit radioaktiv:",
+    "answers": [
+      "Më të madh, kur temperatura e në të cilën ndodhet është e lartë",
+      "Më të madh kur vëllimi i mostrës radioaktive është më i madh",
+      "Më të madh kur shtypja në të cilën ndodhet mostra radioaktive është i madh",
+      "Të njëjtë, sepse ai nuk varet nga temperatura, vëllimi dhe shtypja"
+    ],
+    "correct": 3,
+    "explanation": "Zbërthimi radioaktiv është proces bërthamor, i pavarur nga kushtet e jashtme fizike si temperatura, vëllimi apo shtypja."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-017",
+    "question": "Gjatësia e valës që i përgjigjet pragut të kuq të fotoefektit për natriumin është 530nm. Puna e daljes për natriumin është (c=3·10⁸m/s, h=6,62·10⁻³⁴Js, vlerën llogariteni deri në të dhjetat):",
+    "answers": [
+      "1,7·10⁻¹⁹J",
+      "2,7·10⁻¹⁹J",
+      "3,7·10⁻¹⁹J",
+      "4,7·10⁻¹⁹J"
+    ],
+    "correct": 2,
+    "explanation": "A=hc/λ=6,62·10⁻³⁴·3·10⁸/530·10⁻⁹≈3,7·10⁻¹⁹J."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-018",
+    "question": "Një burim drite monokromatike rrezaton dritë të gjelbër me fuqi 50W në çdo sekondë dhe me gjatësi vale 500nm. Numri i fotoneve që rrezaton burimi i dritës në çdo sekondë është ((c=3·10⁸m/s, h=6,62·10⁻³⁴J·s):",
+    "answers": [
+      "4,53·10²⁰ fotone",
+      "3,44·10²⁰ fotone",
+      "2,35·10²⁰ fotone",
+      "1,26·10²⁰ fotone"
+    ],
+    "correct": 3,
+    "explanation": "E_fotoni=hc/λ≈3,97·10⁻¹⁹J. N=P/E_fotoni=50/3,97·10⁻¹⁹≈1,26·10²⁰ fotone/s."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-019",
+    "question": "Një rreze drite e kuqe dhe një rreze drite blu kanë të njëjtën energji (λk > λb). Numri i fotoneve të rrezes së dritës së kuqe është:",
+    "answers": [
+      "I njëjtë me numrin e fotoneve të rrezes së dritës blu",
+      "Më i madh se numri i fotoneve të rrezes së dritës blu",
+      "Më i vogël se numri i fotoneve të rrezes së dritës blu",
+      "I pakrahasueshëm sepse nuk dimë vlerën e energjisë"
+    ],
+    "correct": 1,
+    "explanation": "Foton i kuq ka energji më të vogël se ai blu (E∝1/λ), prandaj duhen më shumë fotone të kuq për të njëjtën energji totale."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-020",
+    "question": "Në figurë jepet grafiku i varësisë së energjisë kinetike të fotoelektroneve nga frekuenca e rrezatimit rënës. Nga të dhënat e grafikut gjatësia e valës së pragut të fotoefektit dhe puna e daljes janë (c=3·10⁸m/s, h=6,62·10⁻³⁴J·s, 1eV=1,6·10⁻¹⁹J, bëni përafrimin e vlerës së punës së daljes deri në të dhjetat):",
+    "image": "/question-images/fizika/kuantike-berthamore/kuantike-berthamore-020.png",
+    "imageAlt": "Grafik Ek(eV)–f(10¹⁴Hz) me drejtëz që pret boshtin f te 6, dhe boshtin Ek te -2.5",
+    "answers": [
+      "4·10⁻⁷m; 1,5eV",
+      "5·10⁻⁷m; 2,5eV",
+      "6·10⁻⁷m; 3,5eV",
+      "7·10⁻⁷m; 4,5eV"
+    ],
+    "correct": 1,
+    "explanation": "f_prag=6·10¹⁴Hz (prerja me boshtin f). λ_prag=c/f_prag=5·10⁻⁷m. A=h·f_prag≈2,5eV."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-021",
+    "question": "Në një qark me fotocelulë është përdorur rrezatimi me gjatësi vale 0,2μm. Puna e daljes së elektroneve nga katoda e fotocelulës është 4,3eV. Energjia kinetike maksimale e elektroneve të shkëputura është (c=3·10⁸m/s, h=6,62·10⁻³⁴Js, 1eV=1,6·10⁻¹⁹J):",
+    "answers": [
+      "2,9 eV",
+      "2,4 eV",
+      "1,9 eV",
+      "1,4 eV"
+    ],
+    "correct": 2,
+    "explanation": "E_foton=hc/λ≈6,21eV. Ek=E_foton−A=6,21−4,3≈1,9eV."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-022",
+    "question": "Një neutron dhe një foton kanë të njëjtën energji prej 2000eV. Shpejtësia e lëvizjes së neutronit që ka të njëjtën gjatësi vale me të fotonit, është (c=3·10⁸m/s, h=6,62·10⁻³⁴Js, 1eV=1,6·10⁻¹⁹J, mn=1,67·10⁻²⁷kg):",
+    "answers": [
+      "438 m/s",
+      "538 m/s",
+      "638 m/s",
+      "738 m/s"
+    ],
+    "correct": 2,
+    "explanation": "λ_foton=hc/E≈6,21·10⁻¹⁰m. v=h/(mnλ)=6,62·10⁻³⁴/(1,67·10⁻²⁷·6,21·10⁻¹⁰)≈638m/s."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-023",
+    "question": "Mbi katodën prej bakri bie rrezatimi dritor me gjatësi vale 410nm. Duke ditur se puna e daljes së elektroneve nga kjo katodë bakri është 4,47eV, mund të themi se (c=3·10⁸m/s, h=6,62·10⁻³⁴ Js, 1eV=1,6·10⁻¹⁹J):",
+    "answers": [
+      "Do të ndodhi dukuria e fotoefektit në këtë pllakë bakri",
+      "Nuk do të ndodhi dukuria e fotoefektit në këtë pllakë bakri",
+      "Na duhet të dimë edhe energjinë kinetike të fotoelektroneve",
+      "Llogaritjet nuk na japin një përgjigje përfundimtare"
+    ],
+    "correct": 1,
+    "explanation": "E_foton=hc/λ≈3,03eV, që është më e vogël se puna e daljes 4,47eV, prandaj fotoefekti nuk ndodh."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-024",
+    "question": "Një elektron zotëron energjinë kinetike 2eV. Gjatësia e valës së De Brojlit të këtij elektroni është (c=3·10⁸m/s, h=6,62·10⁻³⁴Js, me=9,1·10⁻³¹kg, 1eV=1,6·10⁻¹⁹J):",
+    "answers": [
+      "0,65 nm",
+      "0,76 nm",
+      "0,87 nm",
+      "0,98 nm"
+    ],
+    "correct": 2,
+    "explanation": "p=√(2mEk)=√(2·9,1·10⁻³¹·3,2·10⁻¹⁹)≈7,63·10⁻²⁵. λ=h/p≈0,87nm."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-025",
+    "question": "Puna e daljes së elektroneve nga një pllakë metali është 3eV. Gjatësia maksimale e valës së dritës, që do të shkaktojë daljen e fotoelektroneve nga metali është (c=3·10⁸m/s, h=6,62·10⁻³⁴Js, 1eV=1,6·10⁻¹⁹J):",
+    "answers": [
+      "0,4μm",
+      "0,5μm",
+      "0,6μm",
+      "0,7μm"
+    ],
+    "correct": 0,
+    "explanation": "λ_max=hc/A=6,62·10⁻³⁴·3·10⁸/4,8·10⁻¹⁹≈0,4μm."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-026",
+    "question": "Kur mbi atomin e hidrogjenit bie rrezatim me energji 13,6eV, nga ky atom largohet plotësisht elektroni. Mbi atomin e hidrogjenit bie rrezatimi me energji 21,76·10⁻¹⁹J. Fotonet rënëse kapen nga atomi i hidrogjenit dhe shkaktojnë (1eV=1,6·10⁻¹⁹J):",
+    "answers": [
+      "Rritje të energjisë kinetike të atomit",
+      "Rritje të shpejtësisë së lëvizjes së elektroneve",
+      "Jonizim të atomit sepse largohet elektroni",
+      "Kalimin e atomit në gjendje të ngacmuar"
+    ],
+    "correct": 2,
+    "explanation": "21,76·10⁻¹⁹J = 13,6eV, saktësisht energjia e jonizimit, prandaj elektroni largohet plotësisht — atomi jonizohet."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-027",
+    "question": "Një elektron i cili është përshpejtuar në një fushë elektrike me tension 24,8kV, ka fituar një energji kinetike e cila shndërrohet e gjitha në energji të fotonit X. Gjatësia minimale e valës së frenimit të rrezeve X është (c=3·10⁸m/s, h=6,62·10⁻³⁴Js, e=1,6·10⁻¹⁹C, me=9,1·10⁻³¹kg):",
+    "answers": [
+      "0,7·10⁻¹⁰m",
+      "0,5·10⁻¹⁰m",
+      "0,3·10⁻¹⁰m",
+      "0,1·10⁻¹⁰m"
+    ],
+    "correct": 1,
+    "explanation": "λ_min=hc/(eU)=6,62·10⁻³⁴·3·10⁸/(1,6·10⁻¹⁹·24800)≈0,5·10⁻¹⁰m."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-028",
+    "question": "Një elektron ndodhet në brendësi të pllakës prej natriumi, ku puna e daljes është 2,5eV. Atij i nevojitet 1,5eV energji për të dalë pranë sipërfaqes së pllakës. Nëse mbi pllakën bie rrezatimi me gjatësi 400nm, a do të ndodhi fotoefekti për këtë elektron? (c=3·10⁸m/s, h=6,62·10⁻³⁴Js, 1eV=1,6·10⁻¹⁹J):",
+    "answers": [
+      "Po, do të ndodhi, sepse elektroni nga brendësia ka energji të mjaftueshme për t'u shkëputur nga pllaka e natriumit",
+      "Jo, nuk do të ndodhi, sepse energjia e fotonit rënës është e pamjaftueshme për shkëputjen e elektronit nga brendësia",
+      "Po, do të ndodhi, sepse energjia e fotonit rënës është e madhe dhe elektroni që ndodhet në brendësi do të shkëputet",
+      "Jo, nuk do të ndodhi, sepse duhet që rrezatimi rënës të ketë gjatësi vale më të madhe se 400nm"
+    ],
+    "correct": 1,
+    "explanation": "Energjia totale e nevojshme=2,5+1,5=4eV. E_foton=hc/λ≈3,1eV, e pamjaftueshme, prandaj elektroni i brendshëm nuk shkëputet."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-029",
+    "question": "Një izotop radioaktiv e ka periodën e gjysmëzbërthimit 2 orë. Pjesa e mostrës radioaktive që ka mbetur pa zbërthyer pas 4 orësh është:",
+    "answers": [
+      "1/16",
+      "1/12",
+      "1/8",
+      "1/4"
+    ],
+    "correct": 3,
+    "explanation": "4 orë = 2 periudha. Pjesa e mbetur=(1/2)²=1/4."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-030",
+    "question": "Një reaktor e ka fuqinë 5·10⁵kW. Gjatë zbërthimit të 1 g U(92,235) çlirohet 2,3·10⁴kWh energji. Koha e punës së këtij reaktori për të prodhuar këtë energji është:",
+    "answers": [
+      "2,76 min",
+      "4,56 min",
+      "6,36 min",
+      "8,16 min"
+    ],
+    "correct": 0,
+    "explanation": "t=E/P=2,3·10⁴kWh/5·10⁵kW=0,046h=2,76min."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-031",
+    "question": "Në grafikun e dhënë jepet varësia e aktivitetit të mostrës radioaktive të indiumit 116 në varësi të kohës. Konstantja e zbërthimit radioaktiv është:",
+    "image": "/question-images/fizika/kuantike-berthamore/kuantike-berthamore-031.png",
+    "imageAlt": "Grafik aktivitet–kohë me kurbë zbritëse nga 160 në 16s te 80, dhe 40 te 32s",
+    "answers": [
+      "2,3·10⁻²s⁻¹",
+      "4,3·10⁻²s⁻¹",
+      "6,3·10⁻²s⁻¹",
+      "8,3·10⁻²s⁻¹"
+    ],
+    "correct": 1,
+    "explanation": "Nga grafiku aktiviteti përgjysmohet nga 160 në 80 pas 16s, pra T½=16s. λ=ln2/T½=0,693/16≈4,3·10⁻²s⁻¹."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-032",
+    "question": "Nga një sipërfaqe shkëputen elektrone që kanë një energji kinetike 0,7eV, me anë të një drite rrezatuese me gjatësi vale 5,5·10⁻⁷ m. Nga e njëjta sipërfaqe kërkohet që të dalin elektrone me energji kinetike maksimale 0,2eV. Frekuenca e rrezatimit të përdorur në rastin e dytë është (c=3·10⁸m/s, h=6,62·10⁻³⁴Js, 1eV=1,6·10⁻¹⁹J, me=9,1·10⁻³¹kg):",
+    "answers": [
+      "3,2·10¹⁴Hz",
+      "4,2·10¹⁴Hz",
+      "5,2·10¹⁴Hz",
+      "6,2·10¹⁴Hz"
+    ],
+    "correct": 1,
+    "explanation": "E_foton1≈2,26eV, pra A=2,26−0,7≈1,56eV. Në rastin e dytë E_foton2=1,56+0,2≈1,76eV. f2=E/h≈4,2·10¹⁴Hz."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-033",
+    "question": "Një elektron dhe një proton kanë të njëjtën gjatësi vale të De Brojlit. Masa e protonit është afërsisht 2000 herë më e madhe se masa e elektronit. Energjia kinetike e protonit është:",
+    "answers": [
+      "Është e njëjtë me energjinë kinetike të elektronit",
+      "2000 herë më e madhe se energjia kinetike e elektronit",
+      "2000 herë më e vogël se energjia kinetike e elektronit",
+      "√2000 herë më e vogël se energjia kinetike e elektronit"
+    ],
+    "correct": 2,
+    "explanation": "Me impulsin p të njëjtë (λ=h/p), Ek=p²/(2m). Meqë m_p=2000·m_e, Ek_p është 2000 herë më e vogël se Ek_e."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-034",
+    "question": "Mbi një pllakë natriumi bie rrezatimi me gjatësi të valës prag 550nm. Kur rrezatimi rënës e ka gjatësinë e valës 440nm, energjia kinetike e elektroneve të shkëputura nga ky rrezatim do të jetë (c=3·10⁸m/s, h=6,62·10⁻³⁴Js, 1eV=1,6·10⁻¹⁹J):",
+    "answers": [
+      "0,56eV",
+      "0,66eV",
+      "0,76eV",
+      "0,86eV"
+    ],
+    "correct": 0,
+    "explanation": "A=hc/550nm≈2,26eV. E_foton=hc/440nm≈2,82eV. Ek=2,82−2,26≈0,56eV."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-035",
+    "question": "Puna e daljes së elektronit nga sipërfaqja e metalit volfram është 4.54eV. Shpejtësia maksimale që fitojnë elektronet që shkëputen nga sipërfaqja e metalit, kur mbi të bie vala me gjatësi 1,8·10⁻⁷m është (c=3·10⁸m/s, h=6,62·10⁻³⁴Js, 1eV=1,6·10⁻¹⁹J, me=9,1·10⁻³¹kg):",
+    "answers": [
+      "6,1·10⁵ m/s",
+      "7,1·10⁵ m/s",
+      "8,1·10⁵ m/s",
+      "9,1·10⁵ m/s"
+    ],
+    "correct": 3,
+    "explanation": "E_foton=hc/λ≈6,9eV. Ek=6,9−4,54≈2,35eV≈3,77·10⁻¹⁹J. v=√(2Ek/m)≈9,1·10⁵m/s."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-036",
+    "question": "Sipërfaqja e argjendit ndriçohet me dritë me gjatësi vale 150nm. Shpejtësia maksimale e daljes së elektroneve për dritën e dhënë është 1,1·10⁶ m/s. Gjatësia e valës më të madhe për të cilën ndodh fotoefekti është (c=3·10⁸m/s, h=6,62·10⁻³⁴Js, me=9,1·10⁻³¹kg):",
+    "answers": [
+      "1,46 μm",
+      "1,36 μm",
+      "0,26 μm",
+      "0,16 μm"
+    ],
+    "correct": 2,
+    "explanation": "Ek=½mv²≈5,51·10⁻¹⁹J. E_foton=hc/150nm≈1,324·10⁻¹⁸J. A=E_foton−Ek≈7,73·10⁻¹⁹J. λ_max=hc/A≈0,26μm."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-037",
+    "question": "Në grafik është dhënë varësia e energjisë kinetike të fotoelektroneve nga frekuenca e rrezatimit rënës. Mbi pllakën metalike bie rrezatimi me gjatësi vale 5·10⁻⁷ m. Gjatësia e valës prag dhe shpejtësia maksimale e fotoelektroneve janë (c=3·10⁸m/s, h=6,62·10⁻³⁴J·s, me=9,1·10⁻³¹kg, bëni përafrimin e duhur):",
+    "image": "/question-images/fizika/kuantike-berthamore/kuantike-berthamore-037.png",
+    "imageAlt": "Grafik Ek(10⁻¹⁹J)–f(10¹⁴Hz) me drejtëz që pret boshtin f te 3 dhe pikën (6,2)",
+    "answers": [
+      "2,0·10⁻⁶ m; 760km/s",
+      "1,5·10⁻⁶ m; 700km/s",
+      "1·10⁻⁶ m; 660km/s",
+      "0,5·10⁻⁶ m; 600km/s"
+    ],
+    "correct": 2,
+    "explanation": "f_prag=3·10¹⁴Hz, pra λ_prag=c/f_prag=1·10⁻⁶m. Për λ=5·10⁻⁷m (f=6·10¹⁴Hz) grafiku jep Ek=2·10⁻¹⁹J, prej nga v=√(2Ek/m)≈660km/s."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-038",
+    "question": "Dy elektrone përshpejtohen nga një fushë elektrike me diferenca potenciale të ndryshme. Elektroni i parë përshpejtohet nga diferenca potenciale 1kV dhe i dyti nga diferenca potenciale 2kV. Gjatësitë e valëve të tyre janë (c=3·10⁸m/s, h=6,62·10⁻³⁴ Js, e=1,6·10⁻¹⁹C, me=9,1·10⁻³¹kg):",
+    "answers": [
+      "2,9·10⁻¹¹m; 1,8·10⁻¹¹m",
+      "3,9·10⁻¹¹m; 2,8·10⁻¹¹m",
+      "4,9·10⁻¹¹m; 3,8·10⁻¹¹m",
+      "5,9·10⁻¹¹m; 4,8·10⁻¹¹m"
+    ],
+    "correct": 1,
+    "explanation": "λ=h/√(2meU). Për U=1000V: λ≈3,9·10⁻¹¹m. Për U=2000V: λ≈2,8·10⁻¹¹m."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-039",
+    "question": "Poloniumi e ka periodën e gjysmëzbërthimit 140 ditë. Në një çast të dhënë kjo sasi poloniumi ka 10¹⁶ bërthama. Numri i zbërthimeve në njësinë e kohës i kësaj mostre dhe numri i bërthamave të zbërthyera pas 420 ditësh do të jetë:",
+    "answers": [
+      "3.2·10⁸ zbërthime/s; 3/4·10¹⁶ bërthama",
+      "5.7·10⁸ zbërthime/s; 7/8·10¹⁶ bërthama",
+      "7.2·10⁸ zbërthime/s; 15/16·10¹⁶ bërthama",
+      "9.5·10⁸ zbërthime/s; 31/32·10¹⁶ bërthama"
+    ],
+    "correct": 1,
+    "explanation": "λ=ln2/(140·86400)≈5,73·10⁻⁸s⁻¹. Aktiviteti=λN≈5,7·10⁸zbërthime/s. 420 ditë=3 periudha, pra e zbërthyer=1−(1/2)³=7/8 e mostrës."
+  },
+  {
+    "id": "fizika-kuantike-berthamore-040",
+    "question": "Për bërthamën e poloniumit Po (84,210) konstantja e zbërthimit radioaktiv është 5,8·10⁻⁸s⁻¹. Perioda e gjysmëzbërthimit dhe numri i bërthamave të pa zbërthyera pas nT periodash, do të jenë (n, numër natyror dhe në çastin fillestar ka N₀ bërthama radioaktive):",
+    "answers": [
+      "119.2 ditë: N₀/n",
+      "129.2 ditë: N₀/n²",
+      "138.2 ditë: N₀/2ⁿ",
+      "147.2 ditë: N₀·2ⁿ"
+    ],
+    "correct": 2,
+    "explanation": "T½=ln2/λ=0,693/5,8·10⁻⁸≈1,195·10⁷s≈138,2 ditë. Pas n periudhash mbetet N₀/2ⁿ."
+  }
+]

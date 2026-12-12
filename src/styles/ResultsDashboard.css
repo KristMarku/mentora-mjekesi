@@ -1,0 +1,27 @@
+.resultsDashboard { min-height:100svh; color:var(--ink); background:radial-gradient(ellipse at 50% 10%, rgba(93,133,195,.16), transparent 42%), linear-gradient(135deg,var(--page-bg),var(--surface)); }
+.resultsHeader { min-height:76px; padding:0 clamp(20px,6vw,80px); display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid var(--border); }
+.resultsBrand { color:var(--ink); font-size:23px; font-weight:850; letter-spacing:-1px; text-decoration:none; }
+.resultsBrand span { color:var(--accent); }
+.resultsBackButton { min-height:38px; padding:0 14px; border:1px solid var(--border); border-radius:9px; color:var(--ink); background:var(--surface); cursor:pointer; font:600 13px/1.2 var(--sans); }
+.resultsContent { width:min(100% - 40px, 880px); margin:0 auto; padding:60px 0; }
+.resultsEyebrow { margin:0 0 8px; color:var(--accent); font-size:11px; font-weight:800; letter-spacing:1.5px; }
+.resultsContent h1 { margin:0; color:var(--ink); font-size:clamp(30px,5vw,44px); letter-spacing:-1px; }
+.resultsIntro { margin:10px 0 28px; color:var(--muted); font-size:15px; }
+.resultsStatus,.resultsError,.resultsEmptyState { padding:20px; border:1px solid var(--border); border-radius:14px; color:var(--muted); background:var(--surface); }
+.resultsError { color:#b42318; }
+.resultsList { display:grid; gap:12px; }
+.resultCard { padding:18px 20px; display:flex; align-items:center; justify-content:space-between; gap:16px; border:1px solid var(--border); border-radius:14px; background:var(--surface); box-shadow:0 5px 20px rgba(35,42,76,.04); }
+.resultMainInfo h2 { margin:0 0 6px; color:var(--ink); font-size:17px; }
+.resultMainInfo time { color:var(--muted); font-size:13px; }
+.resultScore { min-width:105px; display:grid; justify-items:end; gap:2px; }
+.resultScore strong { color:#bd6a45; font-size:22px; }
+.resultScore span { color:var(--muted); font-size:12px; }
+.resultScore--passed strong { color:#1c9b70; }
+@media(max-width:560px) {
+  .resultsContent { padding:38px 0; }
+  .resultCard { align-items:flex-start; padding:15px; }
+  .resultMainInfo h2 { font-size:15px; }
+  .resultMainInfo time { font-size:11px; }
+  .resultScore { min-width:82px; }
+  .resultScore strong { font-size:19px; }
+}
