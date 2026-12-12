@@ -394,7 +394,7 @@ button.fieldStudyCard:hover:not(:disabled) { transform:translateY(-2px); box-sha
         background: var(--surface);
     }
     .fieldStudyContent--fullAccess .fieldStudyTopics .fieldStudyCard strong { font-size: 15px; font-weight: 600; }
-    .fieldStudyTopicArrow { color: var(--accent); font-size: 27px; line-height: 1; }
+.fieldStudyTopicDescription { color: var(--accent); font-size: 14px; font-weight: 650; line-height: 1.35; }
 }
 @media (max-width: 768px) {
     .fieldStudyContent--fullAccess .fieldStudyTopics .fieldStudyCards { grid-template-columns: 1fr; }

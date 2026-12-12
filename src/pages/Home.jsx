@@ -215,14 +215,14 @@ function Home({ structure, initialNodeType, user, username, hasFullAccess, onCha
                 return <button className={`fieldStudyCard ${structure.id === "pranimi" || hasFullAccess ? "fieldStudyCard--free" : "fieldStudyCard--locked"}`} key={subject.id} type="button" disabled={isLoadingQuiz} onClick={() => openTopicNode(subject)}>
                   <strong>{subject.title}</strong>
                   {subject.type === "folder"
-                    ? <span className="fieldStudyTopicArrow" aria-hidden="true">&#8250;</span>
+                    ? <span className="fieldStudyTopicDescription">{structure.id === "specializimi" ? "Praktiko pyetjet" : "Praktiko temat e lëndës"}</span>
                     : subjectHasFreeLesson
                       ? <span className="fieldStudyFreeBadge">KAPITULL FALAS</span>
                       : <span className="fieldStudyPaidLabel">&#128274; Me pagesë</span>}
                 </button>;
               }) : (hasFullAccess ? topicNodes : freeTopic ? [freeTopic] : []).map((topic) => <button className="fieldStudyCard fieldStudyCard--free" key={topic.id} type="button" disabled={isLoadingQuiz} onClick={() => startQuizFor(topic)}>
                 <strong>{topic.title}</strong>
-                {hasFullAccess ? <span className="fieldStudyTopicArrow" aria-hidden="true">&#8250;</span> : <span className="fieldStudyFreeBadge">FALAS</span>}
+                {hasFullAccess ? <span className="fieldStudyTopicDescription">Praktiko pyetjet e temës</span> : <span className="fieldStudyFreeBadge">FALAS</span>}
               </button>)}
               {!hasSubjectFolders && !hasFullAccess && otherTopics.length > 0 && <button className="fieldStudyCard fieldStudyCard--locked" type="button" onClick={() => setIsPackageModalOpen(true)}>
                 <span className="fieldStudyLock" aria-hidden="true">&#128274;</span>
