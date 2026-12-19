@@ -1,0 +1,1934 @@
+[
+  {
+    "id": "farmaci-urdhri-farmacistit-001",
+    "question": "Rrethoni alternativën e saktë: Çfarë është Urdhri i Farmacistëve të Shqipërisë?",
+    "answers": [
+      "Ent Publik",
+      "OJF",
+      "Shoqatë",
+      "Sindikatë"
+    ],
+    "correct": 0,
+    "explanation": "Urdhri i Farmacistëve është ent publik."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-002",
+    "question": "Cili pajiset me Çertifikatë Regjistrimi nga Urdhri i Farmacistëve duke mos qenë anëtar i Urdhrit të Farmacistëve?",
+    "answers": [
+      "Farmacisti",
+      "Mjeku",
+      "Ndihmës farmacisti",
+      "Praktikanti"
+    ],
+    "correct": 3,
+    "explanation": "Praktikanti merr certifikatë regjistrimi pa qenë anëtar."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-003",
+    "question": "Kush e ka të drejtën e anëtarësimit në Urdhrin e Farmacistëve?",
+    "answers": [
+      "Farmacisti",
+      "Mjeku",
+      "Ndihmës farmacisti",
+      "Praktikanti"
+    ],
+    "correct": 0,
+    "explanation": "Vetëm farmacisti anëtarësohet."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-004",
+    "question": "Kush nuk bën pjesë në Këshillin Kombëtar të Urdhrit të Farmacistëve?",
+    "answers": [
+      "Presidentët e Këshillave Rajonale",
+      "Presidenti",
+      "Sekretari i Përgjithshëm",
+      "Zëvendës Presidenti"
+    ],
+    "correct": 0,
+    "explanation": "Presidentët e Këshillave Rajonale janë pjesë e Këshillit Kombëtar; pyetja kërkon atë që nuk bën pjesë, dhe në strukturë përfshihen presidenti, zv/presidenti dhe sekretari."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-005",
+    "question": "Pranë kujt ngrihet Komisioni Disiplinor i shkallës së parë?",
+    "answers": [
+      "Këshillit Kombëtar",
+      "Këshillit Rajonal",
+      "Asamblesë së Përgjithshme (Kombëtare)",
+      "Asamblesë Rajonale"
+    ],
+    "correct": 1,
+    "explanation": "Komisioni i shkallës së parë ngrihet pranë Këshillit Rajonal."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-006",
+    "question": "Çfarë kompetencash ushtron Komisioni Disiplinor i ngritur pranë Këshillit Kombëtar? Të shkallës së:",
+    "answers": [
+      "parë",
+      "dytë",
+      "tretë",
+      "katërt"
+    ],
+    "correct": 1,
+    "explanation": "Pranë Këshillit Kombëtar funksionon shkalla e dytë."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-007",
+    "question": "Cili është afati i ankimimit të vendimit të marrë nga Komisioni Disiplinor i shkallës së parë?",
+    "answers": [
+      "50 ditë nga komunikimi me shkrim i vendimit",
+      "30 ditë nga depozitimi i ankesës",
+      "30 ditë nga komunikimi me shkrim i vendimit",
+      "30 ditë nga marrja e vendimit"
+    ],
+    "correct": 2,
+    "explanation": "Ankimimi bëhet brenda 30 ditësh nga komunikimi me shkrim."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-008",
+    "question": "Sa herë në vit duhet të mblidhet Këshilli Kombëtar i Urdhrit të Farmacistëve?",
+    "answers": [
+      "Jo më pak se katër herë në vit",
+      "Jo më pak se tre herë në vit",
+      "Jo më shumë se katër herë në vit",
+      "Jo më shumë se tre herë në vit"
+    ],
+    "correct": 0,
+    "explanation": "Këshilli Kombëtar mblidhet të paktën katër herë në vit."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-009",
+    "question": "Me cilin funksion është i pajtueshëm funksioni i anëtarit të Komisionit Disiplinor të Gjykimit Profesional?",
+    "answers": [
+      "Presidentit të Këshillit Rajonal.",
+      "Sekretarit të Urdhrit.",
+      "Sekretarit të Këshillit Rajonal.",
+      "Anëtarit të Urdhrit."
+    ],
+    "correct": 3,
+    "explanation": "Anëtari i thjeshtë i Urdhrit mund të jetë në komision."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-010",
+    "question": "Cilën nga këto alternativa nuk përmban Betimi i Hipokratit?",
+    "answers": [
+      "Detyrën time do ta ushtroj me ndërgjegje dhe dinjitet",
+      "Përkushtimi im do të jetë shëndeti i të sëmurit",
+      "Kolegët e mi di t'i kem shokë dhe vëllezër",
+      "Do t'u shërbej vetëm të sëmurëve që i përkasin fesë sime"
+    ],
+    "correct": 3,
+    "explanation": "Diskriminimi fetar bie ndesh me betimin."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-011",
+    "question": "Kush i miraton Modelet e Çertifikatave të Anëtarësimit dhe Regjistrimit?",
+    "answers": [
+      "Këshilli Rajonal",
+      "Presidenti i Urdhrit të Farmacistëve",
+      "Këshilli Kombëtar",
+      "Ministria e Shëndetësisë"
+    ],
+    "correct": 2,
+    "explanation": "Modelet miratohen nga Këshilli Kombëtar."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-012",
+    "question": "Në cilat raste anëtarësimi në Urdhër vazhdon të ekzistojë?",
+    "answers": [
+      "Kur anëtari largohet nga jeta",
+      "Kur anëtari vuan dënim me heqje lirie për krime",
+      "Kur anëtarit i hiqet e drejta e ushtrimit të profesionit me vendim gjykate",
+      "Kur anëtari kryen kurse kualifikimi apo specializimi jashtë vendit"
+    ],
+    "correct": 3,
+    "explanation": "Kualifikimi jashtë vendit nuk e ndërpret anëtarësimin."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-013",
+    "question": "Cila nga këto alternativa nuk është kompetencë e Presidentit të Urdhrit?",
+    "answers": [
+      "Të udhëheqë dhe mbikëqyrë të gjitha veprimtaritë e Urdhrit",
+      "Të rrëzoje vendimet e miratuara nga Këshilli kombëtar",
+      "Të nxjerrë urdhra dhe të miratojë rregullore",
+      "Të emërojë apo shkarkojë punonjësit e Aparatit, që nuk janë të zgjedhur"
+    ],
+    "correct": 1,
+    "explanation": "Presidenti nuk i rrëzon vendimet e Këshillit Kombëtar."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-014",
+    "question": "Në përmbushje të misionit të tij Urdhri i Farmacistëve nuk:",
+    "answers": [
+      "Jep dhe heq të drejtën vetjake për ushtrimin e profesionit",
+      "Mbikqyr zbatimin e detyrave profesionale",
+      "Mbikqyr zbatimin e kërkesave të Kodit Deontologjik",
+      "Mbikqyr veprimtarinë e Drejtorisë Farmaceutike në Ministrinë e Shendetësisë"
+    ],
+    "correct": 3,
+    "explanation": "Urdhri nuk mbikëqyr Drejtorinë Farmaceutike."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-015",
+    "question": "Kush punësohet në farmacitë e spitaleve:",
+    "answers": [
+      "Farmacisti",
+      "Kimisti",
+      "Mjeku",
+      "Veterineri"
+    ],
+    "correct": 0,
+    "explanation": "Në farmacitë spitalore punësohet farmacisti."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-016",
+    "question": "Në hartimin e cilave dokumenteve nuk merr pjesë Urdhri i Farmacistëve?",
+    "answers": [
+      "Projektligjeve të farmaceutikës",
+      "Dokumenteve të rëndësishme të farmaceutikës",
+      "Legjislacionit shëndetësor shqiptar",
+      "Kodit rrugor."
+    ],
+    "correct": 3,
+    "explanation": "Kodi rrugor nuk është fushë e Urdhrit."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-017",
+    "question": "Karta e anëtarësimit nuk është:",
+    "answers": [
+      "Mjet identifikimi për farmacistin e anëtarësuar",
+      "E detyrueshme të mbahet në bluzën e bardhë",
+      "E detyrueshme të mbahet gjatë kohës së punës",
+      "E barazvlefshme me kartën e identitetit"
+    ],
+    "correct": 3,
+    "explanation": "Karta nuk zëvendëson letërnjoftimin."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-018",
+    "question": "Kush e bën të detyrueshëm anëtarësimin në Urdhrin e Farmacistëve?",
+    "answers": [
+      "Urdhri i Ministrit të Shëndetësisë",
+      "Ligji i posaçëm",
+      "Vendimi i qeverisë",
+      "Vendimi i gjykatës"
+    ],
+    "correct": 1,
+    "explanation": "Anëtarësimi është i detyrueshëm me ligj të posaçëm."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-019",
+    "question": "Farmacisti kur regjistrohet në Urdhrin e Framacistëve duhet të njohë:",
+    "answers": [
+      "Kodin e Procedurës Civile",
+      "Kodin e Procedurës Administrative",
+      "Kodin Deontologjik Farmaceutik",
+      "Kushtetutën e Shqipërisë"
+    ],
+    "correct": 2,
+    "explanation": "Farmacisti duhet të njohë Kodin Deontologjik."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-020",
+    "question": "Gjatë ushtrimit të profesionit të tij, farmacisti nuk e ka të detyrueshme të njihet me:",
+    "answers": [
+      "Ligjin\" Për Urdhrin e Farmacistëve në Republikën e Shqipërisë\"",
+      "Ligjin \" Për Barnat dhe Shërbimin Farmaceutik\"",
+      "Të gjitha aktet nënligjore të shërbimit farmaceutik",
+      "Ligjin \" Për Urdhrin e Infermierëve në Republikën e Shqipërisë\""
+    ],
+    "correct": 3,
+    "explanation": "Ligji për infermierët nuk e detyron farmacistin."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-021",
+    "question": "Cila nga kategoritë e mëposhtme te rimbursimit përfiton barna me rimbursim të pjesshëm?",
+    "answers": [
+      "Pensionistë",
+      "Veteranë",
+      "Invalid lufte",
+      "Pensionist i pjesshëm"
+    ],
+    "correct": 3,
+    "explanation": "Pensionisti i pjesshëm përfiton rimbursim të pjesshëm."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-022",
+    "question": "Farmacisti i shpërndarësit farmaceutik duhet tu shesë me shumicë barna:",
+    "answers": [
+      "Mjekëve",
+      "Infermierëve",
+      "Farmacistëve",
+      "Mamive"
+    ],
+    "correct": 2,
+    "explanation": "Shitja me shumicë bëhet te farmacistët."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-023",
+    "question": "Farmacisti që ka hapur një farmaci, nuk lejohet të punësojë:",
+    "answers": [
+      "Veten e tij kur është anëtar i UFSH",
+      "Farmacistë të tjerë anëtarë të UFSH",
+      "Nd / farmacistë të regjistruar në UFSH",
+      "Farmacistë jo anëtarë të UFSH"
+    ],
+    "correct": 3,
+    "explanation": "Nuk lejohet punësimi i farmacistëve jo anëtarë."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-024",
+    "question": "Kriteret për pranimin në Urdhrin e Farmacistëve përcaktohen nga:",
+    "answers": [
+      "Asambleja e Përgjithshme (Kombëtare)",
+      "Asambletë Rajonale",
+      "Këshillat Rajonale",
+      "Këshilli Kombëtar"
+    ],
+    "correct": 3,
+    "explanation": "Kriteret përcaktohen nga Këshilli Kombëtar."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-025",
+    "question": "Nuk janë organe kryesore të Urdhrit të Farmacistëve:",
+    "answers": [
+      "Asambletë Rajonale",
+      "Këshillat Administrative",
+      "Këshillat Rajonalë",
+      "Komisionet disiplinore"
+    ],
+    "correct": 1,
+    "explanation": "Këshillat administrative nuk janë organe të Urdhrit."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-026",
+    "question": "Sekretari i përgjithshëm i Urdhrit të Farmacistëve emërohet nga:",
+    "answers": [
+      "Asambleja e përgjithshme (Kombëtare)",
+      "Asambletë rajonale",
+      "Këshilli Administrativ",
+      "Këshilli Kombëtar"
+    ],
+    "correct": 3,
+    "explanation": "Sekretari emërohet nga Këshilli Kombëtar."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-027",
+    "question": "Në Këshillin Kombëtar nuk bëjnë pjesë:",
+    "answers": [
+      "Presidentët e Këshillave Rajonalë",
+      "Presidenti i Urdhrit të Farmacistëve",
+      "Sekretarët e Këshillave Rajonalë",
+      "Zv/ Presidenti i Urdhrit të Farmacistëve"
+    ],
+    "correct": 2,
+    "explanation": "Sekretarët e Këshillave Rajonale nuk bëjnë pjesë."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-028",
+    "question": "Kodi Deontologjik Farmaceutik hartohet nga:",
+    "answers": [
+      "Asambleja e Përgjithshme(Kombëtare)",
+      "Asambletë Rajonale",
+      "Këshilli Kombëtar",
+      "Komisioni i Gjykimi Disiplinor"
+    ],
+    "correct": 2,
+    "explanation": "Kodi hartohet nga Këshilli Kombëtar."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-029",
+    "question": "Nuk është detyrë e Këshillit Rajonal të Urdhrit të Farmacistëve:",
+    "answers": [
+      "Administrimi i buxhetit të Qarkut",
+      "Caktimi i komisionit të regjistrimit të anëtarëve",
+      "Miratimi i strukturës organizative të Urdhrit",
+      "Zbatimi i vendimeve të Këshillit Kombëtar"
+    ],
+    "correct": 2,
+    "explanation": "Struktura organizative miratohet në nivel kombëtar."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-030",
+    "question": "Komisioni Disiplinor i shkallës së dytë të Urdhrit të Farmacistëve është organ i:",
+    "answers": [
+      "Asamblesë së Përgjithshme (Kombëtare)",
+      "Këshillit Administrativ",
+      "Këshillit Kombëtar",
+      "Këshillit Mbikëqyrës"
+    ],
+    "correct": 2,
+    "explanation": "Shkalla e dytë është organ i Këshillit Kombëtar."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-031",
+    "question": "Përjashtohen nga detyrimi por jo nga e drejta e anëtarësimit në Urdhrin e Farmacistëve, farmacistët:",
+    "answers": [
+      "Funksionarë të administratës publike",
+      "Që punojnë në farmacitë e rrjetit të hapur",
+      "Që punojnë në farmacitë e spitaleve shtetërore",
+      "Që punojnë në shpërndarësit farmaceutikë"
+    ],
+    "correct": 0,
+    "explanation": "Funksionarët e administratës publike përjashtohen nga detyrimi."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-032",
+    "question": "Ndërprerja e anëtarësimit në Urdhrin e Farmacistëve, nuk ndodh kur anëtari:",
+    "answers": [
+      "Eshtë duke kryer dënim penal",
+      "I hiqet e drejta e ushtrimit të profesionit",
+      "Kryen specializime brenda apo jashtë shtetit",
+      "Ndërron jetë"
+    ],
+    "correct": 2,
+    "explanation": "Specializimi nuk e ndërpret anëtarësimin."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-033",
+    "question": "Asambleja e Përgjithshme (Kombëtare) e Urdhrit të Farmacistëve përbëhet nga tërësia e anëtarëve të:",
+    "answers": [
+      "Këshillave Rajonale",
+      "Këshillit Kombëtar",
+      "Urdhrit të Farmacistit",
+      "Urdhrit të Rajonit"
+    ],
+    "correct": 2,
+    "explanation": "Asambleja përbëhet nga tërësia e anëtarëve të Urdhrit."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-034",
+    "question": "Nuk është detyrë e Presidentit të Urdhrit të Farmacistëve:",
+    "answers": [
+      "Hartimi i Kodit Deontologjik Farmaceutik",
+      "Nxjerrja e urdhrave dhe udhëzimeve",
+      "Thirrja e Asamblesë së Përgjithshme",
+      "Udhëheqja dhe mbikëqyrja e veprimtarisë së Urdhrit"
+    ],
+    "correct": 0,
+    "explanation": "Kodin e harton Këshilli Kombëtar."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-035",
+    "question": "Burimet financiare të Urdhrit nuk përdoren për:",
+    "answers": [
+      "Raste të veçanta që përcaktohen nga Këshillat Rajonal",
+      "Raste të veçanta që përcaktohen nga Këshilli Kombëtar",
+      "Shpenzime operative të Urdhrit",
+      "Shpenzime për botime të ndryshme profesionale"
+    ],
+    "correct": 0,
+    "explanation": "Përdorimi i fondeve vendoset nga Këshilli Kombëtar."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-036",
+    "question": "Gjykimi profesional në Urdhrin e Farmacistëve kryhet në:",
+    "answers": [
+      "Dy shkallë",
+      "Katër shkallë",
+      "Një shkallë",
+      "Tre shkallë"
+    ],
+    "correct": 0,
+    "explanation": "Gjykimi kryhet në dy shkallë."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-037",
+    "question": "Mbledhja e Këshillit Rajonal të Urdhrit të Farmacistëve, nuk thirret:",
+    "answers": [
+      "Nga Presidenti i Urdhrit të Farmacistëve",
+      "Nga Sekretari i Këshillit Rajonal",
+      "Nga Sekretari i Përgjithshëm i Urdhrit të Farmacistëve",
+      "Nga Zv. Presidenti i Këshillit Rajonal"
+    ],
+    "correct": 2,
+    "explanation": "Mbledhjen rajonale nuk e thërret sekretari i përgjithshëm."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-038",
+    "question": "Dokumente bazë të Urdhrit të Farmacistit nuk janë:",
+    "answers": [
+      "Karta personale e identitetit",
+      "Kodi Deontologjik Farmaceutik",
+      "Ligji \"Për Urdhrin e Farmacistëve\"",
+      "Rregullorja e Gjykimit Disiplinor Profesional"
+    ],
+    "correct": 0,
+    "explanation": "Karta e identitetit nuk është dokument bazë i Urdhrit."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-039",
+    "question": "Kodi Deontologjik Farmaceutik:",
+    "answers": [
+      "Është i baras vlefshëm me Ligjin \"Për Urdhrin e Farmacistëve\":",
+      "Është një bashkësi parimesh dhe rregullash",
+      "Nuk është i detyrueshëm të respektohet nga farmacistët",
+      "Zëvendëson Statutin e Urdhrit të Farmacistëve"
+    ],
+    "correct": 1,
+    "explanation": "Kodi është bashkësi parimesh dhe rregullash."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-040",
+    "question": "Gjeni alternativën e saktë: Drejtuesi teknik i farmacisë:",
+    "answers": [
+      "Është i detyruar të qëndrojë në farmaci gjatë gjithë kohës",
+      "Mund të zëvendësohet nga një farmacist anëtar i Urdhrit",
+      "Mund të zëvendësohet nga një ndihmës farmacist",
+      "Mund të zëvendësohet nga pronari i farmacisë"
+    ],
+    "correct": 1,
+    "explanation": "Zëvendësimi bëhet nga një farmacist anëtar i Urdhrit."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-041",
+    "question": "Farmacisti që pranon praktikantë duhet të ketë eksperiencë pune mbi:",
+    "answers": [
+      "6 muaj",
+      "1 vit",
+      "2 vjet",
+      "3 vjet"
+    ],
+    "correct": 3,
+    "explanation": "Kërkohet eksperiencë mbi 3 vjet."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-042",
+    "question": "Mosnjohja e Kodit Deontologjik Farmaceutik:",
+    "answers": [
+      "E justifikon farmacistin për gabimet gjatë ushtrimit të profesionit",
+      "E lehtëson farmacistin nga përgjegjësia që vjen nga moszbatimi i tij",
+      "E përjashton farmacistin nga përgjegjësia që vjen nga moszbatimi i tij",
+      "Nuk e përjashton farmacistin nga përgjegjësia që vjen nga moszbatimi i kodit"
+    ],
+    "correct": 3,
+    "explanation": "Mosnjohja nuk e përjashton nga përgjegjësia."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-043",
+    "question": "Gjykimi Disiplinor Profesional nuk ka si qëllim:",
+    "answers": [
+      "Mbrojtjen e interesave personale të farmacistëve",
+      "Mbrojtjen e interesave të pacientëve nga keq ushtrimet e profesionit",
+      "Të sigurojë një gjykim të paanshëm disiplinor",
+      "Të sigurojë një gjykim të drejtë disiplinor"
+    ],
+    "correct": 0,
+    "explanation": "Qëllimi nuk është mbrojtja e interesave personale."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-044",
+    "question": "Objekt për Veprim Disiplinor në Komisionin e Gjykimit Disiplinor profesional nuk mund të jenë ankesa:",
+    "answers": [
+      "gojore, kur nuk vërtetohen",
+      "gojore kur vërtetohen",
+      "me shkrim nga kolegë",
+      "me shkrim nga pacientë"
+    ],
+    "correct": 0,
+    "explanation": "Ankesat gojore të pavërtetuara nuk janë objekt gjykimi."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-045",
+    "question": "Komisioni i Gjykimit Disiplinor Profesional në Urdhrin e Farmacistëve:",
+    "answers": [
+      "Duhet të konsultohet me Këshillin Kombëtar për masën disiplinore",
+      "Është organi i vetëm që jep masën disiplinore për anëtarët e Urdhrit",
+      "Jep masën disiplinore pasi ka marrë miratimin e Presidentit të Urdhrit",
+      "Nuk mund të japë masën disiplinore pa u konsultuar me Këshillin Rajonal"
+    ],
+    "correct": 1,
+    "explanation": "Komisioni është organi i vetëm që jep masën."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-046",
+    "question": "Shkalla e parë e gjykimit profesional kryhet pranë:",
+    "answers": [
+      "Aparatit Qendror të Urdhrit të Farmacistit",
+      "Këshillit Kombëtar të Urdhrit të Farmacistit",
+      "Këshillit Rajonal dhe zhvillohet në dy faza",
+      "Këshillit Rajonal dhe zhvillohet në tre faza"
+    ],
+    "correct": 2,
+    "explanation": "Shkalla e parë zhvillohet pranë Këshillit Rajonal në dy faza."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-047",
+    "question": "Mbledhja e Këshillit Kombëtar të Urdhrit të Farmacistëve është e vlefshme vetëm kur janë te pranishëm:",
+    "answers": [
+      "Gjysma e anëtarëve të tij me të drejtë vote këshillimore",
+      "Gjysma e anëtarëve të tij me të drejtë vote vendimore",
+      "Më shumë se gjysma e anëtarëve të tij me të drejtë vote vendimore",
+      "Të gjithë anëtarët e tij me të drejte vote këshillimore"
+    ],
+    "correct": 2,
+    "explanation": "Kërkohet më shumë se gjysma e anëtarëve me votë vendimore."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-048",
+    "question": "Lista e Barnave pa recetë miratohet nga:",
+    "answers": [
+      "Instituti i Sigurimeve të Kujdesit Shëndetësor",
+      "Ministria e Shëndetësisë",
+      "Qendra Kombëtare e Kontrollit të Barnave",
+      "Urdhri i Farmacistëve"
+    ],
+    "correct": 1,
+    "explanation": "Lista miratohet nga Ministria e Shëndetësisë."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-049",
+    "question": "Reklama (Publiciteti) e barnave OTC në mjetet e informimit publik:",
+    "answers": [
+      "Është e ndaluar",
+      "Lejohet me miratimin e Ministrisë së Shëndetësisë",
+      "Lejohet me miratimin e Urdhrit i Farmacistit",
+      "Lejohet me miratimin e ISKSH"
+    ],
+    "correct": 1,
+    "explanation": "Reklama lejohet me miratim të Ministrisë."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-050",
+    "question": "Grupet e punës së posaçme pranë Urdhrit të Farmacistëve nuk bëjnë:",
+    "answers": [
+      "Çertifikim dhe riçertifikim të anëtarëve të Urdhrit",
+      "Gjykim disiplinor të shkallës së parë",
+      "Përditësim të Regjistrit të Urdhrit",
+      "Regjistrimin e anëtarëve"
+    ],
+    "correct": 1,
+    "explanation": "Gjykimi disiplinor nuk kryhet nga grupet e punës."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-051",
+    "question": "Mbledhja e Asamblesë së Përgjithshme të Urdhrit të Farmacistëve thirret nga:",
+    "answers": [
+      "1/3 e anëtarëve të Këshillit Kombëtar",
+      "Presidenti i Urdhrit të Farmacistëve",
+      "Presidenti i Këshillit Rajonal Tiranë",
+      "Zv/ Presidenti i Urdhrit të Farmacistëve"
+    ],
+    "correct": 1,
+    "explanation": "Asambleja thirret nga Presidenti."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-052",
+    "question": "Kriteret e përzgjedhjes së anëtarëve të Komisionit të Gjykimit Disiplinor Profesional janë:",
+    "answers": [
+      "Eksperiencë si farmacist jo më pak se 10 vjet",
+      "Përvojë jo me pak se 5 vjet si farmacist",
+      "Të jenë persona drejtues të Institucioneve Shëndetësore",
+      "Të mos kenë përvojë administrative"
+    ],
+    "correct": 1,
+    "explanation": "Kërkohet përvojë jo më pak se 5 vjet."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-053",
+    "question": "Urdhri i Farmacistëve në Republikën e Shqipërisë është një:",
+    "answers": [
+      "Ent publik i pavarur i përbërë nga individë që ushtrojnë profesionin e farmacistit",
+      "Institucion në varësi të Ministrisë së Shëndetësisë për regjistrimin e farmacistëve",
+      "Shoqatë e pavarur që përfaqëson interesat ekonomike të farmacistëve",
+      "Sindikatë e pavarur që përfaqëson interesat profesionale të farmacistëve"
+    ],
+    "correct": 0,
+    "explanation": "Urdhri është ent publik i pavarur."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-054",
+    "question": "Farmacistët, të cilët janë jo-anëtarë të Urdhrit të Farmacistëve, mund të ushtrojnë profesionin e farmacistit:",
+    "answers": [
+      "Në farmacitë e rrjetit të hapur pa kontratë me ISKSH",
+      "Në farmacitë spitalore të spitaleve private",
+      "Në farmacitë spitalore të spitaleve publike",
+      "Nëpunës civilë të administratës publike"
+    ],
+    "correct": 1,
+    "explanation": "Jo anëtarët mund të punojnë në farmacitë e spitaleve private."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-055",
+    "question": "Dhënia me sukses e provimit të shtetit ju garanton të drejtën e:",
+    "answers": [
+      "Drejtimit teknik të distributorit farmaceutik",
+      "Drejtimit teknik të farmacisë",
+      "Pronësisë së farmacisë",
+      "Ushtrimit të profesionit"
+    ],
+    "correct": 3,
+    "explanation": "Provimi i shtetit jep të drejtën e ushtrimit të profesionit."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-056",
+    "question": "Kriteret për pranimin e farmacistit në Urdhrin e Farmacistëve përcaktohen nga:",
+    "answers": [
+      "Bordi Drejtues i Urdhrit të Farmacistëve",
+      "Drejtoria Farmaceutike e Ministrisë së Shëndetësisë",
+      "Këshilli Kombëtar i Urdhrit të Farmacistëve",
+      "Qendra Kombëtare e Kontrollit të Barnave"
+    ],
+    "correct": 2,
+    "explanation": "Kriteret përcaktohen nga Këshilli Kombëtar."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-057",
+    "question": "Kuotat e anëtarësimit në Urdhër caktohen me:",
+    "answers": [
+      "Urdhër të Ministrit të Shëndetësisë",
+      "Vendim të Këshillit Kombëtar të Urdhrit",
+      "Vendim të Këshillit të Ministrave",
+      "Vendim të Bordit të ISKSH"
+    ],
+    "correct": 1,
+    "explanation": "Kuotat caktohen me vendim të Këshillit Kombëtar."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-058",
+    "question": "Të drejtën për të përjashtuar anëtarët nga Urdhri e ka:",
+    "answers": [
+      "Asambleja e Përgjithshme e Urdhrit",
+      "Bordi Drejtues i Urdhrit",
+      "Këshilli Kombëtar i Urdhrit",
+      "Komisioni Disiplinor i Urdhrit"
+    ],
+    "correct": 3,
+    "explanation": "Përjashtimin e vendos Komisioni Disiplinor."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-059",
+    "question": "Kodi Deontologjik Farmaceutik është një bashkësi rregullash dhe parimesh që shërben për:",
+    "answers": [
+      "Mbrojtjen e etikës, dinjitetit dhe nderit të farmacistit",
+      "Mbrojtjen e interesave ekonomike të farmacistit",
+      "Rregullimin normativ të veprimtarive të Urdhrit",
+      "Rregullimin normativ të zgjedhjes së Këshillit Kombëtar"
+    ],
+    "correct": 0,
+    "explanation": "Kodi mbron etikën dhe dinjitetin profesional."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-060",
+    "question": "Në mjetet e informimit publik mund të reklamohen vetëm barnat që sipas legjislacionit farmaceutik në fuqi jepen:",
+    "answers": [
+      "Me rimbursim nga ISKSH(Fondi)",
+      "Me përshkrim nga mjeku",
+      "Pa përshkrim nga mjeku",
+      "Pa rimbursim nga ISKSH(Fondi)"
+    ],
+    "correct": 2,
+    "explanation": "Reklamohen vetëm barnat pa recetë."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-061",
+    "question": "Komisionet Disiplinore pranë Urdhrit marrin masa ndaj anëtarëve në rastet kur ka shkelje të:",
+    "answers": [
+      "Kodit Civil",
+      "Kodit Deontologjik",
+      "Kodit Penal",
+      "Kodit të Punës"
+    ],
+    "correct": 1,
+    "explanation": "Masat merren për shkelje të Kodit Deontologjik."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-062",
+    "question": "Burime Financiare të Urdhrit, nuk janë:",
+    "answers": [
+      "Kuotizacionet e anëtarëve",
+      "Tarifat e certifikatës së anëtarëve",
+      "Tarifat e regjistrimit për provimin e shtetit",
+      "Tarifat e regjistrimit të anëtarëve"
+    ],
+    "correct": 2,
+    "explanation": "Tarifat e provimit të shtetit nuk janë burim i Urdhrit."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-063",
+    "question": "Sekretari i Përgjithshëm emërohet dhe shkarkohet nga:",
+    "answers": [
+      "Asambleja Rajonale",
+      "Asambleja e Përgjithshme(Kombëtare)",
+      "Këshilli Kombëtar",
+      "Presidenti i Urdhrit të Farmacistëve"
+    ],
+    "correct": 2,
+    "explanation": "Sekretari emërohet nga Këshilli Kombëtar."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-064",
+    "question": "Kuotizacionet mujore për anëtarët caktohen nga:",
+    "answers": [
+      "Këshilli Kombëtar",
+      "Këshilli Rajonal",
+      "Presidenti i Urdhrit",
+      "Sekretari i Përgjithshëm"
+    ],
+    "correct": 0,
+    "explanation": "Kuotizacionet caktohen nga Këshilli Kombëtar."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-065",
+    "question": "Gjykimi profesional kryhet në:",
+    "answers": [
+      "1 nivele",
+      "2 nivele",
+      "3 nivele",
+      "4 nivele"
+    ],
+    "correct": 1,
+    "explanation": "Gjykimi kryhet në dy nivele."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-066",
+    "question": "Asambleja e Përgjithshme (Kombëtare) e Urdhrit të Farmacistëvë përbëhet nga:",
+    "answers": [
+      "Anëtarët e Këshillave Rajonale",
+      "Farmacistët e Këshillave Rajonale",
+      "Farmacistët në rang kombëtar",
+      "Presidentet e Këshillave Rajonale"
+    ],
+    "correct": 2,
+    "explanation": "Asambleja përbëhet nga farmacistët në rang kombëtar."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-067",
+    "question": "Në Këshillin Kombëtar të Urdhrit të Farmacistëve, nuk bëjnë pjesë:",
+    "answers": [
+      "Përfaqësuesi i Ministrisë së Arsimit",
+      "Presidentët e Këshillit Rajonal",
+      "Presidenti i Këshillit Kombëtar",
+      "Zv Presidenti i Këshillit Kombëtar"
+    ],
+    "correct": 0,
+    "explanation": "Përfaqësuesi i Ministrisë së Arsimit nuk bën pjesë."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-068",
+    "question": "Cilët nga personat e mëposhtëm nuk e kanë detyrim regjistrimin në Urdhrin e farmacistëve:",
+    "answers": [
+      "Farmacistët pensionistë që nuk ushtrojnë aktivitet privat",
+      "Farmacistët që punojnë në sektorin privat",
+      "Farmacistët që punojnë në sektorin publik",
+      "Studentët pas përfundimit të provimit të shtetit, kur duan te ushtrojne profesionin"
+    ],
+    "correct": 0,
+    "explanation": "Pensionistët që nuk ushtrojnë profesionin nuk detyrohen."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-069",
+    "question": "Cilët nga personat e mëposhtëm nuk kanë të drejtë të punojnë në farmaci:",
+    "answers": [
+      "Farmacistët shtetas shqiptarë",
+      "Farmacistët shtetas të huaj pas konvertimit të diplomës",
+      "Ndihmësfarmacistët në prani të drejtuesit teknik",
+      "Studentët pas përfundimit të Universitetit qe nuk kanë fituar provimin e shtetit"
+    ],
+    "correct": 3,
+    "explanation": "Pa provimin e shtetit nuk lejohet puna në farmaci."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-070",
+    "question": "Nëse gjatë ushtrimit të profesionit ju vjen një recetë e pa vulosur nga mjeku a duhet t'i jepni barnat:",
+    "answers": [
+      "Jo dhe ktheni recetën për vulë",
+      "Jo dhe mbani recetën si provë",
+      "Po, nëse është recetë e pa-rimbursueshme",
+      "Po, nëse është recetë e rimbursueshme"
+    ],
+    "correct": 0,
+    "explanation": "Receta pa vulë kthehet për plotësim."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-071",
+    "question": "Shtetasit e huaj mund ta ushtrojnë profesionin e farmacistit në Republikën e Shqipërisë:",
+    "answers": [
+      "Pa u regjistruar në Urdhrin e Farmacistëve të Shqipërisë",
+      "Mjafton të jenë anëtarë të Urdhrit te Farmacistit në vendin e origjinës",
+      "Duhet detyrimisht të anëtarësohen në Urdhrin e Farmacistëve të Shqipërisë",
+      "Duhet të jenë anëtarë të Sindikatës së Farmacistëve në vendin e origjinës"
+    ],
+    "correct": 2,
+    "explanation": "Kërkohet anëtarësimi në Urdhrin shqiptar."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-072",
+    "question": "Nuk jane burime financiare të Urdhrit te farmacistëve:",
+    "answers": [
+      "Tarifat e regjistrimit",
+      "Donacionet vendase dhe të huaja",
+      "Të ardhura të tjera të ligjshme",
+      "Gjobat për kequshtrim të profesionit"
+    ],
+    "correct": 3,
+    "explanation": "Gjobat nuk janë burim financiar i Urdhrit."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-073",
+    "question": "Urdhri i Farmacisteve është:",
+    "answers": [
+      "Person fizik",
+      "Person juridik i pavarur",
+      "Person juridik i varur nga Ministria e Shendetësise",
+      "Institucion i pavarur shëndetësor"
+    ],
+    "correct": 1,
+    "explanation": "Urdhri është person juridik i pavarur."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-074",
+    "question": "Urdhri i Farmacistëve nuk bën Gjykim Disiplinor Profesional të farmacistëve në rastet e mëposhtme:",
+    "answers": [
+      "Mosrespektimi i standarteve të etikës profesionale",
+      "Mosrespektimi i parimeve dhe normave të etikës profesionale",
+      "Mosorganizimi i farmacisë sipas praktikës së mirë të farmacisë",
+      "Respektimi i Ligjshmerisë për kodin rrugor."
+    ],
+    "correct": 3,
+    "explanation": "Kodi rrugor nuk është objekt gjykimi profesional."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-075",
+    "question": "Praktikanti në farmaci ka të drejtë të ushtrojë profesionin:",
+    "answers": [
+      "Vetëm pa praninë e askujt",
+      "Në prani të ndihmës farmacistit anëtar të Urdhrit",
+      "Në prani të pronarit",
+      "Në prani të farmacistit anetar të Urdhrit të Farmacistëve me eksperience pune mbi 3 vjet"
+    ],
+    "correct": 3,
+    "explanation": "Praktikanti punon nën mbikëqyrjen e farmacistit me mbi 3 vjet përvojë."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-076",
+    "question": "Praktikanti në Farmaci ekzekuton recetën:",
+    "answers": [
+      "Vetë pasi është e bindur për saktësinë",
+      "Në prani të farmacistit mbikëqyrës",
+      "Në prani të ndihmësfarmacistit",
+      "Në prani të pronarit të farmacisë"
+    ],
+    "correct": 1,
+    "explanation": "Receta ekzekutohet në prani të farmacistit mbikëqyrës."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-077",
+    "question": "Njohja e praktikantit me Kodin Deontoligjik Farmaceutik është:",
+    "answers": [
+      "E pranueshme",
+      "E nevojshme",
+      "Jo e domosdoshme",
+      "E detyrueshme"
+    ],
+    "correct": 3,
+    "explanation": "Njohja e Kodit është e detyrueshme."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-078",
+    "question": "Përgatitjet galenike për praktikantin gjatë ushtrimit të praktikës janë:",
+    "answers": [
+      "Detyrim që burojnë nga programi i praktikës",
+      "Dëshirë e vetë praktikantit",
+      "Detyrë që i vendos pronari",
+      "Detyra që i ngarkon ndihmësfarmacisti"
+    ],
+    "correct": 0,
+    "explanation": "Përgatitjet galenike janë detyrim i programit të praktikës."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-079",
+    "question": "Gjatë procesit të një përgatije galenike në Farmaci nga praktikanti është e nevojshme që:",
+    "answers": [
+      "Praktikanti të punojë i pavarur",
+      "Të kërkojë ndihmën e të tjerëve",
+      "Të mbikqyret nga drejtuesi i praktikës",
+      "Të mbikqyret nga një ndihmësfarmacist"
+    ],
+    "correct": 2,
+    "explanation": "Puna mbikëqyret nga drejtuesi i praktikës."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-080",
+    "question": "Komunikimi me pacientin për praktikantin vlerësohet me shkrim nga:",
+    "answers": [
+      "Pacienti që i shërben",
+      "Farmacisti mbikqyrës",
+      "Ndihmësfarmacisti",
+      "Urdhri i Farmacistëve"
+    ],
+    "correct": 1,
+    "explanation": "Vlerësimin e bën farmacisti mbikëqyrës."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-081",
+    "question": "Informacioni mbi barin që përshkruhet me recetë jepet:",
+    "answers": [
+      "Vetëm me shkrim",
+      "Vetëm me gojë",
+      "Me gojë dhe me shkrim",
+      "I jepet receta pacientit e ta shohë vetë."
+    ],
+    "correct": 2,
+    "explanation": "Informacioni jepet me gojë dhe me shkrim."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-082",
+    "question": "Kontrata e lidhur midis DRSKSH-së dhe Farmacisë është:",
+    "answers": [
+      "E detyrueshme për zbatim nga palët",
+      "Jo e detyrueshme për zbatim",
+      "Zbatohet vetëm nga DRSKSH-ja",
+      "Zbatohet vetëm nga Farmacia"
+    ],
+    "correct": 0,
+    "explanation": "Kontrata është e detyrueshme për të dyja palët."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-083",
+    "question": "Dorëzimi i barnave pacientit në farmaci, bëhet vetëm nga:",
+    "answers": [
+      "Praktikanti",
+      "Ndihmësfarmacisti",
+      "Mjeku",
+      "Farmacisti"
+    ],
+    "correct": 3,
+    "explanation": "Barnat dorëzohen nga farmacisti."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-084",
+    "question": "Dorëzimi i barnave pacientit në agjensi farmaceutike bëhet vetëm nga:",
+    "answers": [
+      "Mjeku",
+      "Ndihmësmjeku",
+      "Ndihmësfarmacisti",
+      "Ndihmësdentisti"
+    ],
+    "correct": 2,
+    "explanation": "Në agjenci farmaceutike dorëzon ndihmësfarmacisti."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-085",
+    "question": "Dorëzimi i barnave nga praktikanti bëhet vetëm në prani të:",
+    "answers": [
+      "Mjekut të familjes",
+      "Mjekut specialist",
+      "Ndihmësfarmacistit",
+      "Farmacistit"
+    ],
+    "correct": 3,
+    "explanation": "Praktikanti vepron në prani të farmacistit."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-086",
+    "question": "Për të shmangur gabimet e mundëshme profesionale në farmaci, farmacisti duhet të njohë:",
+    "answers": [
+      "Legjislacionin e administrimit ekonomik",
+      "Kodin e punës",
+      "Kodin procedurave administrative",
+      "Kodin dhe legjslacionin farmaceutik"
+    ],
+    "correct": 3,
+    "explanation": "Nevojitet njohja e legjislacionit farmaceutik."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-087",
+    "question": "Kur pacienti paraqitet në farmaci për ndihmë urgjente duhet:",
+    "answers": [
+      "Ta shmangë dhënien e saj",
+      "Të japë ndihmën urgjente",
+      "Ta drejtojë në një farmaci tjetër pa e ndihmuar vetë",
+      "Ta dërgojë në spital pa e ndihmuar"
+    ],
+    "correct": 1,
+    "explanation": "Ndihma urgjente jepet menjëherë."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-088",
+    "question": "Farmacia nuk mund të hapet nëse nuk ka licence:",
+    "answers": [
+      "Drejtuesi teknik",
+      "Farmacisti lartë, por jo drejtues teknik",
+      "Praktikanti",
+      "Studenti"
+    ],
+    "correct": 0,
+    "explanation": "Licenca i duhet drejtuesit teknik."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-089",
+    "question": "Cilat nga alternativat e mëposhtme nuk janë kompetencë e Presidentit të Urdhrit?",
+    "answers": [
+      "Udhëheq dhe mbikëqyr veprimtarinë e Urdhrit",
+      "Përcakton dhe miraton strukturën organizative të Këshillit Kombëtar dhe Këshillave Rajonale",
+      "Nxjerr urdhra dhe udhëzime dhe miraton rregullore",
+      "Miraton propozimet e bordit drejtues."
+    ],
+    "correct": 1,
+    "explanation": "Strukturën e miraton Këshilli Kombëtar."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-090",
+    "question": "Cila nga kategoritë e mëposhtme të rimbursimit përfiton barna me rimbursim të plotë?",
+    "answers": [
+      "Pensionist i pjesshëm",
+      "Fëmijë, nxënës, student 1-14 vjec",
+      "Fëmijë 0-12 muajsh",
+      "Aktiv"
+    ],
+    "correct": 2,
+    "explanation": "Fëmijët 0–12 muajsh përfitojnë rimbursim të plotë."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-091",
+    "question": "Kush e cakton Komisionin Disiplinor të shkallës së dytë?",
+    "answers": [
+      "Asambleja Rajonale",
+      "Asambleja e Përgjithshme(Kombëtare)",
+      "Këshilli Kombëtar",
+      "Këshilli Rajonal"
+    ],
+    "correct": 2,
+    "explanation": "Komisionin e shkallës së dytë e cakton Këshilli Kombëtar."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-092",
+    "question": "Nga kush nuk pëfitohet Karta e Anëtarësimit në Urdhër?",
+    "answers": [
+      "Farmacisti i punësuar",
+      "Farmacisti drejtues teknik",
+      "Nd/Farmacisti drejtues teknik",
+      "Praktikanti"
+    ],
+    "correct": 3,
+    "explanation": "Praktikanti merr certifikatë regjistrimi, jo kartë anëtarësimi."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-093",
+    "question": "Cila nga alternativat e mëposhtme nuk ndodhet në Formularin e Vlerësimit të praktikantit? Komunikimi dhe sjellja me:",
+    "answers": [
+      "pacientin",
+      "kolegët",
+      "drejtuesin e praktikës",
+      "profesionistët e tjerë të shëndetit"
+    ],
+    "correct": 2,
+    "explanation": "Formulari vlerëson komunikimin me pacientin, kolegët dhe profesionistët e tjerë."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-094",
+    "question": "Kujt duhet t'i drejtohet farmacisti në rastet kur ka vërejtje në lidhje me një recetë të lëshuar nga mjeku?",
+    "answers": [
+      "Ministrisë së Shëndetësisë",
+      "ISKSH (Fondit)",
+      "Urdhrit të Farmacistëve",
+      "Vetë mjekut"
+    ],
+    "correct": 3,
+    "explanation": "Farmacisti i drejtohet drejtpërdrejt mjekut."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-095",
+    "question": "Mosmarrëveshjet me kolegët duhet të zgjidhen nëpërmjet:",
+    "answers": [
+      "Urdhrit me shkrim të presidentit të UFSH",
+      "Urdhrit me shkrim të Presidentit të Këshillit Rajonal",
+      "Ballafaqimeve të drejtpërdrejta",
+      "Urdhrit të Drejtorisë Farmaceutike"
+    ],
+    "correct": 2,
+    "explanation": "Mosmarrëveshjet zgjidhen me ballafaqim të drejtpërdrejtë."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-096",
+    "question": "Shkeljet e Kodit të Etikës dhe Deontologjisë janë objekt i gjykimit nga:",
+    "answers": [
+      "Gjykata",
+      "Prokuroria",
+      "Ministria e Shëndetësisë",
+      "Komisioni Disiplinor i Gjykimit Profesional të Urdhrit të Farmacistëve"
+    ],
+    "correct": 3,
+    "explanation": "Shkeljet gjykohen nga Komisioni Disiplinor i Urdhrit."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-097",
+    "question": "Në marrëdhënie me qytetarët farmacistit i ndalohet:",
+    "answers": [
+      "Ta drejtojë atë te mjeku kur kërkon nga farmacisti të vetëmjekohet",
+      "Të detyrojë qytetarin të shkojë në një farmaci të caktuar",
+      "Dhënia e informacionit për barna kur nuk i ka marrë në farmacinë e tij",
+      "Dhënia e informacionit për farmacitë roje nate"
+    ],
+    "correct": 1,
+    "explanation": "Ndalohet orientimi i detyruar drejt një farmacie."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-098",
+    "question": "Pajisja e farmacistit me Dëshminë e Ndihmës së Shpejtë është:",
+    "answers": [
+      "E pranueshme",
+      "E domosdoshme",
+      "Jo e domosdoshme",
+      "E detyrueshme"
+    ],
+    "correct": 3,
+    "explanation": "Dëshmia e ndihmës së shpejtë është e detyrueshme."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-099",
+    "question": "Parimi i ruajtjes së sekretit në lidhje me shëndetin e të sëmurit shkelet kur:",
+    "answers": [
+      "Të dhënat i kërkon bashkëshorti apo bashkëshortja",
+      "I kërkon prindi për fëmijën e tij",
+      "Mos kallzimi i së fshehtës mund të përkeqësojë shëndetin e të sëmurit",
+      "Kur këmbëngulet nga të afërmit e të sëmurit"
+    ],
+    "correct": 3,
+    "explanation": "Këmbëngulja e të afërmve nuk e justifikon zbulimin e sekretit."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-100",
+    "question": "Marëdhëniet e farmacistit me punonjësit e tjerë të shëndetësisë nuk duhet të kushtëzohen nga interesa:",
+    "answers": [
+      "Ekonomike e financiare",
+      "Bashkëpunimi reciprok",
+      "Profesionale",
+      "Respekti reciprok"
+    ],
+    "correct": 0,
+    "explanation": "Marrëdhëniet nuk kushtëzohen nga interesa ekonomike."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-101",
+    "question": "Farmacisti gjatë aktivitetit të tij profesional nuk duhet t’i japë barna:",
+    "answers": [
+      "Të rriturve",
+      "Të paaftëve mendorë",
+      "Mjekëve",
+      "Dentistëve"
+    ],
+    "correct": 1,
+    "explanation": "Nuk u jepen barna të paaftëve mendorë pa mbikëqyrje."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-102",
+    "question": "Kush është qëndrimi i farmacistit ndaj gabimeve të bashkëpunëtorëve:",
+    "answers": [
+      "T'ia vërë në dukje gabimet bashkëpunëtorëve",
+      "T'ia tregojë gabimet e tij të sëmurëve",
+      "T'ia thotë familjarëve të sëmurit",
+      "T'ia bëjë të ditur miqve të tij më të mirë"
+    ],
+    "correct": 0,
+    "explanation": "Gabimet i vihen në dukje vetë bashkëpunëtorit."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-103",
+    "question": "Respekti i farmacistit ndaj mësuesve të tij nuk duhet të tregohet për:",
+    "answers": [
+      "Nderim dhe mirënjohje",
+      "Dijet dhe aftësimin profesional",
+      "Mjeshtërinë në ushtrimin e profesionit",
+      "Karakterin personal të tij"
+    ],
+    "correct": 3,
+    "explanation": "Karakteri personal nuk është objekt i respektit profesional."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-104",
+    "question": "Për të lidhur kontratë me ISKSH (Fondi) farmacia duhet të ketë gjendje në farmaci alternativa të para të listës së barnave që rimbursohen:",
+    "answers": [
+      "Jo më pak se 50%",
+      "Jo më pak se 60%",
+      "Më shumë se 60%",
+      "Jo më pak se 70%"
+    ],
+    "correct": 3,
+    "explanation": "Kërkohet jo më pak se 70% e alternativave të para."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-105",
+    "question": "Për të lidhur kontratë me ISKSH (Fondi) farmacisë i kërkohet që drejtuesi teknik i farmacisë dhe farmacistët e punësuar të jenë anëtarë të:",
+    "answers": [
+      "Sindikatës së Farmacisteve",
+      "Shoqatës së Farmacisteve",
+      "Dhomës së Tregtisë",
+      "Urdhrit të Farmacisteve"
+    ],
+    "correct": 3,
+    "explanation": "Kërkohet anëtarësimi në Urdhrin e Farmacistëve."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-106",
+    "question": "Bazuar në kontratën me ISKSH (Fondi), farmacia duhet të mbajë në ambjetet e saj:",
+    "answers": [
+      "Formularin Farmaceutik",
+      "Listën e barnave që rimbursohen",
+      "Regjistrin e barnave të regjistruara",
+      "Revista mjekësore"
+    ],
+    "correct": 1,
+    "explanation": "Farmacia mban listën e barnave që rimbursohen."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-107",
+    "question": "Bazuar në kontratën me ISKSH (Fondi), farmacia duhet të ushtrojë veprimtarinë vetëm në prani të:",
+    "answers": [
+      "Drejtuesit teknik ose farmacistit të punësuar",
+      "Drejtuesit teknik",
+      "Farmacistit të punësuar",
+      "Ndihmësfarmacistit"
+    ],
+    "correct": 0,
+    "explanation": "Veprimtaria ushtrohet në prani të drejtuesit teknik ose farmacistit."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-108",
+    "question": "Bazuar në kontratën me ISKSH (Fondi), farmacia duhet të ruajë dokumentacionin për një periudhë kohe:",
+    "answers": [
+      "1 vit",
+      "2 vjet",
+      "3 vjet",
+      "4 vjet"
+    ],
+    "correct": 2,
+    "explanation": "Dokumentacioni ruhet 3 vjet."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-109",
+    "question": "Recetat me rimbursim farmacia duhet t'i pranojë vetëm të shoqëruara me:",
+    "answers": [
+      "Fletëdalje të bazës grosiste",
+      "Listë tregues",
+      "Pasaportë",
+      "Fletën e Librezës së Shëndetit"
+    ],
+    "correct": 3,
+    "explanation": "Receta shoqërohet me fletën e librezës së shëndetit."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-110",
+    "question": "Farmacia duhet të pranojë dhe të ekzekutoje recetat e tjera me Rimbursim (jo me antibiotikë) brenda:",
+    "answers": [
+      "5 ditëve",
+      "6 ditëve",
+      "7 ditëve",
+      "8 ditëve"
+    ],
+    "correct": 0,
+    "explanation": "Afati i ekzekutimit është 5 ditë."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-111",
+    "question": "Sa herë në muaj farmacia paraqet recetat dhe dokumentet e tjera pranë DRSKSH për rimbursim?",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 1,
+    "explanation": "Dokumentet paraqiten dy herë në muaj."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-112",
+    "question": "Recetat me rimbursim të pjesshëm ekzekutohen kur përmbajnë deri në:",
+    "answers": [
+      "3 barna për diagnoze",
+      "4 barna për diagnoze",
+      "5 barna për diagnoze",
+      "6 barna për diagnoze"
+    ],
+    "correct": 0,
+    "explanation": "Lejohen deri në 3 barna për diagnozë."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-113",
+    "question": "Recetat me rimbursim për pensionistë ekzekutohen kur përmbajnë deri në:",
+    "answers": [
+      "3 barna për diagnozë",
+      "4 barna për diagnozë",
+      "5 barna për diagnozë",
+      "6 barna për diagnozë"
+    ],
+    "correct": 1,
+    "explanation": "Për pensionistët lejohen deri në 4 barna për diagnozë."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-114",
+    "question": "Kontrata me ISKSH(Fondin) zgjidhet kur gjendet në farmaci duke shërbyer vetëm:",
+    "answers": [
+      "Drejtuesi teknik",
+      "Farmacisti",
+      "Drejtuesi teknik dhe farmacisti",
+      "Ndihmësfarmacisti"
+    ],
+    "correct": 3,
+    "explanation": "Prania vetëm e ndihmësfarmacistit sjell zgjidhjen e kontratës."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-115",
+    "question": "Lista e barnave që rimbursohen është e konceptuar sipas klasifikimit:",
+    "answers": [
+      "ATC",
+      "Tregtar",
+      "Xhenerik",
+      "INN"
+    ],
+    "correct": 3,
+    "explanation": "Lista bazohet në emrat ndërkombëtarë jopronësorë."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-116",
+    "question": "Në vendin tonë deklarohen në Ministrinë e Shëndetësisë, çmimet:",
+    "answers": [
+      "FOB",
+      "CIF",
+      "Referencë",
+      "E pullës"
+    ],
+    "correct": 1,
+    "explanation": "Deklarohen çmimet CIF."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-117",
+    "question": "Rimbursohet në masën e mbulimit 100%për pensionistët, bari alternativë:",
+    "answers": [
+      "E parë",
+      "E dytë",
+      "E tretë",
+      "E fundit"
+    ],
+    "correct": 0,
+    "explanation": "Pensionistët mbulohen 100% për alternativën e parë."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-118",
+    "question": "Masa e mbulimit të çmimit të barnave në listën e rimbursimit varion në masën:",
+    "answers": [
+      "20-30%",
+      "20%-40%",
+      "30%-40%",
+      "50%-100%"
+    ],
+    "correct": 3,
+    "explanation": "Mbulimi varion 50–100%."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-119",
+    "question": "Përfitojnë me rimbursim të pjesshëm alternativen e parë të listës kategoritë:",
+    "answers": [
+      "Invalidë të plotë",
+      "Fëmijë 0-12 muaj",
+      "Te sëmurë me CA",
+      "Aktiv"
+    ],
+    "correct": 3,
+    "explanation": "Kategoria aktive përfiton rimbursim të pjesshëm."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-120",
+    "question": "Kategoritë veterane dhe invalidë të luftës përftojnë falas alternativën:",
+    "answers": [
+      "E parë",
+      "E dytë",
+      "Çdo alternativë",
+      "E fundit"
+    ],
+    "correct": 0,
+    "explanation": "Veteranët dhe invalidët marrin falas alternativën e parë."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-121",
+    "question": "Në sa nivele klasifikohen barnat në klasifikimin ATC?",
+    "answers": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "correct": 1,
+    "explanation": "ATC ka pesë nivele."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-122",
+    "question": "Grupi \"kryesor terapeutik\" në klasifikimin ATC përfshihet në nivelin:",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 0,
+    "explanation": "Grupi kryesor terapeutik është në nivelin e dytë; sipas ndarjes së listës, niveli i parë shënon grupin anatomik."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-123",
+    "question": "Grupi \"Kryesor anatomik\"në klasifikimin ATC përfshihet në nivelin:",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 0,
+    "explanation": "Niveli i parë është grupi kryesor anatomik."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-124",
+    "question": "\"Nëngrupi kimik\" në klasifikimin ATC përfshihet në nivelin:",
+    "answers": [
+      "1",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct": 2,
+    "explanation": "Nëngrupi kimik është niveli i katërt."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-125",
+    "question": "Një bar ka çmim reference 100 lekë dhe çmim pacienti 30 lek, sa është masa e mbulimit?",
+    "answers": [
+      "50%",
+      "60%",
+      "70%",
+      "90%"
+    ],
+    "correct": 2,
+    "explanation": "Pacienti paguan 30 nga 100, pra mbulimi është 70%."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-126",
+    "question": "Alternativa e parë e një bari ka çmim reference 100 lekë dhe çmim pacienti 20 lekë, alternativa e 3 e po të njëjtit bar ka çmim reference 150 lekë. Sa lekë duhet të paguajë pacienti i kategorisë marëdhënie pune?",
+    "answers": [
+      "20 lekë",
+      "30 lekë",
+      "50 lekë",
+      "70 lekë"
+    ],
+    "correct": 3,
+    "explanation": "Pacienti paguan diferencën 150−80 = 70 lekë."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-127",
+    "question": "Çmimet e barnave në vendin tonë janë:",
+    "answers": [
+      "Të kontrolluara",
+      "Të lira",
+      "Të kontrolluara dhe të lira",
+      "FOB"
+    ],
+    "correct": 0,
+    "explanation": "Çmimet e barnave janë të kontrolluara."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-128",
+    "question": "Në listën e rimbursimit bari Nebivolol 5mg ka kufizim \"Në Insufiçence kardiake kronike\" ky kufizim është në:",
+    "answers": [
+      "Sasinë e barit",
+      "Indikacion",
+      "Kohën e trajtimit",
+      "Mendimin e specializuar"
+    ],
+    "correct": 1,
+    "explanation": "Kufizimi lidhet me indikacionin."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-129",
+    "question": "Në listën e rimbursimit bari Tamsulozin 0.4 mg ka kufizim \"Deri ne 2 vjet mjekim\" ky kufizim është në:",
+    "answers": [
+      "Sasinë e barit",
+      "Indikacion",
+      "Kohën e trajtimit",
+      "Mendimin e specializuar"
+    ],
+    "correct": 2,
+    "explanation": "Kufizimi lidhet me kohën e trajtimit."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-130",
+    "question": "Tatimi mbi vlerën e shtuar ose TVSH e barnave është në masën:",
+    "answers": [
+      "20%",
+      "0%",
+      "30%",
+      "40%"
+    ],
+    "correct": 1,
+    "explanation": "Barnat kanë TVSH 0%."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-131",
+    "question": "Cila është mënyra korrekte e përshkrimit të përdorimit të barit nga ana e farmacistit:",
+    "answers": [
+      "Pas buke",
+      "Nuk lidhet me ushqimin",
+      "Gjatë ushqimit",
+      "1 ore para ushqimit ose 2 orë pas tij"
+    ],
+    "correct": 3,
+    "explanation": "Udhëzimi i saktë përcakton kohën ndaj ushqimit."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-132",
+    "question": "Barnat psikotrope vendosen në:",
+    "answers": [
+      "Dollapin e barnave SNQ",
+      "Dollapin e barnave narkotike dhe me çelës",
+      "Raftin e dukshëm të farmacisë",
+      "Raft sipas rendit alfabetik"
+    ],
+    "correct": 1,
+    "explanation": "Psikotropet ruhen në dollapin me çelës."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-133",
+    "question": "Një vaksinë tregtohet në farmaci:",
+    "answers": [
+      "Është detyrë e farmacistit për ta aplikuar",
+      "Nuk mund të aplikohet nga ana e farmacistit",
+      "Nëse farmacisti ka eksperience mund ta aplikoje",
+      "Është urgjencë dhe duhet dhënë ndihma e parë"
+    ],
+    "correct": 1,
+    "explanation": "Farmacisti nuk aplikon vaksina."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-134",
+    "question": "Nëse një farmacist dallon një ndërveprim të njohur barnash në një recete me më shumë se dy barna:",
+    "answers": [
+      "Jep këshilla për mënyrën e marrjes ose e kthen te mjeku",
+      "Nuk e ekzekuton recetën",
+      "Bën ekzekutim të pjesshëm të saj",
+      "Ekzekuton duke larguar barin që shkakton ndërveprimin."
+    ],
+    "correct": 0,
+    "explanation": "Jepen këshilla ose receta kthehet te mjeku."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-135",
+    "question": "Cila është pyetja më racionale kur japin një bar OTC:",
+    "answers": [
+      "Arsyen e marrjes së këtij bari",
+      "Moshën e përdoruesit",
+      "Kohëzgjatjen e përdorimit",
+      "E merr si bashkëshoqërues me barna të tjerë"
+    ],
+    "correct": 0,
+    "explanation": "Pyetja kryesore është arsyeja e marrjes."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-136",
+    "question": "Nëse në kuti shkruhet \"Të ruhet në temperaturën e dhomës\" atëherë kufijtë e temperaturës janë:",
+    "answers": [
+      "Nën 30°C",
+      "15°-25°C",
+      "25°-30°C",
+      "Mbi 30°C"
+    ],
+    "correct": 1,
+    "explanation": "Temperatura e dhomës është 15–25 °C."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-137",
+    "question": "Nëse në kuti shkruhet \" Të ruhet në vend te fresket\" atëherë kufijtë e temperaturës janë:",
+    "answers": [
+      "Nën 15°C",
+      "15°-25°C",
+      "15°-30°C",
+      "25°C"
+    ],
+    "correct": 0,
+    "explanation": "Vendi i freskët është nën 15 °C (8–15 °C)."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-138",
+    "question": "Cili është ndërveprimi më i rrezikshëm që nuk ekzekutohet një recetë e mundshme:",
+    "answers": [
+      "Varfarin-aspirin",
+      "Digoxin-diltiazem",
+      "Penicilinë-cefalexinë",
+      "Hidrokodon-kodeinë"
+    ],
+    "correct": 0,
+    "explanation": "Varfarina me aspirinë rrit shumë rrezikun e hemorragjisë."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-139",
+    "question": "Shfaqja e kristaleve të manitolit në tretësirën 15% të tij për perfuzionim tregon se:",
+    "answers": [
+      "Bari ka qenë ekspozuar në temperaturë të ulët",
+      "Ka patur probleme gjatë transportit",
+      "Përmban papastërti",
+      "Eshtë formulim që është përdorur kripë jo korrekte"
+    ],
+    "correct": 0,
+    "explanation": "Manitoli kristalizohet në temperaturë të ulët."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-140",
+    "question": "Nëse një recetë përshkruan formën farmaceutike në gjuhën latine gtt atëherë në kuti:",
+    "answers": [
+      "Shkruajmë vetëm regjimin e marrjes",
+      "Nuk e shkruajme fare formën në kuti",
+      "E shkruajmë tretësirë me pika në kuti",
+      "E informojmë të sëmurin për rrugën e përdorimit"
+    ],
+    "correct": 2,
+    "explanation": "Shkruhet forma e saktë: tretësirë me pika."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-141",
+    "question": "Cila nga informacionet e mëposhtme duhet të shkruhet si me e rendesishmja në kutinë e një pezullie klaritromicine 250mg/5ml?",
+    "answers": [
+      "Mos e mbani në grirje (frigorifer)",
+      "Tundeni mirë para përdorimit",
+      "Mos e merrni së bashku me produkte të qumështit",
+      "Ndalohet ekspozimi në diell"
+    ],
+    "correct": 1,
+    "explanation": "Pezullia duhet tundur para përdorimit."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-142",
+    "question": "Një farmacist ka një recetë me një bar antihipertensiv. Cila është mënyra korrekte e të shkruarit të këtij bari?",
+    "answers": [
+      "Norvasc 5mg",
+      "Norvasc tab 5mg",
+      "Amlopil 5mg",
+      "Amlodipini 5mg"
+    ],
+    "correct": 3,
+    "explanation": "Shkruhet emri ndërkombëtar jopronësor."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-143",
+    "question": "Në cilën datë mund ta ekzekutojë farmacisti një recetë me amoksiciline kaspula 500 mg të leshuar në datë 1 shtator?",
+    "answers": [
+      "1 shtator",
+      "5 shtator",
+      "10 shtator",
+      "15 shtator"
+    ],
+    "correct": 1,
+    "explanation": "Receta me antibiotik ekzekutohet brenda pak ditësh nga lëshimi."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-144",
+    "question": "Të gjitha shkurtimet që pranohen në një recetë janë në gjuhën:",
+    "answers": [
+      "Greke",
+      "Latine",
+      "Angleze",
+      "Shqipe"
+    ],
+    "correct": 1,
+    "explanation": "Shkurtimet janë në latinisht."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-145",
+    "question": "Cilat nga tipet e tabletave nuk mund të rekomandohen për tu ndarë në mes për të marrë gjysmën e dozës, tabletat:",
+    "answers": [
+      "E e ndara me vizë në mes",
+      "Përshkumbëzuese",
+      "Që përtypen",
+      "Gastrorezistente"
+    ],
+    "correct": 3,
+    "explanation": "Tabletat gastrorezistente nuk ndahen."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-146",
+    "question": "Sa duhet të jenë kufijtë e lagështisë relative në një farmaci ose depo barnash:",
+    "answers": [
+      "0%",
+      "Nën 40%",
+      "Mbi 70%",
+      "40-60%"
+    ],
+    "correct": 3,
+    "explanation": "Lagështia relative duhet 40–60%."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-147",
+    "question": "Cili është ndërveprimi më i rrezikshëm që nuk ekzekutohet një recetë e mundshme:",
+    "answers": [
+      "Digoksine - kinidine",
+      "Tiokolkikozid - ketoprofen",
+      "Amoksiciline - ibuprofen",
+      "Enalapril - simvastatin"
+    ],
+    "correct": 0,
+    "explanation": "Kinidina rrit nivelet e digoksinës dhe jep toksicitet."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-148",
+    "question": "Cili është kombinimi më pak i arsyeshem që nuk ekzekutohet një recetë e mundshme:",
+    "answers": [
+      "Ketotifen - baktrim",
+      "Metforminë - glibenklamid",
+      "Atenolol - amlodipinë",
+      "Penicilinë - cefazolinë"
+    ],
+    "correct": 3,
+    "explanation": "Penicilina me cefazolinë është dyfishim i panevojshëm i të njëjtit mekanizëm."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-149",
+    "question": "Cili është kombinimi më i rrezikshëm që nuk ekzekutohet në një recetë të mundshme:",
+    "answers": [
+      "Nifedipinë - hidroklortiazid",
+      "Karbamezinë - alprazolam",
+      "Amiodaron - kinidinë",
+      "Losartan - amlodipinë"
+    ],
+    "correct": 2,
+    "explanation": "Amiodaroni me kinidinë zgjat QT-në dhe jep aritmi."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-150",
+    "question": "Distributori farmaceutik (shperndaresi farmaceutik) primar ose sekondar mund t'i jape barna me faturë vetëm:",
+    "answers": [
+      "Pacientëve",
+      "Farmacistëve",
+      "Mjekëve",
+      "Infermierëve"
+    ],
+    "correct": 1,
+    "explanation": "Shitja me shumicë bëhet te farmacistët."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-151",
+    "question": "Nuk quhen gabime profesionale, rastet kur pacienti mjekohet në mënyrë të gabuar nën mbikëqyrjen e:",
+    "answers": [
+      "Mjekut",
+      "Farmacistit",
+      "Infermierit",
+      "Pacientit"
+    ],
+    "correct": 3,
+    "explanation": "Vetëmjekimi i pacientit nuk është gabim profesional."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-152",
+    "question": "Cilat raste nuk konsiderohen gabim profesional gjatë ekzekutimit të një recetë nga farmacisti:",
+    "answers": [
+      "Nuk lexohet saktë receta",
+      "Nuk lexohet saktë doza e barit",
+      "Nuk lexohet saktë formëdoza",
+      "Kur mjeku shkruan \" kështu dua\""
+    ],
+    "correct": 3,
+    "explanation": "Kur mjeku e konfirmon përshkrimin, farmacisti nuk mban përgjegjësi."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-153",
+    "question": "Transporti i barnave termolabile nga shpërndarësi te farmacia bëhet me mjete:",
+    "answers": [
+      "Të zakonshme",
+      "Të pajisura me ftohës",
+      "Motorrike, në qese plastike",
+      "Canta dore të zakonshme"
+    ],
+    "correct": 1,
+    "explanation": "Barnat termolabile transportohen me zinxhir ftohës."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-154",
+    "question": "Lejohen të jepen nga farmacisti vetëm barnat që:",
+    "answers": [
+      "Janë brenda afatit të përdorimit",
+      "Kanë kaluar gjysmën e kohës së përdorimit",
+      "Kanë dhe një muaj kohë përdorimi",
+      "Afati i përdorimit ka kaluar 1 ditë"
+    ],
+    "correct": 0,
+    "explanation": "Jepen vetëm barnat brenda afatit."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-155",
+    "question": "Zgjidhja e kontrates me DRSKSH për diferenca në plus, për farmacitë bëhet kur vlefta e tyre është:",
+    "answers": [
+      "mbi 150 000 lekë",
+      "nën 150 000 lekë",
+      "deri në 150 000 lekë",
+      "mbi 100 000 lekë"
+    ],
+    "correct": 0,
+    "explanation": "Kontrata zgjidhet për diferenca mbi 150 000 lekë."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-156",
+    "question": "Zgjidhja e kontratës me DRSKSH për diferenca në minus, për farmacitë bëhet kur vlefta e tyre është:",
+    "answers": [
+      "mbi 500.000 lekë",
+      "nën 200 000 lekë",
+      "deri në 500 000 lekë",
+      "deri në 150 000 lekë"
+    ],
+    "correct": 0,
+    "explanation": "Për diferenca në minus kufiri është mbi 500 000 lekë."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-157",
+    "question": "Gjeni alternativen jo të saktë: Fenotiazina e marrë së bashku me:",
+    "answers": [
+      "Alkool: sjell rritje të efektit qetësues",
+      "Antiacide: sjell rritje të përthithjes së fenotiazinave",
+      "Anestezik: sjell rritje të efektit hipotensiv",
+      "Anksiolitikë dhe Hipnotikë: sjell rritje të efektit qetësues"
+    ],
+    "correct": 1,
+    "explanation": "Antiacidet e ulin, nuk e rrisin përthithjen e fenotiazinave."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-158",
+    "question": "Cili nga detyrimet e mëposhtme që rrjedh nga Kontrata me DRSKSH është detyrim specifik:",
+    "answers": [
+      "Mbajtja në ambjentin e farmacisë e Librit të Listës së Barnave që Rimbursohen",
+      "Vendosja e tabelës \"Farmaci me Kontratë me Sigurimet Shëndetësore\"",
+      "Nuk duhet të mbajë në ambjentet e saj librezat e shendetit të pacientëve që nuk ndodhen në farmaci",
+      "Farmacia të ushtrojë veprimtarinë vetëm në prani të drejtuesit teknik ose të farmacistit të punësuar."
+    ],
+    "correct": 0,
+    "explanation": "Mbajtja e librit të listës është detyrim specifik."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-159",
+    "question": "Rimbursohen nga DRSKSH recetat që kanë:",
+    "answers": [
+      "Mungesë vule mjeku.",
+      "Kod diagnozë",
+      "Mungesë e kategorizimit te pacientit.",
+      "Mungesë e datës së ekzekutimit të recetës."
+    ],
+    "correct": 1,
+    "explanation": "Receta duhet të ketë kodin e diagnozës."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-160",
+    "question": "DRSKSH nuk vendos gjobë në rastet kur:",
+    "answers": [
+      "Farmacia ka kontratë me DRSKSH",
+      "Farmacisë i zgjidhet kontrata",
+      "Farmacia nuk respekton orarin",
+      "Farmacia ndryshon drejtuesin teknik"
+    ],
+    "correct": 0,
+    "explanation": "Ekzistenca e kontratës nuk është shkak për gjobë."
+  },
+  {
+    "id": "farmaci-urdhri-farmacistit-161",
+    "question": "Kontrata e farmacisë me DRSKSH nuk zgjidhet në rast se:",
+    "answers": [
+      "Ka perfunduar afati për të cilën ajo është lidhur",
+      "Mbyllet ose pezullohet veprimtaria",
+      "Në farmaci gjendet faturë fiktive, receta fiktive",
+      "Lajmerohet DRSKSH për ndërimin e drejtuesit teknik"
+    ],
+    "correct": 3,
+    "explanation": "Njoftimi i rregullt për ndërrimin e drejtuesit teknik nuk e zgjidh kontratën."
+  }
+]

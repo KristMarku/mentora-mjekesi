@@ -1,0 +1,2174 @@
+[
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-001",
+    "question": "Qëndrueshmëria e protezës totale gjatë lëvizjeve laterale sigurohet nga rreshtimi i dhëmbëve sipas:",
+    "answers": [
+      "Kurbës së kompensimit sagital (Spee)",
+      "Rrafshit horizontal",
+      "Kurbës së kompensimit transversal (Willson)",
+      "Horizontales së Frankfurtit"
+    ],
+    "correct": 2,
+    "explanation": "Kurba transversale (Wilson) siguron kontaktet balancuese dhe qëndrueshmërinë gjatë lëvizjeve laterale."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-002",
+    "question": "Qëndrueshmëria e protezës totale gjatë lëvizjeve propulsive të mandibulës sigurohet nga rreshtimi i dhëmbëve sipas:",
+    "answers": [
+      "Planit Camper",
+      "Kurbës së kompensimit transversal (Willson)",
+      "Rrafshit horizontal",
+      "Kurbës së kompensimit sagital (Spee)"
+    ],
+    "correct": 3,
+    "explanation": "Kurba sagitale (Spee) siguron kontaktet distale dhe qëndrueshmërinë gjatë propulsionit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-003",
+    "question": "Në çfarë mbyllje të nofullave mund të kemi dëmtime morfo-funksionale :",
+    "answers": [
+      "Në mbyllje fiziologjike",
+      "Në mbyllje epistognatike",
+      "Në mbyllje patologjike",
+      "Në mbyllje Biprognatike"
+    ],
+    "correct": 2,
+    "explanation": "Dëmtimet morfo-funksionale shfaqen në mbylljet patologjike."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-004",
+    "question": "Kush ia jep reziljencën dhëmbit natyror :",
+    "answers": [
+      "Periodonti",
+      "Rrënja e dhëmbit",
+      "Cementi i rrënjës",
+      "Gingiva marginale"
+    ],
+    "correct": 0,
+    "explanation": "Periodonti, me fibrat dhe lëngjet e tij, i jep rezilencë dhëmbit natyral."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-005",
+    "question": "Kush ia jep reziljencën artikulacionit T.M:",
+    "answers": [
+      "Koka artikulare",
+      "Disku dhe ligamentet",
+      "Fosa artikulare",
+      "Muskujt Maseter dhe Temporal"
+    ],
+    "correct": 1,
+    "explanation": "Disku artikular dhe ligamentet i japin rezilencë ATM-së."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-006",
+    "question": "Kush e vë në lëvizje mukozën aktive të lëvizshme:",
+    "answers": [
+      "muskujt që ndodhen në brendësi të zonës",
+      "mukoza e palëvizshme",
+      "submukoza",
+      "mukoza pasive e lëvizshme"
+    ],
+    "correct": 0,
+    "explanation": "Mukozën aktive të lëvizshme e lëvizin muskujt që ndodhen nën të."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-007",
+    "question": "Çfarë hapësire të mukozës pasive të lëvizshme kap pllaka e protezës parciale:",
+    "answers": [
+      "0.0-0.2 mm",
+      "1-1.5 mm",
+      "0.4-1 mm",
+      "3-4 mm"
+    ],
+    "correct": 1,
+    "explanation": "Pllaka e protezës parciale mbulon rreth 1–1.5 mm të mukozës pasive të lëvizshme."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-008",
+    "question": "Në çfarë zone të nofullave janë të vendosura gjendrat parotis:",
+    "answers": [
+      "Në kockën temporale",
+      "Në pjesën e brendshme të mandibulës",
+      "Në zonën mentale të mandibulës",
+      "Në krahët e mandibulës"
+    ],
+    "correct": 3,
+    "explanation": "Parotida ndodhet përpara dhe poshtë veshit, mbi degën (krahun) e mandibulës."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-009",
+    "question": "Përse xhelatina hidhet në mufël në temperaturën 42 gradë C:",
+    "answers": [
+      "Për të mos u lidhur me allçinë e modelit",
+      "Për të mos shkrirë dyllin mbi model",
+      "Për të mos krijuar flluska",
+      "Për të mos avulluar"
+    ],
+    "correct": 1,
+    "explanation": "Xhelatina hidhet në 42 °C që të mos shkrijë dyllin mbi model."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-010",
+    "question": "Në çfarë zone të cavum oris janë të vendosur gjendratsublinguale:",
+    "answers": [
+      "Në zonën e këndit të mandibulës",
+      "Afër frenulum lingue",
+      "Mbi këndin e mandibulës",
+      "Në trupin e mandibulës"
+    ],
+    "correct": 1,
+    "explanation": "Gjëndrat sublinguale ndodhen në dyshemenë e gojës, afër frenulumit lingual."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-011",
+    "question": "Çfarë forme ka muskuli temporal:",
+    "answers": [
+      "Formë trekëndëshi",
+      "Formë katërkëndëshi",
+      "Formë rrethi",
+      "Formë freskore"
+    ],
+    "correct": 3,
+    "explanation": "Muskuli temporal ka formë freskore (veshkë), i hapur mbi kockën temporale."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-012",
+    "question": "Çfarë funksioni kryesor kanë muskujt pterigoid të jashtëm:",
+    "answers": [
+      "Në lëvizje anësore",
+      "Në hapjen e gojës",
+      "Në mbylljen e gojës",
+      "Në lëvizjet e buzëve"
+    ],
+    "correct": 0,
+    "explanation": "Pterigoidi i jashtëm realizon kryesisht lëvizjet anësore dhe propulsive."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-013",
+    "question": "Në çfarë zone të nofullave ndodhen plikat bukale:",
+    "answers": [
+      "Në nivelin e paradhëmballëve",
+      "Në nivelin e dhëmbëve ballorë",
+      "Në nivelin e molarit të dytë",
+      "Në nivelin e molarit të tretë"
+    ],
+    "correct": 0,
+    "explanation": "Plikat bukale ndodhen në nivelin e paradhëmballëve."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-014",
+    "question": "Në çfarë niveli ndodhet frenulum labi superior:",
+    "answers": [
+      "Në nivelin e dhëmbit kanin",
+      "Në nivelin ndërmjet paradhëmballëve",
+      "Në nivelin ndërmjet dy centralëve",
+      "Në nivelin e molarit të parë"
+    ],
+    "correct": 2,
+    "explanation": "Frenulumi i buzës së sipërme ndodhet mes dy centralëve."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-015",
+    "question": "Çfarë ndodh kur hiqen dhëmbë në mosha të reja dhe është koha e ndërrimit të dhëmbëve:",
+    "answers": [
+      "Kemi rritje të dhëmbëve dhe proceseve alveolare",
+      "Nuk ndodhin ndryshime kockore",
+      "Nuk ndodhin ndryshime në vendosjen e dhëmbit",
+      "Kemi mbyllje të thellë"
+    ],
+    "correct": 0,
+    "explanation": "Ekstraksionet në periudhën e ndërrimit çojnë në rritje (ekstruzion) të dhëmbëve antagonistë dhe proceseve alveolare."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-016",
+    "question": "Çfarë protezash kanë ngarkesë dentare:",
+    "answers": [
+      "Protezat e plota me plastmasë",
+      "Protezat fikse, korona, ura",
+      "Protezat e skeletuara me kroshe-atashmente-teleskopike",
+      "Protezat subtotale"
+    ],
+    "correct": 1,
+    "explanation": "Protezat fikse (korona, ura) e transmetojnë ngarkesën përmes dhëmbëve (ngarkesë dentare)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-017",
+    "question": "Çfarë protezash kanë ngarkesë të përzier (gjysmë fiziologjike):",
+    "answers": [
+      "Protezat parciale",
+      "Protezat e plota me plastmasë",
+      "Protezat fikse",
+      "Epitezat"
+    ],
+    "correct": 0,
+    "explanation": "Protezat parciale shpërndajnë ngarkesën mes dhëmbëve dhe mukozës (ngarkesë e përzier)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-018",
+    "question": "Sa çifte muskujsh marrin pjesë në mbylljen e gojës:",
+    "answers": [
+      "Një",
+      "Tre",
+      "Dy",
+      "Katër"
+    ],
+    "correct": 1,
+    "explanation": "Gojën e mbyllin 3 çifte muskujsh: maseter, temporal dhe pterigoid i brendshëm."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-019",
+    "question": "Sa çifte muskujsh marrin pjesë në hapjen e gojës:",
+    "answers": [
+      "Një",
+      "Dy",
+      "Katër",
+      "Tre"
+    ],
+    "correct": 3,
+    "explanation": "Gojën e hapin 3 çifte muskujsh suprahioidë (digastrik, milohioid, gjeniohioid), të ndihmuar nga pterigoidi i jashtëm."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-020",
+    "question": "Në cilën zonë të palatum durum nuk ka submukozë:",
+    "answers": [
+      "Në raffe palatine",
+      "Në zonën përreth kurorave të dhëmbëve",
+      "Në vijën mediane",
+      "Në zonën e linjës AH"
+    ],
+    "correct": 0,
+    "explanation": "Në rafen palatinale mukoza ngjitet drejtpërdrejt mbi periost pa submukozë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-021",
+    "question": "Sa çifte gjëndrash salivare derdhin pështymën në kavitetin oral:",
+    "answers": [
+      "1 çift",
+      "2 çifte",
+      "5 çifte",
+      "3 çifte"
+    ],
+    "correct": 3,
+    "explanation": "Tre çifte gjëndrash të mëdha (parotide, submandibulare, sublinguale) derdhin pështymën në gojë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-022",
+    "question": "Çfarë force kontraktuese ka muskuli temporal:",
+    "answers": [
+      "50 kg",
+      "80 kg",
+      "25 kg",
+      "10 kg"
+    ],
+    "correct": 1,
+    "explanation": "Muskuli temporal ka forcë kontraktuese rreth 80 kg."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-023",
+    "question": "Sa është forca kontraktuese në kg e gjithë muskujve që mbyllin gojën:",
+    "answers": [
+      "150 kg",
+      "200 kg",
+      "600 kg",
+      "390 kg"
+    ],
+    "correct": 3,
+    "explanation": "Forca totale e muskujve mbyllës arrin rreth 390 kg."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-024",
+    "question": "Sa është forca e nevojshme në kg që përdoret për përtypjen e ushqimeve:",
+    "answers": [
+      "20-30 kg",
+      "30-50 kg",
+      "100-130 kg",
+      "50-80 kg"
+    ],
+    "correct": 0,
+    "explanation": "Për përtypjen e ushqimeve të zakonshme mjafton forca rreth 20–30 kg."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-025",
+    "question": "Sa është reziljenca normale e mukozës së palëvizshme protetike:",
+    "answers": [
+      "0.1-0.2 mm",
+      "0.2-0.3 mm",
+      "0.11-0.15 mm",
+      "0.4-0.9 mm"
+    ],
+    "correct": 3,
+    "explanation": "Rezilienca normale e mukozës së palëvizshme është rreth 0.4–0.9 mm."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-026",
+    "question": "Sa është reziljenca maksimale e mukozës së palëvizshme sipas autorit Schmidi:",
+    "answers": [
+      "2.5 mm",
+      "4.8 mm",
+      "4 mm",
+      "3.5 mm"
+    ],
+    "correct": 0,
+    "explanation": "Sipas Schmidt, rezilienca maksimale e mukozës është rreth 2.5 mm."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-027",
+    "question": "Deri në çfarë niveli të kurorës së dhëmbit natyror shkon abrazioni:",
+    "answers": [
+      "Dentina",
+      "Zmalti",
+      "Pulpa",
+      "Dentina sekondare"
+    ],
+    "correct": 0,
+    "explanation": "Abrazioni mund të arrijë deri në dentinë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-028",
+    "question": "Sa muskuj marrin pjesë për formimin e një tingulli:",
+    "answers": [
+      "5 muskuj",
+      "20 muskuj",
+      "70 muskuj",
+      "50 muskuj"
+    ],
+    "correct": 2,
+    "explanation": "Formimi i një tingulli kërkon bashkëveprimin e shumë muskujve, rreth 70."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-029",
+    "question": "Në çfarë lloj mbylljeje dhëmbore kemi zhvendosje para të dhëmbëve ballorë të dy nofullave:",
+    "answers": [
+      "Eugnat",
+      "Biprognatik",
+      "Ortognat",
+      "Epistognatik"
+    ],
+    "correct": 1,
+    "explanation": "Në biprognati dhëmbët frontalë të të dy nofullave janë të zhvendosur përpara."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-030",
+    "question": "Në çfarë lloj mbylljeje, dhëmbët ballorë nuk takojnë ndërmjet tyre:",
+    "answers": [
+      "Mbyllje e thellë",
+      "Prognatike",
+      "E hapur",
+      "Progenike"
+    ],
+    "correct": 2,
+    "explanation": "Në mbylljen e hapur frontalët nuk takohen."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-031",
+    "question": "Në çfarë lloj mbylljeje dhëmbore, nofulla e sipërme është e dalë para dhe nuk takojnë me dhëmbët ballorë të nofullës së poshtme:",
+    "answers": [
+      "Progeni",
+      "Prognati",
+      "Biprognati",
+      "Epistognati"
+    ],
+    "correct": 1,
+    "explanation": "Në prognati nofulla e sipërme del përpara dhe frontalët nuk takohen."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-032",
+    "question": "Sa është sasia e pështymës që prodhojnë gjëndrat në 24 orë:",
+    "answers": [
+      "300 ml",
+      "2000-3000 ml",
+      "500-1500 ml",
+      "4000 ml"
+    ],
+    "correct": 2,
+    "explanation": "Gjëndrat prodhojnë rreth 500–1500 ml pështymë në 24 orë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-033",
+    "question": "Sa është PH normal i pështymës:",
+    "answers": [
+      "6.8-7.2",
+      "5.2-5.8",
+      "4.5-6",
+      "7.7-10"
+    ],
+    "correct": 0,
+    "explanation": "pH normal i pështymës është rreth 6.8–7.2."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-034",
+    "question": "Sa është PH acid i pështymës:",
+    "answers": [
+      "3.2-4",
+      "5.5",
+      "4.5-5",
+      "6.3"
+    ],
+    "correct": 1,
+    "explanation": "pH kritik acid i pështymës është rreth 5.5, kur fillon demineralizimi i smaltit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-035",
+    "question": "Sa është këndi i Benetit (mesatarja):",
+    "answers": [
+      "17 gradë",
+      "15 gradë",
+      "10 gradë",
+      "22 gradë"
+    ],
+    "correct": 0,
+    "explanation": "Këndi Bennett është mesatarisht rreth 15–17°."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-036",
+    "question": "Sa është këndi Godik (mesatarja):",
+    "answers": [
+      "120 gradë",
+      "95 gradë",
+      "110 gradë",
+      "80 gradë"
+    ],
+    "correct": 0,
+    "explanation": "Këndi gotik është mesatarisht rreth 120°."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-037",
+    "question": "Në sa forma gjendet Torusi palatinal:",
+    "answers": [
+      "Pesë forma",
+      "Katër forma",
+      "Dy forma",
+      "Shtatë forma"
+    ],
+    "correct": 1,
+    "explanation": "Torusi palatinal përshkruhet në 4 forma (i sheshtë, boshtor, nodular, lobular)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-038",
+    "question": "Në çfarë lloj mbyllje dhëmbët ballorë të dy nofullave bëjnë takim majë më majë :",
+    "answers": [
+      "Në mbyllje ortognatike",
+      "Në mbyllje biprognatike",
+      "Në mbyllje epistognatike",
+      "Në mbyllje eugnatike"
+    ],
+    "correct": 2,
+    "explanation": "Në mbylljen epistognatike frontalët takohen majë më majë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-039",
+    "question": "Në cilën zonë të palatumit ndodhen rrudhat palatinale (Raffepalatine):",
+    "answers": [
+      "Në pjesën e prapme afër linjës -AH-",
+      "Në vijën mediane të palatumit",
+      "Në zonën e Posdamit",
+      "Në pjesën e përparme të palatumit"
+    ],
+    "correct": 3,
+    "explanation": "Rugat palatinale ndodhen në pjesën e përparme të qiellzës."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-040",
+    "question": "Cili çift i gjendrave salivare e derdh pështymën në nivelin e molarit të parë sipër:",
+    "answers": [
+      "Gjendrat submandibulare",
+      "Gjendrat sublinguale",
+      "Gjendrat limfatike",
+      "Gjendrat Parotis"
+    ],
+    "correct": 3,
+    "explanation": "Parotida derdh pështymën përmes kanalit Stenon, përballë molarit të parë/dytë lart."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-041",
+    "question": "Cilat gjendra salivare derdhin pështymën nëpërmjet kanalit të Wartonit:",
+    "answers": [
+      "Gjendrat Parotis dhe submandibulare",
+      "Gjendrat submandibulare dhe sublinguale",
+      "Gjendrat Parotis dhe sublinguale",
+      "Gjendrat Limfatike"
+    ],
+    "correct": 1,
+    "explanation": "Kanali Wharton i përket gjëndrës submandibulare (dhe pjesërisht sublinguale)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-042",
+    "question": "Çfarë force kontraktuese kanë dy muskujt Maseter së bashku:",
+    "answers": [
+      "100 kg",
+      "150 kg",
+      "130 kg",
+      "110 kg"
+    ],
+    "correct": 2,
+    "explanation": "Dy maseterët së bashku kanë forcë rreth 130 kg."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-043",
+    "question": "Çfarë sipërfaqe ka muskuli pterigoid i brendshëm:",
+    "answers": [
+      "4.9 cm katror",
+      "3.8 cm katror",
+      "3 cm katror",
+      "6.7 cm katror"
+    ],
+    "correct": 0,
+    "explanation": "Muskuli pterigoid i brendshëm ka sipërfaqe prerjeje rreth 4.9 cm²."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-044",
+    "question": "Çfarë force kontraktuese kanë dy muskujt pterigoid të brendshëm së bashku:",
+    "answers": [
+      "80 kg",
+      "70 kg",
+      "50 kg",
+      "100 kg"
+    ],
+    "correct": 3,
+    "explanation": "Dy pterigoidët e brendshëm së bashku kanë forcë rreth 100 kg."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-045",
+    "question": "Çfarë force kontraktuese kanë dy muskujt Temporal së bashku:",
+    "answers": [
+      "100 kg",
+      "140 kg",
+      "190 kg",
+      "160 kg"
+    ],
+    "correct": 3,
+    "explanation": "Dy muskujt temporalë së bashku kanë forcë rreth 160 kg."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-046",
+    "question": "Cili nga muskujt që ulin nofullën e poshtme përbëhet nga dy pjesë:",
+    "answers": [
+      "Muskuli milolohyoid",
+      "Muskuli genohyoid",
+      "Muskuli Temporal",
+      "Muskuli digastrik"
+    ],
+    "correct": 3,
+    "explanation": "Muskuli digastrik ka dy barqe (anterior e posterior)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-047",
+    "question": "Në çfarë mbyllje dhëmbore ka vështirësi në lëvizjet anësore:",
+    "answers": [
+      "Në mbylljen Eugnat",
+      "Në mbylljen Epistognatik",
+      "Në mbylljen Biprognatik",
+      "Në mbylljen ortognat"
+    ],
+    "correct": 1,
+    "explanation": "Në mbylljen epistognatike (majë më majë) lëvizjet anësore janë të vështira."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-048",
+    "question": "Cila pjesë përbërëse e protezës parciale realizon qëndrimin e saj në gojë:",
+    "answers": [
+      "Pllaka e protezës",
+      "Dhëmbët artificialë",
+      "Elementët lidhës (kroshetë)",
+      "Adezioni"
+    ],
+    "correct": 2,
+    "explanation": "Kroshetë (elementet lidhëse) sigurojnë retencionin e protezës parciale."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-049",
+    "question": "Çfarë veprimi duhet të ketë krosheja mbi dhëmbët ku mbështetet:",
+    "answers": [
+      "Aktive gjatë gjithë kohës",
+      "Aktive në funksion dhe pasive në qetësi",
+      "Pasive gjatë gjithë kohës",
+      "Pa efekt veprues mbi dhëmbë"
+    ],
+    "correct": 1,
+    "explanation": "Krosheja duhet të jetë pasive në qetësi dhe aktive vetëm gjatë funksionit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-050",
+    "question": "Cila pjesë e elementëve fiksues të protezës parciale të skeletuar kontrollon më tepër forcat vertikale:",
+    "answers": [
+      "Lidhësi sekondar",
+      "Krahu okuzal i kroshesë",
+      "Krahu stabilizues i kroshesë",
+      "Dhëmbët artificial"
+    ],
+    "correct": 1,
+    "explanation": "Krahu okluzal (mbështetës) kontrollon forcat vertikale dhe parandalon fundosjen."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-051",
+    "question": "Përcaktimi i ngjyrës së dhëmbëve artificial në protezat parciale kryhet:",
+    "answers": [
+      "Nga laboranti dentar",
+      "Nga pacienti",
+      "Nga mjeku stomatolog",
+      "Nuk është e nevojshme të përcaktohet"
+    ],
+    "correct": 2,
+    "explanation": "Ngjyra e dhëmbëve përcaktohet nga mjeku stomatolog."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-052",
+    "question": "Planifikimi i elementëve retentive në protezat e skeletuara bëhet:",
+    "answers": [
+      "Nga laboranti dentar",
+      "Nuk është e nevojshme",
+      "Nga mjeku specialist",
+      "Nga numri i dhëmbëve që mungojnë"
+    ],
+    "correct": 2,
+    "explanation": "Elementet retentive planifikohen nga mjeku specialist."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-053",
+    "question": "Në çfarë klase të Kennedit përdoret krosheja Xhekson:",
+    "answers": [
+      "Në klasin e parë",
+      "Në klasin e katërt",
+      "Në klasin e tretë",
+      "Në klasin e dytë"
+    ],
+    "correct": 2,
+    "explanation": "Krosheja Jackson përdoret në defektet e klasës III sipas Kennedy."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-054",
+    "question": "Sa kuadrate të sipërfaqes vestibulare së kurorës së dhëmbëve në paradhëmballë përshkon krahu retentiv i kroshesë:",
+    "answers": [
+      "Tre kuadrate",
+      "Dy kuadrate",
+      "Një kuadrat",
+      "Katër kuadrate"
+    ],
+    "correct": 1,
+    "explanation": "Te premolarët krahu retentiv përshkon rreth 2 kuadrante të sipërfaqes vestibulare."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-055",
+    "question": "Sa kuadrate të sipërfaqes vestibulare së kurorës së dhëmbëve molar përshkon krahu retentiv i kroshesë:",
+    "answers": [
+      "Një kuadrat",
+      "Katër kuadrate",
+      "Tre kuadrate",
+      "Dy kuadrate"
+    ],
+    "correct": 2,
+    "explanation": "Te molarët krahu retentiv përshkon rreth 3 kuadrante."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-056",
+    "question": "Nga sa pjesë përbëhet krosheja e telit me një krahë:",
+    "answers": [
+      "Nga tre pjesë",
+      "Nga dy pjesë",
+      "Nga një pjesë",
+      "Nga pesë pjesë"
+    ],
+    "correct": 0,
+    "explanation": "Krosheja e telit me një krah ka 3 pjesë: krahun, trupin dhe bishtin retentiv."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-057",
+    "question": "Në çfarë lloj muflimi të protezës parciale nuk kemi rritje të lartësisë së protezës pas polimerizimit të plastmasës me zierje:",
+    "answers": [
+      "Në muflim indirekt",
+      "Në muflim direkt",
+      "Në muflimin e kombinuar",
+      "Në muflime që lihen të lirë dhëmbët artificial"
+    ],
+    "correct": 1,
+    "explanation": "Në muflimin direkt nuk ndodh rritje e lartësisë pas polimerizimit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-058",
+    "question": "Kur përfundon polimerizimi i plastmasës, pas sa orësh hapet mufla:",
+    "answers": [
+      "Pas 2 orësh",
+      "Pas 24 orësh",
+      "Pas 20 orësh",
+      "Pas 8 orësh"
+    ],
+    "correct": 0,
+    "explanation": "Mufla hapet pas ftohjes graduale, rreth 2 orë pas polimerizimit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-059",
+    "question": "Për lustrimin e protezës me plastmas çfarë materiali përdoret:",
+    "answers": [
+      "Allçi",
+      "Sapun",
+      "Rërë silici",
+      "Pomice"
+    ],
+    "correct": 3,
+    "explanation": "Protezat me plastmasë lustrohen me pomice."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-060",
+    "question": "Cila nga protezat parciale ka pllakë bazale të reduktuar:",
+    "answers": [
+      "Proteza parciale me pllakë plastmasi",
+      "Proteza parciale immediate me plastmas",
+      "Proteza parciale e skeletuar",
+      "Proteza parciale axhuste me plastmas"
+    ],
+    "correct": 2,
+    "explanation": "Proteza e skeletuar ka pllakë bazale të reduktuar."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-061",
+    "question": "Cila nga protezat parciale vlerësohet si protezë parciale fundosëse:",
+    "answers": [
+      "Proteza parciale e skeletuar",
+      "Proteza parciale e skeletuar me koronë teleskopike",
+      "Proteza parciale e skeletuar me atashmente",
+      "Proteza parciale me plastmas"
+    ],
+    "correct": 3,
+    "explanation": "Proteza parciale me plastmasë mbështetet vetëm në mukozë, ndaj fundoset."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-062",
+    "question": "Pllaka palatinale e protezës së skeletuar duhet të jetë:",
+    "answers": [
+      "Fleksibël",
+      "Reziljente",
+      "Elastike",
+      "Rigide"
+    ],
+    "correct": 3,
+    "explanation": "Pllaka palatinale e skeletit duhet të jetë rigjide për shpërndarje të mirë të forcave."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-063",
+    "question": "Në çfarë lloj mbyllje tuberkulat e dhëmbëve anësor të nofullës së sipërme futen në fisurën qëndrore të sipërfaqeve përtypëse të dhëmbëve të nofullës së poshtme:",
+    "answers": [
+      "Në mbyllje të thellë",
+      "Në mbyllje të hapur",
+      "Në mbyllje të kryqëzuar",
+      "Në mbyllje prognatike"
+    ],
+    "correct": 2,
+    "explanation": "Në mbylljen e kryqëzuar tuberkulat lart futen në fisurën qendrore poshtë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-064",
+    "question": "Në çfarë lloj mbyllje dhëmbët ballorë të nofullës së poshtme mbulojnë dhëmbët ballorë të nofullës së sipërme:",
+    "answers": [
+      "Në mbyllje prognatike",
+      "Në mbyllje ortognatike",
+      "Në mbyllje Biprognatike",
+      "Në mbyllje progenike"
+    ],
+    "correct": 3,
+    "explanation": "Në progeni frontalët poshtë mbulojnë frontalët lart."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-065",
+    "question": "Në cilën klasë të Kennedit kemi defekt të njëanshëm apo të dyanshëm të kufizuar:",
+    "answers": [
+      "Klasa e tretë e Kennedit",
+      "Klasa e dytë e Kennedit",
+      "Klasa e parë e Kennedit",
+      "Klasa e katërt e Kennedit"
+    ],
+    "correct": 0,
+    "explanation": "Klasa III Kennedy ka defekt të kufizuar njëanësh ose dyanësh."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-066",
+    "question": "Në cilën shkallë lëvizshmërie dhëmbi natyrorë ka dhe lëvizje mezio-distale:",
+    "answers": [
+      "Shkalla e tretë",
+      "Shkalla e dytë",
+      "Shkalla e parë",
+      "Shkalla e katërt"
+    ],
+    "correct": 1,
+    "explanation": "Në shkallën e dytë të lëvizshmërisë dhëmbi lëviz edhe mezio-distalisht."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-067",
+    "question": "Në cilën shkallë lëvizshmërie dhëmbi natyror ka lëvizje vestibulo-palatinale:",
+    "answers": [
+      "Shkalla e dytë",
+      "Shkalla e parë",
+      "Shkalla e tretë",
+      "Shkalla e katërt"
+    ],
+    "correct": 1,
+    "explanation": "Në shkallën e parë lëvizja është vestibulo-palatinale."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-068",
+    "question": "Në cilën fazë të përgatitjes speciale përgatiten vendet për krahët mbështetës të kroshesë:",
+    "answers": [
+      "Përgatitja terapeutike",
+      "Përgatitja Ortopedike (protetike)",
+      "Përgatitja Ortodontike",
+      "Përgatitje kirurgjikale"
+    ],
+    "correct": 1,
+    "explanation": "Vendet për krahët mbështetës përgatiten në fazën ortopedike (protetike)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-069",
+    "question": "Në cilën sistem retentive të protezës parciale, lidhja e protezës parciale me dhëmbin bëhet nëpërmjet matricës dhe patricës:",
+    "answers": [
+      "Sistemi retentive sipas Akersit",
+      "Sistemi i Atashmenteve",
+      "Sistemi Ney i retensionit",
+      "Sistemi i koronave teleskopike"
+    ],
+    "correct": 1,
+    "explanation": "Atashmentet lidhen me dhëmbin përmes matricës dhe patricës."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-070",
+    "question": "Çfarë shpërndarje të forcave përtypëse bëjnë koronat teleskopike:",
+    "answers": [
+      "Horizontale",
+      "Rrotulluese",
+      "Aksiale",
+      "Diagonale"
+    ],
+    "correct": 2,
+    "explanation": "Koronat teleskopike i shpërndajnë forcat në mënyrë aksiale."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-071",
+    "question": "Kur mund të realizohet riparimi i protezës parciale me pllakë në klinikë:",
+    "answers": [
+      "Kur kemi thyerje në mes të pllakës së protezës",
+      "Kur kemi për të zëvendësuar një dhëmb proteze të frakturuar",
+      "Kur kemi dëmtim të krosheve",
+      "Kur kemi humbje të një pjese të pllakës së protezës"
+    ],
+    "correct": 0,
+    "explanation": "Thyerja në mes të pllakës mund të riparohet në klinikë kur fragmentet përputhen."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-072",
+    "question": "Në çfarë moshe buza prerëse e dhëmbëzuar e dhëmbëve prerës në fëmijë lëmohet:",
+    "answers": [
+      "6-8 vjeç",
+      "10-12 vjeç",
+      "8-10 vjeç",
+      "14-15 vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Mamelonet e incizivëve lëmohen rreth 8–10 vjeç."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-073",
+    "question": "Në cilën shkallë të abrazionit kemi abradim të dentinës:",
+    "answers": [
+      "Shkalla e dytë",
+      "Shkalla e parë",
+      "Shkalla e tretë",
+      "Shkalla e katërt"
+    ],
+    "correct": 0,
+    "explanation": "Në shkallën e dytë të abrazionit preket dentina."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-074",
+    "question": "Në cilën shtresë të mukozës kemi ind lidhor me fije elastike, enë gjaku, nerva, enë limfatike si dhe gjendra dhjamore:",
+    "answers": [
+      "Shtresa e parë e mukozës",
+      "Shtresa e submukozës",
+      "Shtresa e mukozës së vërtetë",
+      "Shtresa e mukozës së lëvizshme"
+    ],
+    "correct": 1,
+    "explanation": "Submukoza përmban ind lidhor me fibra elastike, enë, nerva dhe gjëndra."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-075",
+    "question": "Cila nga shtresat e mukozës është vazhdimisht në ripërtëritje:",
+    "answers": [
+      "Shtresa e lëvizshme aktive",
+      "Shtresa e mukozës së vërtetë",
+      "Shtresa e submukozës",
+      "Shtresa e parë sipërfaqësore"
+    ],
+    "correct": 3,
+    "explanation": "Shtresa sipërfaqësore (epiteli) ripërtërihet vazhdimisht."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-076",
+    "question": "Si është vlerësuar reziljenca e mukozës nga autorë të ndryshëm në nofullën e sipërme:",
+    "answers": [
+      "0.6-1.6 mm",
+      "0.0-0.5 mm",
+      "0.9-2.7 mm",
+      "1.2-3.7 mm"
+    ],
+    "correct": 0,
+    "explanation": "Rezilienca e mukozës së sipërme vlerësohet 0.6–1.6 mm."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-077",
+    "question": "Si është vlerësuar reziljenca e mukozës nga autorë të ndryshëm në nofullën e poshtme:",
+    "answers": [
+      "0.0-0.2 mm",
+      "0.8-1 mm",
+      "0.3-0.6 mm",
+      "1.1-1.6 mm"
+    ],
+    "correct": 2,
+    "explanation": "Rezilienca e mukozës së poshtme vlerësohet 0.3–0.6 mm."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-078",
+    "question": "Në cilën zonë të mukozës së lëvizshme shtrihet pllaka e protezës dhe ndikon në rritjen e qëndrueshmërisë së saj:",
+    "answers": [
+      "Në mukozën aktive të lëvizshme",
+      "Në zonën e gjendrave",
+      "Në zonën e submukozës",
+      "Në mukozën pasive të lëvizshme"
+    ],
+    "correct": 3,
+    "explanation": "Pllaka shtrihet në mukozën pasive të lëvizshme për të rritur qëndrueshmërinë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-079",
+    "question": "Në çfarë zone të nofullës së sipërme gjendet tuberi maksilar:",
+    "answers": [
+      "Në zonën e molarëve",
+      "Në zonën e kaninëve",
+      "Në zonën e paradhëmballëve",
+      "Në zonën e dhëmbëve ballor"
+    ],
+    "correct": 0,
+    "explanation": "Tuberi maksilar ndodhet në zonën distale të molarëve."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-080",
+    "question": "Kur përfshihet nga pllaka e protezës tuberkuli alveolar mandibule:",
+    "answers": [
+      "Kur është i lëvizshëm",
+      "Kur është i fiksuar (nuk lëviz)",
+      "Kur është i butë",
+      "Kur është hipertrofikë"
+    ],
+    "correct": 1,
+    "explanation": "Tuberkulumi alveolar mandibular përfshihet kur është i fiksuar."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-081",
+    "question": "Dhëmbët në arkadë qëndrojnë në bazë të një ekuilibri të ballancuar forcash :",
+    "answers": [
+      "Në bazë të dy forcave",
+      "Në bazë të katër forcave",
+      "Në bazë të tre forcave",
+      "Në bazë të gjashtë forcash"
+    ],
+    "correct": 1,
+    "explanation": "Dhëmbët qëndrojnë në ekuilibër nga katër forca (gjuha, faqet/buzët, fqinjët dhe antagonistët)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-082",
+    "question": "Në sistem dhëmbor me mangësi, kur kemi grupe funksionale :",
+    "answers": [
+      "Kur në njërën nofull kemi 3-4 dhëmbë rradhazi",
+      "Kur në njërën nofull kemi defekt në zonën ballore",
+      "Kur dhëmbët e njërës nofull nuk kanë antagonist",
+      "Kur në dy nofullat kemi grupe dhëmbësh që okludojnë"
+    ],
+    "correct": 3,
+    "explanation": "Grupet funksionale ekzistojnë kur në dy nofullat ka grupe dhëmbësh që okludojnë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-083",
+    "question": "Çfarë ndodh në dhëmbët ballorë kur ato janë grupe funksionale dhe përdoren për përtypje:",
+    "answers": [
+      "Ruhet gjendja e tyre fillestare",
+      "Abradohen",
+      "Ruhet forma e dhëmbëve",
+      "Ndryshojnë ngjyrë"
+    ],
+    "correct": 1,
+    "explanation": "Frontalët që përdoren për përtypje abradohen."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-084",
+    "question": "Çfarë mungesa dhëmbore përfshihen në klasin e parë të Wildit:",
+    "answers": [
+      "Defekte të njëanëshme të pakufizuar",
+      "Defekte të vogla deri në tre dhëmbë",
+      "Defekte të dyanëshme të pakufizuar",
+      "Defekte të mëdha deri në 8 dhëmbë"
+    ],
+    "correct": 1,
+    "explanation": "Klasa I sipas Wild përfshin defekte të vogla deri në tre dhëmbë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-085",
+    "question": "Çfarë mungesa dhëmbore kemi në klasin e katërt sipas Wildit :",
+    "answers": [
+      "Mungesa deri në 5 dhëmbë",
+      "Mungesë të plotë të sistemit dentar",
+      "Mungesa deri në 10 dhëmbë",
+      "Mungesa deri në 8 dhëmbë"
+    ],
+    "correct": 3,
+    "explanation": "Klasa IV sipas Wild përfshin mungesa të mëdha (deri në 8 dhëmbë)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-086",
+    "question": "Në cilën shkallë të lëvizshmërisë së dhëmbit kemi lëvizshmëri fiziologjike:",
+    "answers": [
+      "Shkalla e tretë",
+      "Shkalla e dytë",
+      "Shkalla e parë",
+      "Shkalla e katërt"
+    ],
+    "correct": 2,
+    "explanation": "Shkalla e parë i përgjigjet lëvizshmërisë fiziologjike."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-087",
+    "question": "Si vlerësohet krahu i kroshesë që vendoset në anën vestibulare të dhëmbit:",
+    "answers": [
+      "Krahu mbështetës",
+      "Krahu stabilizues",
+      "Retension indirekt",
+      "Krahu fiksues"
+    ],
+    "correct": 3,
+    "explanation": "Krahu vestibular është krahu fiksues (retentiv)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-088",
+    "question": "Si vlerësohet krahu i kroshesë që vendoset në anën palatinale apo lingual të dhëmbit:",
+    "answers": [
+      "Krahu mbështetës",
+      "Krahu fiksues",
+      "Krahu stabilizues",
+      "Krahu retentive"
+    ],
+    "correct": 2,
+    "explanation": "Krahu palatinal/lingual është krahu stabilizues."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-089",
+    "question": "Cili nga elementët e protezës nuk e lejon protezën të fundoset:",
+    "answers": [
+      "Krahu mbështetës i kroshesë",
+      "Krahu fiksues i kroshesë",
+      "Krahu stabilizues i kroshesë",
+      "Pllaka e protezës"
+    ],
+    "correct": 0,
+    "explanation": "Krahu mbështetës (okluzal) nuk e lejon protezën të fundoset."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-090",
+    "question": "Çfarë këndi duhet të ketë lidhësi sekondar me krahun mbështetës të kroshesë:",
+    "answers": [
+      "Këndi 50 gradë",
+      "Këndi 70 gradë",
+      "Këndi 120 gradë",
+      "Këndi 90 gradë"
+    ],
+    "correct": 3,
+    "explanation": "Lidhësi sekondar bën kënd 90° me krahun mbështetës."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-091",
+    "question": "Në cilët dhëmbë përdoret kryesisht krosheja në formë -Y-:",
+    "answers": [
+      "Në dhëmbët central",
+      "Në dhëmbë kanin të shkurtër",
+      "Në molar me kurora të larta",
+      "Në premolar e molar me kurora të shkurtra"
+    ],
+    "correct": 3,
+    "explanation": "Krosheja \"Y\" përdoret te premolarët dhe molarët me kurora të shkurtra."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-092",
+    "question": "Në cilën klasë të Kennedit kemi defekt të njeanshëm distal pa kufizim:",
+    "answers": [
+      "Klasa e dytë",
+      "Klasa e parë",
+      "Klasa e tretë",
+      "Klasa e katërt"
+    ],
+    "correct": 0,
+    "explanation": "Klasa II Kennedy është defekt distal njëanësh pa kufizim."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-093",
+    "question": "Në cilën klasë të Kennedit kemi defekt ballor:",
+    "answers": [
+      "Klasa e parë",
+      "Klasa e dytë",
+      "Klasa e katërt",
+      "Klasa e tretë"
+    ],
+    "correct": 2,
+    "explanation": "Klasa IV Kennedy është defekt frontal që kalon vijën mediane."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-094",
+    "question": "Në cilën shkallë lëvizshmërie dhëmbi natyror ka edhe lëvizje vertikale:",
+    "answers": [
+      "Klasa e katërt",
+      "Klasa e dytë",
+      "Klasa e tretë",
+      "Klasa e parë"
+    ],
+    "correct": 2,
+    "explanation": "Në shkallën e tretë dhëmbi lëviz edhe vertikalisht."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-095",
+    "question": "Nga sa pjesë përbëhet proteza parciale me pllakë:",
+    "answers": [
+      "2 pjesë",
+      "4 pjesë",
+      "3 pjesë",
+      "6 pjesë"
+    ],
+    "correct": 2,
+    "explanation": "Proteza me pllakë ka 3 pjesë: pllakën, dhëmbët artificialë dhe elementet fiksuese."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-096",
+    "question": "Sa është numri i sistemit retentiv primar të protezës parciale:",
+    "answers": [
+      "3",
+      "2",
+      "5",
+      "6"
+    ],
+    "correct": 0,
+    "explanation": "Sistemet retentive primare janë 3: kroshetë, atashmentet dhe koronat teleskopike."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-097",
+    "question": "Kush bën pjesë në sistemin retentiv sekondar të protezës:",
+    "answers": [
+      "Koronat teleskopike",
+      "Krosheja",
+      "Atashmenti",
+      "Pllaka e protezës"
+    ],
+    "correct": 3,
+    "explanation": "Pllaka e protezës (adezioni) përbën sistemin retentiv sekondar."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-098",
+    "question": "Në cilën anë të kurorës së dhëmbit vendoset krahu retentiv i kroshesë:",
+    "answers": [
+      "Distale",
+      "Palatinale",
+      "Meziale",
+      "Vestibulare"
+    ],
+    "correct": 3,
+    "explanation": "Krahu retentiv vendoset në sipërfaqen vestibulare."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-099",
+    "question": "Në cilën klasë të Kennedit përdoret krosheja Xhekson:",
+    "answers": [
+      "Në klasën e parë",
+      "Në klasën e tretë",
+      "Në klasën e dytë",
+      "Në klasën e katërt"
+    ],
+    "correct": 2,
+    "explanation": "Krosheja Jackson përdoret në klasën III Kennedy."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-100",
+    "question": "Në cilën klasë të Kennedit nuk është nevoja të përdoren shablone për përgatitjen e protezës parciale:",
+    "answers": [
+      "Në klasën e tretë",
+      "Në klasën e dytë",
+      "Në klasën e parë",
+      "Në klasën e katërt"
+    ],
+    "correct": 0,
+    "explanation": "Në klasën III dhëmbët e mbetur përcaktojnë okluzionin, ndaj shabllonet nuk janë të nevojshme."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-101",
+    "question": "Sa mm me të larta se dhëmbët natyrore bëhen cilindrat kafshues në protezat parciale:",
+    "answers": [
+      "8-10 mm",
+      "3-4 mm",
+      "6-7 mm",
+      "1.5-2 mm"
+    ],
+    "correct": 3,
+    "explanation": "Rulat e kafshimit bëhen 1.5–2 mm më të larta se dhëmbët natyralë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-102",
+    "question": "Në çfarë lloj muflimi për protezë parciale me pllakë mbulohen vetëm elementet e fiksimit (kroshetë):",
+    "answers": [
+      "Në muflimin direkt",
+      "Në muflimin e kombinuar",
+      "Në muflimin indirekt",
+      "Të gjitha të vërteta"
+    ],
+    "correct": 1,
+    "explanation": "Në muflimin e kombinuar mbulohen vetëm elementet e fiksimit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-103",
+    "question": "Në çfarë lloj muflimi për proteze parciale me pllakë nuk mbulohen as dhëmbët artificialë as elementet e fiksimit:",
+    "answers": [
+      "Në muflimin direkt",
+      "Në muflimin e kombinuar",
+      "Në muflimin indirekt",
+      "Të gjitha të vërteta"
+    ],
+    "correct": 2,
+    "explanation": "Në muflimin indirekt nuk mbulohen as dhëmbët as kroshetë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-104",
+    "question": "Sa orë duhet për të realizuar polimerizimin e plastmasës me metodën e zierjes (proteza parciale me pllakë):",
+    "answers": [
+      "1 orë",
+      "1.5 orë",
+      "3 orë",
+      "2.5 orë"
+    ],
+    "correct": 1,
+    "explanation": "Polimerizimi me zierje zgjat rreth 1.5 orë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-105",
+    "question": "Riparimi me dorë të lirë në çfarë lloj dëmtimi të protezës realizohet:",
+    "answers": [
+      "Në thyerje të një dhëmbi",
+      "Në thyerje të pllakës së protezës",
+      "Në zëvëndësimin e një krosheje",
+      "Në zëvëndësimin e një dhëmbi të hequr"
+    ],
+    "correct": 1,
+    "explanation": "Riparimi me dorë të lirë bëhet në thyerje të pllakës me fragmente që përputhen."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-106",
+    "question": "Ku realizohet riparimi indirekt i protezës:",
+    "answers": [
+      "Në klinikë",
+      "Në gojën e pacientit",
+      "Në laborator",
+      "Të gjitha të vërteta"
+    ],
+    "correct": 2,
+    "explanation": "Riparimi indirekt realizohet në laborator."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-107",
+    "question": "Në çfarë lloj proteze parciale, bëjmë reduktim të pllakës së protezës:",
+    "answers": [
+      "Në protezë parciale me pllakë",
+      "Në protezë parciale imediate",
+      "Në protezë parciale të skeletuar",
+      "Të gjitha të vërteta"
+    ],
+    "correct": 2,
+    "explanation": "Reduktimi i pllakës bëhet te proteza e skeletuar."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-108",
+    "question": "Gjatë përgatitjes së protezës parciale të skeletuar, a mund të mbështetemi mbi dhëmbë me lëvizshmëri të shkallës së katërt:",
+    "answers": [
+      "Mund të mbështetemi",
+      "Mund të mbështetemi pas mjekimit paradontal të ketyre dhëmbëve",
+      "Ndryshojmë llojin e elementeve të fiksimit",
+      "Nuk mund të mbështetemi"
+    ],
+    "correct": 3,
+    "explanation": "Dhëmbët me lëvizshmëri të shkallës IV nuk mund të përdoren si mbështetës."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-109",
+    "question": "A lejohet të vendosen proteza parciale me kroshe në mosha të reja që nuk i ka përfunduar dalja e plotë e dhëmbëve:",
+    "answers": [
+      "Ka indikacion",
+      "Vendosim atashmente",
+      "Vendosim kroshe Adams",
+      "Nuk ka indikacion"
+    ],
+    "correct": 3,
+    "explanation": "Te fëmijët në dentacion në zhvillim nuk ka indikacion për protezë me kroshe."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-110",
+    "question": "Çfarë trashësie duhet të ketë pllaka palatinale (proteza e skeletuar):",
+    "answers": [
+      "0.4-0.5 mm",
+      "0.75-0.80 mm",
+      "0.63-0.70 mm",
+      "0.80-0.90 mm"
+    ],
+    "correct": 0,
+    "explanation": "Pllaka palatinale metalike është rreth 0.4–0.5 mm e trashë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-111",
+    "question": "Sa është gjërësia e brezave palatinalë në protezat e skeletuara:",
+    "answers": [
+      "3-5 mm",
+      "10-12 mm",
+      "6-9 mm",
+      "12-14 mm"
+    ],
+    "correct": 2,
+    "explanation": "Brezat palatinalë janë 6–9 mm të gjerë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-112",
+    "question": "Kur nuk ushtrohet mbingarkesë mbi dhëmbët mbështetës në protezat e skeletuara:",
+    "answers": [
+      "Kur pllaka palatinale është rigide",
+      "Kur pllaka palatinale është elastike",
+      "Kur pllaka palatinale është fleksibël",
+      "Kur pllaka palatinale është reziljente"
+    ],
+    "correct": 0,
+    "explanation": "Pllaka rigjide shpërndan forcat dhe nuk mbingarkon dhëmbët mbështetës."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-113",
+    "question": "Në protezat parciale të skeletuara me breza, sa është trashësia e brezit:",
+    "answers": [
+      "1mm",
+      "0.7mm",
+      "0.3mm",
+      "2mm"
+    ],
+    "correct": 0,
+    "explanation": "Brezi palatinal është rreth 1 mm i trashë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-114",
+    "question": "Cili nga krahët e kroshesë në protezat e skeletuara nuk i lejon protezat parciale të fundosen:",
+    "answers": [
+      "Krahu vestibular",
+      "Krahu palatinal",
+      "Krahu okluzal",
+      "Krahu lingual"
+    ],
+    "correct": 2,
+    "explanation": "Krahu okluzal nuk e lejon fundosjen e protezës."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-115",
+    "question": "Në çfarë sensivitetish të dhëmbëve natyror duhet bërë ngritja e nivelit të ekuatorit për kroshe:",
+    "answers": [
+      "Kur këndi i konvergjencës është mbi 20 gradë",
+      "Kur këndi i konvergjencës është mbi 10 gradë",
+      "Kur këndi i konvergjencës është mbi 15 gradë",
+      "Kur këndi i konvergjencës është nën 10 gradë"
+    ],
+    "correct": 0,
+    "explanation": "Ekuatori ngrihet kur konvergjenca është mbi 20°."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-116",
+    "question": "Krosheja e derdhur Bonwil është modifikimi i kroshesë:",
+    "answers": [
+      "Kroshesë tipi Ney 1",
+      "Kroshesë tipi G",
+      "Kroshesë tipi T",
+      "Kroshesë tipi V"
+    ],
+    "correct": 1,
+    "explanation": "Krosheja e derdhur Bonwill është modifikim i kroshesë tip G."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-117",
+    "question": "Cili nga kroshetë e tipit Ney ka dy krahë okluzal:",
+    "answers": [
+      "Tipi i parë",
+      "Tipi i tretë",
+      "Tipi i pestë",
+      "Tipi i katërt"
+    ],
+    "correct": 3,
+    "explanation": "Krosheja Ney tipi IV ka dy krahë okluzalë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-118",
+    "question": "Në çfarë lloj defektesh sipas Kennedit mund të përdoret masa kompresive:",
+    "answers": [
+      "Në klasën e tretë",
+      "Në klasën e dytë",
+      "Në klasën e parë",
+      "Në klasën e katërt"
+    ],
+    "correct": 2,
+    "explanation": "Masa kompresive përdoret në klasën I Kennedy (defekte distale të pakufizuara)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-119",
+    "question": "Në vartësi të reziljencës së indeve mbështetës të protezës kur përdorim masën kompresive:",
+    "answers": [
+      "Kur reziljenca shkon deri në 0.9mm",
+      "Kur reziljenca shkon deri në 1.4mm",
+      "Kur reziljenca shkon deri në 4mm",
+      "Kur reziljenca shkon deri në 2mm"
+    ],
+    "correct": 3,
+    "explanation": "Masa kompresive përdoret kur rezilienca arrin deri në 2 mm."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-120",
+    "question": "Si quhet aparati që përdoret për përcaktimin e ekuatorit protetik të dhëmbëve, ku do të vendosen kroshetë:",
+    "answers": [
+      "Paralelometër",
+      "Artikulator",
+      "Okludator",
+      "Vibrator"
+    ],
+    "correct": 0,
+    "explanation": "Ekuatori protetik përcaktohet me paralelometër."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-121",
+    "question": "Si quhen instrumentat që përdoren për të përcaktuar thellësinë gingivare të kurorës së dhëmbëve:",
+    "answers": [
+      "Instrumentat Ney",
+      "Shufra ngjyruese",
+      "Shufra cilindrike",
+      "Spatula e paralelometrit"
+    ],
+    "correct": 0,
+    "explanation": "Thellësia e zonës retentive matet me instrumentat Ney."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-122",
+    "question": "Çfarë trashësie ka dylli i vendosur mbi procesin alveolar gjatë përgatitjes së modelit për dublim:",
+    "answers": [
+      "0.3-0.5mm",
+      "0.1-0.2mm",
+      "0.8-1mm",
+      "1.2 mm-1.5mm"
+    ],
+    "correct": 0,
+    "explanation": "Dylli mbi procesin alveolar para dublimit ka trashësi rreth 0.3–0.5 mm."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-123",
+    "question": "Sa kohë duhet për t'u ftohur xhelatina pas hedhies në mufël:",
+    "answers": [
+      "10 minuta",
+      "60 minuta",
+      "40 minuta",
+      "100 minuta"
+    ],
+    "correct": 1,
+    "explanation": "Xhelatina ftohet rreth 60 minuta para heqjes së modelit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-124",
+    "question": "Në çfarë aparati duhet të përzihet revestimenti për të përgatitur modelin e punës:",
+    "answers": [
+      "Në Gelovit",
+      "Në tas gome",
+      "Në Trimer",
+      "Në vakumat"
+    ],
+    "correct": 3,
+    "explanation": "Rivestimenti përzihet në vakum për masë homogjene pa flluska."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-125",
+    "question": "Cilat nga kroshetë fiksuese të derdhura kanë kontakt me një sipërfaqe të vogël të dhëmbit:",
+    "answers": [
+      "Kroshetë supra ekuatoriale",
+      "Kroshetë tipi Ney",
+      "Kroshetë subekuatoriale",
+      "Kroshetë Bonwil"
+    ],
+    "correct": 2,
+    "explanation": "Kroshetë subekuatoriale (bar) kanë kontakt me sipërfaqe të vogël të dhëmbit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-126",
+    "question": "Lugët e serisë për çfarë lloje mase përdoren:",
+    "answers": [
+      "Për ribazim direkt të protezës",
+      "Për masë funksionale",
+      "Për masë anatomike",
+      "Për ribazim indirekt të protezës"
+    ],
+    "correct": 2,
+    "explanation": "Lugët e serisë përdoren për masat anatomike."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-127",
+    "question": "Me çfarë aparati përcaktojmë ekuatorin protetik të dhëmbëve:",
+    "answers": [
+      "Paralelometër",
+      "Me mikromotor",
+      "Me laps kopjativ",
+      "Me turbinë"
+    ],
+    "correct": 0,
+    "explanation": "Ekuatori protetik përcaktohet me paralelometër."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-128",
+    "question": "Para se të bëjmë dublimin në xhelatinë modelin e fusim në ujë:",
+    "answers": [
+      "Në temperaturë 25 gradë C deri në 50 minuta",
+      "Në temperaturë 60 gradë C deri në 20 minuta",
+      "Në temperaturë 38 gradë C deri në 10 minuta",
+      "Në temperaturë 90 gradë C deri në 30 minuta"
+    ],
+    "correct": 2,
+    "explanation": "Modeli futet në ujë rreth 38 °C për 10 minuta para dublimit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-129",
+    "question": "Pas derdhjes së metalit në protezat e skeletuara si duhet të bëhet ftohja:",
+    "answers": [
+      "Duke e future në ujë të ftohtë cilindrin e nxehtë",
+      "Duke ulur temperaturën deri në 500gradë C dhe pastaj ftohet në ujë",
+      "Duke e lënë të ftohet gradualisht në temperaturën e ambjentit",
+      "Duke e lënë pas derdhjes 30 minuta dhe pastaj ftohet në ujë"
+    ],
+    "correct": 2,
+    "explanation": "Cilindri ftohet gradualisht në temperaturë ambienti, që metali të mos deformohet."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-130",
+    "question": "Deri në çfarë temperature metali në protezat duhet të qëndrojë në furrë për të qenë i gatshëm për derdhje:",
+    "answers": [
+      "Në temperaturë 600gradë C",
+      "Në temperaturë 1000 gradë C",
+      "Në temperaturë 800 gradë C",
+      "Në temperaturë 1300 gradë C"
+    ],
+    "correct": 1,
+    "explanation": "Metali ngrohet deri rreth 1000 °C para derdhjes."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-131",
+    "question": "Me çfarë materiali largohet revestimenti nga skeleti metalik:",
+    "answers": [
+      "Përdoret sabloza me rërë 250 mikron në presion 4-6 bar",
+      "Përdoret sabloza me rërë 170 mikron në presion 2-3 bar",
+      "Përdoret sabloza me rërë 100 mikron në presion 2 bar",
+      "Përdoret sabloza me rërë 400 mikron në presion 8 bare"
+    ],
+    "correct": 0,
+    "explanation": "Rivestimenti largohet me sablozë me rërë 250 µm në presion 4–6 bar."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-132",
+    "question": "Çfarë vlere ka elektroliza për skeletin:",
+    "answers": [
+      "Për të eleminuar revestimentin",
+      "Për të llustruar skeletin",
+      "Për të larguar oksidet nga skeleti",
+      "Për të bërë elastik aliazhin"
+    ],
+    "correct": 1,
+    "explanation": "Elektroliza (elektrolustrimi) lustron skeletin."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-133",
+    "question": "Në çfarë temperature realizohet elektroliza:",
+    "answers": [
+      "Në temperaturën e ambjentit",
+      "Në temperaturën 40-60 gradë C",
+      "Në temperaturën 20-30 gradë C",
+      "Në temperaturën 80-100 gradë C"
+    ],
+    "correct": 0,
+    "explanation": "Elektroliza bëhet në temperaturë ambienti."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-134",
+    "question": "Për të realizuar ribazimin e protezës parciale të skeletuar duhet:",
+    "answers": [
+      "Të pastrohet sipërfaqja e brendshme e pllakës dhe të thahet",
+      "Të pastrohet me sablozë",
+      "Të gërryhet me freza laboratorike sipërfaqja e pllakës dhe kufijtë",
+      "Nuk është e domosdoshme përpunimi"
+    ],
+    "correct": 2,
+    "explanation": "Para ribazimit gërryhen sipërfaqja e brendshme dhe kufijtë për lidhje të mirë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-135",
+    "question": "Cili nga atashmentet ka stabilitet më të mirë:",
+    "answers": [
+      "Atashmenti ekstradentar jo reziljent",
+      "Atashmenti intradentar",
+      "Atashmenti ekstradentar reziljent",
+      "Atashmenti në formë shine"
+    ],
+    "correct": 0,
+    "explanation": "Atashmenti ekstradentar jo-rezilient jep stabilitet më të mirë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-136",
+    "question": "Në çfarë vlere mesatare të reziljencës gingivare i përgjigjet atashmenti ekstradentar reziljent:",
+    "answers": [
+      "Në reziljencën 0.6mm",
+      "Në reziljencën 0.3mm",
+      "Në reziljencën 0.9mm",
+      "Në reziljencën 1.2mm"
+    ],
+    "correct": 1,
+    "explanation": "Atashmenti ekstradentar rezilient i përgjigjet rezilencës rreth 0.3 mm."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-137",
+    "question": "Si realizohet vendosja e atashmentit në dhëmbët mbështetës të protezës së skeletuar:",
+    "answers": [
+      "Me anë të paralelometrit",
+      "Mbi procesin alveolar",
+      "Në dorë të lirë",
+      "Në anën distal të dhëmbit"
+    ],
+    "correct": 0,
+    "explanation": "Atashmentet vendosen me paralelometër për paralelizëm."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-138",
+    "question": "Çfarë vendosje duhet të kenë retensionet indirekte tek Protezat e Skeletuara në krahasim me retensionet direkte:",
+    "answers": [
+      "Duhet të jenë afër protezës",
+      "Duhet të jenë së bashku me retensionet direkte",
+      "Duhet të vendosen në anën vestibulare të dhëmbëve",
+      "Duhet të jenë larg bazës së protezës"
+    ],
+    "correct": 3,
+    "explanation": "Retencionet indirekte vendosen larg bazës së protezës për të kundërvepruar rrotullimit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-139",
+    "question": "Në klasin e parë të Kennedit retensionet indirekte vendosen:",
+    "answers": [
+      "Në margot incizale të dhëmbëve ballorë",
+      "Në sipërfaqet palatinale apo lingual të dhëmbëve",
+      "Në sipërfaqet okluzale të dhëmbëve",
+      "Në anët vestibulare të dhëmbëve"
+    ],
+    "correct": 1,
+    "explanation": "Në klasën I retencionet indirekte vendosen palatinalisht/lingualisht te frontalët."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-140",
+    "question": "Në klasin e dytë të Kennedit retensioni indirekt vendoset:",
+    "answers": [
+      "Në margot incizale të dhëmbëve",
+      "Në sipërfaqet vestibulare të disa dhëmbëve",
+      "Vendoset kroshe tek premolari i parë në anë të kundërt të defektit",
+      "Në sipërfaqen palatinale apo linguale të dhëmbëve"
+    ],
+    "correct": 2,
+    "explanation": "Në klasën II vendoset kroshe te premolari i parë në anën e kundërt."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-141",
+    "question": "Çfarë largësie duhet të kenë buzët e lugës së serisë nga nofulla për të krijuar shtresën e nevojshme për materialin e masës:",
+    "answers": [
+      "0.0-1mm",
+      "6-8mm",
+      "2-3mm",
+      "9-12mm"
+    ],
+    "correct": 2,
+    "explanation": "Buzët e lugës duhet të jenë rreth 2–3 mm larg nofullës."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-142",
+    "question": "Para se të përgatitet luga individuale a është e nevojshme të bëhet rregullimi i modelit:",
+    "answers": [
+      "Nuk është e nevojshme",
+      "Mbulohen dhëmbët në model dhe zonat retentive me dyll rozë",
+      "Lyhet modeli me vaj recini",
+      "Izolohet modeli me pudër talk"
+    ],
+    "correct": 1,
+    "explanation": "Para lugës individuale mbulohen dhëmbët dhe zonat retentive me dyll."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-143",
+    "question": "Sa duhet të jetë hapësira e nevojshme për vendosjen e barit lingual (frenulum lingue-margo gingivare):",
+    "answers": [
+      "7mm",
+      "5mm",
+      "6mm",
+      "4mm"
+    ],
+    "correct": 0,
+    "explanation": "Për barin lingual nevojiten rreth 7 mm mes frenulumit dhe gingivës."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-144",
+    "question": "Sa është shkarkimi funksional i barit lingual kur proteza ka mbështetje dentare:",
+    "answers": [
+      "0.7mm",
+      "0.3mm",
+      "0.5mm",
+      "0.2mm"
+    ],
+    "correct": 2,
+    "explanation": "Bari lingual me mbështetje dentare shkarkohet rreth 0.5 mm."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-145",
+    "question": "Çfarë trashësie duhet të ketë krahu mbështetës i kroshëse në fillim dhe në fund të tij:",
+    "answers": [
+      "2.5-3mm",
+      "1.5-2mm",
+      "3.5-4mm",
+      "4.5 6mm"
+    ],
+    "correct": 1,
+    "explanation": "Krahu mbështetës ka trashësi rreth 1.5–2 mm."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-146",
+    "question": "Tipi -G- i kroshesë në çfarë lloj defekti sipas Kennedit përdoret:",
+    "answers": [
+      "Kombinim klasës së tretë dhe të katërt",
+      "Klasa e tretë",
+      "Klasa e katërt",
+      "Klasa e parë"
+    ],
+    "correct": 1,
+    "explanation": "Krosheja tip G përdoret në klasën III."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-147",
+    "question": "Tipi -E- i kroshesë në çfarë lloj defekti sipas Kennedit përdoret:",
+    "answers": [
+      "Klasa e parë",
+      "Klasa e katërt",
+      "Klasa e tretë",
+      "Kombinim klasës së tretë dhe të katërt"
+    ],
+    "correct": 0,
+    "explanation": "Krosheja tip E përdoret në klasën I."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-148",
+    "question": "Krosheja tipi -T- vendoset mbi ekuatorin apo poshtë ekuatorit të dhëmbit:",
+    "answers": [
+      "Vendoset poshtë ekuatorit të dhëmbit",
+      "Vendoset mbi ekuatorin e dhëmbit",
+      "Vendoset në sipërfaqen okluzale",
+      "Vendoset në anën distal të dhëmbit"
+    ],
+    "correct": 0,
+    "explanation": "Krosheja T vendoset poshtë ekuatorit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-149",
+    "question": "Krosheja tipi -V- në sa kurora dhëmbësh vendoset:",
+    "answers": [
+      "Vendoset në një dhëmb",
+      "Është kroshe e vazhduar",
+      "Vendoset në tre dhëmbë",
+      "Vendoset në dy dhëmbë"
+    ],
+    "correct": 3,
+    "explanation": "Krosheja V vendoset në dy dhëmbë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-150",
+    "question": "Në cilët dhëmbë vendosen retensionet indirekte në defektet e klasit të parë të Kennedit:",
+    "answers": [
+      "Në sipërfaqe vestibulare të dhëmbëve ballorë",
+      "Në sipërfaqe palatinale apo linguale të dhëmbëve ballorë",
+      "Në sipërfaqet përtypëse të dhëmbëve",
+      "Në sipërfaqet aproksimale"
+    ],
+    "correct": 1,
+    "explanation": "Retencionet indirekte në klasën I vendosen palatinalisht/lingualisht te frontalët."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-151",
+    "question": "Në cilët dhëmbë vendosen retensionet indirekte në defektet e klasit të dytë të Kennedit:",
+    "answers": [
+      "Tek molarët e anës tjetër të defektit",
+      "Në dhëmbin në të njëjtin drejtim me defektin",
+      "Në sipërfaqet okluzale të molarëve të anës tjetër të defektit",
+      "Të gjitha të vërteta"
+    ],
+    "correct": 2,
+    "explanation": "Në klasën II vendosen në sipërfaqet okluzale të molarëve të anës tjetër."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-152",
+    "question": "Cili nga instrumentat e paralelometrit përdoret për përcaktimin e ekuatorit të përbashkët protetik:",
+    "answers": [
+      "Boshti i paralelometrit",
+      "Spatula",
+      "Instrumentat Ney",
+      "Shufra cilindrike"
+    ],
+    "correct": 3,
+    "explanation": "Shufra cilindrike përcakton ekuatorin e përbashkët protetik."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-153",
+    "question": "Cilët nga instrumentat e paralelometrit përdoren për përcaktimin e zonës retentive të dhëmbit mbështetës:",
+    "answers": [
+      "Spatula e paralelometrit",
+      "Instrumentat Ney",
+      "Shufra cilindrike",
+      "Boshti i paralelometrit"
+    ],
+    "correct": 1,
+    "explanation": "Instrumentat Ney përcaktojnë zonën retentive."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-154",
+    "question": "Në çfarë temperature hidhet xhelatina në muflën për dublimin e modelit:",
+    "answers": [
+      "Në temperaturën 90 gradë",
+      "Në temperaturën 42 gradë",
+      "Në temperaturën 54 gradë",
+      "Në temperaturën 72 gradë"
+    ],
+    "correct": 1,
+    "explanation": "Xhelatina hidhet në 42 °C."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-155",
+    "question": "Modeli i revestimentit i përftuar nga dublimi me silikon, në çfarë temperature thahet:",
+    "answers": [
+      "70 gradë",
+      "100 gradë",
+      "150 gradë",
+      "50 gradë"
+    ],
+    "correct": 1,
+    "explanation": "Modeli i rivestimentit nga dublimi me silikon thahet rreth 100 °C."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-156",
+    "question": "Modeli i revestimentit i përftuar nga dublimi me xhelatin, në çfarë temperature thahet:",
+    "answers": [
+      "700 gradë",
+      "350 gradë",
+      "170 gradë",
+      "250 gradë"
+    ],
+    "correct": 2,
+    "explanation": "Modeli nga dublimi me xhelatinë thahet rreth 170 °C."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-157",
+    "question": "Në atashmentet intradentare, ku është e vendosur matrica e atashmentit:",
+    "answers": [
+      "Në sipërfaqen linguale të dhëmbit",
+      "Në sipërfaqen palatinale të dhëmbit",
+      "Në sipërfaqen okluzale",
+      "Në sipërfaqen vestibulare"
+    ],
+    "correct": 2,
+    "explanation": "Matrica e atashmentit intradentar vendoset brenda kurorës, nga ana okluzale."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-158",
+    "question": "Në cilën klasë të Kennedit mund të aplikohet atashmenti reziljent:",
+    "answers": [
+      "Kombinim klasës së tretë dhe të katërt",
+      "Klasa e tretë",
+      "Klasa e katërt",
+      "Klasa e parë"
+    ],
+    "correct": 3,
+    "explanation": "Atashmenti rezilient aplikohet në klasën I (defekte distale)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-159",
+    "question": "Atashmenti ektradentar në formë shine minimalisht sa dhëmbë duhet të kapë:",
+    "answers": [
+      "Dy",
+      "Një",
+      "Tre",
+      "Pesë"
+    ],
+    "correct": 0,
+    "explanation": "Atashmenti në formë shine duhet të kapë minimalisht dy dhëmbë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-160",
+    "question": "Si sigurohet retensioni i protezës nëpërmjet koronave teleskopike:",
+    "answers": [
+      "Nëpërmjet sigurimit të sipërfaqeve aproksimale paralele të kurorave të para",
+      "Nëpërmjet cimentimit të kurorave",
+      "Nëpërmjet saldimit të dy kurorave",
+      "Të gjitha të vërteta"
+    ],
+    "correct": 0,
+    "explanation": "Retencioni teleskopik sigurohet nga paralelizmi i sipërfaqeve të kurorave të para."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-161",
+    "question": "Cila nga kurorat teleskopike llustrohet:",
+    "answers": [
+      "Sipërfaqja e brendshme e kurorave të dyta",
+      "Sipërfaqja e jashtme e kurorave të para",
+      "Sipërfaqja e jashtme metalike e kurorave të dyta",
+      "Sipërfaqja e brendshme e kurorave të para"
+    ],
+    "correct": 1,
+    "explanation": "Lustrohet sipërfaqja e jashtme e kurorave të para."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-162",
+    "question": "Kur cimentohen kurorat e para teleskopike:",
+    "answers": [
+      "Para përgatitjes së kurorave të dyta",
+      "Kur përfundon proteza me kurora të dyta",
+      "Gjatë përgatitjes së kurorave të dyta",
+      "Kur provohen në gojë kurorat e dyta"
+    ],
+    "correct": 1,
+    "explanation": "Kurorat e para cimentohen kur proteza me kurorat e dyta përfundon."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-163",
+    "question": "Çfarë mbyllje patologjike kemi kur dhëmbët ballorë lart dhe poshtë nuk takojnë:",
+    "answers": [
+      "Mbyllje të hapur",
+      "Mbyllje progenike",
+      "Mbyllje të kryqëzuar",
+      "Mbyllje të thellë"
+    ],
+    "correct": 0,
+    "explanation": "Kur frontalët nuk takohen kemi mbyllje të hapur."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-164",
+    "question": "Çfarë shkalle abrazioni të dhëmbit është kur konsumohet dentina sekondare:",
+    "answers": [
+      "Shkallë e parë",
+      "Shkallë e tretë",
+      "Shkallë e dytë",
+      "Shkallë e katërt"
+    ],
+    "correct": 1,
+    "explanation": "Shkalla e tretë përfshin konsumimin e dentinës sekondare."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-165",
+    "question": "Çfarë rezelience normale ka mukoza e nofullës së sipërme:",
+    "answers": [
+      "0-1.1mm",
+      "0.6-1.6mm",
+      "0.4-0.5mm",
+      "0.2-0.3mm"
+    ],
+    "correct": 1,
+    "explanation": "Mukoza e sipërme ka rezilencë rreth 0.6–1.6 mm."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-166",
+    "question": "Çfarë roli kanë muskujt pterigoid të jashtëm:",
+    "answers": [
+      "Në hapjen e gojës",
+      "Në mbylljen e gojës",
+      "Në lëvizjet anësore",
+      "Në lëvizjet propulsive"
+    ],
+    "correct": 2,
+    "explanation": "Pterigoidët e jashtëm realizojnë lëvizjet anësore."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-167",
+    "question": "Çfarë protezash kanë ngarkesë të plotë gingivare:",
+    "answers": [
+      "Proteza totale",
+      "Proteza fikse",
+      "Inley-Onley",
+      "Proteza parciale"
+    ],
+    "correct": 0,
+    "explanation": "Proteza totale ka ngarkesë të plotë gingivare."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-168",
+    "question": "Çfarë lloj protezash parciale vlerësohen si proteza fundosëse:",
+    "answers": [
+      "Protezat me pllakë",
+      "Protezat e skeletuara",
+      "Protezat e skeletuara me atashmente",
+      "Protezat e skeletuara me korona teleskopike"
+    ],
+    "correct": 0,
+    "explanation": "Protezat me pllakë janë fundosëse."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-169",
+    "question": "Çfarë largësie nga gingiva marginale duhet të ketë krahu i kroshesë prej teli në protezat parciale me pllakë:",
+    "answers": [
+      "0.5mm",
+      "1mm",
+      "4mm",
+      "1.5-2 mm"
+    ],
+    "correct": 3,
+    "explanation": "Krahu i telit duhet të jetë 1.5–2 mm larg gingivës marginale."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-170",
+    "question": "Çfarë lloj defekti për protezim pjesor nuk ka nevojë të përdorim shablone:",
+    "answers": [
+      "Në defektet klasi I sipas Kennedit",
+      "Në defektet klasi II sipas Kennedit",
+      "Në defekte të kombinuara klasi II + klasi III sipas Kennedit",
+      "Në defektet klasi III sipas Kennedit"
+    ],
+    "correct": 3,
+    "explanation": "Në klasën III Kennedy nuk nevojiten shabllone."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-171",
+    "question": "Në çfarë siperfaqe të kurorës së dhëmbit vendoset krahu stabilizues i kroshesë:",
+    "answers": [
+      "Në sipërfaqen vestibulare të kurorës",
+      "Në sipërfaqen palatinale apo linguale",
+      "Në sipërfaqet aproksimale",
+      "Në sipërfaqen okluzale të dhëmbit"
+    ],
+    "correct": 1,
+    "explanation": "Krahu stabilizues vendoset palatinalisht/lingualisht."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-172",
+    "question": "Sa është koha maksimale që duhet për të derdhur masën anatomike me alginat:",
+    "answers": [
+      "5 orë",
+      "2 orë",
+      "1 orë",
+      "10 orë"
+    ],
+    "correct": 2,
+    "explanation": "Masa me alginat derdhet sa më shpejt, maksimalisht brenda rreth 1 ore në mjedis të lagësht."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-173",
+    "question": "Çfarë vlere ka përzierja e rivestimentit në vakumat:",
+    "answers": [
+      "Për të mos e përzierë me spatul",
+      "Për ta përzierë shpejt që të mos forcohet",
+      "Për të shtypur kokrrizat e rivestimentit",
+      "Për ta bërë një masë homogjene dhe për të larguar flluskat e ajrit"
+    ],
+    "correct": 3,
+    "explanation": "Vakumi jep masë homogjene pa flluska ajri."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-174",
+    "question": "Çfarë aliazhi përdoret sot për përgatitjen e protezave të skeletuara:",
+    "answers": [
+      "Bronz",
+      "Krom kobalt",
+      "Aliazh alumini",
+      "Nikel krom"
+    ],
+    "correct": 1,
+    "explanation": "Sot skeletet bëhen kryesisht me krom-kobalt."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-175",
+    "question": "Çfarë vlere ka elektroliza për skeletin:",
+    "answers": [
+      "Zvogëlimin e trashësisë së skeletit",
+      "Për të hequr kanalet e derdhjes",
+      "Për lustrimin e skeletit",
+      "Për largimin e oksideve"
+    ],
+    "correct": 2,
+    "explanation": "Elektroliza përdoret për lustrimin e skeletit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-176",
+    "question": "Çfarë sigurohet nëpërmjet ribazimit të protezës parciale:",
+    "answers": [
+      "Normalizim okluzioni",
+      "Rregullim i ngjyrës së plasmasës",
+      "Rregullim i sipërfaqes së jashtme të protezës",
+      "Krijimi i një baze të re te protezës"
+    ],
+    "correct": 3,
+    "explanation": "Ribazimi krijon bazë të re të protezës."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-177",
+    "question": "Çfarë shkarkimi funksional ka lidhësi sekondar i skeletit:",
+    "answers": [
+      "1mm",
+      "0.4mm",
+      "0.5mm",
+      "0.2mm"
+    ],
+    "correct": 2,
+    "explanation": "Lidhësi sekondar shkarkohet rreth 0.5 mm."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-178",
+    "question": "Çfarë shkarkim funksional ka proteza me mbështetje dentare:",
+    "answers": [
+      "0.6mm",
+      "0.4mm",
+      "0.2mm",
+      "0.8mm"
+    ],
+    "correct": 2,
+    "explanation": "Proteza me mbështetje dentare shkarkohet rreth 0.2 mm."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-179",
+    "question": "Çfarë shkarkim funksional ka proteza kur aksi i rrotullimit është para barit lingual:",
+    "answers": [
+      "0.2mm",
+      "0.6mm",
+      "0.4mm",
+      "0.8mm"
+    ],
+    "correct": 2,
+    "explanation": "Kur boshti i rrotullimit është para barit lingual, shkarkimi është rreth 0.4 mm."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-180",
+    "question": "Çfarë shkarkimi funksional ka proteza kur aksi i rrotullimit është pas barit lingual:",
+    "answers": [
+      "0.2mm",
+      "0.6mm",
+      "0.4mm",
+      "0.8mm"
+    ],
+    "correct": 1,
+    "explanation": "Kur boshti i rrotullimit është pas barit lingual, shkarkimi është rreth 0.6 mm."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-parciale-181",
+    "question": "Çfarë vlere ka shufra me ngjyrues e paralelometrit për protezat e skeletuara:",
+    "answers": [
+      "Për të caktuar thellësinë gingivare",
+      "Për të shënuar ekuatorin e dhëmbit",
+      "Për të vizatuar skeletin me model",
+      "Për paralelizmin e dhëmbëve mbështetës"
+    ],
+    "correct": 1,
+    "explanation": "Shufra me ngjyrues shënon ekuatorin e dhëmbit."
+  }
+]

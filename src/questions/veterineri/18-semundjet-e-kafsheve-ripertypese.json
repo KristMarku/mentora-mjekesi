@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-001",
+    "question": "Në klinikë paraqitet një viç femër, me moshë 12 muaj. Viçi po bën 3 ditë që ka ulje oreksi dhe zgjedh vetëm ushqimet e imta dhe të gjelbra. Në pjesën e gushës evidentohet një zonë e ënjtuar simetrike e cila gjatë kontrollit me palpim ndihet e fortë, e nxehtë dhe e dhimbshme. Kafsha paraqet vështirësi në frymëmarrje, zhurma të ngjashme me gërhitjen në të dy fazat e frymëmarrjes dhe ka zërin e ngjirur. Temperaturën e trupit e ka 40.3 oC (me luhatje ditore nga 39.8 deri në 40.6 oC ). Në gjykimin tuaj, viçi mundet të vuajë nga:",
+    "answers": [
+      "Faringit akut",
+      "Absces i faringut",
+      "Laringit akut",
+      "Parotit akut"
+    ],
+    "correct": 2,
+    "explanation": "Ënjtja simetrike e rajonit laringeal, e nxehtë e dhimbshme, me zë të ngjirur dhe zhurma në të dy fazat e frymëmarrjes, është tablo e laringitit akut nekrotik te viçat."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-002",
+    "question": "Një dem me moshë 2-vjeçare, paraqet vështirësi për të kullotur në 4 ditët e fundit, e shkaktuar nga paaftësia për të mbyllur plotësisht gojën e tij. Demi duket indiferent dhe në gjendje të deboluar. Demi manifeston pak ataksi kur ecën në stallë. Temperatura rektale është 40.5 °C. Gjatë kontrollit klinik ai ka reagim normal ndaj ngacmimit në të dy sytë, por reflekset pupillare ndaj dritës mungojnë. Te ai vërehet strabismus por jo nistagmus. Në syrin e djathtë duket fenomeni i ekzofltalisë. Demi paraqet gjithashtu paralizë bilaterale të muskujve mastikatorë të pasuar me ashpërsimin e mukozës së faqeve. Gjuha ka një pozicion pasiv dhe e dalë jashtë, por që mund të tërhiqet në kavitetin e gojës pas ngacmimit. Demi përjeton vështirësi në gëlltitje, por është në gjendje të konsumojë koncentrat kur ena për ushqim ngrihet në lartësinë e shpatullave. Nuk ka pjerrësi të dukshme në mbajtjen e kokës. Auskultimi i gjoksit nuk arrin të zbulojë ndonjë zhurmë jonormale të mushkërive, por në auskultimin e zemrës dallohet bradycardi e theksuar (42 rrahje në minutë). Peristaltika e rumenit paraqitet me kontraktime normale. Në gjykimin tuaj demi mundet të vuajnë nga:",
+    "answers": [
+      "Abscese në tru (hipofizarë)",
+      "Listerioza",
+      "Sëmundja “Lopa e çmendur” (BSE )",
+      "Botulizmi"
+    ],
+    "correct": 0,
+    "explanation": "Dëmtimi i shumë nervave kranialë (III, V, VI, VII) me ekzoftalmi, bradikardi dhe temperaturë të lartë tregon absces hipofizar, i cili shtyp bazën e trurit."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-003",
+    "question": "Një lopë e racës Laramane e zezë, me moshë 12 vjet paraqitet në klinikë me gjendje të deboluar dhe temperaturë 40.8 oC. Lopa ka lindur para 8 muajve dhe nuk është ndërzyer. Prodhimi ditor i qumështit është 6 litra. Lopa qëndron shumë kohë si e menduar, ka të zmadhuara venat jugulare dhe shfaq dridhje të muskujve prapa shpatullës. Shpesh në mëngjes i vërehen zona të ënjtura në gushë, gjoks, në bark dhe në gjymtyrë, por që i zhduken gjatë ditës. Lopa ecën me ngadalë dhe lodhet shpejt. Ajo shfaq frymëmarrje të vështirësuar, ulje të oreksit të shoqëruar dhe me rrallim të procesit të ripërtypjes. Nuk ka vështirësi për të lëvizur në terena të tatëpjeta. Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Perikarditi traumatik akut",
+      "Perikarditi traumatik kronik",
+      "Endokarditi verukoz",
+      "Miokarditi kronik"
+    ],
+    "correct": 1,
+    "explanation": "Venat jugulare të zgjeruara, edemat e lëvizshme ventrale dhe debolesa progresive pas një periudhe të gjatë janë tabllo e perikarditit traumatik kronik."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-004",
+    "question": "Një viç me moshë rreth 2 muajsh ka pësuar gjendje kolapsi. Temperatura e rektumit është subnormale, 38.1 °C. Sytë janë dukshëm të zhytur në orbita dhe pasi bëhet prova e dehidratimit, lëkurës i duhet më shumë se 5 sekonda për të shkuar në pozicion normal (ekuivalente me nje shkallë dehidratimi 7 – 10 %). Mukozat e kontrollueshme (konjuktivat dhe ajo e gojës) janë hiperemike. Ritmi i punës së zemrës është 120 rrahje në minutë. Denduria e frymemarrjes është 28 akte frymëmarrëse në minutë dhe në auskultim dëgjohet një rënkim i lehtë gjatë ekspirimit. Abdomeni paraqitet i fryrë dhe gjatë palpimit të tij viçi reagon me rënkim të dhimbshëm. Në gjykimin tuaj, viçi mundet të vuajë nga:",
+    "answers": [
+      "Enteriti clostridial",
+      "Ulçera perforative e abomazit",
+      "Trikobezoarët",
+      "Invaginacioni i zorrëve"
+    ],
+    "correct": 1,
+    "explanation": "Kolapsi me temperaturë nën normë, dehidratim i rëndë dhe abdomen i fryrë e i dhimbshëm te viçi tregojnë ulçerë perforative të abomazit me peritonit."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-005",
+    "question": "Një qengj mashkull me moshë 8 mujsh, paraqitet me histori një mujore të ecjes së vështirësuar (si i ngrirë) dhe me ënjtje unilaterale skrotale. Në zonën e ënjtur të skrotumit ka rënie e mungesë qimesh (alopeci). Nuk vërehen shenja të tjera klinike gjatë ekzaminimit klinik. Në gjykimin tuaj shkaku i lezionit në skrotum lidhet me:",
+    "answers": [
+      "Epididimitis i njëanshëm",
+      "Herie scrotale",
+      "Pickim nga gjarpëri",
+      "Hematoma nga trauma"
+    ],
+    "correct": 0,
+    "explanation": "Ënjtja e njëanshme e skrotumit me alopeci dhe ecje e ngurtë te dashi i ri është shenjë e epididimitit të njëanshëm."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-006",
+    "question": "Në verën e vonë një fermer ankohet se disa dele kanë humbur peshë të konsiderueshmë si pasojë e mos kullotjes, disa ditë pas matrikullimit. Ato janë parë shpesh duke goditur kokën e tyre me gjymtyrët e prapme, madje kanë shkaktuar dhe dëmtime traumatike në kokë dhe në veshë. Delet e prekura duken në gjendje stresi, vrapojnë në mënyrë të rufeshme për 10 – 15 m dhe pastaj ndalojnë për të filluar sërish të vrapojnë. Në gjykimin tuaj dukuria në dele mundet të shkaktohet nga:",
+    "answers": [
+      "Cenuroza",
+      "Miaza (Larvat e Hydrotea irritans)",
+      "Defiçiencat e vitaminës B 1",
+      "Dermatiti fotosensitizues"
+    ],
+    "correct": 1,
+    "explanation": "Shenjat pas matrikullimit në fund të verës, me goditje të kokës dhe dëmtime të veshëve, tregojnë miazë nga larvat e mizave që depozitojnë vezë në plagën e matrikulit."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-007",
+    "question": "Një viç mashkull me moshë 4-ditësh nuk ka qenë në gjendje të mbajë peshën e tij në këmbën pasme të djathtë që nga lindja, e cila ishte e vështirë dhe me shumë tërheqje. Temperatura në rektum është 38.5 ° C. Te viçi vërehet trashje e mureve të kërthizës. Gjatë kontrollit klinik konstatohet se ekziston humbje e tonusit të muskujve dhe janë ulur ndjeshëm reflekset në gjymtyrën e pasme të djathë, ndërsa gjymtyra e pasme e majtë paraqitet normale. Reflekse normale janë të pranishme edhe në gjymtyrët e para. Në gjykimin tuaj, viçi mundet të vuajë nga:",
+    "answers": [
+      "Trauma e palcës së kurrizit",
+      "Artriti septik i atrikulacionit tarsal",
+      "Paraliza e nervit radial",
+      "Luksacioni i artikulacionit koksofemoral"
+    ],
+    "correct": 0,
+    "explanation": "Pamundësia për të mbajtur peshën që nga lindja e vështirë, me humbje tonusi dhe reflekse të ulura vetëm në një gjymtyrë, tregon dëmtim traumatik të palcës/rrënjëve nervore gjatë tërheqjes."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-008",
+    "question": "Një qengj me moshë 4 muaj, është gjetur në gjendje të deboluar, shumë i lodhur, në qëndrim të shtrirë dhe i ndarë nga nëna e tij. Temperatura rektale është 41.1 °C. Denduria e frymëmarrjes është 24 akte frymëmarrëse për minutë dhe ritmi i punës së zemrës është 120 të rrahura për minutë. Nuk ka rrjedhje nga sytë apo hunda. Mukozat e kontrollueshme duken të kongjestiuara. Auskultimi i kraharorit evidenton zhurma fishkëllyese në zonat antero-ventrale. Qengji defekon me feçe normale në formë dhe konsistencë. Klinikisht nuk vërehen anormalitete të tjera. Në gjykimin tuaj, qengji mundet të vuajë nga:",
+    "answers": [
+      "Sëmundje respiratore akute (Mannheimia haemolytica )",
+      "Gjendje septicemike",
+      "Infeksione klostridiale në fazat e para (Sëmundja e veshkës së zbutur)",
+      "Peritonit i gjithësuar"
+    ],
+    "correct": 0,
+    "explanation": "Temperatura 41,1°C me zhurma fishkëllyese anteroventrale pa rrjedhje tregon pneumoni akute nga Mannheimia haemolytica."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-009",
+    "question": "Në mes të pranverës një klient ankohet për humbje në peshë dhe diarre që ka prekur të paktën 30 nga 120 qengjat me moshë 3 – 6 javë. Asnjë nga delet nuk është prekur. Qengjat janë rritur brenda për javët e para të jetës dhe 2 javë më parë kanë filluar të mbahen plotësisht në kullota natyrale. Delet janë ushqyer përveç kullotës dhe me silazh plus 1 kg ushqim të koncentruar me përmbajtje 18 % proteina (për një dele çdo ditë). Qengjat më të vegjël janë të prekur më rëndë dhe duken në gjendje trupore më të keqe. Ndotje me feçe vërehen në bishtin dhe zonën perineale të qengjave. Qengjat manifestojnë tenezma të shpeshta dhe defekojnë sasi të vogla fekalesh të lëngshme që përmbajnë shumë mukus dhe spërka gjaku të fresket. Në gjykimin tuaj, qengjat mundet të vuajnë nga:",
+    "answers": [
+      "Salmoneloza",
+      "Kokcidioza",
+      "Infestimi nga Strongyloidus papillosus",
+      "Kriptosporidioza"
+    ],
+    "correct": 1,
+    "explanation": "Diarreja me tenezma, mukus e gjak te qengjat 3-6 javësh pak kohë pas daljes në kullotë është tabllo klasike e koksidiozës."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-010",
+    "question": "Një viç mashkull me moshë 4-ditore nga një tufë viçash, paraqitet me gjendje shumë të deboluar dhe nuk ka qenë i aftë të pijë qumësht për 36 orë e fundit. Viçi u shfaq normal për 2 ditët e para kur dhe u vërejt të pinte normalisht kulloshtrën, madje brenda 2 orëve të para paslindjes. Temperatura rektale është 38.2 °C. Viçi është shumë i dobët, por megjithatë është në gjendje të qëndrojë në këmbë kur ndihmohet. Viçi është i dehidratuar me sy të futur thellë në orbita. Pala e lëkurës gjatë provës së dehidratimit kthehet në pozicionin normal për më shumë se 5 sekonda. Mukozat e kontrollueshme duken të kongjestionuara. Denduria e frymëmarrjes është e rritur, deri në 40 akte frymëmarrëse në minutë. Abdomeni është dukshëm i fryrë dhe gjatë balotimit dëgjohet prania e zhurmave të përplasjes së lëngjeve. Nuk ka dëshmi të diarresë dhe nuk ka prani feçesh në termometër. Nyjet limfatike nuk janë të zmadhuara, por ka trashje të mureve të kërthizës. Në gjykimin tuaj, viçi mundet të vuajë nga:",
+    "answers": [
+      "Onfaloflebiti dhe peritoniti shoqërues",
+      "Atresia coli",
+      "Gjendje septicemike",
+      "Ruptura e fshikzës së urinës (uroperitoneum)"
+    ],
+    "correct": 3,
+    "explanation": "Abdomeni i fryrë me zhurma lëngjesh pa diarre, me temperaturë normale te viçi mashkull, tregon uroperitoneum nga ruptura e fshikëzës."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-011",
+    "question": "Tre nga 120 viçat e mbajtur për majmëri kanë ngordhur papritmas gjatë javës së fundit. Viçat janë mbajtur në stallë për 6 javë dhe janë ushqyer me racion me përmbajtje të lartë koncentratesh plus ad libitum patate dhe kashtë elbi. Ekzaminimi i njollave të gjakut nga kafshët e ngordhura ka rezultuar negativ për antraksin. Në gjykimin tuaj, viçat kanë ngordhur nga:",
+    "answers": [
+      "Këmbëzeza",
+      "Asfiksia",
+      "Pastereloza apo gjendje të tjera septiemike",
+      "Acidoza klinike (toksike )"
+    ],
+    "correct": 3,
+    "explanation": "Racioni me koncentrate të larta plus patate ad libitum shkakton acidozë laktike akute, e cila jep ngordhje të papritura."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-012",
+    "question": "Një lopë e racës Holstein, e cila ka pjell 10 ditë më parë, nuk ka oreks dhe dha vetëm 4 litra qumësht në mjeljen e saj të fundit. Lopa është shumë e deboluar dhe e dehidratuar. Ajo ka sy të futur thelle në orbita dhe gjatë provës së dehidratimit lëkura kërkon më shumë se 5 sekonda për t’u kthyer në pozicionin normal (dehidratim > 7 %). Pavarësisht oreksit të ulët të raportuar, gjatë 2 ditëve të kaluara, abdomeni duket i zmadhuar. Temperatura në rektum është 38.4 °C. Ritmi i punë së zemrës është 104 rrahje në minutë dhe denduria e frymëmarrjes është 28 akte në minutë. Perkutimi dhe auskultimi i njëkohshëm zbulojnë tinguj të lartë në trajtën e fishkëllimës në një sipërfaqe me diametër 45 cm në fossa sublumbale të djathtë, por mëlçia nuk është e zhvendosur nga muri i djathtë i barkut. Ekzaminimi rektal nuk arrin të zbulojë ndonjë anomali në pozicionin e organeve. Në rektum ka vetëm feçe të pakta me konsistencë të butë. Nuk ka melena. Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Acidoza klinike (toksike )",
+      "Alkaloza metabolike",
+      "Zhvendosja e abomazit në të djathtë",
+      "Zhvendosja e abomazit në të majtë"
+    ],
+    "correct": 2,
+    "explanation": "\"Ping\"-u i lartë në fossa sublumbale të djathtë me anoreksi dhe dehidratim pas pjelljes tregon zhvendosje të abomazit në të djathtë."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-013",
+    "question": "Një fermer është ankuar se afërsisht 5 % e tufës së deleve kanë lindur qengja shumë të vegjël (me peshë 2.5 - 3.0 kg). Qengjat janë të shëndetshëm dhe aktivë por peshojnë 2 - 4 kg më pak se norma. Nga ekzaminimi i 3 deleve që kanë lindur qengja të tillë rezultoi se ato ishin të dobëta me kondicion të vlerësuar 1.0 – 1.5 (shkalla 1 – 5), ndërkohë që shumica e deleve të tufës janë në gjëndje ideale trupore (me kondicion të vlerësuar rreth 3.0). Në gjykimin tuaj, cili mundet të jetë shkaku i lindjes së qengjave me peshë të vogël:",
+    "answers": [
+      "Paratuberkulozi",
+      "Gastoenteriti parazitar (PGE )",
+      "Adenomatoza pulmonare e deleve (SPA )",
+      "Gjendja e urisë së zgjatur"
+    ],
+    "correct": 3,
+    "explanation": "Qengjat e vegjël por vitalë nga dele shumë të dobëta (kondicion 1-1,5) janë pasojë e kufizimit ushqimor në fund të barrsmërisë."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-014",
+    "question": "Një dele, 6 ditë mbas pjelljes shfaq gjendje të plogësht dhe me veshët e varura poshtë. Delja ka mungesë oreksi dhe prodhimtari të pakët të qumështit. Kjo e dyta evidentohet me faktin se teksa qengjat mundohen të pijnë nga gjiri, ajo largohet. Gjatë kontrollit klinik konstatohet se delja e ka temperaturën rektale 41.5 °C. Mukozat e kontrollueshme shfaqen të kongjestuara. Denduria e frymëmarrjes është e rritur në 65 akte frymëmarrëse për minutë (thuajse sa dyfishi i normës), ndërsa ritmi i punë së zemrës është 84 rrahje për minutë. Në askultim të zemrës nuk dëgjohen zhurma murmëritëse. Gjatë askultimit të toraksit dëgjohen zhurma të larta “fishkëllyese” në rajonet anteroventrale të mushkërisë. Lëvizjet peristaltike të rumenit janë të pakësuara në numër dhe në forcë. Në bishtin e deles dallohen shenja të rrjedhjeve me ngjyrë të kuqe në kafe. Gjiri dhe sekrecioni i qumështit shfaqen normal. Në gjykimin tuaj, delja mundet të vuajë nga:",
+    "answers": [
+      "Pastereloza",
+      "Pneumoni qelbëzore",
+      "Metriti septik",
+      "Endokarditi"
+    ],
+    "correct": 0,
+    "explanation": "Temperatura 41,5°C me zhurma fishkëllyese anteroventrale dhe frymëmarrje e dyfishuar te delja pas pjelljes tregon pasterelozë pulmonare."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-015",
+    "question": "Një fermer ka afro 200 viça që i mban për majmëri në një stallë. Dy nga viçat kanë humbur gjatësi të ndryshme të pjesës distale të bishtit dhe në bazën e bishtit janë zhvillur abscese septike duke i shkaktuar deformime. Fermeri nuk u shqetësua shumë për këtë problem, derisa njëra prej kafshëve filloi të çalonte, pati ënjtje të artikulacioneve dhe rënie në peshë. Kafsha e sëmurë u zhvendos nga stalla në një boks të veçantë. Fermeri ia atribuoi këtë problem laminitit të shkaktuar nga racioni me përmbajtje të lartë në koncentrate dhe dyshemesë së ashpër e të pashtruar dhe nuk e ndoqi problemin më tej, deri kur ky viç u gjet i ngordhur. Nga ndryshimet pas ngordhjes, fermerit i tërhoqi vëmendjen zemra e zmadhuar dhe e mbushur shumë me gjak të koaguluar. Viçi tjetër paraqitet i shëndetshëm, është i gjallë, vigjilent dhe në gjendje të mirë trupore, pavarësisht se trungu i bishtit është me abscese septike dhe me sinuse të shumta me sekrecione. Temperatura në rektum është normale, 38.6 °C. Në gjykimin tuaj, viçi mundet të ketë ngordhur nga:",
+    "answers": [
+      "Gjendje septicemike",
+      "Endokarditi bakterial",
+      "Këmbëzeza",
+      "Acidoza klinike (laktike ) e rumenit"
+    ],
+    "correct": 1,
+    "explanation": "Absceset septike të bishtit japin bakteremi të vazhdueshme që kolonizon valvulat; zemra e zmadhuar dhe artritet konfirmojnë endokarditin bakterial."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-016",
+    "question": "Në fillim të vjeshtës një klient ankohet për rritje të dobët në tufën e madhe me qengja të rritur në shtëpi për mish të shkëputur 6 javë më parë. Një numër i madh i qengjave kanë diarre me ndotje të mëdha me fekale në pjesët e bishtit dhe të perineumit. Kjo fermë ka vetëm dele. Qengjat janë dehelmintizuar në verë me preparatin benzimidazol, 2 herë me interval 4 javë. Preparati benzimidazol është përdorur në këtë fermë për 3 vitet e fundit. Në gjykimin tuaj, qengjat mundet të vuajnë nga:",
+    "answers": [
+      "Ushqimi i pakët (i deleve dhe më pas i qengjave)",
+      "Gastroenteriti parazitar (PGE )",
+      "Defiçienca e selenit",
+      "Defiçienca e kobaltit"
+    ],
+    "correct": 1,
+    "explanation": "Dehelmintizimi i përsëritur vetëm me benzimidazol për tre vjet ka krijuar rezistencë, prandaj diarreja dhe rritja e dobët shpjegohen me gastroenterit parazitar."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-017",
+    "question": "Një mëshqerrë me moshë 15-muajshe, paraqet anoreksi dhe gjendje të deboluar. Temperatura e rektumit është 41.5 °C. Kafsha paraqitet me fotofobi të theksuar, me blefarospazëm dhe opacitet të kornesë. Ajo ka sekrecione të pakta mukopurulente nga sytë dhe hunda. Pasqyra e hundës është dukshëm hiperemike dhe me rënie të epitelit sipërfaqësor nga ku fillon të rrjedhi lehtësisht gjak edhe nga ngacmime të lehta. Kafsha ka salivacion të shtuar. Limfadenopatia e gjithësuar e nyjeve limfatike periferike është shumë e dukshme. Mëshqerra është shumë e ndjeshme (hiperestezike) nga stimulimet prekëse, veçanërisht në zonat rreth kokës. Nuk ka lezione të dukshme në lëkurë. Në gjykimin tuaj, mëshqera mundet të vuajë nga:",
+    "answers": [
+      "Sëmundja e mukozave (mucozal disease )",
+      "Ethe katarale malinje",
+      "Meningoencefaliti tromboembolik",
+      "Gjuha blu"
+    ],
+    "correct": 1,
+    "explanation": "Opaciteti kornal, erozionet e pasqyrës së hundës, limfadenopatia e gjithësuar dhe temperatura shumë e lartë janë tabllo e ethes katarrale malinje."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-018",
+    "question": "Një viç me moshë 6-mujore paraqitet me këthim dhe pak rrotullim të kokës drejt anës së djathtë. Viçi paraqet nistagmus spontan horizontal me lëvizje të shpejta, të drejtuar në anën e majtë. Nuk ka lëvizje rrotulluese të bulbeve të syve. Në syrin e anës së djathtë ka rënie të kapakut të sipërm (ptozis) dhe strabizëm ventral (rënie e bulbit të syrit), njëkohësisht vërehet dhe rënie e veshit të djathtë. Viçi është i gjallë, vigjilent, nuk ka temperaturë dhe ka oreks të mirë. Nuk vërehen shenja të tjera klinike. Në gjykimin tuaj, viçi mundet të vuajë nga:",
+    "answers": [
+      "Lezione të nervit vestibular",
+      "Trauma me dëmtim të nervave të fytyrës",
+      "Listerioza",
+      "Abscese të trurit"
+    ],
+    "correct": 0,
+    "explanation": "Pjerrësia e kokës me nistagmus, ptozë dhe strabizëm ventral në një viç të gjallë dhe pa temperaturë tregon sindrom vestibular periferik (otit i mesëm/i brendshëm)."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-019",
+    "question": "Një viç mashkull me peshë 90 kg, është paraqitur në klinikë me timpani (kronike) me kohëzgjatje prej gati 3 javësh. Megjithëse timpania është lehtësuar dy herë në ditë për 4 ditët e fundit me ndihmën e sondës ezofagale, gjendja e kafshës raportohet se po vazhdon të keqësohet. Dieta e përditshme e viçit përbëhet nga bar i thatë ad libitum dhe 1 kg ushqim i koncentruar me bazë elbi. Viçi duket vigjilent dhe i përgjegjshëm. Vihet re zmadhim i gropës së urisë në anën e majtë. Feçet e viçit janë të forta dhe veçanërisht me përmbajtje fibrash të patretura si dhe me grimca drithrash. Kontraksionet peristaltike të rumenit janë të ngadalta dhe të dobëta (nuk dëgjohen të plota ). Palpimi i barkut zbulon se zmadhimi është shkaktuar nga gazet, sidomos në sektorin dorsal në anën e majtë. Nën shtresën e gazeve, përmbajtja ruminale ndihet e fortë në palpim. Sonda ezofagale e çliron plotësisht zmadhimin e abdomenit nga timpania. Në gjykimin tuaj, viçi mundet të vuajë nga:",
+    "answers": [
+      "Zhvendosja e abomazit",
+      "Retikuloperitoniti akut",
+      "Dëmtime fizike të kardies (nga polipet, inflamacioni, etj.)",
+      "Indigjestioni vagal"
+    ],
+    "correct": 3,
+    "explanation": "Timpania kronike e përsëritur me feçe të thata e me fibra të patretura dhe kontraksione të dobëta tregon indigjestion vagal."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-020",
+    "question": "Një lopë që ka pjellë një javë më parë, paraqitet me histori letargjie, oreks të dobët dhe rendiment të qumështit prej 5 litra në ditë. Lopa kaloi një gjendje hipokalcemie menjëherë paspjelljes kur ajo ishte gjetur e shtrirë në shpinë dhe jashtëzakonisht e fryrë (me timpani). Lopa ju përgjigj mirë mjekimit me kalcium borogluconat intravenoz. Lopa tani mban qëndrim të kërrusur, me qafë të zgjatur përpara dhe me kokën e ulur poshtë. Temperatura rektale është e rritur, 39.6 °C. Mukozat në konjuktiva dhe ato të gojës janë të kongjestionuara. Nga flegrat e hundës ka rrjedhje sekrecionesh (bilaterale) mukoide. Ritmi i punës së zemrës është 80 rrahje në minutë. Denduria e frymëmarrjes është rritur deri në 44 akte frymëmarrëse në minutë dhe me frymemarrje te dukshme të tipit abdominal. Auskultimi i toraksit zbulon zhurma kërcitëse të përhapura në gjysmën e poshtme në anën e djathtë. Ushtrimi i presionit në rajonin midis shpatullave (pickimi në xhidavi) provokon një reagim me dhimbje. Kontraktimet peristaltike të rumenit janë të reduktuara në forcë dhe në numër. Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Endokardit",
+      "Pleurit exudativ",
+      "Pneumonia aspirative",
+      "Phlebitis me bakteremi (pas injektimit intravenoz me age të kontaminuar)"
+    ],
+    "correct": 2,
+    "explanation": "Pneumonia e pjesës ventrale të djathtë pas një episodi hipokalcemie me shtrirje dhe timpani është tipike për aspiratim gjatë shtrirjes."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-021",
+    "question": "Një lopë qumështi me moshë 3-vjeçare paraqet histori 2 mujore të humbjes së peshës dhe të diarresë, pavarësisht trajtimit me anthilmintikë nga fermeri. Lopa është blerë 3 muaj më parë e sapolindur dhe aktualisht jep vetëm 11 litra qumësht në ditë. Temperatura e rektumit është normale, por në rajonin submandibular ka filluat të evidentohet një zonë e ënjtur, e fohtë dhe e padhimbshme. Në kontrollin klinik nuk u gjet asnjë symptomë e konsiderueshme, përveç diarresë së ujshme (por pa prani gjaku), me përmbajtje mukusi dhe gjendjes së dobët trupore (kondicioni i vlerësuar 1.5; shkalla 1 – 5). Në gjykimin tuaj lopa mundet të vuajnë nga:",
+    "answers": [
+      "Paratuberkulozi",
+      "Fasciolaza kronike",
+      "Infeksionet virale (BVD/MD )",
+      "Salmoneloza kronike"
+    ],
+    "correct": 0,
+    "explanation": "Humbja progresive e peshës me diarre të vazhdueshme, edemë submandibulare (hipoproteinemi) dhe mospërgjigje ndaj antihelmintikëve tregon paratuberkuloz."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-022",
+    "question": "Një lopë me moshë 6-vjeçare paraqet nje histori prej 3 javësh me oreks të dobët, humbje peshe dhe rendiment të ulët në prodhimit e qumështit. Trajtimi intramuskular me oxytetraciklinë për 4 ditë rresht nga fermeri, nuk ka çuar në asnjë përmirësim. Në kontrollin klinik temperatura rektale është paksa e rritur, 39.7 °C. Lopa është në gjendje të deboluar dhe ecën ngadalë. Te ajo vërehet zmadhimi i venave Jugulare dhe ka formim te edemave në pjesën ventrale të kavitetit torakal dhe në rajonin submandibular. Mukozat e konjuktivave dhe të gojës duken hiperemike. Pulsi është 80 pulsacione në minutë, por tonet e zemrës dëgjohen të mbytur në të dy anët e gjoksit. Denduria e frymëmarrjes është e rritur deri në 40 akte frymëmarrëse në minutë dhe pjesërisht e tipit abdominal. Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Miokarditi (Kardiomiopatia dilatative )",
+      "Endokarditi",
+      "Perikarditi traumatik",
+      "Absceset e mëlcisë"
+    ],
+    "correct": 2,
+    "explanation": "Tonet e mbytura të zemrës, zgjerimi i venave jugulare dhe edemat ventrale pas mospërgjigjes ndaj antibiotikëve janë tabllo e perikarditit traumatik."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-023",
+    "question": "Gjatë një vizite rutinë fermeri kërkon ndihmë nga veterineri për një lopë të pjelljes së parë e cila pasi ka lindur nuk po shihet të vijë në afsh për një periudhë prej më shumë se 60 ditësh. Gjatë kontrollit klinik vërehet që ajo ka një legen të pazakontë e të deformuar. Fermeri raporton se lopa nuk ishte në gjendje të ngrihej për disa ditë pasi ajo rrëshqiti kur hyri në mjedisin e stallës 2 ditë paspjelljes. Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Luksacion koksofemoral bilateral",
+      "Fraktura e kockave të legenit",
+      "Fraktura e kokës së femurit",
+      "Abscese ne rajonin e vitheve"
+    ],
+    "correct": 1,
+    "explanation": "Deformimi i legenit pas rrëshqitjes dhe pamundësia për t'u ngritur tregojnë frakturë të kockave të legenit, e cila ka ngushtuar kanalin pelvik."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-024",
+    "question": "Një lopë për prodhim qumështi, me moshë 5-vjeçare paraqet një histori prej 6 javësh me rritje dhe zmadhim të abdomenit dhe keqësim të kondicionit të saj (dobësim) trupor. Oreksi i lopës është i zvogëluar dhe ajo defekon rrallë e me sasi të pakta feçesh. Në brendësi të rektumit ka gjithashtu sasi të pakët fekalesh në formë topash me konsistencë të fortë dhe të veshur me mukus. Lopa qëndron me kurriz të harkuar nga sipër dhe paraqitet e shqetësuar. Abdomeni është dukshëm i zmadhuar dhe në formë “molle” (i zmadhuar 4 nga 10). Temperatura e rektumit është normale. Pulsi është 38 pulsacione në minutë. Forca dhe ritmi i kontraktimeve ruminale është i rritur përafërsisht tre deri në katër cikle në minutë. Kalimi i sondës ezofagale lejon kalimin e vetëm një sasie të vogël gazesh. Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Indigjestioni vagal",
+      "Timpania kronike (p.sh, nga limfosarkoma e timusit ose abscse )",
+      "Shtatzani me binjakë",
+      "Hidrops i abdomenit"
+    ],
+    "correct": 0,
+    "explanation": "Abdomeni në formë \"molle\" me kontraksione ruminale të shpeshta por joproduktive dhe feçe të pakta e të forta është tipik për indigjestionin vagal."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-025",
+    "question": "Është paraqitur një lopë me moshë 6-vjeçe, 5 ditë pas një “pjelljeje të vështirë” (paraqitje e pasme e viçit me fleksion bilateral të gjymtyrëve) të korrigjuar nga vetë fermeri. Temperatura rektale e lopës është, 38.4 °C. Lopa qëndron me kurrizin pak të harkuar nga lart, lëviz ngadalë dhe ka reagim me dhimbje në provën e pickimit në xhidavi. Mukozat e kontrollueshme janë të kongjestionuara dhe lopa është në gjendje të dehidratuar (rreth 5 – 7 %). Ritmi i punë së zemrës është 96 rrahje në minutë. Abdomeni shfaqet i zmadhuar në kundërshtim me oreksin e paksuar dukshëm gjatë 3 ditëve të fundit. Gjiri duket i mbledhur dhe përmban pak qumësht. Në auskultim nuk dëgjohen kontraktime peristaltike të rumenit për mbi 3 minuta. Në rektum nuk ka feçe, por vetëm përmbajtje mukoide me konsistencë të trashë të cilat kufizojnë ekzaminimin e hollësishëm të abdomenit. Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Torsioni i zorrëve",
+      "Zhvendosja e abomazit me volvulus",
+      "Peritoniti i gjithësuar septik (nga ruptura e mitrës)",
+      "Retikulit traumatik"
+    ],
+    "correct": 2,
+    "explanation": "Pjellja e vështirë e korrigjuar nga vetë fermeri, me staze totale të rumenit, dehidratim dhe mungesë feçesh, tregon peritonit septik nga ruptura e mitrës."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-026",
+    "question": "Një grup viçash të rracave për prodhim mishi, paraqesin nje histori 4 javore të kruarjeve (pruritus) dhe kanë humbje masive të qimeve (alopeci) sidomos në zonat mbi shpatull, në qafë dhe në veshë. Viçat janë vërejtur shpesh duke u fërkuar tek muret dhe përgjatë gardheve. Në gjykimin tuaj, viçat mundet të vuajnë nga:",
+    "answers": [
+      "Infestime nga morrat",
+      "Zgjeba sarkoptes",
+      "Zgjeba chorioptike",
+      "Zgjeba psoroptes"
+    ],
+    "correct": 3,
+    "explanation": "Kruajtja intensive me alopeci mbi shpatull, qafë dhe veshë te gjedhi është tipike për zgjebën psoroptike."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-027",
+    "question": "Një lopë me moshë 6-vjeçare e cila ka pjellë 36 orë më parë, qëndron shtrirë në pozicion sternal. Ajo duket në gjendje të rëndë debolese, është e dehidratuar, por nuk ka temperaturë (temperatura e brendshme është 38.2 °C. Mukozat e konjuktivave dhe të gojës duken hiperemike, me nuanca cianotike dhe ka shtim të punës së zemrës deri 96 në minutë. Denduria e frymëmarrjes është e rritur deri në 34 akte frymëmarrëse për minutë. Gjendra e gjirit është e butë, por nga njëri çerek nxirret një sekrecion me ngjyrë të zbehtë, me pamjen si serum. Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Mastiti koliform",
+      "Hipokalcemia e paspjelljes",
+      "Metriti akut septik",
+      "Endotoksemia"
+    ],
+    "correct": 0,
+    "explanation": "Sekrecioni serozo-ujor nga një çerek me endotoksemi, dehidratim dhe temperaturë normale ose nën normë është tabllo e mastitit koliform."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-028",
+    "question": "Në fund të verës, një fermer ankohet se një lopë e cila pjell në vjeshtë dhe kullot në kullota të varfra kodrinore, po ‘bëhet si e drunjtë’. Lopa qëndron e izoluar nga grupi dhe është në gjendje të deboluar. Lopa ka pamje të trishtuar, duket si në agoni dhe nuk ka dëshirë të ecë. Temperatura në rektum është 40.0 °C. Mukozat e kontrollueshme janë të kongjestionuara. Kontraksionet e rumenit janë të reduktuara në numër dhe në forcë. Denduria e frymëmarrjes është e rritur, deri në 40 akte frymëmarrëse në minutë. Nyjet limfatike sipërfaqësore janë të zmadhuara dukshëm. Lopa do dhe më shumë se 4 javë që të pjellë, por gjiri i saj është i ënjtur veçanërisht çereku i përparmë i djathtë. Thitha e këtij çereku është shumë e ënjtur (me edemë) e skuqur dhe me miza të grumbulluara në të. Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Ketoza e formës dobësuese",
+      "Endokarditi bakterial",
+      "Babezioza",
+      "Mastiti i verës"
+    ],
+    "correct": 3,
+    "explanation": "Çereku i fryrë me thithë të skuqur e të mbuluar me miza te një lopë jo në laktacion, në fund të verës, është mastit i verës (Trueperella pyogenes)."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-029",
+    "question": "Një lopë me moshë 6-vjeçare paraqitet me çalim të dukshëm (në nivelin 6 nga 10) që ka prekur gjymtyrën e pasme të majtë. Fillimi i çalimit ishte i fshehtë, por ashpërsia është rritur gjatë 3- muajve të fundit dhe lopa harxhon shumë më tepër kohë, në gjendje qëndrimi shtrirë. Lopa është e gjallë, vigjilente dhe ka oreks të mirë. Tonusi i anal dhe i fshikzës së urinës janë normal. Bishti është pak i deformuar dhe i tërhequr drejt anës së prekur (shkaktuar nga atrofia e muskujve). Palpimi i gjymtyrës së majtë nuk zbulon ndonjë anomali në pjesën distale që përfshin artikulacionet, ligamentet, bursat dhe muskujt. Mbi rajonin e majtë të vitheve evidentohet një zonë e madhe e ënjtjur. Lëvizja anësore e gjymtyrës së pasme prodhon një zhurme të lehtë kërcitëse (crepituse) që ndihet në rajonin e majtë të vitheve. Ekzaminimi rektal nuk zbulon anomali të legenit. Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Fraktura e femurit (që përfshin trokanterin e madh)",
+      "Fraktura e legenit (që përfshin acetabulumin)",
+      "Luksacion koksofemoral i majtë",
+      "Absces i thellë (pas injeksioneve në muskujt glutealë)"
+    ],
+    "correct": 0,
+    "explanation": "Krepitusi në rajonin e vitheve me atrofi muskulore dhe legen normal në kontroll rektal tregon frakturë të femurit me përfshirje të trokanterit të madh."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-030",
+    "question": "Një lopë qumështi me moshë 7-vjeçe paraqitet me një histori 4 javore të salivacionit të vazhdueshëm. Lopa herë pas here manifeston regurgitacion të 20 – 30 ml të pështymës të përzierë me lëng ruminal nga vrimat e hundës dhe nga goja e pasuar menjëherë nga një kollë e lagësht. Rreth hundës dhe në pjesët e poshtme të fytyrës, lëngu nga refluksi është i dukshëm. Lopa paraqitet me zmadhim të lehtë të abdomenit, pavarësisht se ka ulje të oreksit dhe humbje të gjendjes së kondicionit trupor (kondicioni i vlerësuar 1.5; shkalla 1 – 5). Lopa mund të gëlltisë sasi të vogla të ushqimit të përtypur, por bolusi ushqimor është më pak i dukshëm se normalisht, sepse ezofagu shfaqet i zgjeruar. Lopa nuk është vërejtur duke u ripërtypur. Ajo mban qëndim me kurriz të harkuar nga sipër dhe ka pamje që shpreh shqetësim. Temperatura në rektum është normale. Treguesi i pulsit është 52 pulsacione në minutë. Venat jugulare janë dukshëm të zgjeruara. Nyjet limfatike submandibulare dhe retropharyngeale janë dy deri tre herë më të mëdha se normalisht. Kontraksionet peristaltike të rumenit janë të rritura në numër (afro tre deri në katër cikle në minutë), por me forcë të ulur. Feçet janë të buta dhe përmbajnë një përqindje të lartë të fibrave të gjata, të patretura. Nga sonda ezofagale del vetëm një sasi të vogël gazi nga rumeni. Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Dilatimi i ezofagut (megaoesophagus)",
+      "Abscese retikulare",
+      "Limfosarkoma e timusit",
+      "Paraliza e faringut"
+    ],
+    "correct": 2,
+    "explanation": "Regurgitacioni, ezofagu i zgjeruar, limfonodet e zmadhuara dhe venat jugulare të fryra te një lopë e rritur janë tabllo e limfosarkomës me lokalizim timik/mediastinal."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-031",
+    "question": "Një lopë me moshë 5-vjeçe, e cila ka pjellë 1 muaj më parë dhe jepte 42 litra qumësht në ditë, paraqet ulje të theksuar të oreksit dhe rënie në mënyrë të qëndrueshme të rendiment gjatë 2 ditëve të fundit, deri në 22 litra qumësht në ditë. Lopa është vënë re se ka lëpirë objekte të tilla si muret dhe ijet e saj për periudha të gjata kohore. Temperatura në rektum është normale. Lopa ka një pamje të pikëlluar dhe me gropat e urisë (fossae paralumbale) të thelluara në përputhje me oreksin e zvogëluar. Lopa ka gjendje konstipacioni, ndërsa lopët e tjera në grup (me prodhim të lartë) defekojnë me feçe të buta. Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Zhvendosja e abomazit në anën e majtë",
+      "Gjendja ketonike e formës nervore (Acetonemia nervore )",
+      "Retikuliti traumatik",
+      "Osteomalacia"
+    ],
+    "correct": 1,
+    "explanation": "Lëpirja e vazhdueshme e mureve, rënia e shpejtë e qumështit dhe konstipacioni te një lopë me prodhim të lartë një muaj pas pjelljes janë tipare të acetonemisë së formës nervore."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-032",
+    "question": "Një lopë me moshë 6-vjeçe, paraqitet me histori 2 javore të uljes së oreksit dhe humbjes së dukshme të peshës së trupit. Lopa ka pjellë 2 muaj më parë. Temperatura në rektumit është në kufirin e sipërm të normës, 39.4 °C. Mukozat e konjuktivave dhe të gojës janë pak të zbehta. Ritmi i punës së zemrës është 70 rrahje në minutë. Denduria e frymëmarrjes është 24 akte frymëmarrëse në minutë dhe në auskultim të toraksit nuk dëgjohen zhurma jonormale në frymëmarrje. Tkurrjet peristaltike të rumenit janë të rralla dhe të dobëta në forcë (hipotoni). Lopa defekon rrallë, por feçet janë normale. Lopa bën përpjekje të shpeshta për të urinuar, por zakonisht urinon vetëm sasi të vogla urine të turbullt, e cila përmban dhe sasi të vogla qelbi. Lopa kundërshton kontrollin rektal, i cili kur realizohet zbulon trashjen e murit të fshikëzës dhe të ureterëve. Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Cistiti kataral",
+      "Pielonefriti",
+      "Tumori i fshikzës së urinës",
+      "Endometriti kronik"
+    ],
+    "correct": 1,
+    "explanation": "Urinimi i shpeshtë me urinë të turbullt e me qelb dhe trashja e ureterëve në kontroll rektal konfirmojnë pielonefritin."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-033",
+    "question": "Një grup prej 40 viçash të mbajtur në regjim stallor, me moshë 4 – 6 muajsh paraqiten me lezione të shumta të lëkurës me diametër 2 - 6 cm, të shpërndarë në të gjithë trupin, por veçanërisht në kokë dhe në qafë. Lezionet janë sipërfaqësore, të thata, me ngjyrë të bardhë, alopecike, me përmbajtje luspash dhe që nuk kruhen (jopruritike ). Lëkura e prekur nuk është e trashur. Në gjykimin tuaj, viçat mundet të vuajnë nga:",
+    "answers": [
+      "Infestimi nga morrat (pedikuloza )",
+      "Zgjeba korioptike",
+      "Zgjeba sarkoptike",
+      "Trikofitoza"
+    ],
+    "correct": 3,
+    "explanation": "Lezionet e thata, të bardha, alopecike e me luspa, jopruritike, te viçat në stallë janë tipike për trikofitozën (dermatofitozën)."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-034",
+    "question": "Kur zgjodhi delet në muajin tetor për të mbajtur për sezonin e ri të mbarështimit, një klient që ka dele gjen 10 krerë nga 700 dele të reja, me kondicion trupor të dobët. Në përballje me një dele të moshës 4 vjeçe të kësaj tufe konstatohet dobësimi trupor tipik i ankesës së klientit. Delja ka mbulesën e trupit jo uniforme, me lesh të rrallë dhe në pjesën e pasme të ndotur nga feçet. Temperatura rektale është normale. Sytë i duken të futur në orbita dhe kjo mendohet të jetë e shkaktuar nga mungesa e dhjamit intraorbital. Mukozat e kontrollueshme duken të zbehta. Në gjykimin tuaj, problemi te delet e këtij klienti lidhet me:",
+    "answers": [
+      "Fascioliazën subakute",
+      "Paratuberkulozin",
+      "Pneumoninë supurative kronike",
+      "Dhëmbë molarë të dobët (mangët)"
+    ],
+    "correct": 1,
+    "explanation": "Humbja progresive e peshës me mukoza të zbehta dhe ndotje fekale, në pak individë të një tufe të madhe, tregon paratuberkuloz."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-035",
+    "question": "Në fund të verës kërkohet konsultë për 6 dele nga 95 krerë të një tufe, të cilat janë me temperaturë të rritur deri 42.0 °C. Delet paraqiten të deboluara, qëndrojnë si të ngrira dhe padëshirë për të lëvizur. Ato kanë marrë pozicion qëndrimi me kurriz të përkulur nga sipër dhe mbajnë qafën e zgjatur përpara me kokën e ulur poshtë. Disa dele duken me edema në fytyrë dhe në veshë. Shumica e tyre janë me dispne. Në buzë dhe në pasqyrën e hundës dallohen plagë si gërryerje të mukozës dhe lëkurës. Delet kanë salivacion të shtuar dhe rrjedhje seroze deri në mukopurulente nga hundët. Në lëkurën e fytyrës, të gojës dhe të zonës së kurorës së thundrave dallohet hiperemi e theksuar. Gjuha dallohet që është e enjtur. Në gjykimin tuaj, delet mundet të vuajnë nga:",
+    "answers": [
+      "Afta epizootike",
+      "Ektima kontagioze",
+      "Gjuha blu",
+      "Dermatiti fotosensitizues"
+    ],
+    "correct": 2,
+    "explanation": "Në fund të verës, edema e fytyrës, erozionet e buzëve, gjuha e fryrë dhe hiperemia e kurorës së thundrës janë tabllo e gjuhës blu."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-036",
+    "question": "Një dash me moshë 18 muaj, i rritur në shtëpi paraqitet me një ënjtje të madhe dhe të fortë nënlëkurore, poshtë këndit të mandibulës së djathtë e cila është parë nga fermeri 2 javët e fundit. Ënjtja nuk është zvogëluar në masë pavarësisht trajtimeve 4 ditore me prokain penicilin. Kontrollet klinike nuk kanë zbuluar lezione të tilla në lëkurë në deshët e tjerë të grupit. Në gjykimin tuaj, dashi mundet të vuajë nga:",
+    "answers": [
+      "Aktinobaciloza",
+      "Abscesi i thellë",
+      "Flebiti perivaskular",
+      "Limfoadeniti kazeoz (CLA )"
+    ],
+    "correct": 3,
+    "explanation": "Ënjtja e fortë, e izoluar, që nuk i përgjigjet penicilinës, në rajonin e nyjeve limfatike, është limfadenit kazeoz nga Corynebacterium pseudotuberculosis."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-037",
+    "question": "Një mbarështues delesh ankohet se gjatë vitit të kaluar njëri nga deshët pas sforcimeve gjatë ndërzimit mezi mbushej me frymë dhe tani kjo gjendje me hyperpnoe i ndodh edhe në qetësi. Fermeri gjithashtu raporton për ulje të kondicionit trupor të dashit gjatë muajve të fundit. Ekzaminimet klinike tregojnë intolerancë ndaj ushtrimeve fizike të shprehur me rritjen e dendurisë dhe thellësisë së frymëmarrjes, me përpjekje për frymëmarrje të tipit abdominal, me zgjatje të qafës përpara, me uljen e kokës poshtë, si dhe me frymëmarrje me gojë të hapur. Nga hunda vërehen rrjedhje të pakta muko-purulente. Dashi ka temperaturë normale. Gjatë askultimit (edhe pse zhurmat e frymëmarrjes janë të rritura në volum), nuk dëgjohen zhurma kërcitëse apo fishkëllyese. Herë pas here dashi manifeston kollë të thatë, pa atake dhe jo të dhimbshme. Nuk konstatohen shenja të tjera klinike jonormale. Në gjykimin tuaj, dashi mundet të vuajë nga:",
+    "answers": [
+      "Infeksion nga virusi Maedi-visna (MVV )",
+      "Abscesi laringeal ose faringeal",
+      "Adenomatoza pulmonare e deleve (SPA )",
+      "Pneumonia supurative kronike"
+    ],
+    "correct": 2,
+    "explanation": "Dispnea progresive pa temperaturë, pa rale dhe me humbje peshe te dashi i rritur është tabllo e adenomatozës pulmonare (SPA)."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-038",
+    "question": "Një qengj mashkull i kastruar me moshë 8 ditësh, paraqet i dobët dhe me shqetësime shëndetësore. Qengji duket se është shumë i lodhur dhe me mungesë oreksi në 2 ditët e fundit. Qengji është në gjendje më të dobët dhe më i vogël se binjaku i tij. Temperatura rektale është dukshëm nën-normë, 38.2 °C. Ritmi i punës së zemrës arrin 90 rrahje për minutë. Mukozat e kontrollueshme janë të kongjestionura. Denduria e frymëmarrjes është e rritur në 40 akte frymëmarrëse për minutë. Kërthiza dhe zona rreth saj qëndron e lagur. Palpimi abdominal tregon për mbushje me gaze të abomazit dhe të zorrëve të holla. Delja nënë nuk tregon shenja të mastitit për të justifikuar gjendjen e keqe të qengjit. Në gjykimin tuaj, gjendja e dobët e qengjit lidhet me:",
+    "answers": [
+      "Nekrobacilozën e mëlçisë",
+      "Trikobezoarët",
+      "Peritonitin pas infeksionit umbelikal",
+      "Urachusin e infektuar"
+    ],
+    "correct": 2,
+    "explanation": "Kërthiza e lagur me abdomen të fryrë, temperaturë nën normë dhe dobësi te qengji 8-ditësh tregon peritonit nga infeksioni umbilikal."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-039",
+    "question": "Një dele më fytyrë të bardhë, e cila kullot në një lëndinë paraqitet me kokë dhe veshë të ënjtur dhe shumë edematoze. Shenjat klinike tregojnë lotim të shtuar dhe pjesë të lëkurës jo të pigmentuar edematoze dhe shumë të ndjeshme. Në vende të ndryshme nga lëkura edematoze ka rrjedhje lëngjesh të ngajshme me serumin. Temperatura rektale është normale. Në gjykimin tuaj, delja mundet të vuajë nga:",
+    "answers": [
+      "Gjuha blu",
+      "Sëmundja koka e madhe (infeksioni nga Clostridium chauveoi)",
+      "Fotosensitizimi",
+      "Pickimi nga gjarpëri, grerëzat, etj."
+    ],
+    "correct": 2,
+    "explanation": "Edema dhe ndjeshmëria vetëm në lëkurën e papigmentuar të kokës, pa temperaturë, janë tipike për fotosensitizim."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-040",
+    "question": "Një viç me moshë 5 muajsh, i vendosur në regjim stallor 2 javë më parë ka filluar të manifestojë disa probleme shëndetësore. Viçi paraqet vështirësi në frymëmarrje (dispne ) dhe qëndron me qafë të zgjatur përpara, me kokën e ulur poshtë dhe me gjuhë të zgjatur jashtë gojës. Temperatura në rektum është 41.1 °C. Nga hunda dhe nga sytë nuk ka sekrecione të dukshme. Mukozat e kontrollueshme janë të kongjestionuara. Denduria e frymëmarrjes është e rritur në 56 akte frymëmarrëse në minutë. Në auskultimin e mushkërisë dëgjohen zhurma të reduktuara “kërcitëse” në pjesët oroventrale dhe akoma më pak në rajonet caudodorsale. Nga pjesa tjetër e ekzaminimit klinik nuk fitohet ndonjë e dhënë me interes. Pas trajtimit 3-ditor me antibiotikë, gjendja e viçit përkeqësohet më tej. Ai tani duket shumë i stresuar me flegrat e hundës të zgjeruara dhe me frymëmarrje të theksuar të tipit abdominal. Herë pas here dëgjohet dhe një rënkim i zgjatur në frymënxjerrje. Në gjykimin tuaj, viçi mundet të vuajë nga:",
+    "answers": [
+      "Bronkiti parazitar (Dictiokaulus viviparus)",
+      "Pastereloza",
+      "Infeksioni hiperakut BRSV (pasuar me infeksion dytësor bakterial)",
+      "Laringiti nekrotik"
+    ],
+    "correct": 2,
+    "explanation": "Dispnea e rëndë me temperaturë shumë të lartë, pa sekrecione, dhe përkeqësimi pavarësisht antibiotikëve tregojnë infeksion hiperakut BRSV me infeksion dytësor."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-041",
+    "question": "Një dash me moshë 4 vjeçar paraqitet me histori të kolapsit kur stresohet si p.sh, kur i drejtohet qeni që ruan delet. Dashi merr pozicion qëndrimi shtrirë mbi sternum, me qafën e zgjatur dhe kokën e shtrirë përtokë për rreth 10 minuta. Në këtë gjendje dashi nuk mund të ngrihet në këmbë edhe nëse nxitet, por do të ngrihet më vonë pa u ndihmuar dhe do të duket normal. Anomalitë në qëndrim përfshijnë ataksinë e gjymtyrëve të pasme të cilat e ruajnë forcën muskulare, por nuk janë në harmoni me gjymtyrët e para, pasi mbahen në pozicion me hapje më të gjerë anash. Anrmalitë në ecje janë më të shprehura kur kafsha detyrohet të eci në dishezë apo të kthehet në kënde të drejta. Në raste të tilla kafsha zakonisht lëviz duke u hedhur me dy të gjymtyrët e pasme. Në gjykimin tuaj, dashi mundet të vuajë nga:",
+    "answers": [
+      "Defiçienca e zinkut",
+      "Keqformime të vertebrave cervikale",
+      "Atrofi e trurit të vogël",
+      "Sëmundja e muskulit të bardhë"
+    ],
+    "correct": 1,
+    "explanation": "Ataksia e pjesës së pasme me forcë muskulore të ruajtur dhe kolaps nën stres te dashi tregon kompresion medular nga keqformime të vertebrave cervikale."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-042",
+    "question": "Një lopë me moshë 3-vjeçare paraqitet me histori 2 mujore të humbjes së peshës dhe prani të diarresë, pavarësisht trajtimit me antihelmintikë nga fermeri. Lopa ka pjellë 3 muaj më parë dhe viçi nuk ka patur rritje të mirë. Temperatura në rektum është normale. Asnjë shenjë klinike e rëndësishme nuk konstatohet, përveç diarresë profuse pa njolla gjaku dhe pa prani të mukusit. Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Paratuberkulozi",
+      "Fasciolaza kronike",
+      "Infeksione virale kronike (BVD/MD )",
+      "Salmoneloza kronike"
+    ],
+    "correct": 0,
+    "explanation": "Humbja e peshës me diarre profuze pa gjak e pa mukus, rezistente ndaj antihelmintikëve, është tabllo klasike e paratuberkulozit."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-043",
+    "question": "Gjatë natës, një dem me moshë 9-muajsh (360 kg), paraqet një ënjtje shumë të madhe në pjesën ventrale të abdomenit, e cila shtrihet nga procesi ksifoidal e deri te skrotumi. Në palpim (duke ushtruar presion me gishta ) ndihet prania e grumbullimit të lëngjeve. Demi shfaqet i shqetësuar dhe shpesh adopton një qëndrim me bazë të gjerë duke i vendosur gjymtyrët e pasme më të spostuara anash se normalisht. Ai ka temperaturën e rektumit në normë, 38.5 °C, oreksin normal dhe rrjedhje normale te urinës. Në qimet prepuciale ka shumë grimca rëre. Ekzaminimi rektal nuk zbulon anomali. Në zonën e mesit të ënjtjes lëkura duket si e thatë dhe ka filluar të plasaritet. Në gjykimin tuaj, demi mundet të vuajë nga:",
+    "answers": [
+      "Hernie abdominale",
+      "Ruptura e penisit e pasuar me hematomë",
+      "Balanopustiti infektiv",
+      "Celuliti (nga plagët e krijuara nga injeksionet ne murin ventral të abdomenit)"
+    ],
+    "correct": 1,
+    "explanation": "Ënjtja e madhe ventrale me lëngje te një dem i ri, me urinim normal dhe pa temperaturë, tregon rupturë të penisit me formim hematome."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-044",
+    "question": "Pas një nate vjeshte me stuhi, një fermer kërkon ndihmë urgjente për një nga lopët e tij me moshë 10-vjeçe që ka pjellë 36 orë më parë. Lopa qëndron shtrirë në pazicion lateral. Lopa mbarështohet në kullotë me një grup lopësh të tjera që pjellin kryesisht në verë, të cilat nuk marrin asnjë ushqim plotësues përveç kashtës. Lopa u gjet nga fermeri e shtrirë në pozicion në brinjë (lateral) dhe shumë e egërsuar. Në momantin kur mbërrini ju lopa duket e qetë, por gjatë ekzaminimit klinik rifillojnë reagimet agresive. Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Tetania hipomagnezemike",
+      "Hipokalcemia akute",
+      "Helmimi nga plumbi",
+      "Listerioza"
+    ],
+    "correct": 0,
+    "explanation": "Shtrirja laterale me agresivitet dhe hiperestezi te një lopë në kullotë pa suplement, pas një nate me stuhi, është tetani hipomagnezemike."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-045",
+    "question": "Në fundin e stinës së verës një dash paraqitet me probleme të rënda respiratore, me kokën e ulur poshtë dhe qafën e zgjatur përpara. Denduria e frymëmarrjes te dashi është e rritur mbi 90 akte frymëmarrëse për minutë dhe e shoqëruar me zhurma të dallueshme inspirative (zhurma që dëgjohen deri 9 metër larg). Flegrat e hundës janë të zgjeruara dhe goja e hapur me gjuhën të dalë gjysëm jashtë. Nga goja duken rrjedhje të shtuara pështyme (hipersalivacion) të cilat e mbajnë të lagur zonën rreth gojës dhe nofullës së poshtmë. Temperatura rektale është 40.2 °C. Mukozat e kontrollueshme duken cianotike. Dëgjimi mbi laring evidenton zhurma “kërcitëse” që transferohen mbi të gjithë fushën e mushkërisë. Ritmi i punës së zemrës është i rritur në 120 rrahje për minutë. Në gjykimin tuaj, dashi mundet të vuajë nga:",
+    "answers": [
+      "Kondriti laringeal",
+      "Trupa të huaj në laring",
+      "Zmadhimi i nyjeve limfatike rajonale",
+      "Absces faringeal"
+    ],
+    "correct": 0,
+    "explanation": "Zhurmat inspiratore shumë të forta, cianoza dhe salivacioni te dashi në fund të verës tregojnë kondrit laringeal me ngushtim të rrugës së ajrit."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-046",
+    "question": "Në mesin e stinës së vjeshtës shqetësimet e një fermeri janë për disa probleme të grupit prej 64 viçash të moshës 9 - 12 muajsh. Fermeri mbarështon viça për majmëri dhe këtë grup e ka blerë në tregjet e ndryshme gjatë 3 javëve të fundit. Kollitja e shpeshtë është dëgjuar në grupin e kafshëve gjatë javës së kaluar. Fermeri ka zgjedhur dy kafshë me oreks të dobët dhe me rrjedhje purulente nga sytë dhe hundët për ekzaminim më të hollësishëm veterinar. Ekzaminimi klinik zbulon gjendjen me temperaturë (përkatësisht 40.8 dhe 41.1 °C ). Denduria e frymëmarrjes është rritur dhe auskultimi i toraksit evidenton praninë e tingujve kërcitës (ronke të thata ) të cilët duket se transferoheshin nga rrugët e sipërme të frymëmarrjes. Inspektimi vizual i pjesës tjetër të grupit të kafshëve zbulon një numër të konsiderueshëm viçash me rrjedhje mukopurulente nga sytë dhe hundët, si dhe frymëmarrje të vështirësuar (takipnoe). Zgjidhen dhe ekzaminohen edhe gjashtë kafshë të tjera dhe të gjitha kanë temperaturën rektale > 40.5 °C. Në gjykimin tuaj, viçat mundet të vuajnë nga:",
+    "answers": [
+      "Rhinotrakeiti infektiv i gjedht (IBR)",
+      "Pastereloza",
+      "Gjuha blu",
+      "Infeksioni BRSV"
+    ],
+    "correct": 0,
+    "explanation": "Temperatura shumë e lartë, rrjedhjet mukopurulente okulare e nazale dhe kolla te viçat e sapoblerë e të përzier janë tabllo e rinotrakeitit infektiv (IBR)."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-047",
+    "question": "Një dem shumë i vlefshëm me moshë 5 vjeç, nuk ka mundur fizikisht të ndërzejë gjashtë lopë të paraqitura për gjatë 4 javëve të fundit. Ai ka ereksion, realizon kërcimin, por nuk mundet të realizojë penetrimin. Demi kishte ndërzyer më parë lopët në mënyrë të suksesshme për tre sezone të mbarështimit, madje ka qenë rezultativ edhe deri 10 muaj para ekzaminimit. Aktualisht gjatë kontrollit klinik, demi duket i shëndetshem dhe vigjilent. Ai paraqitet me trup në gjendje të shkëlqyer dhe me oreks normal. Temperatura në rektum është, 38.5 °C. Demi defekon sasi normale të feçeve, por urinën e derdh pothuajse vazhdimisht nga prepuciumi. Nuk ka shenja të kolikave, të tenesmave ose të lëvizjes lartë e poshtë të bishtit. Tonusi anal dhe i bishtit, si dhe ndjeshmeria e lëkurës në zonën perineale janë normale. Nuk ka anomali të organeve gjenitale të jashtme. Ekzaminimi nëpërmjet rektumit zbulon fshikëzën e urinës dukshëm të zmadhuar që shtrihet kranialisht për më shumë se 40 cm nga hyrja pelvike. Ekzaminimi me ultratinguj tregon fshikzën e zmadhuar dhe që përmban sasi të rritur precipitatesh. Nuk konstatohet pulsim në uretrën pelvike. Ekzaminimi i menjëhershëm mikrosopik i tre ejakulateve nuk zbulon lëvizshmëri të spermatozoidëve. Strishot e përgatitura nga sperma nuk tregojnë asnjë spermatozoid të gjallë, por 51 % janë me koka të shkëputura, 8 % me pjesë të përkulura të mesit dhe 11 % janë me bishta të përkulur. Në gjykimin tuaj, demi mundet të vuajë nga:",
+    "answers": [
+      "Balanopustit",
+      "Urolithiazis",
+      "Pielonefrit",
+      "Dëmtime të nervit pelvik"
+    ],
+    "correct": 3,
+    "explanation": "Fshikëza e zmadhuar me pikim urine, mungesë pulsimi në uretrën pelvike dhe pamundësi penetrimi tregojnë dëmtim të nervave pelvikë."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-048",
+    "question": "Një qengj femër në kondicion të mirë trupor (vlerësuar me 3.5; shkalla 1 - 5) paraqitet me fillim të papritur duke e tërhequr zvarrë njërën nga gjymtyrët e pasme. Gjatë pyetjeve fermeri shprehet se te qengji është bërë një injeksion intramuskular në këmbën e pasme 2 ditë para se ai të behëj i çalë. Qengji është i gjallë, vigjilent dhe ka oreks të mirë. Në gjymtyrën e prekur tregon mungesë të ndjeshmërisë dhe në ecje e tërheq thundrën mbi sipërfaqen dorsale. Në qëndrim qengji e mbështet gjymtyrë në tokë me sipërfaqen dorsale të artikulacionit metatarsofalangeal. Kocka metatarsale duket sikur është shumë e zgjatur. Asnjë anormalitet tjetët nuk u zbulua në kontrollin e plotë klinik. Në veçanti asnjë lezion i gjymtyrës apo artikulacioneve nuk është gjetur si përgjegjës i qëndrimit jonormal të kësaj gjymtyre. Në gjykimin tuaj, qengji mundet të vuajë nga:",
+    "answers": [
+      "Luksacion i artikulacionit metatarsofalangeal",
+      "Artit septik i artikulacionit metatarsofalangeal",
+      "Neuropatia peroneale (pasojë e injektimeve perineurale me substanca irrituese )",
+      "Lezione në palcën e kurrizit (sektori T – L ) 2 3"
+    ],
+    "correct": 2,
+    "explanation": "Tërheqja e thundrës mbi sipërfaqen dorsale pas një injeksioni intramuskular në kofshë është neuropati peroneale nga dëmtimi perineural."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-049",
+    "question": "Një mëshqerrë e moshës 2-vjeçare, paraqitet me zona të ënjtura (edema ) të dukshme mirë në rajonin submandibular, në pjesës ventrale të gjoksit dhe të gjymtyrëve të përparme, gjatë 3 javëve të fundit. Temperatura në rektum është normale. Mëshqerra ka denduri të rritur të frymëmarrjes (54 akte frymëmarrëse në minutë) me kollitje të shpeshtë, por pa sekrecione. Auskultimi i toraksit zbulon dëgjueshmëri të zvogëluar të zhurmave normale të mushkërisë dhe rezonancët të zvogëluar të tingujve në perkutimin e të tretës ventrale, nga të dy anët e gjoksit. Tonet e zemrës mund të dëgjohen vetëm nga ana e majtë e gjoksit. Ritmi i punës së zemrës është 90 rrahje në minutë. Pulsi është i rregullt. Venat jugulare janë të zgjeruara dukshëm. Nuk ka çalim dhe nuk ka zmadhim të palpueshëm të nyjeve limfatike sipërfaqësore. Kontrolli hematologjik afron vlera normale për numrin e përgjithshëm të eritrociteve (7.6 x 106 /ml nga norma 5 – 9 x 106/ml) dhe të hemoglobinës (11.2 g/dl nga norma 8 – 14 g/dl). Numri i qelizave të bardha ishte 5.1 x 103 /ml nga norma 4 – 10 x 103 /ml) dhe përbëhej nga 58 % neutrofile dhe 36 % limfocite. Evidentohet hipoalbuminemi dhe hipoglobulinemi e moderuar (përkatësisht 2.4 g/dl dhe 2.93 g/dl). Përqendrimi i AST është pak i rritur (147 UI/L nga norma 53 - 105 UI/L). Në gjykimin tuaj, mëshqera mundet të vuajë nga:",
+    "answers": [
+      "Pneumoni ose pleuropneumoni qelbëzore kronike",
+      "Limfosarkoma e timusit",
+      "Kardiomiopatia dilatative",
+      "Hipoproteinemia (Sëmundje kronike të mëlçisë)"
+    ],
+    "correct": 1,
+    "explanation": "Edemat ventrale, tonet e zemrës vetëm nga e majta, matiteti ventral dypalësh dhe hipoproteinemia te një mëshqerrë e re janë tabllo e limfosarkomës timike."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-050",
+    "question": "Disa qengja kanë shfaqur vështirësi për t’u ngritur në këmbë dhe më pas kur çohen bëjnë ecje të sforcuar. Qengjat janë me moshë 4 muajsh dhe kanë shfaqur simptoma “përtese” që kur ishin 6 javësh. Të gjithë qengjat kanë të prekur një ose të dy artikulacionet e gjunjëve, të cilët paraqiten të ënjtur dhe kanë grumbulluar lëngje. Kapsula e artikulacionit është e trashur deri në 1 cm dhe kjo krijon pengesë fizike në lëvizjen normale të gjurit. 4 nga 6 qengjat e prekur kanë edhe enjtje bilaterale në artikulacionet karpale të shoqëruara dhe me zmadhim të nyjeve limfatike prescapulare. Në gjykimin tuaj, qengjat mundet të vuajnë nga:",
+    "answers": [
+      "Rakiti",
+      "Osteomalacia",
+      "Endokarditi bakterial",
+      "Poliartriti infektiv (Erysipelothrix rhusiopathiae )"
+    ],
+    "correct": 3,
+    "explanation": "Artritet e shumta me kapsulë të trashur te qengjat që nga mosha 6-javëshe janë tipike për poliartritin nga Erysipelothrix rhusiopathiae."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-051",
+    "question": "Në stinën e dimrit një femer ankohet për mëshqerën e tij me moshë 9-muajshe dhe me peshë 220 kg, sepse ka 3 ditë me mungesë oreksi dhe vazhdon të jetë me timpani të moderuar. Meshqerra paraqitet në qëndrim me këmbë të hapura dhe ecën pa dëshirë. Ecjen e realizon me gjymtyrët e shtrira apo si “të ngrira” dhe bishtin e mban larg pjesës së pasme me nje rigjiditet të konsiderueshëm. Mëshqerra paraqitet me pamje të shqetësuar me veshët e ngritur lart dhe me flegrat e hundës të zmadhuara. Qepalla e tretë është më e dukshme se normalisht. Nga goja ka sekretim të vazhdueshëm të pështymës dhe nuk është e mundur t’i hapet goja për ta kontrolluar. Temperatura në rektum është normale. Ritmi i punës së zemrës është 94 në minutë dhe denduria e frymëmarrjes 24 akte frymëmarrëse në minutë. Asnjë kontraksion i rumenit nuk dëgjohet për mbi 3 minuta auskultim. Në gjykimin tuaj, mëshqera mundet të vuajë nga:",
+    "answers": [
+      "Trauma në kolonën vertebrale (C – C ) 2 6",
+      "Meningoencefaliti bakterial",
+      "Helmimi nga plumbi",
+      "Tetanozi"
+    ],
+    "correct": 3,
+    "explanation": "Qëndrimi i ngurtë, bishti i ngritur, qepalla e tretë e dukshme, trizmusi dhe atonia e rumenit pa temperaturë janë shenja klasike të tetanozit."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-052",
+    "question": "Një viç me moshë 4 muajsh, që ushqehet me qumësht nga gjiri i lopës, po manifeston çalim të theksuar (në shkallën 9 nga 10) me kohëzgjatje prej 3 javësh. Te viçi vërehet dhe ënjtje e indeve të buta mbi rajonin distal metatarsal të artikulacionit metatarso-falangeal (të pengojës) në gymtyrën e pasme të majtë. Viçi është rritur mirë dhe është në gjendje kondicioni të mirë (kondicioni i vlerësuar 3.5; shkalla 1 – 5). Temperatura në rektum është 39.2 °C. Zona e ënjtur është e nxehtë dhe e dhimbshme dhe shtrihet përafërsisht 3 cm përtej zonës proksimale të artikulacionit të pengojës. Nuk ka tregues të grumbullimit të eksudatit në artikulacion. Limfonodula popliteale nuk mund të palpohet. Nuk ka nyje të tjera limfatike të ënjtura. Nuk evidentohet asnjë anomali tjetër e rëndësishme klinike. Në gjykimin tuaj, viçi mundet të vuajë nga:",
+    "answers": [
+      "Fraktura e kockës së tretë metatarsale",
+      "Infeksioni septik i artikulacionit metatarso-falangeal",
+      "Bursiti septik e artikulacionit metatarso-falangeal",
+      "Tendovaginit septik"
+    ],
+    "correct": 3,
+    "explanation": "Ënjtja e nxehtë që shtrihet proksimalisht përgjatë tendinit, pa eksudat në artikulacion, tregon tendovaginit septik."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-053",
+    "question": "Një viç me moshë 3-javësh u gjet një mëngjes nga fermeri me çalim nga gjymtyra e përparme e djathtë, me fillim të papritur dhe me ënjtje të artikulacionit të bërrylit. Fermeri dyshoi për një dëmtim nga vrapimi i tij me grupin e lopëve, por megjithatë nuk vendosi t’i injektojë oxytetracyclinë me veprim të gjatë në dozë 20 mg/kg, sipas rekomandimit nga ju dha në telefon. Gjendja e viçit u përkeqësua dhe tani (3 javë më vonë) ju prezantoheni me viçin. Viçi është i gjallë dhe vigjilent, por vazhdon të jetë i çalë (shkalla 9 nga 10) nga gjymtyra e përparme e djathtë. Ai tani është i çalë edhe nga gjymtyra e pasme e majtë. Temperatura në rektum është 39.7 °C. Mukozat e kontrollueshme shfaqen me pamje normale. Artikulacioni i djathtë i bërrylit është i nxehtë, i ënjtur dhe i dhimbshem edhe në palpimin e lehtë. Nyja limfatike preskapulare e djathë është e zmadhuar dukshëm. Në kontrollin e artikulacionit metatarso-falangeal të majtë, artikulacioni është i nxehtë, i ënjtur dhe i dhimbshëm. E zmadhuar paraqitet dhe nyja limfatike popliteale e anës së majtë. Në gjykimin tuaj, viçi mundet të vuajë nga:",
+    "answers": [
+      "Difekt i lindur",
+      "Hipovitaminoza A",
+      "Acidoza metabolike",
+      "Poliartriti septik"
+    ],
+    "correct": 3,
+    "explanation": "Përfshirja progresive e disa artikulacioneve me limfonode rajonale të zmadhuara te viçi i vogël është poliartrit septik me origjinë hematogjene."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-054",
+    "question": "Një qengj me moshë 8 javësh paraqitet me kondicion trupor të dobët pas një periudhe me diarre dhe humbjes së shpejtë të peshës trupore. Në grupin ku bën pjesë qengji ka pasur dhe një numër të madh qengjash të tjerë që kishin diarre 3 javë më parë. Ata u diagnostikuan me kokcidiozë dhe u trajtuan me diklazuril. Momentalisht qengji është në gjendje të deboluar, i dehidratuar dhe shpesh qëndron në pozicion urinimi. Temperaturën rektale e ka normale. Binjaku i tij është i shëndetshëm dhe po rritet mirë. Në gjykimin tuaj, qengji mundet të vuajë nga:",
+    "answers": [
+      "Listerioza",
+      "Enteriti bakterial",
+      "Kequshqyerja",
+      "Nefroza"
+    ],
+    "correct": 3,
+    "explanation": "Qëndrimi i përsëritur në pozicion urinimi me dehidratim pas trajtimit me diklazuril tregon dëmtim tubular renal - nefrozë."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-055",
+    "question": "Një mëshqerrë me moshë 18-muajshe paraqet papritur nofullën e varur, gjuhën e zgjatur dhe të dalë jashtë gojës, si dhe salivacion të shtuar. Mëshqerra has vështirësi të konsiderueshme për të përtypur dhe gëlltitur ushqimin. Mëshqerra është mbajtur në regjim stallor dhe kjo gjendje nuk është vërejtur një ditë më parë. Në gjykimin tuaj, mëshqera mundet të vuajë nga:",
+    "answers": [
+      "Fraktura e mandibulës",
+      "Gjuha e drunjtë (infeksion nga Actinobacillus lignieresii)",
+      "Nofulla me gungë (infeksion nga Actinomyces bovis)",
+      "Listerioza"
+    ],
+    "correct": 3,
+    "explanation": "Paraliza e papritur e nofullës me gjuhë të varur dhe salivacion te një mëshqerrë në stallë tregon formën nervore të listeriozës me dëmtim të nervave kranialë."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-056",
+    "question": "2 javë pas një lindjeje të vështirë (dy viça të paraqitur në të njëjtën kohë) të korrigjuar nga vetë fermeri, një lopë me moshë 6 vjeçe, paraqitet me shqetësime serioze të shëndetit. Lopa ishte normale ditët e para por më pas ajo pati ulje të theksuar të oreksit dhe tani të dy viçat po ushqehen artificialisht për shkak të rendimentit të ulët të qumështit. Lopa ka marrë dy trajtime 5 ditore me antibiotikë (amoxicillin + acid klavulanik dhe më pas oksitetraciklinë), por përmirësimi ka qenë i pakët. Temperatura në rektum tani është 38.4 °C. Lopa qëndron me kurriz të harkuar nga sipër dhe ka një shprehje të dhimbshme të fytyrës. Mukozat e dukshme paraqiten të zbehta dhe lopa është e dehidratuar (niveli 5 – 7 %). Ritmi i punës së zemrës është 96 rrahje në minutë. Abdomeni paraqitet i zmadhuar, në kundërshtim me oreksin e zvogëluar. Tkurrjet peristaltike të rumenit dëgjohen të dobëta dhe të rralla (me vetëm një cikël në 2 minuta ). Në kontrollin rektal konstatohen sasi të pakta feçesh, me konsistencë të fortë (si të thara ). Mitra gjendet e pozicionuar përtej hyrjes së legenit. Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Peritoniti septik i gjithësuar (nga ruptura e mitrës)",
+      "Retikuloperitoniti traumatik",
+      "Endometriti septik",
+      "Torsioni i zorrëve"
+    ],
+    "correct": 0,
+    "explanation": "Pamjaftueshmëria e antibiotikëve, abdomeni i zmadhuar, feçet e thata dhe mitra përtej hyrjes pelvike pas lindjes së vështirë tregojnë peritonit septik nga ruptura e mitrës."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-057",
+    "question": "Një dem me moshë 20 muaj paraqet një timpani të rëndë e cila filloi papritur. Demi i përket një grupi prej 120 bagëtish në majmëri që ushqehen me racione ushqimore për prodhimtari të lartë që përfshin dhe gluten misri dhe patate ad libitum. Demi qëndron me qafën e shtrirë përpara dhe me kokën të ulur poshtë. Demi ka salivacion të shtuar dhe herë pas here kollitet duke nxjerrë rreth 200 ml pështymë. Në gjykimin tuaj, demi mundet të vuajë nga:",
+    "answers": [
+      "Tërbimi",
+      "Ngushtimi i ezofagut (neoformacione )",
+      "Obstruksioni i ezofagut",
+      "Acidoza klinike laktike"
+    ],
+    "correct": 2,
+    "explanation": "Timpania e papritur me salivacion dhe kollitje me nxjerrje pështyme te kafsha që ushqehet me patate tregon obstruksion të ezofagut."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-058",
+    "question": "Një dem me moshë 1-vjeçare, paraqitet me një lezion të vetëm të ngritur mbi lëkurë, me formë të rrumbullakët dhe me përmasa të mëdha (me diametër 50 cm) në zonën e qafës, i cili është i pranishëm për më shumë se 6 muaj. Lezioni është me ngjyrë gri, i fortë në konsistencë, i përbërë nga epiteli i keratinizuar dhe me çarje të thella. Në sipërfaqe të lezionit ka filluar dhe një infeksion bakterial dytësor që prodhon aromë të keqe (shumë të rëndë). Demi nuk ka temperaturë, është vigjilent, me oreks normal dhe në gjendje të mirë trupore. Leziona të tilla të ngjashme të lëkurës në gjoks ka dhe në dy nga 30 viçat e të njëjtit grup, por ato janë me diametër më të vogël (4 - 6 cm). Në gjykimin tuaj, viçat mundet të vuajnë nga:",
+    "answers": [
+      "Papillomatoza (Fibropapilloma )",
+      "Limfosarkoma e lëkurës",
+      "Tuberkulozi i lëkurës",
+      "Dermatofiloza e formës së rëndë"
+    ],
+    "correct": 0,
+    "explanation": "Masa e madhe, e ngritur, e keratinizuar në qafë te kafshët e reja, me lezione të ngjashme më të vogla te shokët e grupit, është fibropapillomatozë."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-059",
+    "question": "Një viç me moshë 10-ditësh dhe me peshë 45 kg paraqitet në gjendje të kolapsuar dhe me diarre të ujshme, me kohëzgjatje prej 3 ditësh. Viçi është indiferent dhe shumë i dobët pavarësisht trajtimit me një solucion rehidrues që i është dhënë nga goja dy herë në ditë nga fermeri. Sytë nuk janë shumë të futur në orbita dhe kohëzgjatja e rikthimit të lëkurës në pozicionin fillestar gjatë provës së dehidratimit është pothuaj normale. Nuk ka ndryshime të ngjyrës në mukoza dhe nuk i ka të injektuara enët episklerale. Temperatura në rektum është, 38.0 °C. Ritmi i punës së zemrës është 82 rrahje në minutë dhe denduria e frymëmarrjes është 30 akte frymëmarrëse në minutë. Kërthiza nuk duket të jetë e fryrë, si dhe nuk zbulohen shenja diareje dhe ënjtje të artikulacioneve të gjymtyrëve. Në gjykimin tuaj, viçi mundet të vuajë nga:",
+    "answers": [
+      "Acidoza metabolike",
+      "Infeksione nga Rota dhe Koronavirusët",
+      "Kolibakterioza septicemike",
+      "Meningiti qelbëzor"
+    ],
+    "correct": 0,
+    "explanation": "Kolapsi pa dehidratim të rëndë pas diarresë tregon acidozë metabolike, shkakun kryesor të ngordhjes te viçat me diarre."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-060",
+    "question": "Një fermer që mbarështon lopë për prodhim qumështi ankohet se një pjesë e madhe e lopëve të tij kanë lezione të mëdha të lëkurës me luspa, në sejcilën anë të bazës së bishtit (fossae perianale ). Lezionet janë bërë shumë më të përhapura gjatë muajit të fundit dhjetor. Lezionet nuk provokojnë kruarje (janë jopruritike) dhe nuk kanë eritremë të lokalizuar. Në gjykimin tuaj, lopët mundet të vuajnë nga:",
+    "answers": [
+      "Zgjeba sarkoptike",
+      "Infestime me morra",
+      "Zgjeba korioptike",
+      "Trikofitoza"
+    ],
+    "correct": 2,
+    "explanation": "Lezionet me luspa në të dy anët e bazës së bishtit, jopruritike, në dimër te lopët, janë tipike për zgjebën korioptike."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-061",
+    "question": "Në fund të stinës së vjeshtës, një fermer raporton ngordhjen e papritur të një lope me moshë 6- vjeçe, e cila kishte pjellë 6 javë më parë. Sipas fermerit, lopa ishte munduar shumë përpara ngordhjes dhe këtë e tregonin gjurmët e tokës së gërvishtur. Lopa ushqehej në kullotë duke e plotësuar me 2 kg ushqim të koncentruar në ditë por pa suplementë mineralo/vitaminikë. Në gjykimin tuaj, cila nga sëmundjet e mëposhtme mundet të ketë shkaktuar ngordhjen:",
+    "answers": [
+      "Tetania hipomagnezemike",
+      "Goditje nga rufeja",
+      "Plasja",
+      "Defiçienca vitaminike"
+    ],
+    "correct": 0,
+    "explanation": "Ngordhja e papritur pas një periudhe përpjekjesh konvulsive, në kullotë pa suplement mineral, tregon tetani hipomagnezemike."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-062",
+    "question": "Një dele që ka lindjen e pestë dhe pritet për lindje binjake, është gjetur e veçuar nga tufa dhe në pamundësi për t’u ngritur në këmbë. Tufa e deleve mbahet në kullotë, por ushqehet edhe me 300 g miell misri me kalli. Delet janë grumbulluar tre ditë më parë pasi u vaksinuan kundër sëmundjeve klostridiale. Pas vaksinimit delet janë lëvizur në një kullotë tjetër. Delja paciente do dhe 3 javë për të pjellë. Ajo paraqitet në gjendje të rëndë debolese dhe me humbje të mëdha të tonusit muskular. Në kontrollin klinik konstatohet se temperatura rektale ishte 38.2 oC. Rektumi ishte i lëshuar dhe kishte feçe si topa të fortë. Ritmi i punës së zemrës ishte 80 rrahje për minutë. Denduria e frymëmarrjes 40 akte frymëmarrëse në minutë. Frymëmarrja realizohej e vështirësuar dhe kishte të pranishme rrjedhje nazale me ngjyrë të gjelbër. Rumeni ishte në gjendje staze (atoni) dhe me timpani të lehtë. Gjiri ishte pak i zhvilluar. Nuk kishte mastit dhe rrjedhje nga vulva. Në gjykimin tuaj, delja mundet të vuante nga:",
+    "answers": [
+      "Listerioza",
+      "Toksemia e barrës në dele",
+      "Acidoza nga mbingrënia e ushqimeve të koncentruara",
+      "Hipokalcemia akute"
+    ],
+    "correct": 1,
+    "explanation": "Delja me binjakë, 3 javë para pjelljes, e dobët, me rumen në staze dhe pa temperaturë, vuan nga toksemia e barrsmërisë."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-063",
+    "question": "Në fillim të pranverës dy qengja të racës Suffolk, me moshë 1-muajsh, paraqiten me tetraparezë që ka zgjatur për 10 ditë. Temperatura rektale e çdo qengji është normale. Nuk konstatohen ënjtje të artikulacioneve dhe as të nyjeve limfatike. Qengjat duken se po fillojnë të tregojnë shenja të dhimbjeve cervikale në lëvizjet e kokës dhe qafës lart e poshtë apo majtas e djathtas, por manipulimi i lehtë tolerohet. Harqet reflektore janë normale në të katër gjymtyrët. Në gjykimin tuaj, qengjat mundet të vuajnë nga:",
+    "answers": [
+      "Trauma cervikale",
+      "Empiema vertebrale C - C 1 6",
+      "Distrofia muskulare (sëmundja e muskulit të bardhë)",
+      "Avitaminoza B 1"
+    ],
+    "correct": 1,
+    "explanation": "Tetrapareza me dhimbje cervikale dhe reflekse normale te qengjat e vegjël tregon empiemë vertebrale që shtyp palcën kurrizore."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-064",
+    "question": "Kur po mblidhte delet me qengja për t’i shkëputur nga të ushqyerit me qumësht një fermer u ankua për rritjen e dobët të tyre (pesha aktuale 18 – 22 kg). Njëkohësisht ai raporton se delet ishin me gëzof jo uniforme, me lesh të rrallë dhe dukeshin më bark të fryrë dhe me ndotje fekale të perineumit dhe bishtit. Në gjykimin tuaj, defekti më i mundshëm në këtë fermë lidhet me:",
+    "answers": [
+      "Mungesa e ushqimeve të mjaftueshme",
+      "Masat e dobëta antiparazitare",
+      "Defiçienca nga mikroelementët (kobalti)",
+      "Defiçiencat vitaminike"
+    ],
+    "correct": 1,
+    "explanation": "Rritja e dobët e qengjave me ndotje fekale dhe dele me lesh të rrallë tregon kontroll të dobët antiparazitar - gastroenterit parazitar në tufë."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-065",
+    "question": "Një mëshqerrë e cila ka pjellë 2 muaj më parë, paraqet çalim të theksuar (shkalla 9 nga 10) të gjymtyrës së djathtë të pasme, me atrofi të muskujve (në anën e gjymtyrës së prekur) dhe me humbje të gjendjes së përgjithshme të trupit (kondicionit). Thundra e gishtit lateral duket e ënjtur pak rreth bulbit (zona e pulvineve) të thundrës. Mëshqerra mban këmbën të abduktuar duke e kaluar peshën e trupit mbi gishtit medial të thundrës. Pamja e thundrës tregon dukshëm për rritje të konsiderueshme të bririt dhe për deformim të konformacionit. Në kontrollin vizual, thundra paraqitet e mavijosur në të gjithë sipërfaqen e tabanit (solare). Në gjykimin tuaj, mëshqera mundet të vuajë nga:",
+    "answers": [
+      "Dermatit interdigital",
+      "Artriti podalik septik",
+      "Abscese në linea alba",
+      "Ulçera të tabanit"
+    ],
+    "correct": 1,
+    "explanation": "Çalimi shumë i rëndë me atrofi muskulore, ënjtje mbi bulb dhe abduksion të gishtit tregon artrit septik të artikulacionit podal."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-066",
+    "question": "Një lopë qumështi me moshë 5-vjeçe, e cila ka pjelle para 4 javësh, paraqet histori 6 javore të rritjes dhe zmadhimit të barkut (që nga periudha e tharjes). Lopa është e gjallë dhe vigjilente, ka oreks të mirë dhe realizon prodhimin e pritshëm të qumështit. Abdomeni është shumë i zgjeruar ventralisht në të dy anët. Temperatura në rektum është normale. Forca dhe numri i kontraktimeve të rumenit janë gjithashtu normale. Në gjykimin tuaj, shkaku i zmadhimit të barkut te lopa mundet të jetë:",
+    "answers": [
+      "Indigjestioni vagal",
+      "Dietë me ushqime me shumë fibra",
+      "Konsumi i pakët i proteinave në periudhën e tharjes",
+      "Shtatzani me binjakë"
+    ],
+    "correct": 1,
+    "explanation": "Zmadhimi i barkut pa asnjë shenjë tjetër klinike, me oreks e prodhim normal, shpjegohet me volumin e madh ruminal nga racion me shumë fibra."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-067",
+    "question": "Një lopë e pjelljes së parë, me moshë 2.5-vjeçe paraqitet me anoreksi, rënie të theksuar të rendimentit të qumështit dhe salivacion të shtuar. Lopët e tjera në grup janë të prekura, por në formë më të lehtë dhe fermeri dyshon për veprimin kaustik të kashtës së trajtuar me amoniak, të shtuar në racionin ushqimor të përzier, që ka filluar të përdoret për herë të parë, 3 ditë më parë. Temperatura në rektum e lopës është 40.5 °C. Në kontrollin klinik evidentohet prania e disa flluckave dhe ulçerave në xhinxhiva, në mukozën e faqeve dhe në qiellzën e butë. Mukoza veçanërisht e gojës është dukshëm hiperemike dhe me renie të epitelit mbulues mbi një zonë relativisht të madhe. Ka rritje të salivacionit me derdhje të pështymës jashtë gojës në formë shkumbore. Nuk ka prani të sekrecioneve te sytë ose në hundë. Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Afta epizootike",
+      "Sëmundja e mukozave (MD )",
+      "Ethe katarale malinje",
+      "Gjuha blu"
+    ],
+    "correct": 0,
+    "explanation": "Flluskat dhe ulçerat në mukozën e gojës me temperaturë të lartë dhe salivacion të shkumëzuar, me disa kafshë të prekura, duhet trajtuar si dyshim për aftë epizootike."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-068",
+    "question": "Një lopë me moshë 10-vjeçe, paraqitet me një lezion okular që përfshin syrin e djathtë. Fermeri ka vërejtur rrjedhje të pakta okulare purulente të njëanshme dhe skuqje të palpebres së poshtme gjatë muajit të kaluar. Skaji i poshtëm i palpebrës së syrit të djathtë është hiperemik dhe me pamje kokrrizore. Zhvendosja e pjesshme e qepallës së poshtme zbulon nodula të shumta të parregullta, me madhësi 3 - 5 mm dhe me ngjyrë të kuqërremta. Nuk ka asnjë përfshirje të palpebrës së tretë (membrana nictitans). Nyja limfatike submandibulare e djathtë nuk është e zmadhuar. Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Leukoza enzootike e gjedhit",
+      "Trauma me infeksione dytësore",
+      "Keratokonjuktiviti infektiv i gjedhit",
+      "Karcinoma skuamoze okulare"
+    ],
+    "correct": 3,
+    "explanation": "Nodulat e shumta, të kuqërremta e të parregullta në buzën e qepallës te një lopë e moshuar janë karcinomë skuamoze okulare."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-069",
+    "question": "Një lopë me moshë 5-vjeçe paraqet lezione të lëkurës të kufizuara në zona të pa pigmentuara. Lëkura e prekur është e thatë dhe e ngritur në periferi dhe kështu dallon nga lëkura normale e shëndetshme e pigmentuar. Lëkura e thithave të gjirit duket e thatë dhe vende vende si letër e grisur. Fermeri gjithashtu raporton se kjo lopë shpesh ka një hundë të “kuqe” gjatë stinë së verës. Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Dermatofiloza",
+      "Dematiti fotosensitizues",
+      "Dermatiti alergjik i kontaktit",
+      "Dermatiti irritant i kontaktit"
+    ],
+    "correct": 1,
+    "explanation": "Lezionet e kufizuara vetëm në zonat e papigmentuara, me thitha të thara dhe \"hundë të kuqe\" në verë, janë tipike për dermatit fotosensitizues."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-070",
+    "question": "Në gjysmë të kohës së lindjes së deleve, një klient ankohet për morbiditet dhe mortalitet të lartë te qengjat e moshës 24 - 36 orësh. Qengjat manifestojnë salivacion të shtuar dhe për pasojë kanë nofullën e poshtme të lagur. Ata kanë reflekse të dobëta të pirjes dhe mbajtje të mekoniumit. Të gjithë qengjat vuajnë nga zmadhimi progresiv i barkut me lëngje dhe gaze. Temperatura e tyre është nën normë, madje dhe gojën e kanë të ftohtë. Ata duken të dehidratuar, me qarkullim të dobët të gjakut periferik, me ekstremitete të ftohta dhe me puls të shpeshtë dhe të dobët gjatë fazave të agonisë. Në gjykimin tuaj, problemi sëmundësor te këta qengja lidhet me:",
+    "answers": [
+      "Enteriti nga E. coli enteropatogen",
+      "Enteriti nga E. coli enterotoksigen",
+      "Septicemia me endotoksemi (sëmundja e gojës së lagur)",
+      "Gjendja e urisë (kujdesi i keq nga nëna )"
+    ],
+    "correct": 2,
+    "explanation": "Goja e lagur me salivacion, hipotermi, mbajtje mekoniumi dhe abdomen i fryrë te qengjat 24-36 orësh është \"sëmundja e gojës së lagur\" - endotoksemi."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-071",
+    "question": "Një qengj paraqitet me gjendje të rënduar dhe me qëndrim të shtrirë në pozicion lateral. Qengji ishte konstatuar një ditë më parë nga fermeri, si i verbër dhe që ecte kuturu. Qengji mban qëndrim të dukshëm me fleksion dorsal të qafës (epistotonus). Qengji është tepër sensitiv ndaj ngacmuesve të prekjes dhe dëgjimit, të cilat parapaprijnë aktivitetet e krizave gati epileptike. Strabismi dorsomedial dhe nistagmusi horizontal spontan, janë të pranishëm. Nuk ka reagime reflektore ndaj ngacmuesve në asnjë nga sytë. Në kontrollin klinik nuk konstatohet asnjë shenjë tjetër jo normale. Në gjykimin tuaj, qengji mundet të vuajë nga:",
+    "answers": [
+      "Meningoencefaliti listerial",
+      "Malacia vatrore simetrike e trurit",
+      "Meningiti bakterial",
+      "Poliencefalomalacia (PEM)"
+    ],
+    "correct": 3,
+    "explanation": "Verbimi me opistotonus, strabizëm dorsomedial dhe konvulsione te qengji është tabllo klasike e poliencefalomalacisë."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-072",
+    "question": "Një viç me moshë 2-muajsh paraqet oreks të dobët dhe shtesë të ulët ditore të peshës, që nga lindja. Viçi është në gjendje depresive dhe gati letargjik. Temperatura në rektumit është normale, 38.4 °C. Mukozat e syve dhe të gojës janë me ngjyrë rozë. Ritmi i punës së zemrës është 90 rrahje në minutë. Auskultimi i toraksit zbulon zhurma “murmuritëse” të ashpra pansistolike në pukta optima të valvulës trikuspidale. Zhurma është më e fortë në anën e djathtë sesa nga ana e majtë. Në palpimin e zemrës dallohen mirë goditjet kardiake mbi murin e toraksit. Denduria e frymëmarrjes është e rritur në 44 akte frymëmarrëse në minutë dhe tipi i saj duket qartësisht abdominal. Në gjykimin tuaj, viçi mundet të vuajë nga:",
+    "answers": [
+      "Ductus arteriosus",
+      "Defekte të septumit ventrikular",
+      "Hydropsi i ventrikulit të djathtë",
+      "Ectopia cordis"
+    ],
+    "correct": 1,
+    "explanation": "Zhurma pansistolike e ashpër mbi valvulën trikuspidale, më e fortë nga e djathta, te një viç me rritje të dobët, tregon defekt të septumit ventrikular."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-073",
+    "question": "Gjatë verës së vonë, një lopë me moshë 7 vjeçe, e cila ka pjelle pa ndihmë 12 orë më parë, paraqitet me qëndrim në gjendje të shtrirë. Lopa qëndron shtrirë në pozicion sternal, është në gjendje të deboluar, ka temperaturën e trupit 38.2 °C dhe mukozat pa ndryshime të dukshme. Tonet e zemrës dëgjohen mirë dhe ajo punon me ritëm prej 76 rrahje në minutë. Denduria e frymëmarrjes është në normë (20 akte frymëmarrëse në minutë). Në pamje duket një zmadhim i lehtë i rumenit. Asnjë anomali nuk zbulohet nga palpimi i gjirit, në të katër çerekët e tij. Lopa bën disa përpjekje të dobëta për t'u ngritur, por nuk është në gjendje t’a ngrejë trupin e saj nga toka. Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Mastitet mjedisore",
+      "Tetania hipomagnezemike",
+      "Hipokalcemia akute (pareza e paspjelljes)",
+      "Ruptura e mitrës"
+    ],
+    "correct": 2,
+    "explanation": "Shtrirja sternale 12 orë pas pjelljes, me temperaturë nën normë dhe pa shenja të tjera, është hipokalcemi e paspjelljes."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-074",
+    "question": "Në fillim të stinës së verës një lopë me moshë 8-vjeçe, e cila ka pjellë 6 muaj më parë paraqitet me gjendje të rëndë shëndetësore. Lopa ka qenë në kullotë për 2 javë me një grup lopësh të cilat pjellin në vjeshtë që nuk marrin asnjë ushqim plotësues në stallë. Lopa u gjet e ndarë nga lopët e tjera duke shkumbëzuar dhe në gjendje të paqëndrueshme. Lopa kishte shëtitur përafërsisht 400 m përgjatë vathës së bagëtive dhe më pas ishte shembur në tokë, e shtrirë në pozicion sternal. Vlerësimi vizual tregon se nuk ka timpani. Lopa shfaqet hiperestezike dhe herë pas here bën lëvizje të shpejta të kokës së saj. Lopa bën përpjekje të shumta për t’u ngritur dhe për të qëndruar në këmbë. Përfundimisht lopa arrin të ngrihet në këmbë, por te ajo dallohet mirë ataksia dinamike. Ajo ecën me lëkundje dhe me gjymtyrët si të ngrira. Lopa është agresive dhe bën lëvizje të befta duke e kthyer koken me forcë nga çdo person apo burim zhurme. Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Tetania hipomagnezemike",
+      "Tërbimi",
+      "Helmimi nga plumbi",
+      "Ethe katarale malinje"
+    ],
+    "correct": 0,
+    "explanation": "Hiperestezia, ataksia, agresiviteti dhe shkumëzimi te lopa në kullotë pa suplement janë tabllo e tetanisë hipomagnezemike."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-075",
+    "question": "Një viç me moshë 5-ditësh ka qenë jo i gjallë dhe nuk dëshiron të thithë qumësht tek lopa për 6 orët e fundit. Temperatura në rektum është 39.2 °C. Viçi është në gjendje të deboluar dhe qëndron me këmbët e hapura (qëndrim me bazë të gjerë) me qafën dhe kokën të zgjatur përpara. Përgjigja ndaj ngacmimeve është e dobët. Në episklera ka kongjestion të theksuar të enëve të gjakut dhe strabizëm të dukshëm dorsomedial. Denduria e frymëmarrjes është rritur në 60 akte frymëmarrëse për minutë. Kërthiza ishte trajtuar me tretësirë të fortë të jodit dhe duket normale. Nuk ka prova të diarresë. Nyjet limfatike nuk janë të zmadhuara. Në gjykimin tuaj, viçi mundet të vuajë nga:",
+    "answers": [
+      "Defekte të lindura të zemrës",
+      "Gjendje septicemike (Kolisepticemia )",
+      "Meningoencefaliti bakterial",
+      "Avitaminoza A"
+    ],
+    "correct": 2,
+    "explanation": "Strabizmi dorsomedial, kongjestioni episkleral dhe depresioni te viçi 5-ditësh tregojnë meningoencefalit bakterial."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-076",
+    "question": "Një dele paraqitet me histori të humbjes kronike në peshë (kondicioni trupor i vlerësuar 1.5; shkalla 1 - 5) kur pjesa tjetër e tufës është me kondicion trupor 3 – 3.5. Temperatura rektale është 40.0 °C. Në qetësi delja ka takipne (40 akte frymëmarrëse për minutë). Auskultimi i toraksit në anën e majtë nuk tregon për zhurma jonormale nga mushkëria, por zhurmat e frymëmarrjes dhe tonet e zemrës dëgjohen me intensitet të ulët. Në anën e djathtë zhurmat normale të mushkërisë dhe tonet e zemrës dëgjohen me intensitet shumë më të lartë. Delja ka vuajtur nga mastiti kronik dhe aktualisht evidentohet një absces me përmasa 2 x 4 cm në pjesën e poshtme të gjirit. Qengjat binjakë janë shkëputur 1 muaj më parë. Në gjykimin tuaj, delja mundet të vuajë nga:",
+    "answers": [
+      "Pleuriti akut eksudativ",
+      "Pleuriti kronik fibrinoz",
+      "Perikarditi qelbëzor",
+      "Endokarditi bakterial"
+    ],
+    "correct": 1,
+    "explanation": "Zhurmat dhe tonet e dëgjuara dobët vetëm nga e majta, me histori mastiti kronik dhe abscesi, tregojnë pleurit kronik fibrinoz me grumbullim eksudati."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-077",
+    "question": "Në mes të pranverës një dele me moshë 5 vjeçe prezantohet me një status si “e hutuar”. Temperatura rektale ishte 38.5 °C. Delja kishte reflekse të dobëta kundër ngacmuesve në të dy sytë. Mukozat e kontrollueshme ishin të zverdhura (ikterike). Kontraksionet peristaltike të rumenit ishin të ulura në numër dhe në forcë. Abdomeni ishte i zvogëluar dhe kjo mesa duket e lidhur me mungesën e oreksit ditët e fundit. Gjiri i deles ishte pak i zhvilluar. Nga vulva nuk konstatohen rrjedhje. Delja është ushqyer përveç kullotës dhe me 0.25 kg koncentratë në ditë për 4 javët e fundit. Në gjykimin tuaj, delja mundet të vuajë nga:",
+    "answers": [
+      "Helmimi nga bakri",
+      "Fascioliaza akute",
+      "Hipokalcemia akute",
+      "Poliencefalomalacia"
+    ],
+    "correct": 0,
+    "explanation": "Ikteri me depresion te delja e ushqyer me koncentrate për javë të tëra është krizë hemolitike nga helmimi kronik me bakër."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-078",
+    "question": "Një dash me moshë 1-vjeçar paraqitet me kolika që shfaqen me periudha 6 orëshe. Dashi tregon sforcim abdominal por vetëm disa pika urine arrin të nxjerrë, në vend të një rrjedhje të vazhdueshme të urinës. Urina është pak me përmbajtje gjaku. Nuk evidentohen gurëza apo rërë në qimet prepuciale. Dashi manifeston kërcitje frekuente të dhëmbëve (brucizëm). Temperatura rektale është normale (39.5 °C). Ritmi i punës së zemrës është 90 rrahje për minutë. Mukozat e kontrollueshme paraqiten me pamje normale. Askultimi në kraharor nuk dëshmon për praninë e ndonjë anomalie klinike. Lëvizjet peristaltike të rumenit dëgjohen të rralla dhe të dobëta. Në gjykimin tuaj, dashi mundet të vuajë nga:",
+    "answers": [
+      "Balanopustiti",
+      "Cistiti kataral",
+      "Urolithiaza (bllokuese )",
+      "Invaginacioni i zorrëve"
+    ],
+    "correct": 2,
+    "explanation": "Sforcimi urinar me pika urine të përgjakura, brucizëm dhe kolika te dashi i ri është urolitiazë obstruktive."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-079",
+    "question": "Një viç me moshë 10-ditësh i ushqyer me qumësht në kovë paraqet një zonë me ënjtje të madhe (me diametër afro 4 cm) në faqen e tij të djathtë. Ekzaminimi klinik zbulon se lezioni shtrihet midis mukozës së faqes dhe shtresës së muskujve. Nyja limfatike submandibulare e djathtë është e zmadhuar. Viçi është i gjallë dhe vigjilent dhe pi mirë të gjithë sasinë e qumështit. Temperatura në rektum është 39.1 °C. Mukozat në dukje janë me pamje normale. Ekzaminimi i brendshëm gojës zbulon një lezion të madh me formë rrumbullake, me një qendër nekrotike në mesin e faqes së djathtë që shtrihet në shtresën e muskujve të faqes. Në gjykimin tuaj, viçi mundet të vuajë nga:",
+    "answers": [
+      "Aktinobaciloza",
+      "Trauma nga trupa të huaj",
+      "Aktinomikoza",
+      "Difteria e viçave"
+    ],
+    "correct": 3,
+    "explanation": "Lezioni i rrumbullakët me qendër nekrotike në mukozën e faqes te viçi i ushqyer me kovë është difteri e viçave (Fusobacterium necrophorum)."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-080",
+    "question": "3 ditë pas pjelljes së asistuar të binjakëve të gjallë, një lopë me moshë 5-vjeçe, paraqet probleme shëndetësore. Lopa po prodhon pak qumësht (rendimenti ditor i qumështit vetëm 12 litra ). Në ekzaminimin klinik lopa është jo e gjalle dhe në gjendje të deboluar, nuk ka oreks dhe kalon shumë kohë në gjendje të shtrirë. Lopa është me temperaturë rektale 40.2 °C. Lopa ka diarre të ujshme por në feçe nuk ka prani të gjakut ose të mukusit. Mukozat e kontrollueshme duken të kongjestionuara. Vulva është pak e fryrë dhe nga ajo ka rrjedhje të një lëngu me ngjyrë kafe në të kuqe. Nga fermeri tregohet se lopa ka nxjerrë vetëm një placentë. Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Endometriti septik",
+      "Metriti dhe zhvendosja në të majtë e abomazit",
+      "Ruptura e mitrës dhe peritoniti pasues",
+      "Endotoksemi (toksemi) nga septicemia"
+    ],
+    "correct": 3,
+    "explanation": "Temperatura e lartë, diarreja e ujshme, rrjedhja fetide dhe placenta e mbetur pas binjakëve tregojnë metrit toksik me endotoksemi."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-081",
+    "question": "Dy mëshqerra me moshë 15 muajshe, janë mbajtur brenda për 2 javë dhe janë ushqyer me mbetjet e silazhit të vitit të kaluar para se të hapej gropa e re. Mëshqerrat paraqiten shumë të dobëta dhe të paafta për t'u ngritur në këmbë. Fermeri kishte vërejtur se njëra nga mëshqerrat ishte me qëndrim shtrirë që në mbrëmjen e kaluar. Të dy meshqerrat janë indiferente ndaj ngacmimeve dhe duken të deboluarea. Ato nuk janë në gjendje të ngrihen dhe manifestojnë dobësi të muskujve të gjymtyrëve të pasme. Temperatura në rektum është normale. Mëshqerrat nuk hanë ushqim (anoreksi), por mund të gëlltiten. Te ato ndihen lëvizje peristaltike të rumenit. Ato defekojnë. Feçet janë të pakta në sasi dhe të veshura me mukus. Në gjykimin tuaj, mëshqerat mundet të vuajnë nga:",
+    "answers": [
+      "Enterotoksemia e shoqëruar me septicemi",
+      "Botulizmi",
+      "Listerioza",
+      "Këmbëzeza"
+    ],
+    "correct": 1,
+    "explanation": "Silazhi i vjetër i kalbur është burim i toksinës botulinike; dobësia e gjymtyrëve pa temperaturë dhe me ndjeshmëri të ruajtur e konfirmon botulizmin."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-082",
+    "question": "Një lopë me moshë 6-vjeçe paraqet histori 10 ditore të mungesës së oreksit dhe humbjes së shpejtë të peshës trupore. Lopa është trajtuar nga fermeri për nekrobacilozë interdigitale me injeksion oxytetracycline me veprim të gjatë, 1 javë më parë. Temperatura në rektum është normale, 38.6 °C. Lopa është e ngadaltë kur ecën dhe në kontrollin klinik konstatohet një zonë e ënjtur rreth artikulacionit metatarsofalangeal në gjymtyrën e pasme të majtë. Zona lehtësisht të ënjtura vërehen dhe në artikulacionet tarsale të të dy gjymtyrëve të pasme. Zona e ënjtur në artikulacionin metatarsofalangeal është e madhe, e nxehtë dhe e dhimbshme. Ajo shtrihet në pozicionin lateral të gjymtyrës, menjëherë proximalisht artikulacionit falangeal. Ekzaminimi rutinë hematologjik zbulon gjendje të lehtë anemie (numër i përgjithshëm i qelizave të kuqe të gjakut 4.8 x 106 / ml, nga norma 5 – 9 x 106 /ml; hemoglobina 7.6 g /dl nga norma 8 – 14 g /dl). Rezultatet treguan edhe për gjendje me leukocitozë të moderuar (11.2 × 103 /ml), që rezulton nga rritja e numrit të neutrofilëve. Ndryshime domethënëse rezultuan në përqëndrimin e albuminës dhe globinës në serum (përkatësisht 1.68 g /dl dhe 6.63 g /dl, nga diapazoni normal > 3 g /dl dhe 3.5 - 4.5 g /dl). Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Hematoma nga traumat",
+      "Celuliti (me abscese të mëdha )",
+      "Endokarditi bakterial",
+      "Bursite septike"
+    ],
+    "correct": 1,
+    "explanation": "Ënjtja e madhe, e nxehtë e lokalizuar me hipoalbuminemi e hiperglobulinemi tregon celulit kronik me abscese të thella."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-083",
+    "question": "Në fund të stinës së verës, një grup prej 20 mëshqerrash me moshë rreth 1 vjeçe paraqiten me kondicion të dobët trupor dhe me diarre. Gjatë javës së kaluar te ato është dëgjuar kollitja e shpeshtë, por pa sekrecione. Mëshqerrat mbahen në kullota të përhershme me dendësi tre mëshqerra për hektar. Ekzaminimi klinik zbulon temperaturë normale në rektum, mungesë të sekrecioneve nga sytë ose hunda dhe zhurma kërcitëse rastësore gjatë auskultimit të toraksit. Në gjykimin tuaj, mëshqerat mundet të vuajnë nga:",
+    "answers": [
+      "Infeksione virale të frymëmarrjes (përfshirë BVD/MD, parainfluenza-3 dhe BRSV )",
+      "Hipokuproza (defiçienca e bakrit)",
+      "Parazitozat e mushkërisë",
+      "Menaxhimi i dobët i kullotave"
+    ],
+    "correct": 2,
+    "explanation": "Kolla pa sekrecione, temperatura normale dhe zhurmat kërcitëse te mëshqerrat në kullota të përhershme tregojnë parazitozë pulmonare (diktiokauloza)."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-084",
+    "question": "Një lopë me moshë 3-vjeçe paraqitet me 2 javë histori të rendimentit të dobët në prodhimin e qumështit, me ulje të oreksit dhe me humbje të theksuar të peshës së trupit. Lopa është jo e gjallë dhe në gjendje të deboluar. Ajo qëndron me shpinë të harkuar nga sipër, me bërryla të larguar nga trupi dhe tregon një shprehje të dhimbshme në mimikë. Temperatura në rektum është, 39.1 °C. Në kontrollin klinik dallohen ënjtje të artikulacioneve të pengojës në të katër gjymtyrët dhe ënjtje në artikulacionet karpal në të dy gjymtyrët e para. Ritmi i punës së zemrës është 90 rrahje në minutë. Në auskultimin e zemrës në anën e majtë, pak mbi zonën e valvulës mitrale (punkta optima e bikuspidalit) dëgjohen zhurma sistolike “murmurritëse”. Denduria e frymëmarrjes është 24 akte frymëmarrëse në minutë. Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Bursite septikë",
+      "Poliatriti septik",
+      "Endokarditi bakterial",
+      "Miokarditi"
+    ],
+    "correct": 2,
+    "explanation": "Artritet e shumta me zhurmë sistolike mbi valvulën mitrale dhe humbje peshe janë tabllo e endokarditit bakterial me emboli septike."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-085",
+    "question": "Në fillim të verës, një viç 2-muajsh paraqitet me rritje jo të mirë dhe me përlyrje fekalesh te zonat e pasme në dallim nga viçat e tjerë në grup. Viçi ka diarre me ngjyrë të verdhë të zbehtë, pak mukoide dhe me përmbajtje të copëzave të gjakut të freskët. Viçi është në gjendje të deboluar, i dobët në kondicion, ka lëkurë si të thatë (i dehidratuar) dhe abdomeni duket i zmadhuar. Në dukje manifeston tenesma të shpeshta me prolaps të pjesshëm të rektumit. Viçi është me temperaturë 40.2 °C dhe ka rrjedhje të pakta mukopurulente nga hunda. Nyjet limfatike submandibulare dhe ato preskapulare janë të zmadhuara. Në gjykimin tuaj, viçi mundet të vuajë nga:",
+    "answers": [
+      "Salmoneloza",
+      "Infeksione kronike me BVD/MD",
+      "Invaginacioni i zorrëve",
+      "Enteriti nekrotik"
+    ],
+    "correct": 0,
+    "explanation": "Diarreja e verdhë me gjak të freskët, tenezma me prolaps rektal, temperaturë e lartë dhe limfonode të zmadhuara te viçi 2-muajsh tregojnë salmonelozë."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-086",
+    "question": "Një viç i vogël me moshë 4-ditësh, nga një tufë lopësh qumështi praqitet për ndihmë urgjente. Viçi duket jo vital dhe nuk dëshiron të thithë qumësht që në mëngjes herët. Viçi është përkeqësuar me shpejtësi dhe ndodhet në gjendje shumë të deboluar. Ai paraqitet në pozicion qëndrimi shtrirë mbi sternum dhe nuk është në gjendje të qëndrojë në këmbë edhe kur ndihmohet. Viçi ka sy të futur në orbita dhe lëkura gjatë provës së dehidratimit kërkon 4 sekonda per t’u kthyer në gjendjen normale. Temperatura në rektum është 37.2 °C. Përgjigja ndaj ngacmimeve është dukshëm e zvogëluar (megjithëse kjo është e vështirë të gjykohet pasi viçi është në gjendje të deboluar). Mukozat janë të kongjestionuara dhe ka kongjestion të dukshëm episkleral. Denduria e frymëmarrjes është rritur me 40 akte frymëmarrëse në minutë. Abdomeni është i tkurrur dhe ka pak përmbajtje në sektorin abomaz/zorrë, pavarësisht administrimit të sasisë prej 2 litra të solucionit rehidrues të dhënë me ndihmën e sondës ezofagale, 4 orë më parë. Në zonën e kërthizës lëkura duket e trashur dhe ka prani të një plage të infektuar. Gjurmët e ndotjeve në zonën e bishtit dhe të perineumit dëshmojnë për praninë e diaresë, megjithëse fermeri shprehet se nuk kishte konstatuar praninë e diarresë më herët në mëngjes. Nyjet limfatike të karkasës nuk duken të zmadhuara. Fermeri nuk është i sigurt nëse viçi ka pirë kulloshtër brenda 6 orëve të para pas lindjes. Përcaktimi i totalit të proteinave duke përdorur refraktometër zbulon një përqendrim prej 4.2 g /dl kundrejt > 6.5 g/dl që duhet në normë. Në gjykimin tuaj, viçi mundet të vuajë nga:",
+    "answers": [
+      "Acidozë metabolike",
+      "Gjendje septicemike (pasojë e dështimit në transferimin pasiv të antitrupave )",
+      "Infeksion nga E. coli enterotoksigjen",
+      "Infeksion nga E. coli enteropatogen"
+    ],
+    "correct": 1,
+    "explanation": "Totali i proteinave 4,2 g/dl dëshmon dështim të transferimit pasiv; kolapsi me hipotermi dhe kongjestion episkleral tregon septicemi."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-087",
+    "question": "Një mëshqerrë, është vërejtur të jetë jo e gjallë (me gjendje të deboluar) dhe e çorientuar që 4 ditë më parë. Mëshqerra është lehtësisht e fiksueshme dhe shumë e qetë apo e përmbajtur. Temperatura në rektum është 39.2 °C. Në kontrollin klinik evidentohet se ajo e mban kokën në një pjerrësi të dukshme në të majtë. Palpebra e majtë e sipërme dhe veshi i majtë duken të rënë dhe ka mungesë të tonusit në muskujt e fytyrës në anën e majtë duke shkaktuar kështu devijim të fytyrës në anën e djathtë. Mëshqerra ka vështirësi në gëlltitje dhe vazhdimisht ka rrjedhje të pështymës nga goja (salivacion i shtuar). Në brendi të gojës ka një sasi të madhe ushqimi (silazh) të mbetur në faqen e majtë. Në gjykimin tuaj, mëshqera mundet të vuajë nga:",
+    "answers": [
+      "Lezione të njëanshme të trurit",
+      "Listerioza",
+      "Lezione të nervit vestibular",
+      "Botulizëm"
+    ],
+    "correct": 1,
+    "explanation": "Pjerrësia e kokës me paralizë faciale të njëanshme, disfagi dhe ushqim i mbetur në faqe janë tabllo klasike e listeriozës (rombencefalit)."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-088",
+    "question": "Një lopë paraqitet me 5 ditë histori të mungesës së oreksit. Lopa është jo e gjallë, në gjendje të deboluar dhe lëviz ngadalë rreth stallës. Lopa qëndron me kurriz të harkuar nga sipër, me qafë të zgjatur përpara dhe kokën të ulur poshtë. Lopa i mban veshët mbrapa, ka një vështrim të fiksuar (të qelqtë) dhe në mimikë ka shprehje të dhimbshme. Në ekzaminimin klinik, temperatura rektale është, 39.2 °C. Zemra punon me 80 rrahje në minutë. Asnjë anomali nuk dëgjohet gjatë auskultimit të toraksit. Lëvizjet peristaltike të rumenit janë të dobëta në forcë dhe ndodhin një herë në 2 - 3 minuta. Lopa shfaqet në siklet kur ushtrohet presion mbi xhidavi, por ajo as nuk rënkon dhe as nuk e ul kurrizin. Në kontrollin rektal konstatohen feçe të pakta dhe të thata, por nuk ka gjetje të tjera anormale. Në gjykimin tuaj, lopa mundet të vuajë nga;",
+    "answers": [
+      "Endokarditi",
+      "Peritoniti i lokalizuar",
+      "Retikuliti traumatik",
+      "Absceset e mëlçisë"
+    ],
+    "correct": 2,
+    "explanation": "Kurrizi i harkuar, shprehja e dhimbshme, atonia e rumenit dhe shqetësimi në provën e xhidavisë tregojnë retikulit traumatik."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-089",
+    "question": "Në mes të stinës së vjeshtës, një fermer raporton një lopë të vetme e cila është me temperaturë 40.0 °C. Lopa mban qëndrim të deboluar, duket si e ngurtë dhe jo e gatshme për të lëvizur për shkak dhe të ënjtjes në zonën e kurorës së thundrave. Lopa ka rrjedhje seroze deri në mukopurulente nga hunda. Në pasqyrën e hundës evidentohen erozione dhe mukoza duket e zbehtë. Nga sytë ka prani të lotimit por nuk ka lezione të dukshme. Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Ethe katarale malinje",
+      "Gjuha blu",
+      "Mastiti kronik",
+      "Endokarditi bakterial"
+    ],
+    "correct": 1,
+    "explanation": "Ënjtja e kurorës së thundrave, erozionet e pasqyrës së hundës dhe temperatura e lartë te një lopë e vetme në vjeshtë tregojnë gjuhë blu."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-090",
+    "question": "Një viç me moshë 3 javësh vazhdon të mos jetë i aftë të ngrihet në këmbë. Viçi ka lindur me prezantim të përparmë dhe u nxorr i ndihmuar nga fermeri duke përdorur forcë tërheqëse. Forca e tërheqjes u shtua në mënyrë të konsiderueshme (dhe me dy persona të tjerë) kur u gjykua e nevojshme për shkak të madhësisë së trupit të viçit. Për 2 javët e para, viçi ishte në gjendje të mbante peshë vetëm me gjymtyrët e para dhe shpesh u vu re qëndrimi tipik si i qenit mbi bisht. Tani (pas 3 javësh), viçi është në gjendje të mbajë peshë edhe në gjymtyrën e pasme të djathtë. Në gjykimin tuaj, viçi mundet të vuajë nga:",
+    "answers": [
+      "Dëmtime traumatike në palcën e shpinës",
+      "Fraktura e femurit (epifiza proksimale )",
+      "Paraliza e nervit femoral",
+      "Fraktura e kockave të legenit"
+    ],
+    "correct": 0,
+    "explanation": "Pamundësia për t'u ngritur që nga lindja me tërheqje të fortë, me përmirësim të ngadaltë dhe të pjesshëm, tregon dëmtim traumatik të palcës së shpinës."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-091",
+    "question": "Në fillimin e vjeshtës një dash me moshë 3 vjeçare paraqitet me kokë të fryrë edematoze. Dashi është me gjendje të deboluar dhe duket si i fjetur. Temperaturën rektale e ka 41.1°C. Mukozat e kontrollueshme duken të kongjestiura. Nyjet limfatike submandibulare nuk mund të palpohen nga edema. Në gjykimin tuaj, dashi mundet të vuajë nga:",
+    "answers": [
+      "Sëmundja koka e madhe (infeksion nga Clostridium chauveoi)",
+      "Fotosensitizimi",
+      "Gjuha blu",
+      "Pickimi nga gjarpëri"
+    ],
+    "correct": 0,
+    "explanation": "Koka e fryrë edematoze me temperaturë shumë të lartë te dashi është \"sëmundja e kokës së madhe\", infeksion klostridial i indeve të kokës."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-092",
+    "question": "Një lopë me moshë 4-vjeçe, paraqitet me një ënjtje të madhe që shtrihet menjëherë kranialisht gjendrës së gjirit deri në procesin ksifoidal dhe ngrihet në gjysmën e sipërme të murit të majtë të abdomenit. Në palpimin me gishta ndihet grumbullimi i lëngjeve. Lopa ka pjellë para 5 muajve dhe ënjtja u vërejt fillimisht 4 ditë më parë. Lopa aktualisht është e gjallë, vigjilente dhe ka kondicion të mirë të trupit të vlerësuar me 2.5 (shkalla 1 – 5). Lopa shfaqet me këmbën e pasme të majtë si të ngurtësuar dhe ka vështirësi në ecje në momentin e zgjatjes së këmbës. Temperatura në rektum është normale, 38.6 °C. Mukozat në konjuktiva dhe ato të gojës duken të zbehta. Ritmi i punës së zemrës është 82 rrahje në minutë dhe denduria e frymëmarrjes 22 akte frymëmarrëse në minutë. Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Ashiti",
+      "Abscese (celulitis)",
+      "Këputja e tendinit prepubik",
+      "Hematoma masive (rupturë e arteries pudendale të majtë)"
+    ],
+    "correct": 3,
+    "explanation": "Ënjtja e madhe me lëngje, që u shfaq brenda pak ditësh, me mukoza të zbehta dhe pa temperaturë, tregon hematomë masive nga ruptura e një arterieje."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-093",
+    "question": "Një lopë nuk ka qenë në gjendje të mbajë peshë në gjymtyrën e parme të djathtë që nga përplasja me një gardh gjatë futjes së bagëtive në stallë, 2 javë më parë. Temperatura në rektum është 38.5 °C. Mbi shpatullën e djathtë dhe sidomos në kufirin e sipërm të lidhjes së shpatullës me shpinën, ka filluar të evidentohet atrofia e muskujve. Artikulacioni i bërrylit duket i rënë dhe njëkohësisht të gjithë artikulacionet distale të gjymtyrës mbahen në pozicion të fleksuar. Lopa në ecje e tërheq këmbë zvarë (në momentin kur e zhvendos atë përpara ). Kur lopa është në qëndrim (pa lëvizur) këmba mbahet në pozicion të afruar me trupin. Nyja limfatike preskapulare e djathtë nuk duket e interesuar. Tonusi i muskujve të gjymtyrës është i dobësuar, por është e vështirë të testohen harqet reflektore. Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Infesioni i artikulacionit skapulohumeral",
+      "Infeksioni i artikulacionit brachial",
+      "Paraliza e nervit radial (pas traumës)",
+      "Absceset e tabanit të thundrës"
+    ],
+    "correct": 2,
+    "explanation": "Bërryli i rënë, gjymtyrët distale në fleksion dhe tërheqja zvarrë e këmbës pas traumës janë shenja klasike të paralizës së nervit radial."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-094",
+    "question": "Një dele me moshë 7 vjeçare paraqitet me kondicion të dobët trupor (vlerësimi 1.5; shkalla 1 – 5), ndërsa delet e tjera kanë kondicion trupor të vlerësuar 3 – 4. Temperatura rektale është normale 39.4 °C. Delja ka oreks të mirë por përtypja e ushqimit shoqërohet me lëvizje të vogla të nofullës. Në faqen e majtë evidentohet një ënjtje e fortë dhe e dhimshme. Nyjet limfatike submandibulare duken pak më të zmadhuara. Në gjykimin tuaj, delja mundet të vuajë nga:",
+    "answers": [
+      "Humbja e dhëmbëve nga sëmundje periodontale",
+      "Osteomieliti i degës së majtë të mandibulës",
+      "Aktinobaciloza",
+      "Aktinomikoza"
+    ],
+    "correct": 1,
+    "explanation": "Ënjtja e fortë dhe e dhimbshme e faqes me vështirësi përtypjeje te delja e moshuar tregon osteomielit të mandibulës."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-095",
+    "question": "Një lopë me moshë 6- vjeçare nuk ka qenë në gjendje të ngrihet në këmbë që pas pjelljes së asistuar gjatë së cilës viçi u ndihmua me tërheqje nga 3 persona. Fermeri e ka transportuar lopën në një vend të veçuar për të siguruar një sipërfaqe jo rrëshkitëse. Lopa është në pozicion qëndrimi shtrirë e mbështetur mbi sternum. Ajo është e gjalle dhe vigjilente. Nuk ka temperaturë (38.5 °C ). Mukozat janë në dukje normale. Puna e zemrës vlerësohet normale, pulsi është 82 pulsacione në minutë dhe denduria e frymëmarrjes është normale (20 akte frymëmarrëse në minutë). Lopa ka bërë një numër përpjekjesh për t'u ngritur, por të pasukesëshme pasi \"gjymtyret e saj të pasme shkojnë anash\". Në traktin riprodhues nuk zbulohet asnjë anomali gjatë ekzaminimit vaginal. Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Thyerja e femurit",
+      "Ruptura e kockave të legenit",
+      "Paraliza e nervit obturator (trauma gjatë lindjes)",
+      "Mastiti koliform"
+    ],
+    "correct": 2,
+    "explanation": "Pamundësia për t'u ngritur me gjymtyrë që \"shkojnë anash\" pas pjelljes së asistuar është tipike për paralizën e nervit obturator."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-096",
+    "question": "Gjatë motit të nxehtë të verës në një grup viçash qumështi, me moshë 3 muaj që kanë kullotur në një fushë prej 25 hektarësh, po shfaqen shqetësime shëndetësore. Kullota nuk është e kultivuar dhe furnizimi i vetëm me ujë është një përrua me rrjedhë të vogël që pothuajse është tharë. Në skajet e përroit ka shumë ndotje dhe fekale nga të tokës që e rrethon. Disa viça kanë diarre profuze, me përmbajtje mukusi dhe copëza të vogla të gjakut të freskët dhe për pasojë i kanë të përlyera me njolla të dallueshme zonat e perineumit dhe të bishtit. Në dy viça vërehen tenesma me dalje të pjesëshme të rektumit. Shenjat të tilla klinike janë më pak të shprehura në viçat e mbetur, por dhe te ata dobësimi kronik dhe oreksi i dobët janë shenja të pranishme. Temperatura rektale është normale.",
+    "answers": [
+      "Salmoneloza",
+      "Invazionet parazitare (kokcidioza, ostertagioza e tipi I, etj.)",
+      "Helmimi nga plumbi",
+      "Helmimi nga bimët e kullotës"
+    ],
+    "correct": 1,
+    "explanation": "Diarreja me mukus e gjak, tenezma me prolaps rektal dhe dobësim kronik te viçat në kullotë të ndotur tregojnë invazione parazitare (koksidiozë/ostertagiozë)."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-097",
+    "question": "Një mëshqerrë, me moshë 30 muajshe paraqet histori 10 ditore për oreks të dobët dhe humbje peshe. Mëshqerra lindi normalisht një viç të gjallë (pa ndihmë) para 3 javësh dhe jep rreth 16 litra qumësht në ditë. Mëshqerra paraqitet me gjendje të deboluar. Temperatura e rektumit është 39.2 ° C. Mukozat e konjuktivave dhe të gojës shfaqen pak të kongjestionuara. Ritmi i punës së zemrës është 86 rrahje në minutë. Denduria e frymemarrjes është 38 akte frymëmarrëse në minutë. Auskultimi i toraksit zbulon zhurma fërkimi “gërrje” në rajonet oroventralë të mushkërisë. Mëshqerra ka kollë të butë dhe të njomë (me sekrecione). Tkurrjet ruminale janë me forcë normale dhe ndodhin një herë në minutë. Ekzaminimi rutinë hematologjik zbulon si më poshtë: Numri total i qelizave të kuqe të gjakut 4.1 × 106 /μl (norma 5 - 9 106 /μl), Leukocitet 12.4 × 103 /μl. (norma 4 – 10 × 103 /μl) me 65 % neutrofile. Përqendrimi i albuminës në serum 2.48 g/dl) (norma 3 - 4 g /dl). Përqendrimi i globinës në serum 2.48 g/dl) (norma 3 - 4 g /dl). Në gjykimin tuaj, mëshqera mundet të vuajë nga:",
+    "answers": [
+      "Bronkiti kronik parazitar",
+      "Absceset e mëlçisë",
+      "Endokarditi",
+      "Pneumonia qelbëzore kronike"
+    ],
+    "correct": 3,
+    "explanation": "Zhurmat e fërkimit, kolla produktive, anemia, leukocitoza dhe hipoalbuminemia tregojnë pneumoni qelbëzore kronike."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-098",
+    "question": "Një dele me moshë 18 muajshe është paraqitur me një histori të humbjes kronike në peshë (kondicioni i vlerësuar 1.5; shkalla 1 - 5) ndërsa pjesa tjetër e deleve në tufë variojnë me kondicion nga 3 - 3.5. Temperatura rektale është 39.0 °C. Delja ka oreks të ulur. Nuk ka diarre. Në qetësi delja është me takipnoe (40 akte frymëmarrëse në minutë). Askultimi i toraksit nuk tregon për ndonjë anormali përveç rritjes në ritmin e punës (99 rrahje për minutë) dhe paqartësisë në dëgjimin e toneve të zemrës. Evidentohet një zmadhim i konsiderueshëm i abdomenit me prani të dukshme të grumbullimit të lëngjeve. Në gjykimin tuaj, delja mundet të vuajë nga:",
+    "answers": [
+      "Endokarditi bakterial (me prekjen e valvulës trikuspidale )",
+      "Infestimi i rëndë nga stongilatët pulmonarë",
+      "Adenokarcinoma intestinale",
+      "Peritoniti kronik"
+    ],
+    "correct": 0,
+    "explanation": "Ashiti me tone të paqarta të zemrës dhe takikardi te delja me humbje kronike peshe tregon endokardit të valvulës trikuspidale me insuficiencë të djathtë."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-099",
+    "question": "Në fillim të pranverës, shumica e deleve në një tufë me 120 krerë, duket se nuk kanë rehati, kafshojnë gjymtyrët e tyre dhe kruhen me ristelat e ndarjeve të vathës. Disa dele duken sikur janë në gjendje stresi të madh dhe shqelmojnë veten me këmbët e pasme. Gëzofi i tyre është i lagësht, i ngjitshëm dhe i verdhë nga eksudimi i serumit. Në gjykimin tuaj, delet mundet të vuajnë nga:",
+    "answers": [
+      "Dermatofiloza e formës së rëndë",
+      "Infestimi nga morrat",
+      "Anafilaksia",
+      "Infestimi nga zgjebet (Psoroptes ovis)"
+    ],
+    "correct": 3,
+    "explanation": "Kruajtja e furishme me gëzof të lagësht e të verdhë nga eksudati, në shumicën e tufës, është zgjebë psoroptike."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-100",
+    "question": "Njëri nga viçat binjakë me moshë 5-ditësh dhe me peshë 30 kg, nga një tufë viçash, është me gjendje të deboluar dhe nuk dëshiron të thithë e të pijë qumësht. Viçi nuk ka dëshirë të ngrihet, por mund të qëndrojë në këmbë vetëm kur ndihmohet. Viçi ka sytë e futur thellë në orbita dhe gjatë provës së hidratimit, lëkura shkon në pozicion normal për afro 4 sekonda. Temperatura në rektum është 39.6 °C. Mukozat e kontrollueshme janë të kongjestionuara dhe ka kongjestion të dukshëm episkleral. Denduria e frymëmarrjes është e rritur me 30 akte frymëmarrjeje në minutë. Ritmi i punës së zemrës është 120 rrahje në minutë. Abdomeni duket i zvogëluar me pak përmbajtje në sektorin abomaz/zorrë dhe ka diarre të lehtë. Në rajonin umbelikal evidentohet trashje e lehtë e lëkurës. Nyjet limfatike nuk janë të zmadhuara. Viçi tjetër binjak duket normal. Lopa vuan nga mastiti kronik në dy nga çerekët e një ane të cilat aktualisht nuk janë funksionale. Në gjykimin tuaj, viçi mundet të vuajë nga:",
+    "answers": [
+      "Gjendje urie e zgjatur",
+      "Meningoencefaliti bakterial",
+      "Gjendje septisemike",
+      "Infeksione nga E. coli (forma enterike )"
+    ],
+    "correct": 2,
+    "explanation": "Kongjestioni episkleral, temperatura e lartë dhe kolapsi te viçi 5-ditësh me nënë që ka mastit kronik tregojnë gjendje septicemike."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-101",
+    "question": "Një dash me moshë 18 muaj, i rritur në shtëpi paraqitet me një enjtje të madhe dhe të fortë nënlëkurore, poshtë këndit të mandibulës së djathtë e cila është parë nga fermeri 2 javët e fundit. Ënjtja nuk është zvogëluar në masë pavarësisht trajtimeve 4 ditore me prokain penicilin. Kontrollet klinike nuk kanë zbuluar lezione të tilla në lëkurë në deshët e tjerë të grupit. Në gjykimin tuaj, dashi mundet të vuajë nga:",
+    "answers": [
+      "Limfoadeniti kazeoz (CLA )",
+      "Aktinobaciloza",
+      "Flebiti perivaskular",
+      "Parotiti parenkimatoz"
+    ],
+    "correct": 0,
+    "explanation": "Ënjtja e fortë, e izoluar në rajonin e nyjeve limfatike, rezistente ndaj penicilinës, është limfadenit kazeoz."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-102",
+    "question": "Në mes të stinës së pranverës, një dele me moshë 2 vjeçe, po shfaq aktivitete krizash. Delja ka veshin dhe kapakun e sipërme të syrit (ptosis) të majtë të ulur. Delja dukej normale mbrëmjen e kaluar. Sot ajo manifeston mungesë të refleksit ndaj ngacmimit në syrin e majtë dhe faqen e majtë e ka të lëshuar. Në gjykimin tuaj, delja mundet të vuajë nga;",
+    "answers": [
+      "Cenuroza akute",
+      "Poliencefalomalacia",
+      "Dëmtime të nervit vestibular periferik",
+      "Menngoencefaliti akut listerial"
+    ],
+    "correct": 3,
+    "explanation": "Fillimi i papritur me ptozë, veshë të rënë dhe paralizë faciale të njëanshme te delja është meningoencefalit listerial."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-103",
+    "question": "Një dele me moshë 4 vjeçare prezantohet me kondicion trupor të dobët (vlerësuar me 1.5; shkalla 1 – 5) krahasuar me tufën (kondicioni mesatar i vlerësuar me 3.0). Delja është e gjallë, vigjilente dhe ka oreks normal. Delja ka temperaturë normale, 39.4 °C, por paraqet takipnoea (48 akte frymëmarrëse në minutë). Frymëmarrja është e dukshme e tipit abdominal. Askultimi i toraksit lejon të dëgjohen zhurma kërcitëse dhe fishkëllyese sidomos të sektorët oroventrale, në dy anët e kraharorit. Ritmi i punës së zemrës është 88 rrahje për minutë. Në gjykimin tuaj, delja mundet të vuajë nga:",
+    "answers": [
+      "Adenomatoza pulmonare e deleve (SPA )",
+      "Pneumonia supurative kronike",
+      "Pleuropneumonia",
+      "Abscese pleurale"
+    ],
+    "correct": 0,
+    "explanation": "Humbja progresive e peshës me takipne dhe oreks të ruajtur, pa temperaturë, te delja e rritur është adenomatozë pulmonare."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-104",
+    "question": "Në mes të sezonit të dimrit një fermer delesh merr një raportim për “pneumoni” në një tufë qengjash të dërguar në thertore. Kur pyetet më shumë fermeri raporton për kollitje të shumta te qengjat e ngelur në fermë. Qengjat janë blerë në treg 8 javë më parë dhe janë ushqyer me koncetratë adlibitum. Qengjat janë vaksinuar kundër sëmundjeve klostridiale në moshën 4 dhe 5 muajshe, por jo për pneumoninë nga pasteurrella. Qengjat janë trajtuar së fundmi me antihelmintikë herët në vjeshtë, një muaj para blerjes. Një shtim i kollitjes vërehet në çdo rast që qengjat shqetësohen, por megjithatë ata duken vigjilentë. Kontrolli klinik i tre qengjave që ishin me denduri të rritur të frymëmarrjes (mbi 60 akte frymëmarrëse për minutë) tregoi se temperatura rektale e tyre ishte, 39.2 – 39.6 °C. Mukozat në konjuktiva duken hiperemike dhe enët episklerale të injektuara. Asnjë nga qengjat nuk ka rrjedhje mukopurulente nga hunda. Në gjykimin tuaj dukuria e raportuar si pneumoni lidhet me:",
+    "answers": [
+      "Pneumonia parazitare (Dictiocaulus filaria )",
+      "Pneumonia bakteriale (Mannheimia haemolytica )",
+      "Pneumona virale (parainfluenca-3)",
+      "Pneumoninë atipike (nga myloplazmat)"
+    ],
+    "correct": 0,
+    "explanation": "Kolla pa rrjedhje, temperatura pothuajse normale dhe trajtimi i fundit antihelmintik 3 muaj më parë tregojnë pneumoni parazitare nga Dictyocaulus filaria."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-105",
+    "question": "Një mëshqerrë me moshë 2-vjeçe, me pamje vigjilente, paraqitet me histori prej 2 muaj të humbjes së peshës dhe të pakësimit të oreksit. Gjatë 2 javëve të fundit ka zhvilluar edemë të dukshme në zonën submandibulare, në pjesën ventrale të gjoksit dhe të gjymtyrëve të përparme. Temperatura në rektum është normale. Mëshqerra ka denduri të rritur të frymëmarrjes (30 akte frymëmarrëse në minutë) dhe vërehet se gromësin shpesh. Auskultimi i toraksit nuk dëshmon praninë e ndonjë tingull jonormal të mushkërive, por ka rezonancë të zvogëluar të tingujve në perkutimin e një të tretës ventrale të gjoksit, në të dy anët. Zemra është me tone qartësisht të dëgjueshëm dhe ka ritëm prej 72 rrahjesh në minutë. Lëvizshmëria e rumenit është normale dhe mëshqerra ka defekuar feçe normale. Në gjykimin tuaj, mëshqera mundet të vuajë nga:",
+    "answers": [
+      "Limfosarkoma e timusit",
+      "Pamjaftueshmëri e anës së djathtë të zemrës",
+      "Kardiomiopatia dilatative",
+      "Perikarditi septik"
+    ],
+    "correct": 0,
+    "explanation": "Edemat ventrale me matitet në një të tretën ventrale të toraksit dhe tone të qarta të zemrës tregojnë limfosarkomë timike me grumbullim lëngjesh."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-106",
+    "question": "Një dele barrsë e moshës 4 vjeçe është parë dy ditë më parë e veçuar nga tufa. Delet e tufës ushqehen në kullotë dhe u shtohet dhe afro 200 g/kokë/ditë ushqim i koncetruar me përmbajtje 18 % proteina. Tufa pritet të fillojë pjelljet pas afro dy javësh. Delja problematike është në kondicion më të dobët e vlerësuar me 1.5 (shkalla 1 – 5) krahasuar me delet e tjera në stad të ngjashëm të barsërrisë (kondicion i vlerësuar 2.5 – 3.0). Delja duket e lodhur dhe në gjendje të deboluar, madje shpesh qëndron dhe me kokën e mbështetur në objekte të ndryshme. Gjatë kontrollit klinik konstatohet se delja nuk ka mungesë të reflekseve të përgjigjes ndaj ngacmuesve. Delja është e mbindjeshme ndaj ngacmuesve të prekjes apo dëgjimit të zhurmave, ndërsa reflekset pupilare ndaj dritës janë normale. Temperatura rektale është normale. Në gjykimin tuaj, delja mundet të vuajë nga:",
+    "answers": [
+      "Listerioza",
+      "Poliencefalomalacia (PEM)",
+      "Toksemia e barrës në dele (OPT)",
+      "Acidoza klinike laktike e rumenit"
+    ],
+    "correct": 2,
+    "explanation": "Delja barrsë, dy javë para pjelljes, me kondicion të dobët, depresion dhe shtypje të kokës mbi objekte, vuan nga toksemia e barrsmërisë."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-107",
+    "question": "Një dem me moshë 9-muajsh (340 kg), i cili ka qenë në gjendje të deboluar dhe me mungesë të oreksit për 2 ditët e fundit, paraqet një ënjtje të madhe të pjesës ventrale të abdomenit, e cila shtrihet nga skrotumi deri në prepucium. Demi shpesh adopton një qëndrim me bazë të gjerë, me gjymtyrët e pasme të vendosura më larguar sesa normalisht. Temperatura në rektum është normale, 38.5 °C, megjithatë shpesh herë dëgjohet kërcitja e dhëmbëve. Demi qëndron në këmbë me bishtin të ngritur dhe bën lëvizje të shpeshta anësore të bishtit. Është konstatuar se urinimi realizohet pika pika, në vend të një rrjedhjeje të vazhdueshme. Pikat e urinës shpesh janë të përzjera me pak gjak. Në qimet e prepuciumit ka shumë depozitime rëre (calculi). Enjtja e murit ventral të barkut provohet (nëpërmjet palpimit me presionin e ushtruar) se është e shkaktuar nga grumbullime të lëngjeve. Në gjykimin tuaj, demi mundet të vuajë nga:",
+    "answers": [
+      "Celuliti i shkaktuar nga plagë në murin ventral të barkut",
+      "Balanopustiti infektiv",
+      "Ruptura e penisit dhe formimi i hematomës",
+      "Urolithiazis obstruktiv (i pjesshëm)"
+    ],
+    "correct": 3,
+    "explanation": "Urinimi pika-pika me gjak, rëra në qimet prepuciale dhe ënjtja ventrale me lëngje tregojnë urolitiazë obstruktive me rrjedhje urine në inde."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-108",
+    "question": "Një dele nga tufa prej 200 krerë, paraqitet me një histori 2 ditore me qëndrim të shtrirë në pozicion lateral dhe pamundësi për t’u ngritur edhe kur ndihmohet. Delja ka oreks normal por është e pamundur që ajo të mbajë qëndrimin në pozicion sternal. Delja është e gjallë dhe vigjilente. Ajo e mban kokën në pozicion normal dhe nuk tregon prani të dhimbjes apo rritje të tonusit muskular në rajonin e qafës, gjatë manipulimeve të lehta të vertebrave cervikale. Harqet reflektore lokale që përfshijnë gjymtyrët e para dhe të pasme (prova e tërheqjes dhe reflekset e tendineve) duken në nivel të rritur. Në gjykimin tuaj, delja mundet të vuajë nga:",
+    "answers": [
+      "Trauma apo fraktura të (një a më shumë) vertebrave cervikale",
+      "Keqformime të vertebrave cervikale",
+      "Empiema të vertebrave cervikale",
+      "Injeksionet jo normale në rajonin e qafës"
+    ],
+    "correct": 0,
+    "explanation": "Shtrirja laterale me reflekse të shtuara (shenjë e neuronit motor të sipërm) pa dhimbje cervikale tregon lezion traumatik të vertebrave cervikale."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-109",
+    "question": "Një dash me moshë 4 vjet paraqitet me çalim të shkallës 8 nga 10 për tre ditët e fundit dhe me një enjtje të madhe fluktuante në pozicionin kranial të artikulacionit karpal të majtë. Nyjet limfatike preskapulare janë normale. Nuk evidentohet pabarazi në masën muskulare që mbulon shpatullat. Në manipulimet e lehta të artikulacionit karpal, dashi nuk reagon me dhimbje. Temperatura rektale është normale dhe dashi ka oreks të mirë. Në gjykimin tuaj, dashi mundet të vuajë nga:",
+    "answers": [
+      "Abscesi (ose higroma ) e artikulacionit karpal",
+      "Artrit septik i artikulacionit të brrylit",
+      "Tendovaginiti",
+      "Fraktura e kockës karpale"
+    ],
+    "correct": 0,
+    "explanation": "Ënjtja fluktuante, e padhimbshme, mbi pjesën kraniale të karpit, pa temperaturë, është higromë ose absces subkutan, jo infeksion artikular."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-110",
+    "question": "Në fund të vjeshtës 6 nga 140 qengjat e pavaksinuar me moshë 7 muajsh të mbyllur për dy javë, janë gjetur të ngordhur në 4 ditët e fundit. Disa nga qengjat janë parë të kenë qënë me qëndrim të topitur dhe në gjendje të rëndë debolese. Ata ishin me diarre me aromë të keqe për 24 - 36 orë dhe ngordhën pavarësisht trajtimeve me antihelmentikë. Dieta në dy javët që u mbajtën mbyllur qengjat, bazohej në peletat e barit dhe 30 % elb i bluar në javën e parë dhe më pas në javën e dytë, sasia e elbit u rrit deri në 90 % të racionit që u bë ad libitum. Në gjykimin tuaj, qengjat mundet të kenë ngordhur nga:",
+    "answers": [
+      "Pastereloza septicemike",
+      "Acidoza laktike klinike e rumenit",
+      "Enterotoksemia (veshka e zbutur)",
+      "Fascioliaza subklinike"
+    ],
+    "correct": 2,
+    "explanation": "Kalimi i shpejtë në racion me 90% elb te qengjat e pavaksinuar shkakton enterotoksemi nga Clostridium perfringens tipi D."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-111",
+    "question": "Një fermer ankohet për lezione të rënda në fytyrë dhe në buzë të afërsisht 25 % të 120 qengjave me moshë 6 muajsh. Lezionet u shfaqën te qengjat 10 - 14 ditë pas lëvizjes së tyre në kullota që përmbanin numër të lartë bimësh gjëmbaçe. Gjatë kontrollit u kanstatua se lëkura e fytyrës dhe e buzëve ishte edematoze me eksudat seroz dhe me grumbullime qelbi në sipërfaqe. Vende vende qelbi ishte tharë dhe kishte formuar kore të forta që ndaheshin nga fisura të thella. Largimi i kujdesshëm i koreve tregon një shtrat të pasur me ind granulomatoz. Në disa qengja materiali nga koret ngushton flegrat e hundës duke shkaktiar dispnoe dhe frymëmarrje të rënduar të tipit abdominal. Në gjykimin tuaj, qengjat mundet të vuajnë nga:",
+    "answers": [
+      "Gjuha blu",
+      "Dermatofiloza e rënduar (Dermatophilus congolensis)",
+      "Dermatiti pustuloz ngjitës (CPD )",
+      "Ektima kontagioza"
+    ],
+    "correct": 3,
+    "explanation": "Lezionet proliferative me kore të trasha dhe ind granulomatoz në buzë e fytyrë pas kullotjes në bimë gjembace janë ektimë kontagioze."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-112",
+    "question": "Një qengj me moshë 2 javësh paraqitet shumë i lodhur, i dobët dhe në kondicionin trupor më të keq se binjaku i tij. Qengji qëndron me kokën e ulur dhe mban kurrizin të harkuar nga lart. Temperatura rektale është nën normë (38.0 °C ). Ritmi i punës së zemrës është i rritur në 90 rrahje për minutë. Mukozat e kontrollueshme duken të kongjestiuara. Denduria e frymëmarrjes është 40 akte frymëmarrëse për minutë. Gjatë askultimit të kraharorit nuk dëgjohen zhurma jo normale. Palpimi i kujdesshëm abdominal mbi kërthizë dhe kaudalisht procesit ksifoidal të sternumit jep përgjigje me dhimbje. Nuk vërehen shenja për prani diarreje. Në gjykimin tuaj, qengji mundet të vuajë nga:",
+    "answers": [
+      "Heria umbelikale",
+      "Peritoniti i lokalizuar",
+      "Pneumonia supurative",
+      "Nekrobaciloza e mëlçisë"
+    ],
+    "correct": 1,
+    "explanation": "Dhimbja në palpim mbi kërthizë dhe kaudalisht procesit ksifoid, me hipotermi e kurriz të harkuar, tregon peritonit të lokalizuar nga infeksioni umbilikal."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-113",
+    "question": "Një lopë me moshë 6-vjeçe, paraqitet shumë e plogësht dhe në gjendje të rëndë debolese. Lopa jep vetëm 18 litra qumësht në ditë kur normalisht pritej të jepte 40 – 45 litra, pasi është 3 javë paspjelljes. Ekzaminimi klinik zbulon temperaturë rektale normale. Lopa ka konstipacion të lehtë. Një aromë acetoni është e dukshme në frymën e nxjerrë. Lëvizjet e rumenit janë normale dhe mund të dëgjohen më kaudalisht në gropën e urisë. Në perkutim të pjesës kraniale të gropës së urisë dëgjohen tinguj metalikë të lartë (ping). Tinguj të tillë mund të dëgjohen dhe lart në anën e majtë nën brinjë. Ekzaminimi rektal nuk zbulon ndonjë anomali. Nuk ka asnjë provë të pranisë së mastitit. Në gjykimin tuaj, lopa mundet të vuajë nga:",
+    "answers": [
+      "Gjendja ketonike klinike (Acetonemia e gjedhit)",
+      "Gjendja ketonike subklinike (Gjendja SARA )",
+      "Zhvendosja e abomazit në të majtë",
+      "Indigjestioni vagal"
+    ],
+    "correct": 2,
+    "explanation": "\"Ping\"-u i lartë në anën e majtë nën brinjë me ketonemi dhe rënie prodhimi tre javë pas pjelljes tregon zhvendosje të abomazit në të majtë."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-114",
+    "question": "Në fund të stinës së dimrit një grup delesh që mbahen mbyllur gjithë kohën manifestojnë kruarje të forta. Ato fërkohen gjithmonë me forcë me ndarjet e vathës dhe ndalojnë direkt marrjen e ushqimit. Shumë nga to kafshojnë gëzofin e tyre në mesin e shpinës, apo kruhen me këmbët e pasme duke shkaktuar dëmtime të lëkurës dhe humbje të leshit. Në gjykimin tuaj, delet mundet të vuajnë nga:",
+    "answers": [
+      "Infestim i madh nga morrat",
+      "Infestimi nga zgjeba psoroptike",
+      "Skrapi",
+      "Miaza e lëkurës"
+    ],
+    "correct": 2,
+    "explanation": "Kruajtja intensive me kafshim të gëzofit në mes të shpinës te delet e mbyllura, pa parazitë të dukshëm, ngre dyshimin për skrapi."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-115",
+    "question": "Në fillim të vjeshtës paraqitet një mëshqerrë e moshës 18 muajshe, e cila është shumë më e vogël në trup se mëshqerrat e tjera të grupit (pesha 220 kg përkundrejt 370 kg të mesatares së grupit). Të gjitha meshqerrat janë të pa vaksinuara dhe të blera nga burime të shumta. Me grupin e mëshqerave ka qenë dhe një dem për më shumë se 4 muaj. Kohët e fundit, mëshqerra ka shfaqur diarre të ujshme, dukuri e cila është vërejtur dhe në disa meshqerra të tjerë në grup. Kontrolli klinik zbulon gjendjen me temperaturë 39.1 °C, me rrjedhje të lehta mukopurulente nga sytë dhe hunda, si dhe limfadenopati në nyjet periferike. Në gjykimin tuaj, mëshqera mundet të vuajë nga:",
+    "answers": [
+      "Pneumoni kronike supurative",
+      "Invazione parazitare",
+      "Rhinotrakeiti infektiv i gjedhit (IBR)",
+      "Infeksioni persistent me virusin BVD"
+    ],
+    "correct": 3,
+    "explanation": "Mëshqerra shumë e vogël për moshën, me diarre, rrjedhje mukopurulente dhe limfadenopati, është kafshë me infeksion persistent nga virusi BVD."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-116",
+    "question": "Gjatë fillimit të muajit Prill, një dele me moshë 6 vjeçe dhe që ka lindur së fundi 1 javë më parë dy qengja, po manifeston probleme shëndetësore. Delja mbahet në kullotë së bashku me 60 dele të tjera që sapo kanë lindur. Përveç kullotës deleve u jepet dhe nga 1 kg ushqim i koncentruar me 18 % proteinë për kokë në ditë plus që kanë qajse dhe në një pirg silazhi. Delja paciente duket në gjendje të deboluar dhe nuk reagon ndaj afrimit tuaj. Reflekset ndaj ngacmuesve janë të pranishme por të ngadalësuara. Delja ka salivacion të vazhduar. Temperatura rektale është 38.5 °C. Rektumi është i lëshuar dhe përmban feçe në formë paste. Mukozat e kontrollueshme janë me pamje normale. Ritmi i punës së zemrës është 60 rrahje për minutë dhe denduria e frymëmarrjes është 18 akte frymëmarrëse për minutë. Rumeni ka mbushje të pakët dhe në auskultim dëgjohen lëvizje të reduktuara peristaltike në numër dhe në forcë. Delja nuk ka mastit dhe nuk duket të ketë ënjtje apo rrjedhje nga vulva. Në gjykimin tuaj, delja mundet të vuajë nga:",
+    "answers": [
+      "Hipokalcemia akute",
+      "Acidoza klinike e rumenit",
+      "Hipomagnezemia",
+      "Listerioza"
+    ],
+    "correct": 3,
+    "explanation": "Depresioni, salivacioni dhe reflekset e ngadalta te delja e ushqyer me silazh, me temperaturë normale, tregojnë listeriozë."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-117",
+    "question": "Pas një moti të keq me erë dhe borë një bari ankohet se shumë dele barrse në kodër janë verbuar papritur. Delet janë shumë fotofobike me blefarospazma, lagie të syve dhe njolla lagështie nga lotët në faqe. Ekzaminimet klinike tregojnë për konjuktivit dhe keratit. Në sytë e disa deleve dallohen ulçerime korneale të cilat bëhen më të dukshme pas stripeve me bojë fluoreshente të vendosura në kontakt me syrin. Në gjykimin tuaj, delet mundet të vuajnë nga:",
+    "answers": [
+      "Keratokonjuktiviti infektiv (IKC )",
+      "Ekzema periorbitale",
+      "Ethe katarale malinje",
+      "Trupa të huaj në sy"
+    ],
+    "correct": 0,
+    "explanation": "Verbimi i papritur me fotofobi, blefarospazëm, konjuktivit dhe ulçera korneale te shumë dele pas moti të keq është keratokonjuktivit infektiv."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-118",
+    "question": "Një fermer ankohet për shfaqjen e fillesave të papritura gjendjes së deboluar dhe të verbimit në 12 nga 300 qengjat e tij, me moshë 6 muajsh. Kur u izoluan, qengjat u panë se filluan të godasin njëri tjetrin me kokë dhe kanë kërcitje të vazhdueshme të dhëmbëve. Qengjat janë rritur keq (janë me peshë të vogël 18 – 24 kg) dhe me gëzof të pisët. Qengjat kanë bark të zvogëluar dhe mbushje të dobët të rumenit me ushqim. Në pjesët e bishtit dhe në zonën e prineumit janë të ndotur me mbetje fekalesh. Qengjat zakonisht kullotin në kullota të varfra dhe publike të cilat përdoren dhe për shëtitjen e qenve. Në analizat koprologjike u gjetën rreth 400 v/p/g të strongilatëve intestinalë. Përqendrimet e enzimave të mëlçisë (AST, GLDH dhe GGT) ishin 4 deri në 6 herë mbi normë, në 4 qengjat e testuar. Përqendrimet e vitaminës B në serumin e 6 qengjave të testuar treguan për nivele shumë të ulëta të saj (mesatare < 120 pg/mL). Në gjykimin tuaj, qengjat mundet të vuajnë nga:",
+    "answers": [
+      "Fascioliaza subakute",
+      "Poliencefalomalacia (PEM)",
+      "Defiçienca e theksuar e kobaltit (sëmundja mëlçia e bardhë)",
+      "Cenuroza akute"
+    ],
+    "correct": 2,
+    "explanation": "Verbimi, rritja e dobët, enzimat hepatike të larta dhe vitamina B12 shumë e ulët janë tabllo e deficiencës së kobaltit (sëmundja e mëlçisë së bardhë)."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-119",
+    "question": "Në fillim të pranverës një dele e racës Bardhoka paraqitet me një ënjtje të madhe në rajonin ventro kaudal të abdomenit, e vënë re dy ditë më parë. Delja ishte ndarë nga kafshët e tjera të tufës dhe ishte me oreks të ulët. Në kontrollin klinik konstatohet se delja ka kondicion të vlerësuar 2.0 (shkalla 1 – 5) dhe temperatura rektale ishte normale. Gjiri i deles nuk ishte i zhvilluar mirë. Muri i barkut ndihet me palpim më i hollë se normalisht me cipën e peritoneumit menjëherë poshtë indit edematoz të nënlëkurës. Delja u kalua në kontroll ekografik (EKO) dhe u pa se kishte tre qengja. Ajo pritet të lindë për 2 javë. Në gjykimin tuaj, delja mundet të vuajë nga:",
+    "answers": [
+      "Ruptura e tendinit prepubik",
+      "Hernia abdominale",
+      "Pickim nga gjarpëri",
+      "Edema hipoproteinemike"
+    ],
+    "correct": 0,
+    "explanation": "Ënjtja e madhe ventro-kaudale me mur abdominal të hollë te delja me tre qengja, dy javë para pjelljes, tregon këputje të tendinit prepubik."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-ripertypese-120",
+    "question": "Një dele me moshë 3 vjeçare që mbahet në kullotë dhe ka pjellë para një muaji qengja binjakë, është gjetur e izoluar nga pjesa tjetër e tufës. Delja duket e ngurtë dhe tërheq zvarë këmbën e pasme të majtë. Delja është në gjendje shumë të deboluar dhe ka mukozat e kontrollueshme me pamje hiperemikë të theksuar. Temperatura rektale është rritur në 40.6 °C. Ritmi i punës së zemrës është i rritur në 120 rrahje për minutë dhe denduria e frymëmarrjes është gjithashtu e rritur në 45 akte frymëmarrjëse për minutë. Në rumen nuk dëgjohen zhurma peristaltike (atoni). Kontrolli i gjirit tregon mastit të përhapur. Ana e majtë e gjirit duket e ënjtur, e dhimbshme dhe me ngjyrë lehtësisht mavi. Përgjatë murit ventral abdominal ka prani të edemës subkutane që zgjatet deri në kraharor. Në gjykimin tuaj, delja mundet të vuajë nga:",
+    "answers": [
+      "Mastiti gangrenoz",
+      "Mastiti i verës në dele",
+      "Lezione traumatike në gji",
+      "Edemë malinje"
+    ],
+    "correct": 0,
+    "explanation": "Gjiri i ënjtur, i dhimbshëm dhe me ngjyrë mavi, me temperaturë shumë të lartë dhe edemë që shtrihet ventralisht, është mastit gangrenoz."
+  }
+]

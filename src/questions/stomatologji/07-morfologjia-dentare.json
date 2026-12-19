@@ -1,0 +1,1550 @@
+[
+  {
+    "id": "stomatologji-morfologjia-dentare-001",
+    "question": "Çfarë forme ka prerja transversal në cerviks e Incizivit central mandibular:",
+    "answers": [
+      "Konike",
+      "veshke",
+      "Elipsoide",
+      "Të rrumbullakët"
+    ],
+    "correct": 2,
+    "explanation": "Prerja cervikale e incizivit qendror mandibular është elipsoide (më e gjerë labio-lingualisht)."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-002",
+    "question": "Në çfarë moshe kalçifikohet plotësisht rrënja e Incizit central mandibular:",
+    "answers": [
+      "6-7 vjeç",
+      "4-5 vjeç",
+      "8 vjeç",
+      "9 vjeç"
+    ],
+    "correct": 3,
+    "explanation": "Rrënja e incizivit qendror mandibular përfundon rreth 9 vjeç."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-003",
+    "question": "Çfarë sistem kodifikimi paraqet dhëmbi 32:",
+    "answers": [
+      "Europian",
+      "Chevron",
+      "Polimer",
+      "FDI"
+    ],
+    "correct": 3,
+    "explanation": "Numri 32 i përket sistemit FDI."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-004",
+    "question": "Cili nga dhëmbët ka një antagonistë:",
+    "answers": [
+      "Shtata mandibulare (47)",
+      "Kanini maksilar (13)",
+      "Teta maksilare (18)",
+      "Laterali Mandibular (41)"
+    ],
+    "correct": 2,
+    "explanation": "Molari i tretë maksilar ka vetëm një antagonist."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-005",
+    "question": "Çfarë dhëmbi shtyllë është kanini mandibular:",
+    "answers": [
+      "Dhëmbi shtyllë i klasit të tretë",
+      "Dhëmbi shtyllë i klasit të dytë",
+      "Dhëmbi shtyllë i klasit të parë",
+      "Dhëmbi shtyllë i klasit të katërt"
+    ],
+    "correct": 2,
+    "explanation": "Kanini mandibular është dhëmb shtyllë i klasës së parë, me rrënjë të gjatë e të fortë."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-006",
+    "question": "Sa llojesh është lidhja cement-zmalt:",
+    "answers": [
+      "3 llojesh",
+      "2 llojesh",
+      "4 llojesh",
+      "5 llojesh"
+    ],
+    "correct": 0,
+    "explanation": "Lidhja cement–smalt ka 3 lloje: mbivendosje, buzë më buzë dhe me hapësirë."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-007",
+    "question": "Cementoblastet janë qeliza që formojnë:",
+    "answers": [
+      "dentinën",
+      "cementin",
+      "zmaltin",
+      "pulpën"
+    ],
+    "correct": 1,
+    "explanation": "Cementoblastet formojnë cementin."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-008",
+    "question": "Çfarë është Dentina:",
+    "answers": [
+      "Substantia eburnea",
+      "Substantia osteoidea",
+      "Substantia adamantina",
+      "Substantia oseoze"
+    ],
+    "correct": 0,
+    "explanation": "Dentina quhet substantia eburnea."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-009",
+    "question": "Zona e kontaktit midis dy incizivëve central është:",
+    "answers": [
+      "Në vendin e bashkimit të 1/3 dhe të mesme",
+      "Në 1/3 incizale të kurorës dhe është në qendër bukolingualisht",
+      "Në 1/3 e mesme të kurorës",
+      "Në qendër bukolingualisht"
+    ],
+    "correct": 1,
+    "explanation": "Kontakti mes centralëve është në 1/3 incizale, në qendër bukolingualisht."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-010",
+    "question": "Kur erupton kanini mandibular:",
+    "answers": [
+      "11-2 vjeç",
+      "9-10 vjeç",
+      "8-9 vjeç",
+      "10-12 vjeç"
+    ],
+    "correct": 1,
+    "explanation": "Kanini mandibular del rreth 9–10 vjeç."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-011",
+    "question": "Formimi i kurorës për dhëmbët e qumështit pas lindjes bëhet për kaninin:",
+    "answers": [
+      "7 muaj",
+      "3 muaj",
+      "8.5 muaj",
+      "10.5 muaj"
+    ],
+    "correct": 2,
+    "explanation": "Kurora e kaninit të qumështit përfundon rreth 9 muaj pas lindjes."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-012",
+    "question": "Cili nga dhëmbët ka formën e sipërfaqes përtypëse rromboidale:",
+    "answers": [
+      "Molari i parë maxilarë",
+      "Molari i parë mandibular",
+      "Molari i dytë maxilarë",
+      "Molari i dytë mandibularë"
+    ],
+    "correct": 0,
+    "explanation": "Molari i parë maksilar ka sipërfaqe përtypëse rromboidale."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-013",
+    "question": "Sa kanale ka molari i parë mandibular:",
+    "answers": [
+      "Dy kanale",
+      "Katër kanale",
+      "Një kanal",
+      "Tre kanale"
+    ],
+    "correct": 3,
+    "explanation": "Molari i parë mandibular ka zakonisht tre kanale."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-014",
+    "question": "Çfarë forme paraqet prerja transversal cervikale e premolarit të dytë mandibular:",
+    "answers": [
+      "Veshke",
+      "E rrumbullakët",
+      "Elipsoide",
+      "Katërkëndëshe"
+    ],
+    "correct": 1,
+    "explanation": "Prerja cervikale e premolarit të dytë mandibular është pothuajse e rrumbullakët."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-015",
+    "question": "Çfarë forme ka fossa triangulare e Molarit të parë Maxilar:",
+    "answers": [
+      "Formë trapezoidale",
+      "Formë trekëndëshi",
+      "Formë katrore",
+      "Formë rromboidale"
+    ],
+    "correct": 1,
+    "explanation": "Fosa triangulare ka formë trekëndëshi."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-016",
+    "question": "Çfarë forme ka Dhoma pulpare e molarit të parë maxilar në prerjen mezio-distale :",
+    "answers": [
+      "rromboidale",
+      "ovale",
+      "katrore",
+      "të rrumbullakët"
+    ],
+    "correct": 0,
+    "explanation": "Dhoma pulpare e molarit të parë maksilar në prerje mezio-distale është rromboidale."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-017",
+    "question": "Çfarë forme ka dhoma pulpare e molarit të dytë Maxilar në prerjen buko-linguale:",
+    "answers": [
+      "Katrore",
+      "Elipsoide",
+      "Rromboidale",
+      "Katërkëndëshi"
+    ],
+    "correct": 2,
+    "explanation": "Dhoma pulpare e molarit të dytë maksilar në prerje buko-linguale është rromboidale."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-018",
+    "question": "Në çfarë moshe kompletohet kurora e Molarit të parë mandibular:",
+    "answers": [
+      "6-7 vjeç",
+      "Në lindje",
+      "2.5-3 vjeç",
+      "5-6 vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Kurora e molarit të parë mandibular përfundon rreth 2.5–3 vjeç."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-019",
+    "question": "Sa është numri i lobeve të zhvillimitqë ka Molari i parë mandibular:",
+    "answers": [
+      "3 lobe",
+      "5 lobe",
+      "4 lobe",
+      "2 lobe"
+    ],
+    "correct": 1,
+    "explanation": "Molari i parë mandibular zhvillohet nga 5 lobe."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-020",
+    "question": "Çfarë pjerrësie në drejtim labio-palatinal ka incizivi central maxilar:",
+    "answers": [
+      "Ka pjerrësi palatinale 2 gradë",
+      "Ka pjerrësi palatinale 22 gradë",
+      "Ka pjerrësi palatinale 15 gradë",
+      "Ka pjerrësi palatinale 28 gradë"
+    ],
+    "correct": 3,
+    "explanation": "Incizivi qendror maksilar ka pjerrësi labio-palatinale rreth 28°."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-021",
+    "question": "Sa është kurbatura e linjës cervikale meziale e Incizivit central mandibular:",
+    "answers": [
+      "3.0mm",
+      "2.5mm",
+      "2.0mm",
+      "3.5mm"
+    ],
+    "correct": 0,
+    "explanation": "Kurbatura cervikale meziale e incizivit qendror mandibular është rreth 3 mm."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-022",
+    "question": "Çfarë këndi formon kanini mandibular në drejtim Mezio-distal:",
+    "answers": [
+      "Formon një kënd 12 gradë",
+      "Formon një kënd 28 gradë",
+      "Formon një kënd 6 gradë",
+      "Formon një kënd 15 gradë"
+    ],
+    "correct": 2,
+    "explanation": "Kanini mandibular ka pjerrësi mezio-distale rreth 6°."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-023",
+    "question": "Çfarë forme ka sipërfaqja proximale meziale e premolarit të parë maksilarë:",
+    "answers": [
+      "rromboidale",
+      "trapezoidale",
+      "katrore",
+      "trekëndore"
+    ],
+    "correct": 1,
+    "explanation": "Sipërfaqja meziale e premolarit të parë maksilar është trapezoidale."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-024",
+    "question": "Në pamjen proximale meziale të Molarit të parë maxilar kush kuspid është më i lartë:",
+    "answers": [
+      "Kuspidi disto-bukal",
+      "Kuspidi mezio-bukal",
+      "Kuspidi disto-lingual",
+      "Kuspidi mezio-lingual"
+    ],
+    "correct": 3,
+    "explanation": "Në pamjen meziale kuspidi mezio-lingual është më i larti."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-025",
+    "question": "Çfarë antagonisti sekondarë ka molari i parë mandibular:",
+    "answers": [
+      "Premolarin e dytë maxilar",
+      "Molarin e dytë maxilar",
+      "Molarin e parë mandibular",
+      "Premolarin e parë maxilar"
+    ],
+    "correct": 1,
+    "explanation": "Molari i parë mandibular ka antagonist sekondar molarin e dytë maksilar."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-026",
+    "question": "Sa është numri i lobeve në molarin e dytë mandibular:",
+    "answers": [
+      "5 lobe",
+      "3 lobe",
+      "4 lobe",
+      "2 lobe"
+    ],
+    "correct": 2,
+    "explanation": "Molari i dytë mandibular ka 4 lobe."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-027",
+    "question": "Kurbatura cervikale distal e Molarit të dytë mandibular është:",
+    "answers": [
+      "1.0mm",
+      "2.5 mm",
+      "2.0mm",
+      "0.0mm"
+    ],
+    "correct": 3,
+    "explanation": "Kurbatura cervikale distale e molarit të dytë mandibular është pothuajse 0 mm."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-028",
+    "question": "Çfarë forme ka prerja transversal cervikale premolari i parë mandibular:",
+    "answers": [
+      "eliptik",
+      "katrore",
+      "veshke",
+      "rromboidale"
+    ],
+    "correct": 3,
+    "explanation": "Prerja cervikale e premolarit të parë mandibular është rromboidale."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-029",
+    "question": "Në çfarë moshe bëhet kalçifikimi fillestar i molarit të dytë mandibular:",
+    "answers": [
+      "1.5-2 vjeç",
+      "2.5-3 vjeç",
+      "3-4 vjeç",
+      "4-5 vjeç"
+    ],
+    "correct": 1,
+    "explanation": "Molari i dytë mandibular fillon kalcifikimin rreth 2.5–3 vjeç."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-030",
+    "question": "Çfarë përmase ka diametri Mezio-Distal i kaninit maxilar në cerviks:",
+    "answers": [
+      "7.5mm",
+      "7.0mm",
+      "8.0mm",
+      "5.5mm"
+    ],
+    "correct": 3,
+    "explanation": "Diametri mezio-distal cervikal i kaninit maksilar është rreth 5.5 mm."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-031",
+    "question": "Diametri buko lingual i 16 është:",
+    "answers": [
+      "11.0mm",
+      "9-10mm",
+      "8.8mm",
+      "13.0mm"
+    ],
+    "correct": 0,
+    "explanation": "Diametri buko-lingual i 16 është rreth 11 mm."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-032",
+    "question": "Mosha kronologjike bazohet në:",
+    "answers": [
+      "Raportet reciproke të dhëmbëve",
+      "Abrazionin e dhëmbëve",
+      "Ngjyrën e dhëmbëve",
+      "Hapësirat interproximale"
+    ],
+    "correct": 1,
+    "explanation": "Mosha kronologjike vlerësohet nga abrazioni i dhëmbëve."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-033",
+    "question": "Kush nga dhëmbët mandibularë ka rrënjën me dy kanale:",
+    "answers": [
+      "Kanini mandibular",
+      "Incizivi central mandibular",
+      "Incizivi lateral mandibular",
+      "Molari i tretë mandibular"
+    ],
+    "correct": 1,
+    "explanation": "Incizivi qendror mandibular mund të ketë dy kanale."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-034",
+    "question": "Kaviteti pulpar i premolarit të parë maksilar në prerjen buko-linguale është:",
+    "answers": [
+      "Katrore",
+      "Rektangulare",
+      "Formë veshke",
+      "Ovale"
+    ],
+    "correct": 2,
+    "explanation": "Kaviteti pulpar i premolarit të parë maksilar buko-lingualisht ka formë veshke."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-035",
+    "question": "Kur erupton premolari i dytë permanent mandibular:",
+    "answers": [
+      "9-10 vjeç",
+      "12-13 vjeç",
+      "11-12 vjeç",
+      "10-11 vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Premolari i dytë mandibular del rreth 11–12 vjeç."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-036",
+    "question": "Sa është distanca mesatare nga pllaka bukale e brëndshme tek apeksi i premolarit të dytë mandibular në lidhje me kanalin mandibular:",
+    "answers": [
+      "3.1± 0.98mm",
+      "4.03 ± 1.08mm",
+      "4.1 ± 0.98mm",
+      "3.78 ± 1.04mm"
+    ],
+    "correct": 2,
+    "explanation": "Distanca mesatare është rreth 4.1 ± 0.98 mm."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-037",
+    "question": "Sa është gjatësia cerviko-okluzale e kurorës së premolarit të dytë mandibular:",
+    "answers": [
+      "8.0mm",
+      "7.6mm",
+      "7.0mm",
+      "9.5mm"
+    ],
+    "correct": 0,
+    "explanation": "Kurora e premolarit të dytë mandibular është rreth 8 mm e lartë."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-038",
+    "question": "Në cilën zonë të kurorës kapen indet e buta:",
+    "answers": [
+      "Në 1/3 incizale të kurorës",
+      "Në te treten okluzo-meziale të kurorës",
+      "Në te treten proksimale të kurorës",
+      "Në te treten cervikale të kurorës"
+    ],
+    "correct": 3,
+    "explanation": "Indet e buta kapen në të tretën cervikale të kurorës."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-039",
+    "question": "Sa mm është ndryshimi midis relacionit qëndror dhe interkupsidimit maksimal:",
+    "answers": [
+      "0.2-0.6mm",
+      "1.7 -1.8mm",
+      "0.9-1.4mm",
+      "0.8-1.5mm"
+    ],
+    "correct": 2,
+    "explanation": "Ndryshimi mes relacionit qendror dhe interkuspidimit maksimal është rreth 1 mm."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-040",
+    "question": "Funksioni i kurbës së kompensimit sagital:",
+    "answers": [
+      "Siguron vendosjen e dhëmbëve në alveolë",
+      "Siguron stabizimin e arkadës dentare në lëvizjet propulsive",
+      "Mbron papilën gingivale",
+      "Siguron estetikën"
+    ],
+    "correct": 1,
+    "explanation": "Kurba sagitale stabilizon arkadën në lëvizjet propulsive."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-041",
+    "question": "Cili është funksioni i kurbës proksimale të dhëmbëve:",
+    "answers": [
+      "Siguron estetikën e dhëmbit",
+      "Siguron raporte normale me dhëmbët antagonist",
+      "Siguron formën e saktë të dhëmbit",
+      "Siguron mbrojtjen e gingivës"
+    ],
+    "correct": 3,
+    "explanation": "Kurbat proksimale mbrojnë gingivën."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-042",
+    "question": "Pozicioni ne hark i incizivit lateral maksilar në drejtim labio-lingual është:",
+    "answers": [
+      "16-17 gradë",
+      "18-22 gradë",
+      "25-26 gradë",
+      "5-7 gradë"
+    ],
+    "correct": 2,
+    "explanation": "Laterali maksilar ka pjerrësi labio-linguale rreth 25–26°."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-043",
+    "question": "Cili është reaksioni që përcakton ADN në dhëmbë:",
+    "answers": [
+      "Polimerazës zinxhir",
+      "Reaksioni i zinxhirit te krebsit",
+      "Reaksioni dezoksiribonukleinik",
+      "Infiltrimit zinxhir"
+    ],
+    "correct": 0,
+    "explanation": "ADN-ja përcaktohet me reaksionin e polimerazës zinxhir (PCR)."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-044",
+    "question": "Distanca vertikale mesatare nga kanali mandibular tek apeksi i molarit të dytë mandibular është:",
+    "answers": [
+      "1.96 ± 0.27mm",
+      "3.07 ± 43mm",
+      "2.5 ± 0.25mm",
+      "4.03 ± 0.31mm"
+    ],
+    "correct": 0,
+    "explanation": "Distanca vertikale mesatare është rreth 1.96 ± 0.27 mm."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-045",
+    "question": "Zonat e kontaktit për molarin e parë dhe të dytë mandibular bukolingualisht janë pothuajse në:",
+    "answers": [
+      "1/3 okluzale dhe cervikale",
+      "Vendin e bashkimit të 1/3 okluzale dhe të mesme",
+      "1/3 e mesme dhe cervikale",
+      "Qendër bukolingualisht"
+    ],
+    "correct": 3,
+    "explanation": "Kontaktet e molarëve mandibularë janë pothuajse në qendër bukolingualisht."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-046",
+    "question": "Cili është sistemi i kodifikimit universal për dhëmbët e përhershëm:",
+    "answers": [
+      "21 22 23 24 25 26 27",
+      "1 2 3 4 5 6 7",
+      "9 10 11 12 13 14 15 16",
+      "+1+2+3+4+5+6+7"
+    ],
+    "correct": 2,
+    "explanation": "Në sistemin universal dhëmbët e sipërm majtas janë 9–16."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-047",
+    "question": "Çfarë lloj lobesh kanë dhëmbët anteriorë:",
+    "answers": [
+      "linguale 2 labiale",
+      "linguale, 2 labiale, 1 proksimale",
+      "linguale, 1 labiale",
+      "labiale, 1 linguale"
+    ],
+    "correct": 3,
+    "explanation": "Dhëmbët anteriorë kanë lobe labiale (3) dhe 1 linguale."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-048",
+    "question": "Harku i kompensimit transversal duhet të respektohet gjatë përgatitjes së protezës totale për arsye se siguron qëndrueshmerinë e protezës gjatë lëvizjes:",
+    "answers": [
+      "Lateropulsive",
+      "Propulsive",
+      "Laterale",
+      "Ekscentrike"
+    ],
+    "correct": 2,
+    "explanation": "Kurba transversale siguron qëndrueshmërinë në lëvizjet laterale."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-049",
+    "question": "Sa është kurbatura normale nga CEI deri te kreshta e konturit:",
+    "answers": [
+      "0.5mm në shtrirje",
+      "0.7mm në shtrirje",
+      "0.8mm në shtrirje",
+      "0.4mm në shtrirje"
+    ],
+    "correct": 0,
+    "explanation": "Kurbatura normale nga CEJ te kreshta e konturit është rreth 0.5 mm."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-050",
+    "question": "Kur kalçifikohet rrënja e premolarit të dytë maksilar:",
+    "answers": [
+      "12-14 vjeç",
+      "8-9 vjeç",
+      "9-11 vjeç",
+      "6-7vjeç"
+    ],
+    "correct": 0,
+    "explanation": "Rrënja e premolarit të dytë maksilar kalcifikohet rreth 12–14 vjeç."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-051",
+    "question": "Në çfarë moshe kalçifikohet rrënja e Molarit të dytë maxilar:",
+    "answers": [
+      "12-13 vjeç",
+      "9-10 vjeç",
+      "12-14 vjeç",
+      "14-16 vjeç"
+    ],
+    "correct": 3,
+    "explanation": "Rrënja e molarit të dytë maksilar kalcifikohet rreth 14–16 vjeç."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-052",
+    "question": "Në çfarë moshe kalçifikohet kurora e Incizivit lateral Maxilar:",
+    "answers": [
+      "6-7 vjeç",
+      "5-6 vjeç",
+      "4-5 vjeç",
+      "7-8 vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Kurora e lateralit maksilar kalcifikohet rreth 4–5 vjeç."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-053",
+    "question": "Sa qendra rritjeje ka çdo dhëmbë:",
+    "answers": [
+      "Tre qendra rritjeje",
+      "Katër qendra rritjeje",
+      "Dy qendra rritjeje",
+      "Gjashtë qendra rritjeje"
+    ],
+    "correct": 1,
+    "explanation": "Çdo dhëmb zhvillohet nga të paktën katër qendra rritjeje (lobe)."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-054",
+    "question": "Në çfarë moshe fillojnë të kalçifikohen dhëmbët e qumështit:",
+    "answers": [
+      "Në muajin 7 - 8 të jetës fetale",
+      "Në muajin 4 - 5 të jetës fetale",
+      "Në muajin 8 - 9 të jetës fetale",
+      "Në muajin 6 - 7 të jetës fetale"
+    ],
+    "correct": 1,
+    "explanation": "Dhëmbët e qumështit fillojnë kalcifikimin në muajin 4–5 fetal."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-055",
+    "question": "Në çfarë moshe erupton kanini maxilar i qumështit:",
+    "answers": [
+      "9 - 13 muajsh",
+      "8 - 12 muajsh",
+      "13 - 19 muajsh",
+      "16 - 22 muajsh"
+    ],
+    "correct": 3,
+    "explanation": "Kanini maksilar i qumështit del rreth 16–22 muaj."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-056",
+    "question": "Labio-lingualisht në sa pjesë ndahen dhëmbët:",
+    "answers": [
+      "Në dy pjesë",
+      "Në tre pjesë",
+      "Në katër pjesë",
+      "Në pesë pjesë"
+    ],
+    "correct": 1,
+    "explanation": "Labio-lingualisht dhëmbët ndahen në tri pjesë."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-057",
+    "question": "Çfarë lënde organike përmban Smalti:",
+    "answers": [
+      "Enmal Matric",
+      "kalçium hydroxyopatit",
+      "Material organik",
+      "Dhjamra"
+    ],
+    "correct": 0,
+    "explanation": "Smalti përmban matriks organik smalti."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-058",
+    "question": "Cili nga indet e forta të dhëmbit përmban 65 % kalçium hidroksiapatit:",
+    "answers": [
+      "Cementi",
+      "Zmalti",
+      "Alveola",
+      "Dentina"
+    ],
+    "correct": 3,
+    "explanation": "Dentina përmban rreth 65–70% hidroksiapatit."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-059",
+    "question": "Në sa pjesë ndahen dhëmbët frontal Mezio-Distalisht nga boshtet gjatësore :",
+    "answers": [
+      "Në pesë pjesë",
+      "Në tre pjesë",
+      "Në katër pjesë",
+      "Në dy pjesë"
+    ],
+    "correct": 1,
+    "explanation": "Mezio-distalisht frontalët ndahen në tri pjesë."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-060",
+    "question": "Në sa pjesë i ndajnë boshtet gjatësore dhëmbët distal:",
+    "answers": [
+      "Në dy pjesë",
+      "Në katër pjesë",
+      "Në tre pjesë",
+      "Në pesë pjesë"
+    ],
+    "correct": 2,
+    "explanation": "Boshtet gjatësore i ndajnë dhëmbët distalë në tri pjesë."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-061",
+    "question": "Çfarë rëndësie ka njohja dhe gjetja e boshteve të dhëmbëve:",
+    "answers": [
+      "Estetike",
+      "Ruajtja e gingivës marginale",
+      "Për përgatitjen e koronave të dhëmbëve",
+      "Për përgatitjen e elementeve të fiksimit në protezat parciale"
+    ],
+    "correct": 2,
+    "explanation": "Boshtet e dhëmbëve duhen njohur për preparimin e koronave."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-062",
+    "question": "Çfarë rëndësie ka ekuatori i dhëmbit:",
+    "answers": [
+      "Për përcaktimin e rrugës së kroshesë në protezat parciale",
+      "Estetike",
+      "Për përgatitjen e koronave të dhëmbëve",
+      "Ruajtjen e mukozës së kavitetit oral"
+    ],
+    "correct": 0,
+    "explanation": "Ekuatori përcakton rrugën e kroshesë në protezat parciale."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-063",
+    "question": "Në sa pjesë e ndan ekuatori sipërfaqen e dhëmbit:",
+    "answers": [
+      "Nuk e ndan",
+      "Në tre pjesë",
+      "Në katër pjesë",
+      "Në dy pjesë"
+    ],
+    "correct": 3,
+    "explanation": "Ekuatori e ndan sipërfaqen në dy pjesë."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-064",
+    "question": "Ku pozicionohet bukalisht dhe lingualisht ekuatori i dhëmbit te të rinjtë:",
+    "answers": [
+      "Në të treten linguale",
+      "Në të treten bukale",
+      "Në të treten gingivale",
+      "Në të treten okluzale"
+    ],
+    "correct": 2,
+    "explanation": "Te të rinjtë ekuatori bukal ndodhet në të tretën gingivale (cervikale)."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-065",
+    "question": "Ku ndodhet lartësia e ekuatorit lingual në dhëmbët anterior:",
+    "answers": [
+      "Në të treten linguale",
+      "Në të treten bukale",
+      "Në të treten okluzale",
+      "Në të treten cervikale"
+    ],
+    "correct": 3,
+    "explanation": "Te dhëmbët anteriorë konturi maksimal lingual është në të tretën cervikale."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-066",
+    "question": "Çfarë atrofie paraqet kreshta reziduale maxilare:",
+    "answers": [
+      "Ekscentrike",
+      "Koncentrike",
+      "Ovale",
+      "E kombinuar"
+    ],
+    "correct": 1,
+    "explanation": "Kreshta maksilare atrofizohet koncentrikisht (centripetal)."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-067",
+    "question": "Çfarë atrofie paraqet kreshta reziduale mandibulare:",
+    "answers": [
+      "Koncentrike",
+      "Ekscentrike",
+      "Ovale",
+      "Parabolë"
+    ],
+    "correct": 1,
+    "explanation": "Kreshta mandibulare atrofizohet ekscentrikisht (centrifugal)."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-068",
+    "question": "Çfarë kurbature cervikale meziale paraqet premolari i parë maxilar:",
+    "answers": [
+      "0.5mm",
+      "1.0mm",
+      "1.5mm",
+      "2.0mm"
+    ],
+    "correct": 1,
+    "explanation": "Premolari i parë maksilar ka kurbaturë cervikale meziale rreth 1 mm."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-069",
+    "question": "Çfarë kurbature meziale ka bashkimi smalt - cement në prerësit maxilar:",
+    "answers": [
+      "2.5mm",
+      "1.5mm",
+      "2.0mm",
+      "3.5mm"
+    ],
+    "correct": 3,
+    "explanation": "Incizivët maksilarë kanë kurbaturë meziale CEJ rreth 3.5 mm."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-070",
+    "question": "Sa modelitete paraqet atashmenti epithelial të dhëmbit:",
+    "answers": [
+      "Dy modalitete",
+      "Tre modalitete",
+      "Pesë modalitete",
+      "Katër modalitete"
+    ],
+    "correct": 1,
+    "explanation": "Atashmenti epitelial paraqet tre modalitete."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-071",
+    "question": "Në çfarë zone shtrihet kurbatura cervikale:",
+    "answers": [
+      "Prapa të tretës cervikale",
+      "Prapa të tretës incizale",
+      "Prapa kreshtës gingivale",
+      "Prapa të tretës okluzale"
+    ],
+    "correct": 2,
+    "explanation": "Kurbatura cervikale shtrihet prapa kreshtës gingivale."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-072",
+    "question": "Çfarëshenjë dalluese përdoret për të identifikuar dhëmbët:",
+    "answers": [
+      "Shenja ngjyrës",
+      "Shenja e këndit",
+      "Shenja e okluzionit",
+      "Shenja e kontakteve të dhëmbit"
+    ],
+    "correct": 1,
+    "explanation": "Shenja e këndit përdoret për identifikimin e dhëmbëve."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-073",
+    "question": "Çfarë shënjë dalluese përdoret për të identifikuar dhëmbët:",
+    "answers": [
+      "Shenja e okluzionit",
+      "Shenja e kontakteve të dhëmbit",
+      "Shenja e ngjyrës",
+      "Shenja e kurbës"
+    ],
+    "correct": 3,
+    "explanation": "Shenja e kurbës përdoret për identifikimin e dhëmbëve."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-074",
+    "question": "Çfarë dhëmbi ka antagonist sekondar kanini mandibular:",
+    "answers": [
+      "Incizivin central maksilar",
+      "Incizivi lateral maxilar",
+      "Incizivi lateral mandibular",
+      "Kanini maxilar"
+    ],
+    "correct": 1,
+    "explanation": "Kanini mandibular ka antagonist sekondar lateralin maksilar."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-075",
+    "question": "Çfarëlloj okluzioni është okluzioni ortognat:",
+    "answers": [
+      "Patologjik",
+      "Pat-fiziologjik",
+      "Fiziologjik",
+      "Fiz-patologjik"
+    ],
+    "correct": 2,
+    "explanation": "Okluzioni ortognat është fiziologjik."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-076",
+    "question": "Çfarë lloj okluzioni është okluzioni eugnat:",
+    "answers": [
+      "Fiz-patologjik",
+      "Patologjik",
+      "Pat-fiziologjik",
+      "Fiziologjik"
+    ],
+    "correct": 3,
+    "explanation": "Okluzioni eugnat është fiziologjik."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-077",
+    "question": "Çfarë lloj okluzioni është okluzioni i hapur:",
+    "answers": [
+      "Patologjik",
+      "Fiziologjik",
+      "Pat-fiziologjik",
+      "Fiz-patologjik"
+    ],
+    "correct": 0,
+    "explanation": "Okluzioni i hapur është patologjik."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-078",
+    "question": "Okluzioni i kryqëzuar është:",
+    "answers": [
+      "Fiziologjik",
+      "Patologjike",
+      "Pat-fiziologjik",
+      "Fiz-patologjike"
+    ],
+    "correct": 1,
+    "explanation": "Okluzioni i kryqëzuar është patologjik."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-079",
+    "question": "Si janë të kthyera sipërfaqet përtypëse të dhëmballëve poshtë sipas kurbës së Wilsonit:",
+    "answers": [
+      "Janë të kthyera lartë dhe brenda",
+      "Janë të kthyera jashtë-lartë",
+      "Janë të kthyera lartë-poshtë",
+      "Janë të kthyera brenda-lartë"
+    ],
+    "correct": 3,
+    "explanation": "Sipërfaqet përtypëse të dhëmballëve poshtë janë të kthyera brenda-lart."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-080",
+    "question": "Sa sisteme kodifikimi të dhëmbëve janë:",
+    "answers": [
+      "6 sisteme",
+      "4 sisteme",
+      "3 sisteme",
+      "5 sisteme"
+    ],
+    "correct": 2,
+    "explanation": "Ka tre sisteme kryesore kodifikimi: Universal, Palmer dhe FDI."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-081",
+    "question": "Çfarë sistemi kodifikimi për dhëmbët e qumështit përfaqëson formula ABCDE FGHIJ:",
+    "answers": [
+      "Universal",
+      "Europian",
+      "Palmer",
+      "Chevron"
+    ],
+    "correct": 0,
+    "explanation": "ABCDE FGHIJ i përket sistemit universal."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-082",
+    "question": "Çfarë sistem kodifikimi për dhëmbët e qumështit përfaqëson formula EDCBA ABCDE:",
+    "answers": [
+      "Europian",
+      "FDI",
+      "Universal",
+      "Palmer"
+    ],
+    "correct": 3,
+    "explanation": "EDCBA ABCDE i përket sistemit Palmer."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-083",
+    "question": "Çfarë sistem kodifikimi për dhëmbët e qumështit përfaqëson formula 55 54 53 52 51 61 62 63 64 65:",
+    "answers": [
+      "Europian",
+      "Shevron",
+      "FDI",
+      "Universal"
+    ],
+    "correct": 2,
+    "explanation": "55…65 i përket sistemit FDI."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-084",
+    "question": "Në çfarë moshe erupton Incizivi qëndror maxilar i qumështit",
+    "answers": [
+      "16 (13-19) muaj",
+      "11 (9-13) muaj",
+      "19 (16-22) muaj",
+      "10 (8-12) muaj"
+    ],
+    "correct": 3,
+    "explanation": "Incizivi qendror maksilar i qumështit del rreth 10 (8–12) muaj."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-085",
+    "question": "Në çfarë moshe erupton Incizivi lateral mandibular i qumështit:",
+    "answers": [
+      "8 (6-10) muaj",
+      "16 (14-18) muaj",
+      "20 (17-23) muaj",
+      "13 (10-16) muaj"
+    ],
+    "correct": 3,
+    "explanation": "Incizivi lateral mandibular i qumështit del rreth 13 (10–16) muaj."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-086",
+    "question": "Në çfarë moshe erupton Incizivi qendror mandibular i qumështit:",
+    "answers": [
+      "20 (17-23) muaj",
+      "16 (14-18) muaj",
+      "24 (23-31) muaj",
+      "13 (10-16) muaj"
+    ],
+    "correct": 3,
+    "explanation": "Ndër opsionet, intervali 13 (10–16) muaj i përgjigjet më afër incizivëve mandibularë të qumështit."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-087",
+    "question": "Në çfarë moshe erupton Molari i dytë maxilar i qumështit:",
+    "answers": [
+      "14 (13-16) muaj",
+      "29 (25-33) muaj",
+      "16 (13-19) muaj",
+      "19 (16-22) muaj"
+    ],
+    "correct": 1,
+    "explanation": "Molari i dytë maksilar i qumështit del rreth 29 (25–33) muaj."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-088",
+    "question": "Në çfarë moshe erupton Molari i parë mandibular i qumështit:",
+    "answers": [
+      "16 (14-18) muaj",
+      "8 (6-10) muaj",
+      "20 (17-23) muaj",
+      "13 (10-16) muaj"
+    ],
+    "correct": 0,
+    "explanation": "Molari i parë mandibular i qumështit del rreth 16 (14–18) muaj."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-089",
+    "question": "Në çfarë moshe erupton Molari i parë maxilar i qumështit:",
+    "answers": [
+      "11 (9-13) muaj",
+      "19 (16-22) muaj",
+      "20 (25-33) muaj",
+      "16 (13-19) muaj"
+    ],
+    "correct": 3,
+    "explanation": "Molari i parë maksilar i qumështit del rreth 16 (13–19) muaj."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-090",
+    "question": "Çfarë rëndësie kanë dhëmbët e qumështit:",
+    "answers": [
+      "Në formimin e kockave dhe nofullave",
+      "Në ngjyrën e dhëmbëve",
+      "Në pamjen e fytyrës",
+      "Në madhësinë e gojës"
+    ],
+    "correct": 0,
+    "explanation": "Dhëmbët e qumështit ndikojnë në zhvillimin e kockave dhe nofullave."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-091",
+    "question": "Si paraqitet forma e prerjes cervikale te incizivit lateral maksilar:",
+    "answers": [
+      "E rrumbullakët",
+      "Vezoreje",
+      "Katrore",
+      "Veshkë"
+    ],
+    "correct": 1,
+    "explanation": "Prerja cervikale e lateralit maksilar është vezore."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-092",
+    "question": "Kur erupton premolari i dytë permanent mandibular:",
+    "answers": [
+      "10-11 vjeç",
+      "9-10 vjeç",
+      "11-12 vjeç",
+      "12-13 vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Premolari i dytë mandibular del rreth 11–12 vjeç."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-093",
+    "question": "Kur kompletohet rrënja e molarit të parë maksilar:",
+    "answers": [
+      "9-10 vjeç",
+      "6-7 vjeç",
+      "11-13 vjeç",
+      "14-15 vjeç"
+    ],
+    "correct": 0,
+    "explanation": "Rrënja e molarit të parë maksilar kompletohet rreth 9–10 vjeç."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-094",
+    "question": "Cili kuspid mungon te molari i dytë maksilar:",
+    "answers": [
+      "Kuspidi distolingual",
+      "Meziolinguali",
+      "Disto-bukali",
+      "Kuspidi karabeli"
+    ],
+    "correct": 3,
+    "explanation": "Molari i dytë maksilar zakonisht nuk ka tuberkulin Carabelli."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-095",
+    "question": "Kush nga dhëmbët ka formë konoide:",
+    "answers": [
+      "Premolarët maksilarë",
+      "Kaninët maksilarë",
+      "Incizivët centralë maksilarë",
+      "Incizivët lateralë maksilarë"
+    ],
+    "correct": 3,
+    "explanation": "Lateralët maksilarë mund të kenë formë konoide."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-096",
+    "question": "Formimi i kurorës për dhëmbët e qumështit pas lindjes bëhet për molarin e dytë:",
+    "answers": [
+      "3 muaj",
+      "10.5 muaj",
+      "8.5 muaj",
+      "7 muaj"
+    ],
+    "correct": 1,
+    "explanation": "Kurora e molarit të dytë të qumështit përfundon rreth 10.5–11 muaj pas lindjes."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-097",
+    "question": "Kush nga dhëmbët ka nje antagonistë:",
+    "answers": [
+      "Molari i tretë mandibular",
+      "Molari i tretë maksilar",
+      "Molari i parë mandibular",
+      "Molari i dytë mandibular"
+    ],
+    "correct": 1,
+    "explanation": "Molari i tretë maksilar ka vetëm një antagonist."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-098",
+    "question": "Cila është shenja dalluese e dhëmbit:",
+    "answers": [
+      "Shenja e kontakteve të dhëmbit",
+      "Shenja e okluzionit",
+      "Shenja e ngjyrës",
+      "Shenja e rrënjës"
+    ],
+    "correct": 3,
+    "explanation": "Shenja e rrënjës përdoret si shenjë dalluese."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-099",
+    "question": "Kur kompletohet kurora e molarit të dytë maksilar:",
+    "answers": [
+      "6-7 vjeç",
+      "12-16 vjeç",
+      "8-9 vjeç",
+      "7-8 vjeç"
+    ],
+    "correct": 3,
+    "explanation": "Kurora e molarit të dytë maksilar përfundon rreth 7–8 vjeç."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-100",
+    "question": "Si janë odontoblastet në pulpën koronare:",
+    "answers": [
+      "Trapezoidale",
+      "Hekzagonale",
+      "Të rrumbullakta",
+      "Kuboidale"
+    ],
+    "correct": 1,
+    "explanation": "Odontoblastet në pulpën koronare janë të gjata, prizmatike-heksagonale."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-101",
+    "question": "Çfarë rëndësie kanë dhëmbët e qumështit:",
+    "answers": [
+      "Në ngjyrën e dhëmbëve",
+      "Në zhvillimin e muskujve",
+      "Në pamjen e fytyrës",
+      "Në madhësinë e kavitetit oral"
+    ],
+    "correct": 1,
+    "explanation": "Dhëmbët e qumështit ndikojnë në zhvillimin e muskujve përtypës."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-102",
+    "question": "Çfarë rëndësie kanë dhëmbët e qumështit:",
+    "answers": [
+      "Në pozicionimin normal të dhëmbëve të përhershëm",
+      "Në pamjen e fytyrës",
+      "Në madhësinë e kavitetit oral",
+      "Në ngjyrën e dhëmbëve"
+    ],
+    "correct": 0,
+    "explanation": "Dhëmbët e qumështit ruajnë vendin për dhëmbët e përhershëm."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-103",
+    "question": "Çfarë rëndësie kanë dhëmbët e qumështit:",
+    "answers": [
+      "Në pamjen e fytyrës",
+      "Në ngjyrën e dhëmbëve",
+      "Në madhësinë e kavitetit oral",
+      "Në renditjen e dhëmbëve në harkadë dhe në okluzion"
+    ],
+    "correct": 3,
+    "explanation": "Dhëmbët e qumështit orientojnë renditjen dhe okluzionin."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-104",
+    "question": "Si paraqitet zmalti në dhëmbët e qumështit:",
+    "answers": [
+      "I trashë jo i thelluar",
+      "I moderuar jo i qëndrueshëm",
+      "I hollë me një thellësi të qëndrueshme",
+      "I thepisur i qëndrueshëm"
+    ],
+    "correct": 2,
+    "explanation": "Smalti i dhëmbëve të qumështit është i hollë, me trashësi të njëtrajtshme."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-105",
+    "question": "Cili nga dhëmbët e qumështit është më i madh:",
+    "answers": [
+      "Molari i dytë",
+      "Molari i parë",
+      "Kanini",
+      "Incizivi lateral"
+    ],
+    "correct": 0,
+    "explanation": "Molari i dytë është dhëmbi më i madh i qumështit."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-106",
+    "question": "Çfarë gjatësie ka rrënja e Incizivit central Maxilar:",
+    "answers": [
+      "10.5 mm",
+      "13 mm",
+      "23.5 mm",
+      "10 mm"
+    ],
+    "correct": 1,
+    "explanation": "Rrënja e incizivit qendror maksilar është rreth 13 mm."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-107",
+    "question": "Në Çfarë zone është fusha e kontaktit proximal distal e Incizivit central Maxilar:",
+    "answers": [
+      "1/3 incizale",
+      "1/3 cervikale",
+      "1/3 bukolinguale",
+      "Bashkimi i pjesëve të 1/3 së mesme dhe incizale"
+    ],
+    "correct": 3,
+    "explanation": "Kontakti distal i centralit maksilar është në bashkimin e 1/3 së mesme me atë incizale."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-108",
+    "question": "Çfarë lidhje ka qafa e dhëmbit me hapësirën interproksimale:",
+    "answers": [
+      "Influencon në gjatësinë e saj",
+      "Influencon në gjerësinë e saj",
+      "Influencon në formën e saj",
+      "Influencon në mbrojtjen e dhëmbit"
+    ],
+    "correct": 1,
+    "explanation": "Qafa e dhëmbit ndikon në gjerësinë e hapësirës interproksimale."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-109",
+    "question": "Çfarë raporti ka margo incizale e incizivit central maxilar me planin e okluzionit:",
+    "answers": [
+      "Nuk e takon",
+      "E takon plotësisht",
+      "E takon vetëm me këndin mezial",
+      "E takon pjesërisht"
+    ],
+    "correct": 1,
+    "explanation": "Margo incizale e centralit maksilar e takon plotësisht planin e okluzionit."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-110",
+    "question": "Në Çfarë zone është fusha e kontaktit proximal distal e incizivit lateral maxilar:",
+    "answers": [
+      "Në 1/3 incizale",
+      "Bashkimi i pjesës në 1/3 e mesme dhe incizale",
+      "Në 1/3 e mesme",
+      "Në qendër bukolingualisht"
+    ],
+    "correct": 1,
+    "explanation": "Kontakti distal i lateralit maksilar është në bashkimin e 1/3 së mesme me atë incizale."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-111",
+    "question": "Çfarë raporti ka margo incizale e Incizivit lateral maksilar me planin e okluzionit:",
+    "answers": [
+      "E takon plotësisht",
+      "E takon pjesërisht",
+      "Nuk e takon",
+      "E takon vetëm me këndin distal"
+    ],
+    "correct": 2,
+    "explanation": "Laterali maksilar nuk e takon planin e okluzionit (qëndron pak më lart)."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-112",
+    "question": "Çfarë gjatësie rrënjë ka incizivi central mandibular:",
+    "answers": [
+      "16mm",
+      "12.5mm",
+      "13.5mm",
+      "10mm"
+    ],
+    "correct": 1,
+    "explanation": "Rrënja e incizivit qendror mandibular është rreth 12.5 mm."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-113",
+    "question": "Për shqiptimin e çfarë gërme është i rëndësishëm Incizivi central mandibular:",
+    "answers": [
+      "Gërmës S",
+      "Gërmës C",
+      "Gërmës K",
+      "Gërmës A"
+    ],
+    "correct": 0,
+    "explanation": "Incizivi qendror mandibular është i rëndësishëm për shqiptimin e \"S\"-së."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-114",
+    "question": "Në çfarë zone është fusha e kontaktit proksimal mezial i incizivit mandibular:",
+    "answers": [
+      "Në 1/3 e mesme",
+      "Në 1/3 incizale",
+      "Në vendin e bashkimit të 1/3 së mesme me atë cervikale",
+      "Në vendin e bashkimit të 1/3 së mesme me atë incizale"
+    ],
+    "correct": 1,
+    "explanation": "Kontakti mezial i incizivit mandibular është në 1/3 incizale."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-115",
+    "question": "Si paraqitet margo incizale e incizivit central mandibular:",
+    "answers": [
+      "Më pak simetrik",
+      "I përkulur",
+      "Më simetrik",
+      "I rrumbullakosur"
+    ],
+    "correct": 2,
+    "explanation": "Incizivi qendror mandibular është dhëmbi më simetrik."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-116",
+    "question": "Cili ështe funksioni më i rëndësishëm i kaninit:",
+    "answers": [
+      "Për të siguruar guidën kanine",
+      "Për të siguruar formën e dhëmbëve të tjerë",
+      "Për të siguruar estetikën",
+      "Për të siguruar funksionin e centralëve"
+    ],
+    "correct": 0,
+    "explanation": "Kanini siguron guidën kanine."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-117",
+    "question": "Në çfarë ngjasojnë kaninët me incizivët:",
+    "answers": [
+      "Nga zonat e kontaktit",
+      "Nga pamja e margos incizale",
+      "Nga funskioni",
+      "Nga pamja labiale"
+    ],
+    "correct": 3,
+    "explanation": "Kaninët ngjajnë me incizivët nga pamja labiale."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-118",
+    "question": "Në çfarë dallohen kaninët maxilarë me ato mandibularë:",
+    "answers": [
+      "Në funksion",
+      "Në ngjyrë",
+      "Margo meziale-incizale është më e ngushtë e kaninëve mandibular",
+      "Në zonat e kontaktit"
+    ],
+    "correct": 2,
+    "explanation": "Krahu mezio-incizal i kaninit mandibular është më i shkurtër."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-119",
+    "question": "Sa variacione paraqet premolari i dytë mandibular:",
+    "answers": [
+      "6 variacione",
+      "9 variacione",
+      "8 variacione",
+      "10 variacione"
+    ],
+    "correct": 1,
+    "explanation": "Premolari i dytë mandibular paraqet disa variacione morfologjike."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-120",
+    "question": "Pozicioni në hark i kaninit maksilar në drejtim mezio-distal është:",
+    "answers": [
+      "12-14 gradë",
+      "22-23 gradë",
+      "16-17 gradë",
+      "24-27 gradë"
+    ],
+    "correct": 2,
+    "explanation": "Kanini maksilar ka pjerrësi mezio-distale rreth 16–17°."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-121",
+    "question": "Kalçifikimi fillestar i molarit të parë mandibular:",
+    "answers": [
+      "1-2 vjeç",
+      "Në lindje",
+      "2.5-3 vjeç",
+      "6-7 vjeç"
+    ],
+    "correct": 1,
+    "explanation": "Molari i parë mandibular fillon kalcifikimin në lindje."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-122",
+    "question": "Kurbatura cervikale meziale dhe distale e kaninit maksilar është:",
+    "answers": [
+      "1.0-0.0 mm",
+      "1.0-1.5 mm",
+      "3.5-2.5 mm",
+      "2.5-1.5 mm"
+    ],
+    "correct": 3,
+    "explanation": "Kurbatura cervikale e kaninit maksilar është rreth 2.5 mm mezialisht dhe 1.5 mm distalisht."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-123",
+    "question": "Premolari i dytë maksilar erupton në moshën:",
+    "answers": [
+      "9-10 vjeç",
+      "13-14 vjeç",
+      "12-14 vjeç",
+      "10-12 vjeç"
+    ],
+    "correct": 3,
+    "explanation": "Premolari i dytë maksilar del rreth 10–12 vjeç."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-124",
+    "question": "Kush nga dhëmbët e ka formën e sipërfaqes përtypëse hekzagonale:",
+    "answers": [
+      "Premolari i dytë mandibular",
+      "Premolari i parë maksilar",
+      "Molari i dytë maksilar",
+      "Molari i dytë mandibular"
+    ],
+    "correct": 0,
+    "explanation": "Premolari i dytë mandibular me tre kuspide ka sipërfaqe heksagonale."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-125",
+    "question": "Ku ndodhet zona e kontaktit midis kaninit dhe premolarit të parë maksilar:",
+    "answers": [
+      "Në të treten incizale të kurorës",
+      "Në vendin e bashkimit të 1/3 okluzale me 1/3 e mesme",
+      "Në të treten e mesit të çdo kurore",
+      "Në vendin e bashkimit të 1/3 cervikale me 1/3 e mesme"
+    ],
+    "correct": 2,
+    "explanation": "Kontakti kanin–premolar ndodhet në të tretën e mesme."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-126",
+    "question": "Ku shtrihet kurbatura e dhëmbëve të poshtëm mandibularë:",
+    "answers": [
+      "Bukalisht rreth 1.8 mm pas linjës cervikale",
+      "Mezialisht rreth 0.5 mm pas linjës cervikale",
+      "Distalisht rreth 1.5 mm pas linjës cervikale",
+      "Lingualisht rreth 1 mm pas linjës cervikale"
+    ],
+    "correct": 2,
+    "explanation": "Kurbatura e dhëmbëve mandibularë shtrihet distalisht rreth 1.5 mm."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-127",
+    "question": "Si paraqitet aspekti distal i dhëmbëve posteriorë mandibularë:",
+    "answers": [
+      "Trapezoid",
+      "Trekëndesh",
+      "Rromboidal",
+      "Katerkëndesh"
+    ],
+    "correct": 2,
+    "explanation": "Aspekti proksimal i dhëmbëve posteriorë mandibularë është rromboidal."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-128",
+    "question": "Llogaritja e moshës adulte bazohet në nivelin:",
+    "answers": [
+      "Okluzal",
+      "E kontaktit ndermjet dhëmbëve",
+      "Eligamenteve periodontale",
+      "Estetik"
+    ],
+    "correct": 0,
+    "explanation": "Mosha e të rriturit vlerësohet nga niveli i abrazionit okluzal."
+  },
+  {
+    "id": "stomatologji-morfologjia-dentare-129",
+    "question": "Koha e eruptimit të molarit të pare të qumështit mandibular është:",
+    "answers": [
+      "10 (8-12 muaj)",
+      "29 (25-33 muaj)",
+      "19 (16 -22 muaj)",
+      "16 (13-19 muaj)"
+    ],
+    "correct": 3,
+    "explanation": "Molari i parë mandibular i qumështit del rreth 16 (13–19) muaj."
+  }
+]

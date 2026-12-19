@@ -1,0 +1,2942 @@
+[
+  {
+    "id": "stomatologji-dentistri-restorative-001",
+    "question": "Cili nga elementët e mëposhtëm nuk është pjesë e historisë së pacientit?",
+    "answers": [
+      "Historia mjekësore",
+      "Historia dentare",
+      "Ankesat e pacientit",
+      "Historia personale"
+    ],
+    "correct": 3,
+    "explanation": "Historia e pacientit përfshin ankesat, historinë mjekësore dhe dentare; \"historia personale\" nuk është komponent më vete."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-002",
+    "question": "Cili nga pohimet mëposhtme nuk është qëllimi i anamnezës tek pacientët?",
+    "answers": [
+      "Vendosja e diagnoses",
+      "Vendosja e një raporti me pacientin",
+      "Zbulimi i patologjive të ndryshme",
+      "Zgjedhja e teknikës operative"
+    ],
+    "correct": 3,
+    "explanation": "Teknika operative zgjidhet pas diagnozës, jo nga anamneza."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-003",
+    "question": "Cili nga elementët nuk është i nevojshëm të përfshihet në historinë mjeksore?",
+    "answers": [
+      "Historia sociale",
+      "Alergjitë",
+      "Statusi i gjëndjes shëndetësore të pacientit",
+      "Mjekimet që merr pacienti"
+    ],
+    "correct": 0,
+    "explanation": "Historia sociale nuk është pjesë e historisë mjekësore."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-004",
+    "question": "Cili nga komponentët e mëposhtëm ka rëndësi në historinë sociale të pacientit?",
+    "answers": [
+      "Duhan pirja dhe Alkooli",
+      "Mardhënja me kolegët",
+      "Vendbanimi",
+      "Numri i vizitave tek dentist"
+    ],
+    "correct": 0,
+    "explanation": "Duhani dhe alkooli janë faktorë rreziku oral."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-005",
+    "question": "Cili është interesi kryesor i historisë familjare të pacientit për mjekun?",
+    "answers": [
+      "Statusi ekonomik",
+      "Profesioni",
+      "Sëmundje me origjinë gjenetike",
+      "Statusi social"
+    ],
+    "correct": 2,
+    "explanation": "Historia familjare zbulon sëmundjet gjenetike."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-006",
+    "question": "Një mask këshillohet të mbahet mesatarisht:",
+    "answers": [
+      "10 minuta",
+      "2 ditë",
+      "1 orë",
+      "3-4 ditë"
+    ],
+    "correct": 2,
+    "explanation": "Maska ndërrohet rreth çdo ore ose kur laget."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-007",
+    "question": "Cila nga pjesët e mëposhtme nuk sterilizohet dhe duhet të zëvendësohet?",
+    "answers": [
+      "Frezat",
+      "Brozhdikerët",
+      "Maja e shiringës ajër-ujë",
+      "Kanjulat"
+    ],
+    "correct": 3,
+    "explanation": "Kanjulat e aspiratorit janë njëpërdorimshe."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-008",
+    "question": "Cili nga faktorët e mëposhtëm luan rol në proçesin e demineralizimit?",
+    "answers": [
+      "Dieta e pasur me proteina",
+      "Dieta e pasur me yndyrna",
+      "Dieta e pasur me kripra minerale",
+      "Dieta e pasur me karbohidrate"
+    ],
+    "correct": 3,
+    "explanation": "Karbohidratet fermentohen dhe ulin pH-në."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-009",
+    "question": "Cili nga faktorët e mëposhtëm luan rol në proçesin e demineralizimit?",
+    "answers": [
+      "Dieta e pasur me kripra minerale",
+      "Dieta e pasur me karbohidrate",
+      "Dieta e pasur me proteina",
+      "Dieta e pasur me yndyrna"
+    ],
+    "correct": 1,
+    "explanation": "Karbohidratet fermentohen dhe ulin pH-në."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-010",
+    "question": "Dentina është:",
+    "answers": [
+      "Ind i mineralizuar dhe qelizor",
+      "Ind i minërlaizuar dhe inërvuar",
+      "Ind i mineralizuar dhe aqelizor",
+      "Ind i mineralizuar dhe vaskularizuar"
+    ],
+    "correct": 1,
+    "explanation": "Dentina është e mineralizuar dhe e inervuar (përmes fibrave në tubula)."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-011",
+    "question": "Kolonizimi fillestar i zgavrës së gojës së fëmijës ndodh:",
+    "answers": [
+      "Gjatë dhe pak kohë pas lindjes",
+      "4 vjet pas lindjes",
+      "Në jetën intrauterine",
+      "1vit pas lindjes"
+    ],
+    "correct": 0,
+    "explanation": "Kolonizimi fillon gjatë dhe pak pas lindjes."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-012",
+    "question": "Cili nga faktorët e mëposhtëm nuk ka ndikim në akumulimin e pllakës bakteriale?",
+    "answers": [
+      "Aparatët ortodontike",
+      "Keqpozicionim i dhëmbëve",
+      "Lloji i bakterieve",
+      "Konsistënca e ushqimeve"
+    ],
+    "correct": 2,
+    "explanation": "Lloji i bakterieve nuk ndikon në sasinë e akumulimit si faktorët retentivë."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-013",
+    "question": "Cili nga përbërësit e mëposhtëm nuk largohet me higjenën orale shtëpiake?",
+    "answers": [
+      "Materia alba",
+      "Gurëzat",
+      "Pllaka dentare e pa maturuar",
+      "Pelikula"
+    ],
+    "correct": 1,
+    "explanation": "Gurëzat hiqen vetëm profesionalisht."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-014",
+    "question": "Cili nga faktorët nuk ka ndikim në patologjinë periodontale?",
+    "answers": [
+      "Sëmundjet sistemike",
+      "Koha e eruptimit",
+      "Mosha",
+      "Stresi"
+    ],
+    "correct": 1,
+    "explanation": "Koha e eruptimit nuk ndikon në patologjinë periodontale."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-015",
+    "question": "Për pastrimin e hapësirës ndërdhëmbore tek një individ që ka aparatortodontik fiks përdorim:",
+    "answers": [
+      "Furçën dhëmbore",
+      "Furçën interdentare",
+      "Fillin dentar",
+      "Kunjat Interdentare"
+    ],
+    "correct": 1,
+    "explanation": "Te aparati fiks përdoret furça interdentare."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-016",
+    "question": "Cili nga funksionët nuk i përket fillit dentar?",
+    "answers": [
+      "Eleminon gurët",
+      "Konstaton mbushjet e varura",
+      "Pastron hapësirën ndërdhëmbore",
+      "Redukton hemoragjin gingivare"
+    ],
+    "correct": 0,
+    "explanation": "Filli nuk heq gurëzat."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-017",
+    "question": "Principi aktiv kryesor në pastat antikaries janë:",
+    "answers": [
+      "Jonet Zn",
+      "Jonet Ca",
+      "Jonet F",
+      "Jonet Na"
+    ],
+    "correct": 2,
+    "explanation": "Fluori është principi aktiv antikaries."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-018",
+    "question": "Përberësit abraziv të pastave të dhëmbëve kanë veprim:",
+    "answers": [
+      "Zbardhues",
+      "Kimik",
+      "Antibakterial",
+      "Mekanik"
+    ],
+    "correct": 3,
+    "explanation": "Abrazivët veprojnë mekanikisht."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-019",
+    "question": "Cilat nga të dhënat nuk nevojitet për përcaktimin e diagnozës?",
+    "answers": [
+      "Historia mjeksore",
+      "Të dhënat objektive dhe testet e diagnostikimit",
+      "Plani i trajtimit",
+      "Të dhënat subjektive"
+    ],
+    "correct": 2,
+    "explanation": "Plani i trajtimit vjen pas diagnozës."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-020",
+    "question": "Egzaminimi radiologjik është i indikuar vetëm në rast urgjence në individë me:",
+    "answers": [
+      "Infarkt miokardi",
+      "Sëmundje tumorale",
+      "Shtatëzani",
+      "Hemangiomë"
+    ],
+    "correct": 2,
+    "explanation": "Në shtatzëni radiografia bëhet vetëm në urgjencë."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-021",
+    "question": "Nëpërmjet egzaminimit visual të jashtëm nuk dallojmë dhe egzaminojmë:",
+    "answers": [
+      "Asimetrinë faciale",
+      "Fistulat intraorale",
+      "Ngjyrën e lëkurës",
+      "ATM (artikulacionin temporo mandibular)"
+    ],
+    "correct": 1,
+    "explanation": "Fistulat intraorale nuk shihen nga jashtë."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-022",
+    "question": "Testi i perkusionit kryhet duke e aplikuar goditje:",
+    "answers": [
+      "Goditje vertikale dhe horizontale në dhëmbin e dyshuar dhe",
+      "Vertikale vetëm në dhëmbin e dyshuar",
+      "Goditje vertikale dhe horizontale në dhëmbin e dyshuar",
+      "Goditje horizontale vetëm në dhëmbin e dyshuar"
+    ],
+    "correct": 2,
+    "explanation": "Perkusioni bëhet vertikal dhe horizontal në dhëmbin e dyshuar."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-023",
+    "question": "Një dhimbje me origjinë nga periapeksi ka si karakteristikë:",
+    "answers": [
+      "Dhëmbi shkaktar përcaktohet me vështirësi",
+      "Dhimbja është e përqëndruar vetëm natën",
+      "Dhimbja është vetëm spontane",
+      "Dhimbja intësifikohet nga përtypja"
+    ],
+    "correct": 3,
+    "explanation": "Dhimbja periapikale shtohet nga përtypja."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-024",
+    "question": "Shkalla e lëvizshmërisë së dhëmbit përcakton:",
+    "answers": [
+      "Shtrirjen e inflamacionit të indi pulpar",
+      "Vitalitetin e indit pulpar",
+      "Shtrirjen e inflamacionit të indi periodontal",
+      "Shtrirjen e inflamacionit të indi gingivar"
+    ],
+    "correct": 2,
+    "explanation": "Lëvizshmëria tregon shtrirjen e inflamacionit periodontal."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-025",
+    "question": "Testi termik përcakton:",
+    "answers": [
+      "Nëse pulpa është e inflamuar",
+      "Vitalitetin e pulpës",
+      "Shkallën e inflamacionit pulpar",
+      "Pragun e ndjeshmërisë"
+    ],
+    "correct": 1,
+    "explanation": "Testi termik përcakton vitalitetin."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-026",
+    "question": "Silanimi i dhëmbëve të përhershëm indikohet vetëm në:",
+    "answers": [
+      "Molarët mandibular",
+      "Molarët maksilar dhe mandibular",
+      "Molarët e parë",
+      "Molarët maksilar"
+    ],
+    "correct": 1,
+    "explanation": "Silantet indikohen në molarët maksilarë e mandibularë."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-027",
+    "question": "Silantet janë material rezinoze që përdoren si:",
+    "answers": [
+      "Mbushje profilaktike",
+      "Mbushje të përkohshme",
+      "Mbushje permanentë",
+      "Mbushje përfundimtare në dhëmbët e përkohshëm"
+    ],
+    "correct": 0,
+    "explanation": "Silantet janë mbushje profilaktike."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-028",
+    "question": "Cilat nga metodat e mëposhtme të fluorizimit është sistemike?",
+    "answers": [
+      "Llaku i fluorit",
+      "Xheli i fluorit",
+      "Tableta e fluorit",
+      "Pasta e fluorit"
+    ],
+    "correct": 2,
+    "explanation": "Tabletat e fluorit janë fluorizim sistemik."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-029",
+    "question": "Sipas sistemit të numerimit të dhëmbëve FDI (23) nënkupton:",
+    "answers": [
+      "Kaninin majtas poshtë",
+      "Molarin e pare majtas poshtë",
+      "Kaninin majtas sipër",
+      "Kaninin djathtas poshtë"
+    ],
+    "correct": 2,
+    "explanation": "23 = kanini i sipërm majtas."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-030",
+    "question": "Cilët nga komponentët e meposhtëm janë pjesë e gjuhës:",
+    "answers": [
+      "Uvula",
+      "Papilat",
+      "Duktus Warton",
+      "Vermilioni"
+    ],
+    "correct": 1,
+    "explanation": "Papilat janë pjesë e gjuhës."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-031",
+    "question": "Demineralizimi i dhëmbëve është:",
+    "answers": [
+      "Shtimi i kriprave minerale në strukturën dhëmbore",
+      "Ekuilibër në shkëmbimin e kripra mineraleve",
+      "Pakesimi i kriprave minerale në strukturën dhëmbore",
+      "Shtim i kriprave gjatë embriogjenezes"
+    ],
+    "correct": 2,
+    "explanation": "Demineralizimi është humbje e kripërave minerale."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-032",
+    "question": "Shpëlarësit terapeutik antibakterial kanë në përberje si substancë aktive:",
+    "answers": [
+      "Antibiotik",
+      "Na F",
+      "Sorbitol",
+      "Clorhexidinë"
+    ],
+    "correct": 3,
+    "explanation": "Klorheksidina është substanca antibakteriale."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-033",
+    "question": "Dhëmbi i parë permanent që erupton në zgavrën e gojës është:",
+    "answers": [
+      "Incizivi central poshtë",
+      "Incizivi central sipër",
+      "Incizivi lateral sipër",
+      "Incizivi lateral poshtë"
+    ],
+    "correct": 0,
+    "explanation": "Incizivi central i poshtëm del ndër të parët (rreth 6 vjeç, bashkë me molarin e parë)."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-034",
+    "question": "Cila është pjesa më e fortë në strukturën dhëmbore:",
+    "answers": [
+      "Dentina primare",
+      "Zmalti",
+      "Cementi",
+      "Dentina sekondare"
+    ],
+    "correct": 1,
+    "explanation": "Smalti është më i forti."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-035",
+    "question": "Të gjitha më poshtë i përkasin prevencionit primar përveç:",
+    "answers": [
+      "Mjekimit",
+      "Edukimit",
+      "Promocionit dentar",
+      "Higjenës orale"
+    ],
+    "correct": 0,
+    "explanation": "Mjekimi nuk është prevencion primar."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-036",
+    "question": "Cili nga muskujt e mëposhtëm nuk është mastikator:",
+    "answers": [
+      "Masetër",
+      "Ptërigoid lateral",
+      "Bucinator",
+      "Zigomatik"
+    ],
+    "correct": 3,
+    "explanation": "Zigomatiku është muskul mimik."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-037",
+    "question": "Cili duktus drenon gjëndrën parotis:",
+    "answers": [
+      "Wharton",
+      "Submandibular",
+      "Salivar",
+      "Stënsons"
+    ],
+    "correct": 3,
+    "explanation": "Kanali i Stenon drenon parotidën."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-038",
+    "question": "Në kariesin e siperfaqes së lëmuar kemi këtë klasë të Blackut:",
+    "answers": [
+      "Klasa e VI",
+      "Klasa e I",
+      "Klasa e IV",
+      "Klasa e III"
+    ],
+    "correct": 1,
+    "explanation": "Gropëzat në sipërfaqet e lëmuara (bukale/linguale) i përkasin klasës I."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-039",
+    "question": "Konsumimi fiziologjik i zmaltit dhe dentinës quhet:",
+    "answers": [
+      "Abfraksion",
+      "Abrazion",
+      "Atricion",
+      "Erozion"
+    ],
+    "correct": 2,
+    "explanation": "Konsumimi fiziologjik quhet atricion."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-040",
+    "question": "Konsumimi i sipërfaqes dhëmbore si rezultat i veprimit të agjentëve kimik quhet:",
+    "answers": [
+      "Abrazion",
+      "Erozion",
+      "Abfraksion",
+      "Atricion"
+    ],
+    "correct": 1,
+    "explanation": "Konsumimi kimik quhet erozion."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-041",
+    "question": "Cilat nga përbërësit e mëposhtëm janë pjesë e dentinës?",
+    "answers": [
+      "Qelizat e odontoblastëve",
+      "Prizmat",
+      "Tubulat dentinare",
+      "Pelikula"
+    ],
+    "correct": 2,
+    "explanation": "Tubulat dentinare janë pjesë e dentinës."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-042",
+    "question": "Përgatitja klasike e kavitetit sipas principeve të Black nëvojitën në:",
+    "answers": [
+      "Mbushjet me Kompozit",
+      "Mbushjet me Amalgam",
+      "Mbushjet me Glass Ionomer",
+      "Mbushjet me Compomere"
+    ],
+    "correct": 1,
+    "explanation": "Parimet e Black-ut vlejnë për amalgamin."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-043",
+    "question": "Cili është komplikacioni më i shpeshtë i zbardhjes së dhëmbëve:",
+    "answers": [
+      "Sensiviteti dentar",
+      "Erozioni dentar",
+      "Nekroza pulpare",
+      "Remineralizimi"
+    ],
+    "correct": 0,
+    "explanation": "Ndjeshmëria është komplikacioni më i shpeshtë."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-044",
+    "question": "Origjina e dekolorimeve dentare mund të jetë:",
+    "answers": [
+      "Vetëm intrinsike",
+      "Ekstrinsike dhe intrinsike",
+      "Vetëm të lindura",
+      "Vetëm ekstrensike"
+    ],
+    "correct": 1,
+    "explanation": "Dekolorimet janë ekstrinsike dhe intrinsike."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-045",
+    "question": "Cila nga njollat e mëposhtme nuk është me origjinë ekstrensike:",
+    "answers": [
+      "Pllaka dentare",
+      "Pijet me ngjyrë",
+      "Duhani",
+      "Fluoroza"
+    ],
+    "correct": 3,
+    "explanation": "Fluoroza është intrinsike."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-046",
+    "question": "Njollat nga fluoroza e lehtë janë në ngjyrë të:",
+    "answers": [
+      "Verdhë",
+      "Kafe",
+      "Zezë",
+      "Bardhë"
+    ],
+    "correct": 3,
+    "explanation": "Fluoroza e lehtë jep njolla të bardha."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-047",
+    "question": "Cilët nga përbërësit e mëposhtëm nuk është pjesë e zmaltit:",
+    "answers": [
+      "Tubulat",
+      "Uji",
+      "Lënda organike",
+      "Hidroksiapatiti"
+    ],
+    "correct": 0,
+    "explanation": "Smalti nuk ka tubula."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-048",
+    "question": "Cila dentinë ka fortësi më të madhe?",
+    "answers": [
+      "Dentina sklerotike",
+      "Dentina sekondare",
+      "Dentina primare",
+      "Predentina"
+    ],
+    "correct": 0,
+    "explanation": "Dentina sklerotike është më e forta."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-049",
+    "question": "Cila dentinë prodhohet si përgjigje ndaj ngacmimeve?",
+    "answers": [
+      "Predentina",
+      "Dentina terciare",
+      "Dentina sekondare",
+      "Dentina primare"
+    ],
+    "correct": 1,
+    "explanation": "Dentina terciare formohet si përgjigje ndaj ngacmimeve."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-050",
+    "question": "Cili nga veprimet e mëposhtme nuk është atribut i aplikimit të acidit në zmalt dhe dentinë?",
+    "answers": [
+      "Adezion",
+      "Demineralizimi",
+      "Krijimi i mikroporoziteteve",
+      "Eleminimi i smear layer"
+    ],
+    "correct": 0,
+    "explanation": "Adezioni është rezultat i mëvonshëm, jo veprim i acidit."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-051",
+    "question": "Cila është koha mesatare e aplikimit të acidit 37%?",
+    "answers": [
+      "15 sekonda",
+      "10 sekonda",
+      "20 sekonda",
+      "30 sekonda"
+    ],
+    "correct": 0,
+    "explanation": "Acidi 37% aplikohet rreth 15 sekonda."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-052",
+    "question": "Cili nga acidet e mëposhtme nuk përdoret në dentistri?",
+    "answers": [
+      "Acidi fosforik",
+      "Acidi ethilenëdiamintëtracetik (EDTA)",
+      "Acidi ortofosforik",
+      "Acidi sulfurik"
+    ],
+    "correct": 3,
+    "explanation": "Acidi sulfurik nuk përdoret."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-053",
+    "question": "Pas aplikimit të acidit në zmalt dhe dentinë sipërfaqja dhëmbore duhet të:",
+    "answers": [
+      "Shplahet me ujë të oksigjenuar",
+      "Shplahet me ujë për 10-15 sekonda",
+      "Shplahet me uje për 5 sekonda",
+      "Nuk shplahet"
+    ],
+    "correct": 1,
+    "explanation": "Shpëlahet me ujë 10–15 sekonda."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-054",
+    "question": "Në cilat raste rekomandohet përdorimi i Hidroksidit të Kalciumit si shtresë në kavitet?",
+    "answers": [
+      "Karies i zmaltit",
+      "Makula alba",
+      "Karies profund",
+      "Karies media"
+    ],
+    "correct": 2,
+    "explanation": "Ca(OH)₂ përdoret në kariesin profund."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-055",
+    "question": "Veti kryesore e Hidroksidit të kalciumit është:",
+    "answers": [
+      "Stimulon prodhimin e dentinës primare",
+      "Stërilizues",
+      "Izolon pulpën",
+      "Stimulon demineralizimin"
+    ],
+    "correct": 2,
+    "explanation": "Ca(OH)₂ izolon dhe mbron pulpën."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-056",
+    "question": "Në mjekimin biologjik ose mbulimin direkt dhe indirekt të pulpës cili nga materialet e mëposhtme vendoset në kontakt direkt me pulpën?",
+    "answers": [
+      "Oksid zink eugenoli",
+      "CaOH",
+      "Cement glassionomeri",
+      "Llaqet"
+    ],
+    "correct": 1,
+    "explanation": "Ca(OH)₂ vendoset në kontakt direkt me pulpën."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-057",
+    "question": "Cili është disavantazhi i përdorimit të Zink Fosfat cementeve?",
+    "answers": [
+      "Ngacmon indin pulpar",
+      "Pengon tejçimin e temperaturës",
+      "Çngjyros dentinën",
+      "Frenon remineralizim"
+    ],
+    "correct": 0,
+    "explanation": "Fosfat-zinku është acid dhe irriton pulpën."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-058",
+    "question": "Cili nga materialet e mëposhtme çliron jonë Fluor?",
+    "answers": [
+      "Cementi glasionomer",
+      "MTA",
+      "Llaku i kavitetit",
+      "Hidroksidi i kalciumit"
+    ],
+    "correct": 0,
+    "explanation": "Glasjonomeri çliron fluor."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-059",
+    "question": "Cili është disavantazhi i CaOH (hidroksidit të kalciumit)?",
+    "answers": [
+      "Tretet me kalimin e kohës",
+      "Izolon dentinën",
+      "Vulos tubulat dentinarë",
+      "Baktericial"
+    ],
+    "correct": 0,
+    "explanation": "Ca(OH)₂ tretet me kohën."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-060",
+    "question": "Cila proçedurë duhet shmangur për të mos dëmtuar indin pulpar?",
+    "answers": [
+      "Punohet me frezë të re",
+      "Punohet pa ndërprerje",
+      "Punohet në prani të lagështirës",
+      "Punohet me ndërprerje"
+    ],
+    "correct": 1,
+    "explanation": "Puna pa ndërprerje nxeh dhe dëmton pulpën."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-061",
+    "question": "Qëllimi i përdorimit të llakut të kavitetit është:",
+    "answers": [
+      "Bllokimi i tubulave dentinarë",
+      "Përmirësimi i adezionit",
+      "Parandalimi i kariesit sekondar",
+      "Nxit urën dentinare"
+    ],
+    "correct": 0,
+    "explanation": "Llaku bllokon tubulat dentinare."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-062",
+    "question": "Ndjeshmëria dentinare mund të vijë nga:",
+    "answers": [
+      "Të treja janë të vërteta",
+      "Ngacmues kimik",
+      "Ngacmues taktil",
+      "Ngacmues termik"
+    ],
+    "correct": 0,
+    "explanation": "Ngacmuesit kimikë, taktilë e termikë japin ndjeshmëri."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-063",
+    "question": "Pelikula është:",
+    "answers": [
+      "Shtresë e fituar me glikoproteina salivare në Dentinë",
+      "Shtresë e fituar me glikoproteina salivare në sipërfaqen e Zmaltit",
+      "Shtresë e fituar me kripëra minerale në sipërfaqen e Zmaltit",
+      "Shtresë e fituar me kripëra minerale në sipërfaqen e Dentinës"
+    ],
+    "correct": 1,
+    "explanation": "Pelikula është shtresë glikoproteinash salivare mbi smalt."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-064",
+    "question": "Cili nga faktorët e mëposhtëm nuk ndikon në akumulimin e pllakës bakteriale:",
+    "answers": [
+      "Faktorët mekanikë",
+      "Indi gingivar",
+      "Vendet retëntive",
+      "Bashkëveprimi i pelikulës dhe bakterieve"
+    ],
+    "correct": 1,
+    "explanation": "Indi gingival nuk ndikon në akumulimin e pllakës."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-065",
+    "question": "Funksioni i furçës së dhëmbëve në higjenën orale është:",
+    "answers": [
+      "Mekanik",
+      "Kimik",
+      "Nëutral",
+      "Eroziv"
+    ],
+    "correct": 0,
+    "explanation": "Furça vepron mekanikisht."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-066",
+    "question": "Furçat interdentare nuk përdoren:",
+    "answers": [
+      "Për pastrimin e urave",
+      "Tek fëmijët me aparatë ortodontike fikse",
+      "Në hapësirat ndër dhëmbore tek fëmijët",
+      "Për pastrimin e atashmentëve dhe implanteve"
+    ],
+    "correct": 2,
+    "explanation": "Hapësirat e ngushta te fëmijët nuk lejojnë furçë interdentare."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-067",
+    "question": "Doza e Fluorit në pastat dhëmbore për përdorim të përditshëm (mbi moshën 6 vjeç) është:",
+    "answers": [
+      "500ppm",
+      "1450 ppm",
+      "1000 ppm",
+      "2500 ppm"
+    ],
+    "correct": 1,
+    "explanation": "Mbi 6 vjeç përdoret pastë me 1450 ppm fluor."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-068",
+    "question": "Kompenenti aktiv në pastat dhëmbore me efekt zbardhues është:",
+    "answers": [
+      "JonetCa++",
+      "Peroksidi",
+      "Sorbitoli",
+      "Triklosani"
+    ],
+    "correct": 1,
+    "explanation": "Peroksidi është agjenti zbardhues."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-069",
+    "question": "Shpëlarësit e zgjasin efektin e tyre në zgavrën e gojës deri në:",
+    "answers": [
+      "1 orë",
+      "12 orë",
+      "6 orë",
+      "4 orë"
+    ],
+    "correct": 1,
+    "explanation": "Shpëlarjet veprojnë deri në 12 orë."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-070",
+    "question": "Cilat nga karbohidratet e mëposhtme është më tëpër kariogjene:",
+    "answers": [
+      "Fruktoza",
+      "Maltoza",
+      "Sakaroza",
+      "Laktoza"
+    ],
+    "correct": 2,
+    "explanation": "Sakaroza është më kariogjene."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-071",
+    "question": "Cili nga faktorët e mëposhtëm ka më pak rëndësi në lindjen e kariesit dentar:",
+    "answers": [
+      "Kushtët e ruajtjes së karbohidrateve",
+      "Shpeshtësia e marrjes së karbohidrateve",
+      "Konsistënca e karbohidrateve",
+      "Lloji i karbohidrateve"
+    ],
+    "correct": 0,
+    "explanation": "Kushtet e ruajtjes kanë më pak rëndësi."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-072",
+    "question": "Cili nuk është mekanizmi i veprimit të fluorit në strukturen dhëmbore:",
+    "answers": [
+      "Antibakterial",
+      "Remineralizues",
+      "Fluor hidroksil apatiti",
+      "Demineralizues"
+    ],
+    "correct": 3,
+    "explanation": "Fluori nuk është demineralizues."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-073",
+    "question": "Silantet kundërindikohen të aplikohen në:",
+    "answers": [
+      "Dhëmballë me morfologji okluzale të shprehur",
+      "Pacientët me rrezikshmëri të lartë ndaj kariesit",
+      "Molarët e përhershëm dhe të përkohshëm",
+      "Fisurat e prekura nga kariesi"
+    ],
+    "correct": 3,
+    "explanation": "Fisurat me karies nuk silantohen."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-074",
+    "question": "Sipas sistemit të numërimit ndërkombëtar (FDI) dhëmbi me numër 36 është:",
+    "answers": [
+      "Laterali maksilar ana e djathtë",
+      "Molari i parë mandibular ana e majtë",
+      "Premolari i dytë mandibular ana e majtë",
+      "Molari i parë maksilar ana e djathtë"
+    ],
+    "correct": 1,
+    "explanation": "36 = molari i parë mandibular majtas."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-075",
+    "question": "Cilet nga komponentët e mëposhtëm janë pjesë e gjuhës:",
+    "answers": [
+      "Papila filiforme",
+      "Duktus Warton",
+      "Glandulat salivare sublinguale",
+      "Frenulum labialis"
+    ],
+    "correct": 0,
+    "explanation": "Papilat filiforme janë pjesë e gjuhës."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-076",
+    "question": "Edentulizmi parcial dhe total është karakteristikë e moshës:",
+    "answers": [
+      "Të tretë",
+      "Adoleshencës",
+      "Fëminore",
+      "Adulteve"
+    ],
+    "correct": 0,
+    "explanation": "Edentulizmi është tipik i moshës së tretë."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-077",
+    "question": "Suplementët e fluorit tek femijët duhet të fillojnë:",
+    "answers": [
+      "Direkt pas lindjes",
+      "Rreth moshës 3 vjeç",
+      "Në moshën 6 muajshe",
+      "Rreth moshës 6 vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Suplementet e fluorit fillojnë rreth 6 muajsh."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-078",
+    "question": "Kariesi i fëmijërisë së hershme ndodh më shpesh tek fëmijët që pijnë me biberon:",
+    "answers": [
+      "Lëngje gjatë ditës",
+      "Ujë gjatë natës",
+      "Lëngje gjatë natës",
+      "Lengje midis vakteve"
+    ],
+    "correct": 2,
+    "explanation": "Kariesi i hershëm lidhet me lëngje gjatë natës."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-079",
+    "question": "Doza e Fluorit në pastat dhëmbore për fëmijë 3-6 vjeç duhet të jetë:",
+    "answers": [
+      "1000 ppm",
+      "750 ppm",
+      "500 ppm",
+      "1450 ppm"
+    ],
+    "correct": 0,
+    "explanation": "Për 3–6 vjeç rekomandohet pastë rreth 1000 ppm."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-080",
+    "question": "Mekanizmi antikaries i silantëve qëndron:",
+    "answers": [
+      "Nxisin demineralizimin",
+      "Veprojnë duke fortësuar dentinën",
+      "Mbushin dhëmbin",
+      "Bllokojnë mekanikisht fisurën"
+    ],
+    "correct": 3,
+    "explanation": "Silantet bllokojnë mekanikisht fisurën."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-081",
+    "question": "Cili nga opsionet e mëposhtme nuk ndihmon në aderencën e bakterieve në pllakën dentare:",
+    "answers": [
+      "Lidhjet Kalcike (Ca++)",
+      "Polisakaridet ekstraqelizore",
+      "Lidhje Karboni",
+      "Zgjatimet sipërfaqësore (fimbria) nëpërmjet protëinës adezinë"
+    ],
+    "correct": 2,
+    "explanation": "\"Lidhjet e karbonit\" nuk ndihmojnë aderencën bakteriale."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-082",
+    "question": "Në një trajtim endodontik egzaminimi radiologjik i nevojshëm është:",
+    "answers": [
+      "Grafi normale",
+      "Grafi Panoramike",
+      "Grafi Okluzale",
+      "Grafi Bite Wing"
+    ],
+    "correct": 0,
+    "explanation": "Në endodonci përdoret radiografi periapikale (normale)."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-083",
+    "question": "Në një trajtim restorativ direkt të kariesit dentar egzaminimi radiologjik i nevojshëm është:",
+    "answers": [
+      "Grafi Panoramike",
+      "Grafi Bite Wing",
+      "Grafi Okluzale",
+      "Grafi normale"
+    ],
+    "correct": 1,
+    "explanation": "Bite-wing përdoret për kariesin."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-084",
+    "question": "Cila është teknika e duhur për diagnostikimin e lezioneve të indeve të buta në zgavrën e gojës?",
+    "answers": [
+      "Egzaminimi vizual",
+      "Egzaminimi histopatologjik (biopsi)",
+      "Egzaminimi objektiv",
+      "Palpacioni"
+    ],
+    "correct": 1,
+    "explanation": "Biopsia diagnostikon lezionet e indeve të buta."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-085",
+    "question": "Streptokoku mutans kolonizon zgavren e kojës rreth moshës:",
+    "answers": [
+      "Mbi 18 vjeç",
+      "3-6 vjeç",
+      "6-7 vjeç",
+      "1-3 vjeç"
+    ],
+    "correct": 3,
+    "explanation": "S. mutans kolonizon gojën rreth 1–3 vjeç."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-086",
+    "question": "Cila është shenja fillestare makroskopike e proçesit karioz në sipërfaqen e lëmuar?",
+    "answers": [
+      "Errësim në siperfaqe",
+      "Plasaritje të sipërfaqes",
+      "Zgavër karioze e vogël",
+      "Makula alba"
+    ],
+    "correct": 3,
+    "explanation": "Makula alba është shenja fillestare."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-087",
+    "question": "Gjatë egzaminimit të fisurës me sond, në rast se sonda ngec kemi:",
+    "answers": [
+      "Mund të jetë ose jo karies dentar",
+      "Nuk është karies dentar",
+      "Gjithmon është karies dentar",
+      "Hipoplazi"
+    ],
+    "correct": 0,
+    "explanation": "Ngecja e sondës nuk do të thotë gjithmonë karies."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-088",
+    "question": "Sa është sasia e pastës së dhëmbëve që duhet të përdorë një fëmijë i moshës parashkollore në furçë?",
+    "answers": [
+      "Sa nje kokërr bizele",
+      "Aspak",
+      "Sa një adult",
+      "Gjurmë"
+    ],
+    "correct": 3,
+    "explanation": "Fëmija parashkollor (nën 3 vjeç) përdor gjurmë paste."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-089",
+    "question": "Pas eruptimit të dhëmbëve permanent në zgavrën e gojës rrënja përfundon zhvillimin:",
+    "answers": [
+      "0-1 vit pas eruptimit",
+      "1-2 vjet pas eruptimit",
+      "6-7 vjet pas eruptimit",
+      "3-4 vjet pas eruptimit"
+    ],
+    "correct": 3,
+    "explanation": "Rrënja përfundon 3–4 vjet pas eruptimit."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-090",
+    "question": "Cila është tëmperature minimale që nevojitet për stërilizim nga një autoclave?",
+    "answers": [
+      "100 gradë C",
+      "121 gradë C",
+      "90 gradë C",
+      "80 gradë C"
+    ],
+    "correct": 1,
+    "explanation": "Autoklava kërkon minimumi 121°C."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-091",
+    "question": "Promocioni shëndetësor dhe masat parandaluese për shfaqjen e një sëmundje janë pjesë e:",
+    "answers": [
+      "Prevencioni sekondar",
+      "Prevencioni primar",
+      "Prevencioni terciar",
+      "Prevencioni selektiv"
+    ],
+    "correct": 1,
+    "explanation": "Promocioni dhe parandalimi janë prevencion primar."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-092",
+    "question": "Shërbimet që ofrohen kur patologjia është shfaqur për të parandaluar progresin janë pjesë e:",
+    "answers": [
+      "Prevencioni sekondar",
+      "Prevencioni primar",
+      "Prevencioni selektiv",
+      "Prevencioni terciar"
+    ],
+    "correct": 0,
+    "explanation": "Ndalimi i progresit është prevencion sekondar."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-093",
+    "question": "Shërbimet që ofrohen kur patologjia ka avancuar duke shkaktuar humbje ose dëmtim përfundimtar të indit (psh kirurgjia) bëjnë pjesë në:",
+    "answers": [
+      "Prevencioni terciar",
+      "Prevencioni primar",
+      "Prevencioni sekondar",
+      "Prevencioni selektiv"
+    ],
+    "correct": 0,
+    "explanation": "Trajtimi i dëmit të avancuar është prevencion terciar."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-094",
+    "question": "Pelikula është një mbulesë e cila vendoset:",
+    "answers": [
+      "Në siperfaqen e zmaltit dhe punimet restorative",
+      "Vetëm në sipërfaqen e punimeve restorative",
+      "Vetëm në siperfaqen vestibulare",
+      "Vetëm në sipërfaqen e zmaltit"
+    ],
+    "correct": 0,
+    "explanation": "Pelikula formohet mbi smalt dhe restaurime."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-095",
+    "question": "Pas proçedurës së profilaksisë, pelikula rifillon të formohet pas:",
+    "answers": [
+      "1 orë",
+      "1 ditë",
+      "Menjëherë",
+      "30 minuta"
+    ],
+    "correct": 2,
+    "explanation": "Pelikula rifillon menjëherë."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-096",
+    "question": "Materia alba është:",
+    "answers": [
+      "Mbeturina ushqimore, leukocite dhe qeliza të deskuamuara në sipërfaqen dhëmbore",
+      "Pllaka bakteriale e maturuar",
+      "Karies superficial",
+      "Kalkulus dentar"
+    ],
+    "correct": 0,
+    "explanation": "Materia alba = mbeturina ushqimore, leukocite e qeliza të deskuamuara."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-097",
+    "question": "Pozicioni shpinë ose shtrirë në poltronin dentar është kundërindikacion në:",
+    "answers": [
+      "Trajtimin e dhëmbëve tek adoleshentët",
+      "Trajtimin e dhëmbëve tek adultet",
+      "Trajtimin e dhëmbëve tek fëmijët e grupmoshës shkollore",
+      "Trajtimin e dhëmbëve në tremujorin e tretë të shtatëzanisë"
+    ],
+    "correct": 3,
+    "explanation": "Shtrirja në shpinë kundërindikohet në tremujorin e tretë (kompresion i venës kava)."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-098",
+    "question": "Në cilën formë komunikimi mjeku dhe pacienti kanë një rol të barabartë në përcaktimin e planit të trajtimit?",
+    "answers": [
+      "Paternalizem",
+      "Konsumatorizëm",
+      "Reciprocitët",
+      "Indiferentizëm"
+    ],
+    "correct": 2,
+    "explanation": "Te reciprociteti mjeku e pacienti kanë rol të barabartë."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-099",
+    "question": "Hiposalivacioni mund të jetë rezultat i:",
+    "answers": [
+      "Kariesit dentar",
+      "Stomatitit aftoz",
+      "Sëmundjeve periodontale",
+      "Xerostomisë"
+    ],
+    "correct": 3,
+    "explanation": "Hiposalivacioni manifestohet si kserostomi."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-100",
+    "question": "Kariesi i fisurës është më i shprehur në grupmoshën:",
+    "answers": [
+      "0 - 3 vjeç",
+      "Mbi 65 vjeç",
+      "18 - 50 vjeç",
+      "3- 16 vjeç"
+    ],
+    "correct": 3,
+    "explanation": "Kariesi fisural është më i shprehur 3–16 vjeç."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-101",
+    "question": "Për pastrimin e hapësirave nën urat fikse përdorim:",
+    "answers": [
+      "Fill dentar pa dyll",
+      "Fill dentar me dyll",
+      "Super Floss (tufëzuar)",
+      "Fill dentar shirit"
+    ],
+    "correct": 2,
+    "explanation": "Nën urat përdoret Super Floss."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-102",
+    "question": "Në pulpiti reversibël mund të kryejmë:",
+    "answers": [
+      "Mbulim direkt",
+      "Mbulim indirekt",
+      "Trajtim endodontik",
+      "Mbulim direkt dhe indirekt"
+    ],
+    "correct": 3,
+    "explanation": "Në pulpitin reversibël bëhet mbulim direkt ose indirekt."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-103",
+    "question": "Dhimbja pulsuese është karakteristik për një proçes inflamator:",
+    "answers": [
+      "Akut purulent",
+      "Akut seroz",
+      "Kronik granular",
+      "Kistik"
+    ],
+    "correct": 0,
+    "explanation": "Dhimbja pulsuese është tipike e procesit akut purulent."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-104",
+    "question": "Në egzaminim radiologjik të 34 dhe 35 në nivelin e apeksit dallojmë sqarim me kufij të qartë pa prekje të lamina durës. Në këtë rast kemi:",
+    "answers": [
+      "Foramenn mental",
+      "Peridontit kronik periapikal",
+      "Cist radikular",
+      "Periodontit granular"
+    ],
+    "correct": 0,
+    "explanation": "Sqarimi i kufizuar pranë apeksit të 34–35 me laminë dura të paprekur është foramen mentale."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-105",
+    "question": "Diagnoza e pulpitit përcaktohet gjithmonë bazuar vetëm në egzaminimin:",
+    "answers": [
+      "Termik",
+      "Ankesa e pacientit",
+      "Radiologjik",
+      "Të gjitha më sipër"
+    ],
+    "correct": 3,
+    "explanation": "Diagnoza e pulpitit kërkon ankesën, testin termik dhe radiografinë."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-106",
+    "question": "Silantet kundërindikohen të aplikohen në fëmijë kur kemi:",
+    "answers": [
+      "Hipoplazi lineare",
+      "Karies të fisurës",
+      "Karies cervikal",
+      "Difekt kunëiform"
+    ],
+    "correct": 1,
+    "explanation": "Fisurat me karies nuk silantohen."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-107",
+    "question": "Silantët në denticionin e përkohshëm aplikohen në këtë moshë:",
+    "answers": [
+      "3-6 vjeç",
+      "2-3 vjeç",
+      "1-2 vjeç",
+      "7-8 vjeç"
+    ],
+    "correct": 0,
+    "explanation": "Silantet te dhëmbët e qumështit aplikohen 3–6 vjeç."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-108",
+    "question": "Ndjeshmëria në perkusion mund të vijë nga:",
+    "answers": [
+      "Mbi-okluzion restorative",
+      "Pulpit hiperplazik (polipoz)",
+      "Pulpit akut parcial",
+      "Pulpit kronik"
+    ],
+    "correct": 0,
+    "explanation": "Mbi-okluzioni i restaurimit jep dhimbje në perkusion."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-109",
+    "question": "Gingivitis gravidar gjatë prjudhës së shtatëzanisë është me origjinë:",
+    "answers": [
+      "Virusale",
+      "Bakteriale",
+      "Hormonale",
+      "Mykotike"
+    ],
+    "correct": 2,
+    "explanation": "Gingiviti gravidar ka origjinë hormonale."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-110",
+    "question": "Erozioni dentar gjatë perjudhës së shtatëzanisë ndodhë për shkak të:",
+    "answers": [
+      "Të vjellave",
+      "Ndryshimeve hormonale",
+      "Dietës së çrregullt",
+      "Pakujdesisë lidhur me higjenën"
+    ],
+    "correct": 0,
+    "explanation": "Erozioni vjen nga të vjellat."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-111",
+    "question": "Perforacionet në trajtimet endodontike mund të trajtohen duke përdorur:",
+    "answers": [
+      "CaOH",
+      "Cement Glasionomer",
+      "MTA",
+      "Cement Oksifosfat"
+    ],
+    "correct": 2,
+    "explanation": "Perforacionet trajtohen me MTA."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-112",
+    "question": "Silantet gjatë aplikimit kërkojnë:",
+    "answers": [
+      "Lagështi",
+      "Zgavër retentive",
+      "Kavitet të thellë",
+      "Thatësi"
+    ],
+    "correct": 3,
+    "explanation": "Silantet kërkojnë fushë të thatë."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-113",
+    "question": "Me anën e teknikës Bass të furçimit të dhëmbëve:",
+    "answers": [
+      "Pastrohet mirë gjuha",
+      "Pastrohen mirë hapësirat interdentare",
+      "Pastrohen mirë siperfaqet okluzale",
+      "Pastrohet mirë sulkusi gingivar"
+    ],
+    "correct": 3,
+    "explanation": "Teknika Bass pastron sulkusin gingival."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-114",
+    "question": "Cila nga thëniet e mëposhtme është e vërtetë?",
+    "answers": [
+      "Heqja e pllakës bakteriale kërkon ndërhyrjën profesionale të mjekut stomatolog",
+      "Pllaka gjendet vetëm në fisurat e dhëmbëve",
+      "Përdorimi i përditshem i furçës dhe fillit dentar kryen heqjen totale të pllakës dentare në të pesta sipërfaqet e dhëmbëve",
+      "Gjatë shtatëzanisë në periudhën 3-5 muaj kryerja e proçedurëave dentare është e kundërindikuar"
+    ],
+    "correct": 0,
+    "explanation": "Heqja e pllakës së mineralizuar/subgingivale kërkon ndërhyrje profesionale."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-115",
+    "question": "Mukozitis është një komplikacion që vjen nga:",
+    "answers": [
+      "Alergjia",
+      "Traumat e indeve të buta",
+      "Trajtimi i zgjatur me antibiotik",
+      "Kimiotërapia dhe radioterapia"
+    ],
+    "correct": 3,
+    "explanation": "Mukoziti vjen nga kimioterapia e radioterapia."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-116",
+    "question": "Profilaksia me antibiotik në disa proçedurëa dentare kryhet për:",
+    "answers": [
+      "Parandaluar inferksionet në zgavrën e gojës",
+      "Parandaluar endokarditin bakterial",
+      "Parandaluar inflamacionin e indeve të buta",
+      "Parandalimin e dhimbjes"
+    ],
+    "correct": 1,
+    "explanation": "Profilaksia antibiotike parandalon endokarditin bakterial."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-117",
+    "question": "Imunoglobulinat e salivës kanë veti:",
+    "answers": [
+      "Buferike",
+      "Antibakteriale",
+      "Antinflamatore",
+      "Reminderalizuese"
+    ],
+    "correct": 1,
+    "explanation": "Imunoglobulinat kanë veti antibakteriale."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-118",
+    "question": "Zbardhja e dhëmbëve mund të zgjasë:",
+    "answers": [
+      "Në varësi të pacientit",
+      "1 vit",
+      "5 vjet",
+      "6 muaj"
+    ],
+    "correct": 0,
+    "explanation": "Kohëzgjatja e efektit varet nga pacienti."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-119",
+    "question": "Për të riparuar plasaritjet e dhëmbëve individual kryesisht përdorim:",
+    "answers": [
+      "Kompozitat",
+      "Koronat",
+      "Fasetat",
+      "Inlej"
+    ],
+    "correct": 0,
+    "explanation": "Plasaritjet riparohen kryesisht me kompozit."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-120",
+    "question": "Mosha në të cilën këshillohet të egzaminohet për herë të parë fëmija tekdentist është:",
+    "answers": [
+      "Në moshën 12 muajsh ose kur eruptojnë dhembët e parë",
+      "Në moshën 3 muajsh",
+      "Në moshën 24 muajsh ose kur kanë eruptuar shumica e dhëmbëve",
+      "Në moshën 36 muajsh ose kur kanë eruptuar të gjithë dhëmbët"
+    ],
+    "correct": 0,
+    "explanation": "Vizita e parë rekomandohet rreth 12 muajsh ose me daljen e dhëmbëve të parë."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-121",
+    "question": "Cili nga nërvat kranial është Trigeminal:",
+    "answers": [
+      "2",
+      "5",
+      "3",
+      "7"
+    ],
+    "correct": 1,
+    "explanation": "Trigeminali është nervi kranial V."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-122",
+    "question": "Cili nga ingredientët në pastë ka veti antibakteriale të shprehura?",
+    "answers": [
+      "Xilitoli",
+      "Sodium Lauryl Sulfat",
+      "Triklosani",
+      "Fluori"
+    ],
+    "correct": 2,
+    "explanation": "Triklosani ka veti antibakteriale."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-123",
+    "question": "Cilat nga shenjat e mëposhtme nuk bën pjesë tek \"Shenjat Vitale\" të pacientit?",
+    "answers": [
+      "Presioni i gjakut",
+      "Aftësia për të komunikuar",
+      "Shpejtësia e respiracionit",
+      "Pulsi"
+    ],
+    "correct": 1,
+    "explanation": "Aftësia për të komunikuar nuk është shenjë vitale."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-124",
+    "question": "Vlerat normale të presionit të gjakut janë:",
+    "answers": [
+      "120 mm Hg/80 mm Hg",
+      "100 mm Hg/80 mm Hg",
+      "120 mm Hg/60 mm Hg",
+      "140 mm Hg/80 mm Hg"
+    ],
+    "correct": 0,
+    "explanation": "Vlera normale: 120/80 mmHg."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-125",
+    "question": "Në egzaminimin radiologjik kariesi media paraqitet:",
+    "answers": [
+      "Sqarim periapikal",
+      "Errësim (opacitet) koronar",
+      "Sqarim koronar",
+      "Sqarim radikular"
+    ],
+    "correct": 2,
+    "explanation": "Kariesi jep sqarim koronar."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-126",
+    "question": "Egzaminimi radiologjik mund të mos kryhet në:",
+    "answers": [
+      "Inflamacion periopikal",
+      "Karies profund",
+      "Pulpite",
+      "Hipersensitivitet dentinar"
+    ],
+    "correct": 3,
+    "explanation": "Hipersensitiviteti dentinar mund të mos kërkojë radiografi."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-127",
+    "question": "Kariesi intërproksimal mund të diagnostikohet me:",
+    "answers": [
+      "Transiluminim",
+      "Sondë",
+      "Ngjyrues",
+      "Egzaminim visual"
+    ],
+    "correct": 0,
+    "explanation": "Transiluminimi diagnostikon kariesin interproksimal."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-128",
+    "question": "Teoria Hidrodinamike që shkakton hipersensitivitetin dentinar shpjegohet me:",
+    "answers": [
+      "Inervimin e dentinës",
+      "Levizjen e likidit në tubulat dentinare",
+      "Inervimin e tubulave dentinare",
+      "Levizjen e odontoblastëve në pulp"
+    ],
+    "correct": 1,
+    "explanation": "Teoria hidrodinamike: lëvizja e likidit në tubula."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-129",
+    "question": "Cili nga principet e përgatitjes së zgavrës është i pasaktë:",
+    "answers": [
+      "Margot gingivare të kavitetit mundësisht të jenë mbi gingivë",
+      "Të eleminohen muret e varura",
+      "Përgatitja e zgavrës varet edhe nga lloji i materialit mbushës",
+      "Të mos dalim nga pika e kontaktit"
+    ],
+    "correct": 3,
+    "explanation": "Kaviteti mund të dalë nga pika e kontaktit kur kariesi e kërkon."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-130",
+    "question": "Cili nga faktorët e mëposhtëm ka rëndësi para se të fillojmë proçesin e zbardhimit?",
+    "answers": [
+      "Profilaksia me antibiotik",
+      "Dieta 24 orë para",
+      "Pastëritia e siperfaqes dhëmbore",
+      "Egzaminimi radiologjik"
+    ],
+    "correct": 2,
+    "explanation": "Sipërfaqja duhet të jetë e pastër para zbardhimit."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-131",
+    "question": "Ingredienti aktiv për zbardhjet në klinikë është:",
+    "answers": [
+      "Carbamidi i peroksidit",
+      "Perborati i Natriumit",
+      "Acidi oksalik",
+      "Peroksidi i Hidrogjenit"
+    ],
+    "correct": 3,
+    "explanation": "Në klinikë përdoret peroksid hidrogjeni."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-132",
+    "question": "Reaksioni i zbardhjes së dhëmbeve:",
+    "answers": [
+      "Përshpejtohet nga rritja e tëmperatures",
+      "Nuk ndikohet nga ndryshimi i Temperaturës",
+      "Përshpejtohet nga temperaturat e ulëta",
+      "Kerkon vetëm temperaturën e ambjentit"
+    ],
+    "correct": 0,
+    "explanation": "Temperatura e lartë përshpejton reaksionin."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-133",
+    "question": "Ingredienti aktiv që përdoret më shpesh për zbardhjet në shtëpi është:",
+    "answers": [
+      "Perborati i Natriumit",
+      "Carbamidi i peroksidit",
+      "Peroksidi i Hidrogjenit",
+      "Acidi oksalik"
+    ],
+    "correct": 1,
+    "explanation": "Në shtëpi përdoret karbamid peroksid."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-134",
+    "question": "Proçedurëa e zbardhjes së dhëmbëve nuk duhet të kryhet:",
+    "answers": [
+      "Nën efektin e anëstëzisë",
+      "Në denticionin permanent",
+      "Pas trajtimit me preparatë Fluorike",
+      "Pas trajtimit endodontic"
+    ],
+    "correct": 0,
+    "explanation": "Anestezia maskon ndjeshmërinë/djegien dhe nuk duhet përdorur."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-135",
+    "question": "Efekti i Lazerit ose Llampave të zbardhimit në reaksion është:",
+    "answers": [
+      "Zbardhues",
+      "Sensitizues",
+      "Frenues",
+      "Aktivizues"
+    ],
+    "correct": 3,
+    "explanation": "Llamba/lazeri aktivizon reaksionin."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-136",
+    "question": "Dhëmbët me përmasa më të vogla se normalja janë karakteristikë për:",
+    "answers": [
+      "Anodontinë",
+      "Mikrodontinë",
+      "Dens invaginatus",
+      "Fusionin"
+    ],
+    "correct": 1,
+    "explanation": "Dhëmbët më të vegjël = mikrodonti."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-137",
+    "question": "Sistemi adeziv (bonding) është:",
+    "answers": [
+      "Substanca Remineralizuese",
+      "Njëra prej sipërfaqeve që lidhet",
+      "Substanca gërryerse",
+      "Substanca që realizon lidhjen ndermjet dy sipërfaqeve"
+    ],
+    "correct": 3,
+    "explanation": "Bondi realizon lidhjen mes dy sipërfaqeve."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-138",
+    "question": "Cila nga teoritë e mëposhtme nuk është pjesë e teorive të adezionit (bonding)?",
+    "answers": [
+      "Teoria kemio-parazitare",
+      "Teoria e difuzionit",
+      "Teoria mekanike",
+      "Teoria e absorbimit"
+    ],
+    "correct": 0,
+    "explanation": "\"Teoria kemio-parazitare\" lidhet me kariesin, jo me adezionin."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-139",
+    "question": "Cila dentinë ka strukturë më amorfe dhe të crregullt?",
+    "answers": [
+      "Dentina terciare",
+      "Dentina sekondare",
+      "Dentina primare",
+      "Predentina"
+    ],
+    "correct": 0,
+    "explanation": "Dentina terciare është më e çrregullta."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-140",
+    "question": "Cilat nga shtresat e mëposhtme është më e kontaminuar me bakterie?",
+    "answers": [
+      "Dentina sekondare",
+      "Shtresa adezive",
+      "Dentina terciare",
+      "Smear layer"
+    ],
+    "correct": 3,
+    "explanation": "Smear layer-i është më i kontaminuar me bakterie."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-141",
+    "question": "Në një pulpë të shëndoshë e cila ekspozohet pa dëmtim, si shtresë terapeutike mbi indin pulpar do të përdorësh:",
+    "answers": [
+      "Cement Karboksilat",
+      "MTA (Mineral Trioksid Agregat)",
+      "Cement glassionomer",
+      "Kompozit flow"
+    ],
+    "correct": 1,
+    "explanation": "MTA përdoret për ekspozimin pulpar."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-142",
+    "question": "Përcaktimi i nuances (ngjyrës) së dhëmbëve duhet bërë:",
+    "answers": [
+      "Nën dritën e prozhektorit",
+      "Kur dhëmbi është i lagësht",
+      "Pasi kemi filluar të punojmë",
+      "Pasi dhëmbi thahet mirë"
+    ],
+    "correct": 1,
+    "explanation": "Ngjyra përcaktohet me dhëmbin të lagur."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-143",
+    "question": "Cili nga përbërësit e mëposhtëm nuk është pjesë e amalgamit?",
+    "answers": [
+      "Hg",
+      "Sn",
+      "Ag",
+      "Zn"
+    ],
+    "correct": 3,
+    "explanation": "Zinku mungon në amalgamet pa zink; ndër opsionet është përbërësi jothelbësor."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-144",
+    "question": "Cili është qëllimi i lëmimit dhe llustrimit të mbushjes?",
+    "answers": [
+      "Përmirëson estëtikën",
+      "Frenon demineralizimin",
+      "Përmirëson qëndrueshmërinë",
+      "Përmirëson fortësinë"
+    ],
+    "correct": 0,
+    "explanation": "Lëmimi përmirëson estetikën (dhe ul retencionin e pllakës)."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-145",
+    "question": "Cila nga punimet restorative nuk e ka të nevojshme lëmimin dhe llustrimin?",
+    "answers": [
+      "Mbushje Kompozit",
+      "Inlej",
+      "Mbushje Amalgam",
+      "Mbushje glass ionomer"
+    ],
+    "correct": 1,
+    "explanation": "Inlay-i lëmohet në laborator para çimentimit."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-146",
+    "question": "Llaku i kavitetit (varnish) aplikohet:",
+    "answers": [
+      "Në murin gingivar",
+      "Në të gjithë kavitetin",
+      "Muret anësore të zgavrës",
+      "Murin pulpar"
+    ],
+    "correct": 1,
+    "explanation": "Llaku aplikohet në gjithë kavitetin."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-147",
+    "question": "Cili nga materialet nuk përdoret si bazë kaviteti?",
+    "answers": [
+      "Hidroksidi i Kalciumit",
+      "Cement Oksid Zink Eugenoli",
+      "Glasionomer cementi",
+      "Zink Fosfat cementi"
+    ],
+    "correct": 0,
+    "explanation": "Ca(OH)₂ është liner, jo bazë."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-148",
+    "question": "Në kariesin e thellë kur trashësia e dentinës është < 0.5 mm shtresa e pare që vensoset është:",
+    "answers": [
+      "Materialet e Bazes se Kavitetit",
+      "Izoluesit e kavitetit (llaket)",
+      "Sistemet adezive",
+      "Liner ose CaOH"
+    ],
+    "correct": 3,
+    "explanation": "Kur dentina < 0.5 mm, vendoset liner Ca(OH)₂."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-149",
+    "question": "Në cilat raste indikohen Vidat në kanal (post)?",
+    "answers": [
+      "Kur mungon më pak se gjysma e kurorës",
+      "Kur kemi okluzion traumatik",
+      "Kur kemi frakture të margos prerëse",
+      "Kur mungon më shumë se gjysma e kurorës"
+    ],
+    "correct": 3,
+    "explanation": "Vidat indikohen kur mungon më shumë se gjysma e kurorës."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-150",
+    "question": "Sensiviteti i sipërfaqes së rrenjës mund të minimizohet:",
+    "answers": [
+      "Të treja janë të vërteta",
+      "Përdorimi i pastave kundër ndjeshmërisë",
+      "Aplikimi i fluorizimit lokal profesional",
+      "Modifikimi i teknikës së larjes së dhëmbëve"
+    ],
+    "correct": 0,
+    "explanation": "Pastat, fluori profesional dhe teknika e furçimit ulin ndjeshmërinë."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-151",
+    "question": "Cili nga faktorët e mëposhtëm lokalë ndikon në patologjinë periodontale?",
+    "answers": [
+      "Dieta",
+      "Punimet restorative",
+      "Pështyma",
+      "Pllaka bakteriale"
+    ],
+    "correct": 3,
+    "explanation": "Pllaka bakteriale është faktori lokal kryesor."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-152",
+    "question": "Në fazën pre-eruptive ushqyerja ndikon:",
+    "answers": [
+      "Në procesin e remineralizimit",
+      "Në prekshmërinë e individit nga kariesi",
+      "Sasinë e pështymës",
+      "Në formimin dhe maturimin e indeve dhëmbore"
+    ],
+    "correct": 3,
+    "explanation": "Ushqyerja para daljes ndikon në formimin dhe maturimin e indeve."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-153",
+    "question": "Në sensivitetit e një keq ushqyerje proteinike kemi:",
+    "answers": [
+      "Patologjia periodontale është më e shprehur sesa kariesi dentar",
+      "Nxitje të demineralizimit",
+      "Nxitje të aktivetetit mitotik",
+      "Vetëm karies dentar"
+    ],
+    "correct": 0,
+    "explanation": "Mungesa e proteinave prek më shumë periodontin."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-154",
+    "question": "Mungesa e kriprave minerale Ca (calcium) dhe P (fosfor) sjell:",
+    "answers": [
+      "Hipermineralizim të indeve dhëmbore",
+      "Hipomineralizim të strukturës dhëmbore",
+      "Dalje të parakohshme të dhëmbëve",
+      "Nxitje të procesit të remineralizimit"
+    ],
+    "correct": 1,
+    "explanation": "Mungesa e Ca dhe P jep hipomineralizim."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-155",
+    "question": "Në rastin e Avitaminozes C (mungesës së vitaminës C) kemi:",
+    "answers": [
+      "Hipermineralizim",
+      "Hipomineralizim",
+      "Dëmtim të procesit të shërimit",
+      "Celiosis"
+    ],
+    "correct": 2,
+    "explanation": "Mungesa e vitaminës C dëmton shërimin."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-156",
+    "question": "Cilat nga sheqernat e mëposhtme ka më pak veti kariogjene:",
+    "answers": [
+      "Xylitoli",
+      "Sakaroza",
+      "Galaktoza",
+      "Maltoza"
+    ],
+    "correct": 0,
+    "explanation": "Ksilitoli ka më pak veti kariogjene."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-157",
+    "question": "Cilat nga komplikacionët e mëposhtme është rezultat i Radiotërapisë:",
+    "answers": [
+      "Kariesi dentar",
+      "Periodontiti",
+      "Gingiviti",
+      "Ostëo radionekroza"
+    ],
+    "correct": 3,
+    "explanation": "Radioterapia shkakton osteoradionekrozë."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-158",
+    "question": "Për moshën e tretë është më i shprehur:",
+    "answers": [
+      "Kariesi koronar",
+      "Kariesi fisural",
+      "Kariesi sekondar",
+      "Kariesi radikular"
+    ],
+    "correct": 3,
+    "explanation": "Te mosha e tretë mbizotëron kariesi radikular."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-159",
+    "question": "Shkaku kryesor i kancerit të gojës për moshën e tretë është:",
+    "answers": [
+      "Protezat defektoze",
+      "Konsumi i alkolit dhe duhanit",
+      "Diabeti",
+      "Inflamacioni i mukozës së gojës"
+    ],
+    "correct": 1,
+    "explanation": "Alkooli dhe duhani janë shkaku kryesor."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-160",
+    "question": "Prevencioni primar përfshin:",
+    "answers": [
+      "Ekstraksionet",
+      "Higjenën orale dhe fluorizimin",
+      "Trajtimet protetike",
+      "Trajtimet endodontike"
+    ],
+    "correct": 1,
+    "explanation": "Prevencioni primar përfshin higjienën dhe fluorizimin."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-161",
+    "question": "Koncepti i shëndetit perfshin:",
+    "answers": [
+      "Mirëqënia mendore, sociale, fizike",
+      "Mirëqënie sociale",
+      "Mungesë sëmundjeje",
+      "Mirëqënie mendore dhe fizike"
+    ],
+    "correct": 0,
+    "explanation": "Shëndeti përfshin mirëqenien mendore, sociale e fizike."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-162",
+    "question": "Tërmi \"Makula alba\" përdoret për:",
+    "answers": [
+      "Kariesin fillestar në cement",
+      "Kariesin fillestar të zmaltit",
+      "Kariesin e dentinës",
+      "Kariesin radikular"
+    ],
+    "correct": 1,
+    "explanation": "Makula alba = karies fillestar i smaltit."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-163",
+    "question": "Në Shqipëri doza ditore e suplementëve të fluorit (tabletë ose solucion) për fëmijët e moshës 2vjeç, kur niveli i fluorit në ujin e pijshëm është <0.3 ppm duhet të jetë:",
+    "answers": [
+      "0.25mg",
+      "0ppm",
+      "0.75mg",
+      "1mg"
+    ],
+    "correct": 0,
+    "explanation": "Në moshën 2 vjeç, me ujë < 0.3 ppm, doza është 0.25 mg."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-164",
+    "question": "Cili nga faktorët e përgjithshëm nuk ka ndikim në patologjitë periodontale:",
+    "answers": [
+      "Mosha",
+      "Gjenetika",
+      "Temperatura e ambjentit",
+      "Ndryshimet hormonale"
+    ],
+    "correct": 2,
+    "explanation": "Temperatura e ambientit nuk ndikon."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-165",
+    "question": "Cilat janë arsyet më të shpeshta të edemave (ënjtjeve) intraorale?",
+    "answers": [
+      "Traumat dentare",
+      "Proçeset inflamatore",
+      "Tumoret",
+      "Anomali kongenitale"
+    ],
+    "correct": 1,
+    "explanation": "Edemat intraorale vijnë më shpesh nga inflamacionet."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-166",
+    "question": "Cili nga medikamentet mund të shkaktoj hiperplazi gingivare?",
+    "answers": [
+      "Phenytoin",
+      "Amokxicillina",
+      "Tëtraciklin",
+      "Metronidazoli"
+    ],
+    "correct": 0,
+    "explanation": "Fenitoina shkakton hiperplazi gingivale."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-167",
+    "question": "Cili komplikacion mund të ndodhë në pacientë që kryejn radiotërapi për trajtimin e tumoreve?",
+    "answers": [
+      "Periodontit apikal",
+      "Pulpit",
+      "Osteomielit",
+      "Osteoradionekroza"
+    ],
+    "correct": 3,
+    "explanation": "Radioterapia shkakton osteoradionekrozë."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-168",
+    "question": "Cili nga dhëmbët e mëposhtëm mungon më shpesh gjenetikisht?",
+    "answers": [
+      "Premolari i dytë",
+      "Molari i tretë",
+      "Kanini mandibular",
+      "Centrali"
+    ],
+    "correct": 1,
+    "explanation": "Molari i tretë mungon më shpesh."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-169",
+    "question": "Vitaliteti i dhëmbit përcaktohet me:",
+    "answers": [
+      "Radiografi",
+      "Ngjyrë",
+      "Elektrodiagnostik",
+      "Perkusion"
+    ],
+    "correct": 2,
+    "explanation": "Vitaliteti përcaktohet me elektrodiagnostik."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-170",
+    "question": "Cila është shenja më e hershme radiologjike e patologjisë periapikale me origjinë pulpare?",
+    "answers": [
+      "Shkatërrimi kockor",
+      "Zgjerim i hapesirës periodontale",
+      "Densitet kockor i shprehur",
+      "Shkatërrim i lamina durës dhe kockës"
+    ],
+    "correct": 1,
+    "explanation": "Shenja e parë është zgjerimi i hapësirës periodontale."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-171",
+    "question": "Në rast se niveli i fluorit në ujin e pijshëm është 0.7ppm doza e fluorit për grupmoshën 3- 6 vjeç është:",
+    "answers": [
+      "Nuk merret shtesë Fluori",
+      "0.5 mg në ditë",
+      "1 mg në ditë",
+      "0.25mg në ditë"
+    ],
+    "correct": 0,
+    "explanation": "Me ujë 0.7 ppm nuk nevojitet fluor shtesë."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-172",
+    "question": "Fluori i marrë në periudhën prenatale vepron:",
+    "answers": [
+      "Ka veprim të theksuar parandalues për kariesin në dhëmbët e përkohshëm",
+      "Ka veprim të theksuar parandalues për kariesin në dhëmbët e përhershëm",
+      "Nuk ka evidence për veprimin në reduktimin e kariesit tek dhëmbet e përkohshëm",
+      "Ka verpim të theksuar parandalues per kariesin në dhëmbët e përhershëm dhe të përkohshëm"
+    ],
+    "correct": 2,
+    "explanation": "Për fluorin prenatal nuk ka evidencë të qartë për dhëmbët e përkohshëm."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-173",
+    "question": "Cilat nga shenjat e mëposhtme nuk është karakteristikë për toksicitetin nga Fluori?",
+    "answers": [
+      "Diarre",
+      "Glosodini",
+      "Dhimbje abdominale",
+      "Të vjella"
+    ],
+    "correct": 1,
+    "explanation": "Glosodinia nuk është shenjë e toksicitetit nga fluori."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-174",
+    "question": "Në cilin rast shfaqet vonesë në eruptimin e dhëmbëve të përkohshëm dhe permanent?",
+    "answers": [
+      "Mungesë vit A",
+      "Mungesë vit B",
+      "Mungesë vit D",
+      "Mungesë vit C"
+    ],
+    "correct": 2,
+    "explanation": "Mungesa e vitaminës D vonon eruptimin."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-175",
+    "question": "Indeksi DMFS mat:",
+    "answers": [
+      "Shkallën e gingivitit",
+      "Eksperiencën e sëmundshmërisë periodontale",
+      "Eksperiencën e sëmundshmërisë akrioze sipas sipërfaqeve",
+      "Thellësinë e xhepit gingivar"
+    ],
+    "correct": 2,
+    "explanation": "DMFS mat eksperiencën karioze sipas sipërfaqeve."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-176",
+    "question": "Ndryshimet më të mëdha sasiore ose shumimi masiv i mikroorganizmave në pllakë ndodh:",
+    "answers": [
+      "5 orët e para",
+      "Ditën e 3 deri të 5",
+      "24 orët e para",
+      "Pas një jave"
+    ],
+    "correct": 2,
+    "explanation": "Shumimi masiv ndodh në 24 orët e para."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-177",
+    "question": "Bakteriet fillestare që vendosen në sipërfaqen dhëmbore janë:",
+    "answers": [
+      "Anaerobe",
+      "Anaerobe dhe Aerobe",
+      "Aerobe",
+      "Anaerobe fakultativ"
+    ],
+    "correct": 2,
+    "explanation": "Kolonizuesit fillestarë janë aerobë."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-178",
+    "question": "Pllaka bakteriale mund të bëhet e dukshme nga pacienti duke përdorur:",
+    "answers": [
+      "H2O2",
+      "Tableta ngjyruese",
+      "Betadin",
+      "Clorhexidin"
+    ],
+    "correct": 1,
+    "explanation": "Tabletat ngjyruese e bëjnë pllakën të dukshme."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-179",
+    "question": "Indeksi PI (Indeksi i Pllakës) mat:",
+    "answers": [
+      "Trashësinë e pllakës bakteriale",
+      "Numri i dhëmbëve të prekur nga pllaka dentare",
+      "Sasinë e pllakës dentare sipas sipërfaqeve",
+      "Thellësinë e pllakës dentare"
+    ],
+    "correct": 2,
+    "explanation": "PI mat sasinë e pllakës sipas sipërfaqeve."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-180",
+    "question": "Polisakaridet ekstracelulare (ekstraqelizore) të prodhuara nga metabolizmi i bakterieve në pllakën dentare shërbejnë për:",
+    "answers": [
+      "Formimin e makula alba",
+      "Burim enërgjie",
+      "Nxitjen e remineralizimit",
+      "Asnjeanësojnë PH e pllakës bakteriale"
+    ],
+    "correct": 1,
+    "explanation": "Polisakaridet ekstraqelizore shërbejnë si rezervë energjie."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-181",
+    "question": "Në pllakën dentare, cila nga mënyrat e lidhjes ose aderencës së bakterieve (me sipërfaqen dhëmbore është e saktë?",
+    "answers": [
+      "Lidhje nëpërmjet Joneve Natrium",
+      "Lidhje nëpërmjet joneve Oksigjen",
+      "Polisakaridet ekstra qelizore",
+      "Lidhje nëpërmjet joneve Fluor"
+    ],
+    "correct": 2,
+    "explanation": "Aderenca bëhet përmes polisakarideve ekstraqelizore."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-182",
+    "question": "Pastat e dhëmbëve që kanë në përbërje pirpfosfat ndikojn në:",
+    "answers": [
+      "Asnjë nuk është e vërtetë",
+      "Zbardhjen e dhëmbëve",
+      "Anti sensitive",
+      "Parandalimin e gurëve"
+    ],
+    "correct": 3,
+    "explanation": "Pirofosfati parandalon gurët."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-183",
+    "question": "Triklosani është përbërës i pastave të dhëmbëve që kanë veti:",
+    "answers": [
+      "Antibakterial",
+      "Zbardhues",
+      "Anti tartar",
+      "Anti sensitive"
+    ],
+    "correct": 0,
+    "explanation": "Triklosani është antibakterial."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-184",
+    "question": "Pastat e dhëmbëve që kanë veti anti sensitive kanë në përbërje:",
+    "answers": [
+      "Nitrat Kaliumi",
+      "Karbamid",
+      "Pirofosfat",
+      "Peroksid hidrogjeni"
+    ],
+    "correct": 0,
+    "explanation": "Nitrati i kaliumit ul ndjeshmërinë."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-185",
+    "question": "Shpëlarësit me përmbajtje klorhexidinë 0.2% përdoren",
+    "answers": [
+      "Çdo ditë si shpëlarës",
+      "Për një perjudhë 1 ditore",
+      "Nuk përdoret",
+      "Për 7-15 ditë"
+    ],
+    "correct": 3,
+    "explanation": "Klorheksidina 0.2% përdoret 7–15 ditë."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-186",
+    "question": "Anëstëzia selektive përdoret për të diferencuar dhimbjen:",
+    "answers": [
+      "Midis dy dhëmbëve fqinj",
+      "Dhimbjen ndërmjet dy nofullave të së njëjtës anë",
+      "Dhimbjen në nofullën poshtë",
+      "Dhimbjen në nofullën sipër"
+    ],
+    "correct": 1,
+    "explanation": "Anestezia selektive dallon dhimbjen mes nofullës së sipërme e të poshtme."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-187",
+    "question": "Transiluminimi nuk shërben për të diagnostikuar:",
+    "answers": [
+      "Frakturen radikulare",
+      "Frakturen koronare",
+      "Plasaritjet Koronare",
+      "Kariesin dentar"
+    ],
+    "correct": 0,
+    "explanation": "Transiluminimi nuk diagnostikon frakturën radikulare."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-188",
+    "question": "Niveli normal i fluorit në ujin e pijshëm është:",
+    "answers": [
+      "1.5 ppm",
+      "0.7 ppm",
+      "0.3 ppm",
+      "3 ppm"
+    ],
+    "correct": 1,
+    "explanation": "Niveli optimal i fluorit në ujë është 0.7 ppm."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-189",
+    "question": "Niveli i fluorit në kripën e fluorizuar është:",
+    "answers": [
+      "50 ppm",
+      "500 ppm",
+      "250 ppm",
+      "100 ppm"
+    ],
+    "correct": 2,
+    "explanation": "Kripa e fluorizuar ka rreth 250 ppm."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-190",
+    "question": "Cilat nga produktet e mëposhtme fluorike ka dozë më të lartë fluori?",
+    "answers": [
+      "Sol fluorike",
+      "Xheli i fluorit",
+      "Pasta e dhëmbëve",
+      "Llaku i fluorit (varnishet)"
+    ],
+    "correct": 3,
+    "explanation": "Llaku ka përqendrimin më të lartë (22 600 ppm)."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-191",
+    "question": "Në një dhëmb multiradikular (molar) me nëkrozë pulpare parciale (vetëm një rrënjë) rezultati i testit të vitalitetit mund të jetë:",
+    "answers": [
+      "Asnjë nuk është e vërtetë",
+      "Nëgativ",
+      "Të dyja janë të vërteta",
+      "Pozitiv"
+    ],
+    "correct": 2,
+    "explanation": "Te molari me nekrozë parciale testi mund të jetë pozitiv ose negativ."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-192",
+    "question": "Sa duhet të jetë doza ditore e fluorit që do ti rekomandonit për përdorim të përgjithshëm një fëmije të moshës 12 muajsh duke ditur që niveli i fluorit në ujin e pijshëm është më i vogël se 0,3 ppm?",
+    "answers": [
+      "1 mg",
+      "0.5mg",
+      "0mg",
+      "0.25mg"
+    ],
+    "correct": 2,
+    "explanation": "Nën 6 muaj s'jepet; nga 6 muaj–3 vjeç me ujë < 0.3 ppm jepet 0.25 mg."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-193",
+    "question": "Eksperienca e sëmundshmërisë karioze për dhëmbët e përkohshëm matet me indeksin:",
+    "answers": [
+      "DMFT",
+      "CPINT",
+      "DMFT",
+      "GI"
+    ],
+    "correct": 0,
+    "explanation": "Për dhëmbët e përkohshëm përdoret indeksi dmft."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-194",
+    "question": "Cilat nga shkaqet e mëposhtme nuk mund të jetë përgjegjëse për Xerostominë:",
+    "answers": [
+      "Paradontozat",
+      "Sindroma Sjorgen",
+      "Mosha e madhe",
+      "Radioterapia"
+    ],
+    "correct": 0,
+    "explanation": "Paradontozat nuk shkaktojnë kserostomi."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-195",
+    "question": "Cili është indikacioni për një egzaminim radiologjik okluzal?",
+    "answers": [
+      "Egzaminimin e kariesit dentar",
+      "Ndryshimet periapikale",
+      "Kanalin mandibular",
+      "Për të parë pozicionin buko-lingual të kaninit të retinuar"
+    ],
+    "correct": 3,
+    "explanation": "Radiografia okluzale tregon pozicionin buko-lingual të kaninit të retinuar."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-196",
+    "question": "Egzaminim radiologjik më I përshtatshëm për vlersimin e kockës alveolare në patologjinë periodontale është:",
+    "answers": [
+      "Panoramik",
+      "Bite wing",
+      "Okluzal",
+      "Periapikal"
+    ],
+    "correct": 3,
+    "explanation": "Periapikalja vlerëson më mirë kockën alveolare."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-197",
+    "question": "Cila është shenja radiologjike e ankilozës dhëmbore në radiologji?",
+    "answers": [
+      "Trashje e hapësirës periodontale",
+      "Sqarim në hapësirën periapikale",
+      "Zhdukje të hapësirës periodontale dhe lamina durës",
+      "Shkatërrim i lamina durës"
+    ],
+    "correct": 2,
+    "explanation": "Ankiloza: zhduket hapësira periodontale dhe lamina dura."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-198",
+    "question": "Tubulat dentinare:",
+    "answers": [
+      "Kanë formë cilindrike",
+      "Numri i tyre shtohet në drejtim të lidhjes zmalt dentin",
+      "Diametri është më i vogël në drejtim të lidhjes zmalt-dentin",
+      "Janë të pranishëm edhe në zmalt"
+    ],
+    "correct": 2,
+    "explanation": "Tubulat ngushtohen drejt kufirit smalt–dentinë."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-199",
+    "question": "Kaviteti tunël përgatitët në klasën:",
+    "answers": [
+      "I",
+      "II",
+      "IV",
+      "III"
+    ],
+    "correct": 1,
+    "explanation": "Kaviteti tunel përdoret për kariesin aproksimal (klasa II)."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-200",
+    "question": "Dekolorimet si rezultat i ndryshimeve moshatare vijnë më shpesh nga:",
+    "answers": [
+      "Tetraciklina",
+      "Alkooli",
+      "Dieta",
+      "Dentina sekondare"
+    ],
+    "correct": 3,
+    "explanation": "Ngjyra me moshën vjen nga dentina sekondare."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-201",
+    "question": "Dekolorimi në dhëmbët jo vital vjen kryesisht nga:",
+    "answers": [
+      "Dentina Sekondare",
+      "Gutaperka",
+      "Shplarësit endodontike",
+      "Produktet e hemolizes, gjakut"
+    ],
+    "correct": 3,
+    "explanation": "Dhëmbët jovitalë errësohen nga produktet e hemolizës."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-202",
+    "question": "Cili është komplikacioni i mundshëm i zbardhimit në dhëmbë jo vital?",
+    "answers": [
+      "Zevendesimi i mbushjeve",
+      "Rezorbimi intern",
+      "Demineralizimi",
+      "Rezorbimi extern"
+    ],
+    "correct": 3,
+    "explanation": "Komplikacioni i zbardhimit të dhëmbit jovital është resorbimi i jashtëm cervikal."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-203",
+    "question": "Në zbardhjen e dhëmbëve në klinikë efekti real zbardhues mund të vlerësohet:",
+    "answers": [
+      "Pas 1-2 javësh",
+      "Pas 4-5 javësh",
+      "Pas 2 ditësh",
+      "Menjëherë"
+    ],
+    "correct": 0,
+    "explanation": "Efekti real vlerësohet pas 1–2 javësh."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-204",
+    "question": "Preparatet që përdoren për trajtimin e sensivitetit që shfaqet nga zbardhimi i dhëmbëve përmbajnë kryesisht:",
+    "answers": [
+      "Fluorur Kallaji",
+      "Oksid Alumini",
+      "Bikarbonate",
+      "Nitrat Kaliumi"
+    ],
+    "correct": 3,
+    "explanation": "Nitrati i kaliumit trajton ndjeshmërinë."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-205",
+    "question": "Cili nga përqëndrimet e mëposhtme të Peroksidit të Hidrogjenit nuk përdoret në zbardhimin e dhëmbëve?",
+    "answers": [
+      "30%",
+      "35%",
+      "50%",
+      "38%"
+    ],
+    "correct": 2,
+    "explanation": "Peroksidi 50% nuk përdoret."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-206",
+    "question": "Zbardhja nuk përbën kundërindikacion në:",
+    "answers": [
+      "Në Amelogenezis imperfekta",
+      "Në alergji të njohur nga agjenti zbardhues",
+      "Perjudhën e shtatëzanisë",
+      "Njollat nga tetraciklina"
+    ],
+    "correct": 3,
+    "explanation": "Njollat nga tetraciklina nuk janë kundërindikacion."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-207",
+    "question": "Në dhëmbët të cilët janë të ngjyrosur nga tetraciklina ose fluoroza, zbardhimi i dhëmbëve mund të zgjasë deri në:",
+    "answers": [
+      "1 ditë",
+      "1-2 javë",
+      "2-12 muaj",
+      "1 muaj"
+    ],
+    "correct": 2,
+    "explanation": "Njollat nga tetraciklina ose fluoroza kërkojnë 2–12 muaj."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-208",
+    "question": "Hipoplazia karakterizohet nga:",
+    "answers": [
+      "Zmalti paraqitet në sasi normale dhe fortësi jo normale",
+      "Zmalti paraqitet në sasi jo normale dhe fortësi normale",
+      "Zmalti paraqitet në sasi normale dhe fortësi normale",
+      "Zmalti paraqitet në fortësi jo normale"
+    ],
+    "correct": 1,
+    "explanation": "Hipoplazia: sasi jonormale, fortësi normale."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-209",
+    "question": "Hipomineralizimi karakterizohet nga:",
+    "answers": [
+      "Zmalti paraqitet në sasi jo normale dhe fortësi normale",
+      "Zmalti paraqitet në sasi normale dhe fortësi normale",
+      "Zmalti paraqitet në sasi normale dhe fortësi jo normale",
+      "Zmalti paraqitet në sasi jo normale"
+    ],
+    "correct": 2,
+    "explanation": "Hipomineralizimi: sasi normale, fortësi jonormale."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-210",
+    "question": "Origjina e përgjithshme e defekteve të zmaltit mund të jetë nga:",
+    "answers": [
+      "Avitaminozat pas moshës 6 vjeç",
+      "Kequshqyerje pas moshës 6 vjeç",
+      "Infeksionë të kaluara gjatë fëmijërisë",
+      "Kariesi i biberonit"
+    ],
+    "correct": 2,
+    "explanation": "Infeksionet në fëmijëri shkaktojnë defekte të smaltit."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-211",
+    "question": "Cila nga anomalitë nuk është gjenetike:",
+    "answers": [
+      "Amelogenezis imperfekta",
+      "Dentinogenezis Imperfekta",
+      "Hipoplazia",
+      "Displazia Dentinare"
+    ],
+    "correct": 2,
+    "explanation": "Hipoplazia zakonisht ka shkak mjedisor."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-212",
+    "question": "Trajtimet restorative me kompozita në dhëmbët e zbardhur duhet të kryhen:",
+    "answers": [
+      "Disa ditë para zbardhjes së dhëmbëve",
+      "2 javë pas zbardhjes",
+      "3 ditë pas zbardhjes së dhëmbëve",
+      "Direkt pas zbardhjes së dhëmbëve"
+    ],
+    "correct": 1,
+    "explanation": "Kompozitet vendosen 2 javë pas zbardhimit."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-213",
+    "question": "Në dentistrin restorative, në rastin kur ka humbur më shumë se 50% e strukturës dhëmbore, zgjidhja më e mirë është:",
+    "answers": [
+      "Koronë porcelan",
+      "Fasetë porcelan",
+      "Mbushje kompoziti",
+      "Fasetë kompoziti"
+    ],
+    "correct": 0,
+    "explanation": "Kur mungon mbi 50% e strukturës, zgjidhja është korona."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-214",
+    "question": "Cili nga faktorët nuk ndikon në adezionin dentar (bonding)?",
+    "answers": [
+      "Smear layer",
+      "Tëmperature e ambjentit",
+      "Vetia lagëse e adezivit",
+      "Përbërja e dentinës dhe zmaltit"
+    ],
+    "correct": 1,
+    "explanation": "Temperatura e ambientit nuk ndikon."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-215",
+    "question": "Përbërja inorganike në peshë e zmaltit të maturuar është:",
+    "answers": [
+      "30-40%",
+      "90-98%",
+      "50-60%",
+      "70-80%"
+    ],
+    "correct": 1,
+    "explanation": "Smalti ka 90–98% lëndë inorganike në peshë."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-216",
+    "question": "Përbërja inorganike në volum e zmaltit të maturuar është:",
+    "answers": [
+      "50-60%",
+      "10-20%",
+      "40- 50%",
+      "80-90%"
+    ],
+    "correct": 3,
+    "explanation": "Në volum smalti ka 80–90% lëndë inorganike."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-217",
+    "question": "Përbërja inorganike në peshë e dentinës është:",
+    "answers": [
+      "70",
+      "40%",
+      "50%",
+      "90%"
+    ],
+    "correct": 0,
+    "explanation": "Dentina ka rreth 70% lëndë inorganike në peshë."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-218",
+    "question": "Përbërja inorganike në volum e dentinës është:",
+    "answers": [
+      "90%",
+      "10%",
+      "20%",
+      "50%"
+    ],
+    "correct": 3,
+    "explanation": "Në volum dentina ka rreth 50% lëndë inorganike."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-219",
+    "question": "Cili nga përqëndrimet e mëposhtme të acidit përdoret shumë pak ose aspak në dentistri?",
+    "answers": [
+      "32%",
+      "37%",
+      "35%",
+      "45%"
+    ],
+    "correct": 3,
+    "explanation": "Acidi 45% përdoret rrallë."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-220",
+    "question": "Cili nga faktorët e mëposhtëm mund të shkaktoj sensitivitet post mbushjes?",
+    "answers": [
+      "Dentina me lagështi normale",
+      "Tharja totale e dentinës",
+      "Smear layer",
+      "Aplikimi i bonding"
+    ],
+    "correct": 1,
+    "explanation": "Tharja e tepërt e dentinës shkakton ndjeshmëri pas mbushjes."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-221",
+    "question": "Në rastin kur mbyllja e tubulave dentinare nuk është e plotë nga agjenti adeziv (bondi) mund të shfaqet:",
+    "answers": [
+      "Sensitivitet post operator",
+      "Ndryshim ngjyre i materialit mbushës",
+      "Dehidratim dentinar",
+      "Demineralizim"
+    ],
+    "correct": 0,
+    "explanation": "Tubulat e pambyllura japin ndjeshmëri postoperative."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-222",
+    "question": "Rezina adezive ose Bondi ka në perberje të tij:",
+    "answers": [
+      "Bis GMA dhe HEMA",
+      "EDTA",
+      "Acid fosforik",
+      "Acid ortofosforik"
+    ],
+    "correct": 0,
+    "explanation": "Bondi përmban Bis-GMA dhe HEMA."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-223",
+    "question": "Cili nga kriteret e mëposhtme dëmton proçesin e adezionit në dentinës dhe zmaltit.",
+    "answers": [
+      "Dhëmbi i izoluar nga pështyma dhe gjaku",
+      "Aplikimi i acidit dhe shplarja në kohë të barabartë",
+      "Polimerizimi i plotë i sistemit adeziv",
+      "Dentina dhe zmalti duhet të thahen mirë"
+    ],
+    "correct": 3,
+    "explanation": "Tharja e tepërt e dentinës dëmton adezionin."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-224",
+    "question": "Hidroksidi i kalciumit përdoret në kavitet si:",
+    "answers": [
+      "Thjesht material baze në kavitet",
+      "Llak kaviteti",
+      "Vuloses adeziv i kavitetit",
+      "\"Liner\" ose material veçues terapeutik"
+    ],
+    "correct": 3,
+    "explanation": "Ca(OH)₂ përdoret si liner terapeutik."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-225",
+    "question": "Cilët nga përbërësit nuk ndikon në prodhimin e urës dentinare?",
+    "answers": [
+      "Përzjerjet e Eugenolit",
+      "Cement Glasionomeret",
+      "Hidroksidi i kalciumit",
+      "Kompozitet"
+    ],
+    "correct": 3,
+    "explanation": "Kompozitet nuk nxitin urë dentinare."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-226",
+    "question": "Në një mbulim direkt të pulpës së ekspozuar (mjekim biologjik), mbi shtresën terapeutike në kontakt me pulpën rekomandohet të vendosim një shtresë:",
+    "answers": [
+      "Cement karboksilat",
+      "Llaku",
+      "Cement glasionomer",
+      "Zink Fosfat Cement"
+    ],
+    "correct": 2,
+    "explanation": "Mbi Ca(OH)₂ vendoset glasjonomer."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-227",
+    "question": "Cila nga vetitë mëposhtme nuk është e vërtetë për Glasionomer Cementet?",
+    "answers": [
+      "Lidhen kimikisht me strukturën dhëmbore",
+      "Fortësi mekanike të shprehur",
+      "Vulosje hermetike",
+      "Disa mund të polimerizohen me llampë"
+    ],
+    "correct": 1,
+    "explanation": "Glasjonomerët kanë fortësi mekanike të ulët."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-228",
+    "question": "Gjatësia minimale e valës së llampës së polimerizimit duhet të jetë:",
+    "answers": [
+      "=/< 100mW/Cm3",
+      "=/< 500mW/Cm3",
+      "=/< 200mW/Cm3",
+      "=/< 250mW/Cm3"
+    ],
+    "correct": 1,
+    "explanation": "Intensiteti minimal është rreth 500 mW/cm²."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-229",
+    "question": "Trashësia e shtresës veçuese \"Liner\" (CaOH) duhet të jetë deri në:",
+    "answers": [
+      "3 mm",
+      "2 mm",
+      "0.5 mm",
+      "1.5 mm"
+    ],
+    "correct": 2,
+    "explanation": "Liner-i Ca(OH)₂ vendoset deri 0.5 mm."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-230",
+    "question": "Cila nga thëniet e mëposhtme nuk është qëllimi i përdorimit të materialeve për Bazë Kavitetit:",
+    "answers": [
+      "Zëvendësim i dentinës së humbur ose hequr",
+      "Bllokon dhëmbëzimet në punimet restorative indirekte",
+      "Mbrojtje termike nën mbushjet metalike",
+      "Stimulimi i urës dentinare"
+    ],
+    "correct": 3,
+    "explanation": "Ura dentinare nxitet nga liner-i, jo nga baza."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-231",
+    "question": "Cila thënie e mëposhtme është e vërtetë?",
+    "answers": [
+      "Përdorimi i fluorit lokal për remineralizim e sipërfaqeve të demineralizuara bën që kjo sipërfaqe e rimineralizuar rishtas të jetë më pak rezistëntë ndaj demineralizimit (acideve) tani se më parë kur ajo ishte e pa fluorizuar",
+      "Kariesi dentar shkaktohet vetëm nga një bakter",
+      "Zhvillimi i kariesit dentar varet vetëm nga Dieta dhe Bakteriet",
+      "Ca dhe P që largohen gjatë demineralizimit mund të zëvendësohen gjatë remineralizimit"
+    ],
+    "correct": 3,
+    "explanation": "Ca dhe P mund të zëvendësohen gjatë remineralizimit."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-232",
+    "question": "Cila thënie e mëposhtme është e vërtetë?",
+    "answers": [
+      "Alkooli është faktori i vetëm risku në kancerin oral",
+      "Prania e jonit fluor nxit demineralizimin",
+      "Duhani është i vetmi faktor risku në patologjitë periodontale",
+      "Procesi i demineralizimit mund të ndodhë në prani të PH acid"
+    ],
+    "correct": 3,
+    "explanation": "Demineralizimi ndodh në pH acid."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-233",
+    "question": "Cila thënie e mëposhtme është e vërtetë?",
+    "answers": [
+      "Silantet janë më efektive në parandalimin e kariesit në sipërfaqet e lëmuara",
+      "Fluori është më efektiv në parandalimin e kariesit në fisura",
+      "Filli dentar eleminon totalisht pllakën bakteriale",
+      "Fluori rekomandohet të jepet si suplement të individët që hyjnë në grupin me rrezikshmëri të lartë ndaj kariesit"
+    ],
+    "correct": 3,
+    "explanation": "Fluori rekomandohet te individët me rrezik të lartë."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-234",
+    "question": "Cila thënie e mëposhtme është e vërtetë?",
+    "answers": [
+      "Patologjitë periodontale shoqërohen edhe me shkatërim të strukturës kockore",
+      "Pacientët që vuajnë nga sëmundjet tumorale shfaqin si komplikacion vetëm xerostominë",
+      "Ulja e fluksit të salivës ndikon në reduktimin e sëmundshmërisë karioze",
+      "Furça dentare duhet të zëvendesohet një herë në vit"
+    ],
+    "correct": 0,
+    "explanation": "Patologjitë periodontale shkatërrojnë edhe kockën."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-235",
+    "question": "Kariesi dentar prek:",
+    "answers": [
+      "Të gjitha indet e forta të dhëmbit",
+      "Vetëm Dentinën",
+      "Vetëm Zmaltin",
+      "Pulpën"
+    ],
+    "correct": 0,
+    "explanation": "Kariesi prek të gjitha indet e forta."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-236",
+    "question": "Cilat nga bakteriet e mëposhtme nuk ka veti kariogjene:",
+    "answers": [
+      "Streptokoku mutans",
+      "Enterokoku fekalis",
+      "Streptokoku Sobrinius",
+      "Aktinomicetet"
+    ],
+    "correct": 1,
+    "explanation": "Enterococcus faecalis nuk është kariogjen."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-237",
+    "question": "Cila thënie e mëposhtme është e më e plotë dhe e saktë për patologjinë e kariesit dentar:",
+    "answers": [
+      "Kariesi dentar është një sëmundje bakteriale që prek strukturën dhëmbore",
+      "Kariesi dentar prek vetëm denticionin e përkohshëm",
+      "Kariesi dentare është një patologji multifaktoriale që shoqërohet me prishje të strukturës dhëmbore",
+      "Kariesi dentar është një patologji bakteriale e transmetueshme me origjinë multifaktoriale që shoqërohet me shkatërrim të strukturës dhëmbore"
+    ],
+    "correct": 3,
+    "explanation": "Përkufizimi më i plotë: patologji bakteriale e transmetueshme, multifaktoriale."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-238",
+    "question": "Kariesi dentar koronar prek më tëpër moshën:",
+    "answers": [
+      "Moshën e tretë",
+      "Adulte",
+      "Fëminore",
+      "Adoleshentët"
+    ],
+    "correct": 2,
+    "explanation": "Kariesi koronar prek më shumë fëmijët."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-239",
+    "question": "Cili nga faktorët e mëposhtëm nuk luan rol në procesin e demineralizimit:",
+    "answers": [
+      "Xerostomia",
+      "Kripërat minerale",
+      "Bakteriet",
+      "Higjena e keqe"
+    ],
+    "correct": 1,
+    "explanation": "Kripërat minerale nxisin remineralizimin."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-240",
+    "question": "Cili nga indekset e mëposhtme përdoret për matjen e eksperiencës karioze:",
+    "answers": [
+      "PLI",
+      "CPITN",
+      "DMFT",
+      "PI"
+    ],
+    "correct": 2,
+    "explanation": "DMFT mat eksperiencën karioze."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-241",
+    "question": "Dieta e pasur me karbohidrate:",
+    "answers": [
+      "Nxit demineralizimin",
+      "Nxit remineralizim",
+      "Neutralizon PH në zgavrën e gojës",
+      "Frenon kariesin dentar"
+    ],
+    "correct": 0,
+    "explanation": "Karbohidratet nxitin demineralizimin."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-242",
+    "question": "Niveli i kariesit dentar është më i lartë:",
+    "answers": [
+      "Tek individët me nivel të lartë social ekonomik",
+      "Tek individët që përdorin ujë të fluorizuar",
+      "Tek individët që vuajnë nga patologjitë e përgjithshme të cilat prekin edhe sistemin endokrin",
+      "Tek individët që kanë një sekretim normal të pështymës"
+    ],
+    "correct": 2,
+    "explanation": "Sëmundjet endokrine rrisin kariesin."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-243",
+    "question": "Në patologjinë e kariesit dentar faktori gjenëtik ndikon në:",
+    "answers": [
+      "Transmetimin gjenëtik të patologjisë së kariesit dentar",
+      "Transmetimin e strukturës së indeve të dhëmbëve, gjëndrave salivare",
+      "Transmetimin e bakterieve kariogjenike",
+      "Transmetimin e procesit të demineralizimit"
+    ],
+    "correct": 1,
+    "explanation": "Gjenetika ndikon në strukturën e indeve dhe gjëndrave."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-244",
+    "question": "Cila nga indet e mëposhtme nuk është pjesë e periodontit:",
+    "answers": [
+      "Gingiva",
+      "Kocka alveolare",
+      "Ligamenti peridontal",
+      "Indi pulpar"
+    ],
+    "correct": 3,
+    "explanation": "Pulpa nuk është pjesë e periodontit."
+  },
+  {
+    "id": "stomatologji-dentistri-restorative-245",
+    "question": "Gingiviti nuk shoqërohet me:",
+    "answers": [
+      "Gjakrrjedhje nga gingivat",
+      "Inflamacion të gingivave",
+      "Inflamacion të kockës alveolare",
+      "Enjtje të gingivave"
+    ],
+    "correct": 2,
+    "explanation": "Gingiviti nuk prek kockën."
+  }
+]

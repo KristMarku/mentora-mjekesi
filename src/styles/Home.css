@@ -8,10 +8,7 @@
 
     min-height:100vh;
 
-    background:
-        radial-gradient(ellipse at 10% 8%, rgba(93, 133, 195, .16), transparent 38%),
-        radial-gradient(ellipse at 88% 82%, rgba(118, 186, 224, .11), transparent 36%),
-        linear-gradient(135deg, var(--page-bg), var(--surface));
+    background: var(--page-gradient);
 
     color:var(--ink);
 
@@ -67,10 +64,7 @@
 }
 
 .appShell[data-theme="dark"] .home {
-    background:
-        radial-gradient(ellipse at 10% 8%, rgba(66, 110, 177, .24), transparent 40%),
-        radial-gradient(ellipse at 88% 82%, rgba(48, 98, 151, .2), transparent 38%),
-        linear-gradient(135deg, var(--page-bg), var(--surface));
+    background: var(--page-gradient);
 }
 
 .home.fieldLandingHome {

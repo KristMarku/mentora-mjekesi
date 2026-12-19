@@ -68,6 +68,7 @@ export async function loadFieldStructure(fieldId, { includeTrial = true } = {}) 
     });
   }
   const hasTopics = topicNodes.length > 0;
+  const trialQuestionCount = 50;
 
   return {
     id: field.id,
@@ -77,10 +78,11 @@ export async function loadFieldStructure(fieldId, { includeTrial = true } = {}) 
     children: [
       ...(includeTrial && hasTopics ? [{
         id: `${fieldId}-trial`,
-        title: "Kuizi provë · 50 pyetje",
+        title: `Kuizi provë · ${trialQuestionCount} pyetje`,
         type: "trial",
         fieldId,
-        description: "Provo 50 pyetje nga tema e parë e kësaj fushe.",
+        questionCount: trialQuestionCount,
+        description: `Provo ${trialQuestionCount} pyetje nga tema e parë e kësaj fushe.`,
       }] : []),
       ...(hasTopics ? [{
         id: `${fieldId}-exam`,

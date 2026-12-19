@@ -189,7 +189,7 @@ function Home({ structure, initialNodeType, user, username, hasFullAccess, onCha
             <div className={`fieldStudyCards ${!user && trialNode ? "" : "fieldStudyCards--single"}`}>
               {!user && trialNode && <button className="fieldStudyCard fieldStudyCard--free" type="button" disabled={isLoadingQuiz} onClick={() => startQuizFor(trialNode)}>
                 <strong>Provimi falas</strong>
-                <span className="fieldStudyCardDetail">50 pyetje</span>
+                <span className="fieldStudyCardDetail">{trialNode.questionCount ?? 50} pyetje</span>
                 <span className="fieldStudyFreeBadge">FALAS</span>
               </button>}
               {examNode && <button className={`fieldStudyCard ${hasFullAccess ? "fieldStudyCard--free" : "fieldStudyCard--locked"}`} type="button" disabled={isLoadingQuiz} onClick={() => hasFullAccess ? startQuizFor(examNode) : setIsPackageModalOpen(true)}>

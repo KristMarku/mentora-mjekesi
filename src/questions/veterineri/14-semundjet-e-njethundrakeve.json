@@ -1,0 +1,1094 @@
+[
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-001",
+    "question": "Gjatë perikarditit në kuaj në qeskën perikardiale grumbullohet?",
+    "answers": [
+      "Transudat",
+      "Limfë",
+      "Eksudat",
+      "Gjak"
+    ],
+    "correct": 2,
+    "explanation": "Perikarditi është proces inflamator, prandaj në qeskën perikardiale grumbullohet eksudat me fibrinë; transudati i përket hidroperikardit."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-002",
+    "question": "Gjatë perikarditit në kuaj klinikisht vlerësohet?",
+    "answers": [
+      "Zemra",
+      "Mushkëria",
+      "Stomaku",
+      "Edema e nënlëkurës"
+    ],
+    "correct": 0,
+    "explanation": "Vlerësimi klinik përqendrohet te zemra: tone të mbytura, zhurmë fërkimi perikardiale dhe takikardi."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-003",
+    "question": "Në miokarditet kronike klinikisht vërehet?",
+    "answers": [
+      "Puls i fortë",
+      "Edem e shprehur dukshëm",
+      "Zhurmë fërkimi",
+      "Mukozë hiperemike"
+    ],
+    "correct": 1,
+    "explanation": "Në miokarditin kronik dobësia e tkurrjes çon në stazë venoze, prandaj shenja kryesore klinike janë edemat e shprehura."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-004",
+    "question": "Ju paraqitet një kalë që godet barkun e tij me këmbë dhe realizon rrotullime të fuqishme në tokë. Këto shenja tregojnë që kali shfaq?",
+    "answers": [
+      "Kolik",
+      "Emfizemë",
+      "Dermatit",
+      "Laminit"
+    ],
+    "correct": 0,
+    "explanation": "Goditja e barkut me këmbë dhe rrotullimet në tokë janë shenjat klasike të kolikës."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-005",
+    "question": "Shfaqja e rrjedhjeve të vazhdueshme bilaterale purulente nga hundët është një tregues se kali është i sëmurë nga:",
+    "answers": [
+      "Butri",
+      "Sinuziti",
+      "Emfizema alveolare kronike",
+      "Pneumotoraksi"
+    ],
+    "correct": 0,
+    "explanation": "Rrjedhja purulente dypalëshe me fryrje të gjëndrave nënnofullore te kuajt e rinj është tipike për butrin; sinuziti jep rrjedhje njëanëshe."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-006",
+    "question": "Cilët parazitë shkaktojnë zona të mëdha të irrituara rreth rajonit perianal?",
+    "answers": [
+      "Strongilët",
+      "Gastrofilët",
+      "Oksiurët",
+      "Habronemat"
+    ],
+    "correct": 2,
+    "explanation": "Oxyuris equi lëshon vezët në rajonin perianal, duke shkaktuar kruajtje intensive dhe gërryerje të bishtit."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-007",
+    "question": "Kuajt, mushkat dhe gomerët janë kafshët më të ndjeshme ndaj sëmundjes së:",
+    "answers": [
+      "Tetanozit",
+      "Salmonelozës",
+      "Edemës malinje",
+      "Limfagitit epizodik"
+    ],
+    "correct": 0,
+    "explanation": "Njëthundrakët janë speciet më të ndjeshme ndaj toksinës tetanike, me doza letale minimale."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-008",
+    "question": "Cili është emërtimi tjetër për Encefalomielitin infektiv në kuaj?",
+    "answers": [
+      "Borna",
+      "Botulizëm",
+      "Arteriti viral",
+      "Dermatiti fotosensibilizues"
+    ],
+    "correct": 0,
+    "explanation": "Encefalomieliti infektiv i kuajve njihet edhe si sëmundja e Bornës."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-009",
+    "question": "Cila është sëmundja më e shpeshtë respiratore infektive që prek kuajt.",
+    "answers": [
+      "Rinopneumonia",
+      "Influenca",
+      "Arteriti viral",
+      "Anemia infektive e kuajve"
+    ],
+    "correct": 1,
+    "explanation": "Influenca ekuine është infeksioni respirator më i shpeshtë dhe më ngjitës te kuajt."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-010",
+    "question": "Shenja klinike tek një kalë përfshijnë: Temperaturë të lartë, rrjedhje seroze bilaterale nga hundët, kollë në fillim e thatë dhe e ashpër dhe më vonë produktive, depresion, anoreksi, dobësi dhe mund të shfaqen infeksione dytësore të cilat mund të shkaktojnë pneumoni, pleuropneumoni dhe bronkit kronik të cilat mund të zhvillohen gjatë periudhës së përmirësimit nga 6-8 muaj. Cila sëmundje ka prekur kafshën?",
+    "answers": [
+      "Influenca (Gripi i kuajve )",
+      "Rinopneumonia",
+      "Arteriti viral i kuajve",
+      "Anemia infektive e kuajve"
+    ],
+    "correct": 0,
+    "explanation": "Temperatura e lartë, kolla fillimisht e thatë, rrjedhjet seroze dypalëshe dhe rikuperimi i gjatë me komplikacione dytësore janë tabllo e gripit të kuajve."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-011",
+    "question": "Si quhet forma e Rinopneumonisë tek kuajt që shfaq shenja klinike me rrjedhje bilaterale nazale, pireksi, qepalla të enjtura, kollë të thatë, anoreksi, kapsllëk ose diarre?",
+    "answers": [
+      "Respiratore",
+      "Abortive",
+      "Septicemike",
+      "Neurologjike"
+    ],
+    "correct": 0,
+    "explanation": "Forma respiratore e rinopneumonisë shfaqet me rrjedhje nazale, pireksi, kollë të thatë dhe anoreksi, sidomos te kuajt e rinj."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-012",
+    "question": "Në cilin muaj të shtatzanisë vaksinohen pelat kundër EHV1 dhe EHV4?",
+    "answers": [
+      "2, 4, 6",
+      "3, 5, 7",
+      "4, 6, 8",
+      "5, 7, 9"
+    ],
+    "correct": 3,
+    "explanation": "Pelat vaksinohen në muajt 5, 7 dhe 9 të barrsmërisë, për të parandaluar dështimet nga EHV-1."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-013",
+    "question": "Kur tek një kalë vërehen rrjedhje nga hundët me ngjyrë me ngjyrë të kuqëremtë, do të thotë që është i sëmurë me:",
+    "answers": [
+      "Rrinit",
+      "Bronkit",
+      "Sinuzit",
+      "Pneumoni fibrinoze"
+    ],
+    "correct": 3,
+    "explanation": "Rrjedhja nazale me ngjyrë të kuqërremtë (\"lëng ndryshku\") është shenjë karakteristike e pneumonisë fibrinoze."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-014",
+    "question": "Tek një kalë me emfizemë askultojmë?",
+    "answers": [
+      "Frymëmarje bronkiale",
+      "Frymëmarje amforike",
+      "Frymëmarje vezikulare të dobësuar",
+      "Frymëmarje vezikulare të forcuar"
+    ],
+    "correct": 2,
+    "explanation": "Në emfizemë alveolat janë të tejmbushura me ajër dhe muret e tyre të shkatërruara, prandaj frymëmarrja vezikulare dëgjohet e dobësuar."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-015",
+    "question": "Kali i sëmurë me emfizemë ka kohë që vuan nga kjo sëmundje. Kur perkutojmë mbi toraks çfarë tingulli do dëgjojmë?",
+    "answers": [
+      "Tingull të shurdhër",
+      "Tingull timpanik",
+      "Tingull të qypit të plasur",
+      "Tingull metalik"
+    ],
+    "correct": 1,
+    "explanation": "Ajri i tepërt në alveolat e zgjeruara jep tingull timpanik gjatë perkutimit dhe zgjerim të fushës pulmonare."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-016",
+    "question": "Gjatë askultimit në toraksin e një kali që shfaq temperaturë të lartë dhe dhimbje të toraksit dëgjohen zhurma llokoçitëse. Do të mendoni për:",
+    "answers": [
+      "Hidroperikard",
+      "Hidrotoraks",
+      "Pleurit eksudativë",
+      "Pneumotoraks"
+    ],
+    "correct": 2,
+    "explanation": "Zhurmat llokoçitëse së bashku me temperaturë dhe dhimbje toraksi tregojnë grumbullim eksudati në kavitetin pleural - pleurit eksudativ."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-017",
+    "question": "Kali pasi konsumon një pjesë të ushqimit e gëlltit atë, por pak kohë më pas e nxjerr nga hundët. Ju mendoni që proçesi ndodhet në:",
+    "answers": [
+      "Faring",
+      "Trake",
+      "Ezofag",
+      "Stomak"
+    ],
+    "correct": 2,
+    "explanation": "Kur ushqimi kthehet nga hundët pak çaste pas gëlltitjes, bllokimi ndodhet në ezofag."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-018",
+    "question": "Një kalë pasi ka qëndruar në një mjedis të ftohtë pas një pune të lodhshme në mëngjes manifeston dhimbje barku, godet tokën, ulet dhe ngrihet herë pas here. Mendoni se ka:",
+    "answers": [
+      "Dilatim akut të stomakut",
+      "Obstipacion të zorrëve",
+      "Enteralgi katarale",
+      "Meteorizëm intestinal"
+    ],
+    "correct": 2,
+    "explanation": "Dhimbja e ndërprerë, me ulje-ngritje pas të ftohtit dhe lodhjes, është tipike për enteralgjinë katarrale (kolika spastike)."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-019",
+    "question": "Pas një pune të lodhshme kali i djersitur qëndron në një ambjent të ftohtë dhe defekon masa fekale të brumta deri në të qullta. Mendoni se është sëmurë nga:",
+    "answers": [
+      "Obstipacioni",
+      "Enteralgia katarale",
+      "Obturacioni",
+      "Dilatimi akut i stomakut"
+    ],
+    "correct": 1,
+    "explanation": "Enteralgjia katarrale shoqërohet me rritje të peristaltikës dhe feçe të buta deri të ujshme pas ftohjes së kafshës së djersitur."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-020",
+    "question": "Lidhjet e zorrëve janë patologji që rrezikojnë jetën e kalit dhe shoqërohen me mungesë defekimi. Mendoni se mund të mjekohen me:",
+    "answers": [
+      "Purgativë",
+      "Spazmolitik",
+      "Anti-inflamator",
+      "Ndërhyrje kirurgjikale"
+    ],
+    "correct": 3,
+    "explanation": "Lidhjet (volvulusi, strangulimi) janë urgjencë kirurgjikale; purgativët dhe spazmolitikët janë të kundërindikuar dhe e përkeqësojnë gjendjen."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-021",
+    "question": "Cila kolikë shoqërohet me mungesë defekimi?",
+    "answers": [
+      "Obstipacioni",
+      "Enteralgia katarale",
+      "Dilatimi akut i stomakut",
+      "Meteorizmi intestinal"
+    ],
+    "correct": 0,
+    "explanation": "Obstipacioni është bllokim me masa të forta fekale, prandaj shoqërohet me mungesë defekimi."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-022",
+    "question": "Një kalë pas një pushimi 3-4 ditor është ushqyer mirë më koncentrat dhe ka punuar në mënyrë të sforcuar. Në mëngjes ai qëndron si i ngrirë. Gjatë urinimit vërehet urinë me ngjyrë të kuqe. Çfarë mendoni se ka?",
+    "answers": [
+      "Laminit",
+      "Hemoglobinuri",
+      "Mioglobinuri paralitike",
+      "Tetanoz"
+    ],
+    "correct": 2,
+    "explanation": "Pas pushimit me racion të plotë koncentrati dhe punës së menjëhershme, shfaqet mioglobinuria paralitike me ngurtësim muskulor dhe urinë me ngjyrë të kuqe-kafe."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-023",
+    "question": "Kali ka disa ditë që merr vazhdimisht pozicionin për urinim dhe urinon pika pika. Ju mendoni se kali ka:",
+    "answers": [
+      "Parezë të fshikëzës urinare",
+      "Mioglobinuri paralitike",
+      "Cistit kataral",
+      "Nefrit"
+    ],
+    "correct": 2,
+    "explanation": "Urinimi i shpeshtë, me pika dhe me pozicionim të përsëritur, është shenjë e cistitit katarral me irritim të mukozës së fshikëzës."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-024",
+    "question": "Në një kalë shfaqet prej shumë kohësh (Forma kronike) dëmtim i shtresës së sipërme të lëkurës, tipi squamous-crustose, që shoqërohet me ngritjen e lehtë lokale të temperaturës së lëkurës, enjtje dhe kruarje. Ju mendoni se ndryshimet që kafsha shfaq në lëkurë janë si pasojë e:",
+    "answers": [
+      "Ekzemës",
+      "Dermatitit",
+      "Urtikaries",
+      "Papilomës"
+    ],
+    "correct": 0,
+    "explanation": "Lezioni skuamoz-krustoz kronik me kruajtje dhe ngritje lokale të temperaturës është pamja e ekzemës kronike."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-025",
+    "question": "Gjatë shfaqjes së urtikarieve në kuaj vërehen çrregullime të përgjithshme (humbje apetiti, depresion dhe ethe), formim i shpejtë dhe i papritur i pllakave edematoze, përhapje në membranën mukoze të gojës, hundës, konjuktivave, rektum dhe vaginë. Cila alternativë mendoni se nuk është trajtimi i duhur për urtikarien?",
+    "answers": [
+      "Eleminohet shkaku i sëmundjes",
+      "Përdorim purgativ dhe e mbajmë kafshën në dietë urie",
+      "Kortikosteroid dhe antihistaminik",
+      "Karditonik dhe ekspektorant"
+    ],
+    "correct": 3,
+    "explanation": "Kardiotonikët dhe ekspektorantët nuk kanë lidhje me urtikarien; trajtimi përfshin heqjen e shkakut, purgativ e dietë, kortikosteroidë dhe antihistaminikë."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-026",
+    "question": "Cili është shkaku më i shpeshtë i sinusitit maksillar në kuaj?",
+    "answers": [
+      "Sëmundja bakteriale e traktit të poshtëm të frymëmarrjes që shtrihet deri në sinus",
+      "Infeksioni dhe abscesi i rrënjës së dhëmballës që përhapet deri në sinus",
+      "Trupat e huaj që vendosen në sinus",
+      "Plagët shpuese që shkojnë deri në sinusin maksillar"
+    ],
+    "correct": 1,
+    "explanation": "Rrënjët e tre dhëmballëve të fundit hyjnë në sinusin maksillar, prandaj absesi periapikal është shkaku më i shpeshtë i sinuzitit."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-027",
+    "question": "Një kalë 2-vjeçar shfaq pireksi, anoreksi dhe depresion. Ekzaminimi klinik tregon rrjedhje bilaterale të hundës dhe enjtje të gjendrave retrofaringeale. Cila nga alternativat e mëposhtme është diagnoza më e mundshme?",
+    "answers": [
+      "Bllokimi ezofageal",
+      "Gripi i kuajve",
+      "Empiema e qeskave të ajrit",
+      "Butri"
+    ],
+    "correct": 3,
+    "explanation": "Pireksia, rrjedhja dypalëshe dhe fryrja e gjëndrave retrofaringeale te një kalë i ri janë tabllo klasike e butrit."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-028",
+    "question": "Tek një kalë me sëmundje të zemrës klinikisht vërehen: zhurma llokoçitëse, zhurma fërkuese, temperaturë e lartë, leukocitozë neutrofilike në analiza laboratorike. Këto simptoma tregojnë që kafsha është e sëmurë nga:",
+    "answers": [
+      "Hidroperikardi",
+      "Hidrotoraksi",
+      "Perikarditi",
+      "Pleuriti"
+    ],
+    "correct": 2,
+    "explanation": "Zhurma fërkuese, ethet dhe leukocitoza neutrofilike tregojnë proces inflamator të perikardit, jo thjesht grumbullim transudati."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-029",
+    "question": "Në miokarditet akute vërehet klinikisht?",
+    "answers": [
+      "Bradikardi",
+      "Aritmi e zemrës",
+      "Zhurmë llokoçitëse",
+      "Anoreksi"
+    ],
+    "correct": 1,
+    "explanation": "Miokarditi akut dëmton përcjellshmërinë dhe eksitabilitetin, prandaj shenja kryesore është aritmia me takikardi."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-030",
+    "question": "Gjatë askultimit të zemrës me endokardit valvular në valvulën bikuspidale dhe trikuspidale zhurma që dëgjohet është?",
+    "answers": [
+      "Organike sistolike",
+      "Organike diastolike",
+      "Pleuroperikardiale",
+      "Fiziologjike diastolike"
+    ],
+    "correct": 0,
+    "explanation": "Valvulat atrioventrikulare mbyllen gjatë sistolës, prandaj pamjaftueshmëria e tyre dëgjohet si zhurmë organike sistolike."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-031",
+    "question": "Cili shkak nxit shfaqjen e emfizemës në kuaj?",
+    "answers": [
+      "Uji i ndotur",
+      "Kushtet klimaterike",
+      "Pluhuri dhe sporet e myqeve në sanë",
+      "Ushqimi i peletuar"
+    ],
+    "correct": 2,
+    "explanation": "Pluhuri dhe sporet e myqeve në sanën e mykur janë alergjenët kryesorë që çojnë në bronkiolit obstruktiv dhe emfizemë."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-032",
+    "question": "Çrregullim i sjelljes, hipersensitiviteti ndaj stimujve, lëvizje e pavullnetshme e muskujve, probleme me shikimin, lëvizje të përhumbura, rrotullim rreth vetes, ushtrim presioni me kokë ndaj një objekti të palëvizshëm, paaftësi për gëlltitje, ataksi, parezë dhe konvulsione, janë të gjitha shenjat që një kalë mund të jetë i sëmurë me:",
+    "answers": [
+      "Encefalomielit",
+      "Traumë të kokës",
+      "Aritmi të zemrës",
+      "Helmim nga ushqimi"
+    ],
+    "correct": 0,
+    "explanation": "Tërësia e shenjave nervore difuze - presion i kokës, rrotullim, ataksi, parezë e konvulsione - tregon encefalomielit."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-033",
+    "question": "Shenjat klinike në rastet e pakomplikuara të influencës në kuaj shfaqen deri në:",
+    "answers": [
+      "3 ditë",
+      "6 ditë",
+      "10 ditë",
+      "14 ditë"
+    ],
+    "correct": 0,
+    "explanation": "Në rastet e pakomplikuara shenjat klinike të gripit zgjasin deri në 3 ditë, ndërsa kolla mund të vazhdojë më gjatë."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-034",
+    "question": "Kuajt në rastet e moderuara të influencës do të konsiderohen të shëruar pas?",
+    "answers": [
+      "2-3 javësh",
+      "4 javësh",
+      "8 javësh",
+      "12 javësh"
+    ],
+    "correct": 0,
+    "explanation": "Pas formave të moderuara kali konsiderohet i shëruar pas 2-3 javësh pushimi, që epiteli respirator të rigjenerohet."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-035",
+    "question": "Kuajt në rastet e theksuara të shfaqjes së influencës do të konsiderohen të shëruar pas?",
+    "answers": [
+      "3 muajsh",
+      "6 muajsh",
+      "8 muajsh",
+      "10 muajsh"
+    ],
+    "correct": 1,
+    "explanation": "Format e rënda kërkojnë deri në 6 muaj pushim, sepse dëmtimi i epitelit respirator dhe infeksionet dytësore zgjaten shumë."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-036",
+    "question": "Cili shtam i virusit të Rinopneumonisë shkakton aborte, vdekje të mëzave dhe sëmundje neurologjike?",
+    "answers": [
+      "EHV-1",
+      "EHV-2",
+      "EHV-3",
+      "EHV-4"
+    ],
+    "correct": 0,
+    "explanation": "EHV-1 është shtami që jep dështime, ngordhje të mëzave dhe mieloencefalopati; EHV-4 jep kryesisht formën respiratore."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-037",
+    "question": "Kali me pneumoni fibrinoze u perkutua në fazën e dytë të proçesit dhe u konstatua:",
+    "answers": [
+      "Tingull timpanik",
+      "Tingull metalik",
+      "Tingull i shurdhër absolut",
+      "Tingull atimpanik"
+    ],
+    "correct": 2,
+    "explanation": "Në fazën e dytë (hepatizim) alveolat mbushen plotësisht me eksudat fibrinoz, prandaj perkutimi jep tingull të shurdhër absolut."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-038",
+    "question": "Tek një kalë klinikisht vërehet frymëmarje e vështirësuar që diagnostikohet si edemë pulmonare. Gjatë perkutimit çfarë do të vlerësoni:",
+    "answers": [
+      "Tingull timpanik",
+      "Tingull metalik",
+      "Tingull i shurdhër absolut",
+      "Tingull atimpanik"
+    ],
+    "correct": 3,
+    "explanation": "Edema pulmonare mbush pjesërisht alveolat me lëng, duke dhënë tingull atimpanik (të mbytur, pa rezonancë)."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-039",
+    "question": "Një kalë manifeston vështirësi në frymëmarje, flegrat e hundës të zgjeruara dhe një dispne e shprehur ekspirative. Mendoni se kali është i sëmurë me:",
+    "answers": [
+      "Emfizemë alveolare kronike",
+      "Edemë pulmonare",
+      "Hemiplegi të laringut",
+      "Pneumotoraks"
+    ],
+    "correct": 0,
+    "explanation": "Dispnea ekspiratore me flegra të zgjeruara dhe përpjekje të muskujve abdominalë është karakteristikë e emfizemës alveolare kronike."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-040",
+    "question": "Kali mbas ngrënies në sasi të madhe të ushqimit manifeston dhimbje barku dhe merr pozicionin si qëndrimi i qenit mbi bisht. Mendoni se ka:",
+    "answers": [
+      "Gastrit",
+      "Costipacion",
+      "Dilatim akut të stomakut",
+      "Obstipacion"
+    ],
+    "correct": 2,
+    "explanation": "Mbingarkesa e menjëhershme me ushqim shkakton dilatim akut të stomakut; pozicioni \"i qenit ulur\" lehtëson presionin mbi diafragmë."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-041",
+    "question": "Pronari i kalit në klinikën veterinare i tregon mjekut veteriner një të dhënë që kali ka 3 ditë që nuk defekon. Mendoni se mund të jetë i sëmurë me:",
+    "answers": [
+      "Dilatim akut të stomakut",
+      "Obstipacion të zorrëve",
+      "Meterorizëm të zorrëve",
+      "Enteralgi katarrale"
+    ],
+    "correct": 1,
+    "explanation": "Mungesa e defekimit për disa ditë me dhimbje të moderuara tregon obstipacion të zorrëve."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-042",
+    "question": "Në kontrollin rektal tek një kalë me kolikë dhe që vuan nga mungesa e defekimit, në rektum vlerësohet një mukus i trashë më ngjyrë katrani. Mendoni se kali është sëmurë nga:",
+    "answers": [
+      "Lidhje zorrësh",
+      "Obturacioni",
+      "Obstipacioni",
+      "Ulçëra e stomakut"
+    ],
+    "correct": 0,
+    "explanation": "Mukusi i trashë me ngjyrë katrani në rektum është shenjë e ishemisë intestinale nga strangulimi (lidhja e zorrëve)."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-043",
+    "question": "Kali ka kohë që urinon shpesh me urine me aromë të mollës së prishur. Ka oreks të mirë dhe pi mjaft ujë. Mendoni se kafsha është sëmurë nga:",
+    "answers": [
+      "Hipertiroidizmi",
+      "Nefriti kronik",
+      "Diabeti mellitus",
+      "Mioglobiuria paralitike"
+    ],
+    "correct": 2,
+    "explanation": "Poliuria, polidipsia dhe aroma e acetonit (mollës së prishur) në urinë tregojnë diabet mellitus me ketozë."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-044",
+    "question": "Pronari ankohet se kali i tij ka dhimbje në pjesën e belit, urinon me ngjyrë të kuqe, në faqe dhe kapakët e syrit vërehet enjtje. Gjatë vlerësimit të analizave të urinës vërehet hematuri e dobët, cilindra eritrocitarë, cilindra leukocitarë, cilindra epitelial, albuminuri 3%. Mendoni se kafsha është sëmurë me:",
+    "answers": [
+      "Nefrit",
+      "Nefroz",
+      "Cistit kataral",
+      "Mioglobiuria paralitike"
+    ],
+    "correct": 0,
+    "explanation": "Dhimbja lumbare, edema e qepallave, hematuria me cilindra eritrocitarë e leukocitarë dhe albuminuria janë sindrom nefritik."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-045",
+    "question": "Një kalë garash 3-vjeçar lodhet shpejt gjatë garës dhe gjatë vrapimit në inspirium dëgjohet një zhurmë e forte në laring. Cili nga testet e mëposhtëm diagnostikues ka më shumë gjasa të përcaktojë shkakun?",
+    "answers": [
+      "Ekzaminimi citologjik i sekrecioneve transtrakeale",
+      "Endoskopia e laringut",
+      "Radiografia e qeskave të ajrit",
+      "Radiografia e toraksit"
+    ],
+    "correct": 1,
+    "explanation": "Zhurma inspiratore laringeale te kali i garës kërkon vizualizim të drejtpërdrejtë të aritenoideve; endoskopia e laringut jep diagnozën e hemiplegjisë laringeale."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-046",
+    "question": "Gjatë endokarditeve dhe insuficiencës së zemrës të anës së djathtë vërehet klinikisht:",
+    "answers": [
+      "Edemë pulmonare",
+      "Hiperemi e mukozës",
+      "Kollë produktive",
+      "Edemë e nënlëkurës"
+    ],
+    "correct": 3,
+    "explanation": "Pamjaftueshmëria e djathtë jep stazë në qarkullimin e madh, prandaj shfaqen edema të nënlëkurës dhe ashit."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-047",
+    "question": "Gjatë insuficiencës së anës së majtë të zemrës, klinikisht vërehet:",
+    "answers": [
+      "Edemë e nënlëkurës",
+      "Edemë pulmonare",
+      "Ashit",
+      "Zhurmë sistolike e valvulës trikuspidale"
+    ],
+    "correct": 1,
+    "explanation": "Pamjaftueshmëria e majtë jep stazë në qarkullimin e vogël, pra edemë pulmonare."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-048",
+    "question": "Cili infeksion diagnostikohet me anë të testit të \"Coggins\"?",
+    "answers": [
+      "Arteriti viral i kuajve",
+      "Influenca e kuajve",
+      "Anemia infektive e kuajve",
+      "Rinopneumonia e kuajve"
+    ],
+    "correct": 2,
+    "explanation": "Testi i Coggins-it (imunodifuzioni në agar xhel) është testi standard i anemisë infektive të kuajve."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-049",
+    "question": "Cili është faktori i nevojshëm që sporet e bacilit të tetanozit të shkaktojnë probleme në kuaj?",
+    "answers": [
+      "Plagët sipërfaqësore në lëkurë",
+      "Plagët e thella të shkaktuara nga mjete të prehta",
+      "Prania e ekzemave në lëkurë",
+      "Prania e infeksioneve parazitare"
+    ],
+    "correct": 1,
+    "explanation": "Clostridium tetani është anaerob rigoroz, prandaj kërkon plagë të thella e të ngushta me ind të nekrotizuar dhe pa oksigjen."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-050",
+    "question": "Cili nga shtamet e virusit të Rhinopneumonisë mund të shkaktojë sëmundje neurologjike që përfshin inkoordinim dhe parezë të moderuar posteriore deri në parezë të rëndë të gjymyrëve të pasme, humbjen e refleksit të fshikzës së urinës dhe bishtit, si dhe humbje të ndjesisë në rajonin perianal?",
+    "answers": [
+      "EHV-1",
+      "EHV-2",
+      "EHV-3",
+      "EHV-4"
+    ],
+    "correct": 0,
+    "explanation": "Mieloencefalopatia me ataksi, parezë të pasme dhe humbje të refleksit të bishtit e fshikëzës shkaktohet nga EHV-1."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-051",
+    "question": "Një sëmundje shumë ngjitëse akute e kuajve të rinj, karakterizohet nga formim absesi, sidomos në gjëndrat limfatike sub-maksillare (nën nofullës), dhe inflamacion të traktit të sipërm të frymëmarrjes me rrjedhje nga hundët. Cila është kjo sëmundje?",
+    "answers": [
+      "Butri",
+      "Influenca",
+      "Rinopneumonia",
+      "Arteriti viral"
+    ],
+    "correct": 0,
+    "explanation": "Butri (strangles) është sëmundje akute shumë ngjitëse e kuajve të rinj me abscese të gjëndrave nënnofullore."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-052",
+    "question": "Në klinikën veterinare një pronar sjell një kalë me vështirësi në frymëmarje dhe temperaturë që nuk ndryshon gjatë ditës më shumë se 1 gradë. Gjatë askultimit konstatohet:",
+    "answers": [
+      "Frymëmarrje vezikulare e dobësuar",
+      "Frymëmarrje vezikulare normale",
+      "Frymëmarrje bronkiale",
+      "Frymëmarrje amforike"
+    ],
+    "correct": 2,
+    "explanation": "Temperatura e vazhdueshme (variacion ditor nën 1 gradë) dhe konsolidimi i indit pulmonar japin frymëmarrje bronkiale të përcjellë mirë në toraks."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-053",
+    "question": "Në klinikën veterinare pronari sjell një kalë me vështirësi në frymëmarje dhe rrjedhje nga hundët, dyshohet për hiperemi dhe edemë pulmonare. Rrjedhjet janë:",
+    "answers": [
+      "Seroze",
+      "Purulente",
+      "Shkumore me ngjyrë rozë",
+      "Hemoragjike"
+    ],
+    "correct": 2,
+    "explanation": "Edema pulmonare jep rrjedhje shkumore me ngjyrë rozë, nga përzierja e plazmës me ajrin dhe eritrocitet e dala."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-054",
+    "question": "Gjatë kontrollit klinik të një kali me hiperemi dhe edemë pulmonare në askultim konstatoni:",
+    "answers": [
+      "Frymëmarje alveolare të dobësuar",
+      "Frymëmarje amforike",
+      "Frymëmarje bronkiale",
+      "Frymëmarje vezikulare"
+    ],
+    "correct": 0,
+    "explanation": "Alveolat e mbushura pjesërisht me lëng e dobësojnë murmuritjen alveolare dhe shoqërohen me rale të lagështa."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-055",
+    "question": "Mjeku veterinar gjatë kontrollit klinik të një kali me perkutim vlerëson tingull timpanik dhe në askultim frymëmarje vezikulare të dobësuar. Kali është prekur nga:",
+    "answers": [
+      "Bronkopneumonia",
+      "Pleuriti eksudativ",
+      "Pneumotoraksi",
+      "Emfizema alveolare kronike"
+    ],
+    "correct": 3,
+    "explanation": "Kombinimi i tingullit timpanik me frymëmarrje vezikulare të dobësuar dhe fushë pulmonare të zgjeruar është tipik për emfizemën alveolare kronike."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-056",
+    "question": "Cilët nerva kranialë janë në kontakt me dhomën mediale të qeses së ajrit në kuaj?",
+    "answers": [
+      "Nervat kranial V, VI, VII dhe VIII",
+      "Nervat kranial IX, X, XI dhe XII",
+      "Nervat kranial VIII, IX dhe X",
+      "Nervat kranial VIII, IX, X dhe XI"
+    ],
+    "correct": 1,
+    "explanation": "Në dysheun e dhomës mediale të qeskës së ajrit kalojnë nervat kranialë IX, X, XI dhe XII, prandaj empiema jep disfagi dhe hemiplegji laringeale."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-057",
+    "question": "Cila nga alternativat konsiderohet një trajtim i vlefshëm për tetanozin në kuaj në fazat e hershme të infeksionit?",
+    "answers": [
+      "Qetësues dhe relaksues të muskujve",
+      "Pastrimi i plagës, injeksione IV penicilinë dhe antitoksinë e tetanozit",
+      "Fashimi i menjëhershëm i plagës",
+      "Vaksinimi kundër tetanozit i ndjekur nga antitoksina e tetanozit"
+    ],
+    "correct": 1,
+    "explanation": "Në fazat e hershme trajtimi bazohet te pastrimi dhe debridimi i plagës, penicilina intravenoze dhe antitoksina tetanike që neutralizon toksinën e palidhur."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-058",
+    "question": "Çfarë lloj sëmundjeje tek kuajt shkakton Corynebacterium pseudotuberculosis?",
+    "answers": [
+      "Limfadenitin granulomatoz",
+      "Limfadenitin kazeoz",
+      "Pielonefritin",
+      "Limfangitin ulçeroz"
+    ],
+    "correct": 3,
+    "explanation": "Corynebacterium pseudotuberculosis te kuajt shkakton limfangit ulçeroz me nodula dhe ulçera përgjatë enëve limfatike të gjymtyrëve."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-059",
+    "question": "Cila nga alternativat konsiderohet një pasojë e mundshme që vjen nga empiema e qeskës së ajrit në kuaj?",
+    "answers": [
+      "Hemiplegia laringeale",
+      "Kondroidët",
+      "Absces të gjendrave retrofaringeale",
+      "Epistaksi"
+    ],
+    "correct": 1,
+    "explanation": "Qelbi i trashur në qeskën e ajrit kthehet në masa të forta të quajtura kondroidë, që kërkojnë heqje kirurgjikale."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-060",
+    "question": "Cili nga alternativat konsiderohet një faktor predispozues për shfaqjen e një lipome të pedunkuluar në kuaj?",
+    "answers": [
+      "Anti-inflamatorët jo steroidal",
+      "Kafshimi i grazhdit",
+      "Parazitët cestodë",
+      "Obeziteti"
+    ],
+    "correct": 3,
+    "explanation": "Lipoma e pedunkuluar zhvillohet nga indi dhjamor i mezenterit, prandaj obeziteti dhe mosha janë faktorët kryesorë predispozues."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-061",
+    "question": "Cili nga shenjat e mëposhtme mund të sugjerojë që një kalë me dhembje barku mund të menaxhohet me trajtim medikamentoz?",
+    "answers": [
+      "1.5 litra refluks të lëngjeve nga stomaku",
+      "Frekuencë e zemrës 64 rrahje në minutë",
+      "Depresion/gjendje e plogët",
+      "Lëngu peritoneal serohemoragjik"
+    ],
+    "correct": 0,
+    "explanation": "Refluksi deri 1,5 litra është brenda kufijve të pranueshëm; takikardia mbi 60, depresioni dhe lëngu serohemorragjik tregojnë lezion kirurgjikal."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-062",
+    "question": "Cili bakter është përgjegjës për shkaktimin e Butrit në kuaj?",
+    "answers": [
+      "Streptococcus equi subsp. zooepidemicus",
+      "Rhodococcus equi",
+      "Staphylococcus aureus",
+      "Streptococcus equi subsp. Equi"
+    ],
+    "correct": 3,
+    "explanation": "Butri shkaktohet nga Streptococcus equi subsp. equi."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-063",
+    "question": "Cili është mekanizmi farmakologjik i veprimit të omeprazolit gjatë ulçerës së stomakut?",
+    "answers": [
+      "Frenuesi i pompës protonike",
+      "Antagonist i receptorit të histaminës (H2)",
+      "Antiacid",
+      "Analogë i Prostaglandinës E"
+    ],
+    "correct": 0,
+    "explanation": "Omeprazoli bllokon në mënyrë të pakthyeshme pompën protonike H+/K+-ATPazë të qelizave parietale."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-064",
+    "question": "Cili është mekanizmi farmakologjik i veprimit të ranitidinës gjatë ulçerës së stomakut?",
+    "answers": [
+      "Frenuesi i pompës protonike",
+      "Analogë i Prostaglandinës E",
+      "Antiacid",
+      "Antagonisti i receptorit të histaminës (H2)"
+    ],
+    "correct": 3,
+    "explanation": "Ranitidina bllokon receptorin H2 të histaminës në qelizat parietale, duke ulur sekretimin e acidit."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-065",
+    "question": "Cili virus i kuajve qëndron i fshehur në gjendje latente në makrofagë?",
+    "answers": [
+      "Virusi i anemisë infektive të kuajve",
+      "Virusi i arteritit të kuajve",
+      "Virusi i encefalitit të kuajve",
+      "Virusi i sëmundjes afrikane të kuajve"
+    ],
+    "correct": 0,
+    "explanation": "Virusi i anemisë infektive të kuajve është lentivirus që integrohet dhe mbetet latent në makrofagë gjatë gjithë jetës së kafshës."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-066",
+    "question": "Cili virus shoqërohet më shpesh me aborte në shtatzëninë e vonë në pela?",
+    "answers": [
+      "Virusi i Anemisë Infektive të Kuajve",
+      "Virusi i Rinopneumonisë së Kuajve EHV-1",
+      "Virusi i Arteritit të Kuajve",
+      "Virusi i Gripit të Kuajve"
+    ],
+    "correct": 1,
+    "explanation": "EHV-1 është shkaku kryesor viral i dështimeve në fazën e vonë të barrsmërisë, shpesh me karakter shpërthyes në tufë."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-067",
+    "question": "Sa kohë pas vaksinimit të parë bëhet vaksinimi i tretë ndaj gripit të kuajve?",
+    "answers": [
+      "14 -16 ditë",
+      "21 - 92 ditë",
+      "150 - 215 ditë",
+      "365 - 550 ditë"
+    ],
+    "correct": 2,
+    "explanation": "Pas vaksinimit të parë dhe rapelit në 3-6 javë, doza e tretë jepet rreth 5-7 muaj (150-215 ditë) nga vaksinimi i parë."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-068",
+    "question": "Cilat gjetje kliniko-patologjike ndihmojnë në vendosjen e diagnozës përfundimtare të arteritit verminoz?",
+    "answers": [
+      "Hiperglobulinemia, hipoalbuminemia dhe anemia",
+      "Eozinofilia, hiperproteinemia dhe anemia",
+      "Prania e vezëve strongile në feçe",
+      "Nuk ka asnjë test laboratorik për diagnozën përfundimtare të arteritit verminoz"
+    ],
+    "correct": 3,
+    "explanation": "Nuk ekziston test laboratorik përfundimtar për arteritin verminoz; diagnoza është prezumptive dhe konfirmohet vetëm me nekropsi."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-069",
+    "question": "Cila alternativë është e saktë të kontrollit të feçeve për vezë parazitësh tek kuajt?",
+    "answers": [
+      "Sasia e vezëve (vezë për gram feçe) lidhet me ashpërsinë e shenjave klinike.",
+      "Parazitizmi mund të përjashtohet si shkak i diarresë kronike në kuaj kur ekzaminimi i feçeve për vezë parazitësh rezulton negativ.",
+      "Ekzaminimi i feçeve për vezë parazitësh në disa kuaj në të njëjtin mjedis është i dobishëm për përcaktimin e efikasitetit të programit të kontrollit të parazitozave.",
+      "Parazitizmi mund të përjashtohet si shkak i diarresë në kuaj, kur numri apo sasia e vezëve në feçe është më pak se 200 vezë/gr/feçe."
+    ],
+    "correct": 2,
+    "explanation": "Numërimi i vezëve në disa kuaj të të njëjtit mjedis para dhe pas trajtimit është mënyra e vlerësimit të efikasitetit të programit antiparazitar."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-070",
+    "question": "Një kalë 500 kg ka patur diarre profuze të ujshme për 2 ditë dhe tani është 7% i dehidratuar. Cili është vëllimi i lëngjeve të nevojshëm, për të korrigjuar këtë dehidratim?",
+    "answers": [
+      "10 litra",
+      "15 litra",
+      "35 litra",
+      "68 litra"
+    ],
+    "correct": 2,
+    "explanation": "Deficiti = 500 kg x 0,07 = 35 litra lëngje për korrigjimin e dehidratimit."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-071",
+    "question": "Pasojat e zakonshme të bllokimit të ezofagut janë:",
+    "answers": [
+      "Pneumonia aspirative",
+      "Rupturë e ezofagut",
+      "Megaezofag",
+      "Kiste ezofagal"
+    ],
+    "correct": 0,
+    "explanation": "Përmbajtja e grumbulluar mbi bllokim refluksohet dhe aspirohet në trake, prandaj komplikacioni më i shpeshtë është pneumonia aspirative."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-072",
+    "question": "Ulçera e stomakut është një konstatim mjaft i zakonshëm në gastroskopinë e kuajve dhe mëzave. Shumica e kafshëve janë të prekur subklinikisht. Ulçerat e stomakut janë më të vendosura në:",
+    "answers": [
+      "Harkun më të vogël të stomakut",
+      "Pjesën skuamoze të margo plicatus",
+      "Pjesën glandulare të stomakut",
+      "Pjesën pilorike"
+    ],
+    "correct": 1,
+    "explanation": "Ulçerat lokalizohen tipikisht në mukozën skuamoze përgjatë margo plicatus, e cila nuk ka mbrojtje mukusi ndaj acidit."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-073",
+    "question": "Enteriti/duodeniti proksimal trajtohet me:",
+    "answers": [
+      "Dekompresion të vazhdueshëm nazogastrik dhe lëngje intravenoze",
+      "Dreinazh kirurgjikal i zorrëve të holla",
+      "Doza të mëdha të fenilbutazonit",
+      "Rezeksion të pjesës së zorrës"
+    ],
+    "correct": 0,
+    "explanation": "Trajtimi bazë është dekompresioni i vazhdueshëm nazogastrik, që heq refluksin, së bashku me lëngje intravenoze për shokun."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-074",
+    "question": "Përdorimi i preparateve anti inflamatore josteroidale mund të çojë në ulçera të stomakut. Ky efekt anësor i padëshirueshëm mendoni se ka të bëjë me:",
+    "answers": [
+      "Rritjen e prodhimit të prostaglandinës në mukozën e stomakut",
+      "Frenimin e efekteve mbrojtëse të mukozës së prostaglandinës E dhe prostaglandin E 1 2",
+      "Uljen e sekretimit të acidit të stomakut",
+      "Prishjen direkte të barrierës mukoze"
+    ],
+    "correct": 1,
+    "explanation": "AIJS frenojnë ciklooksigjenazën dhe sintezën e prostaglandinave E mbrojtëse, duke ulur mukusin, bikarbonatin dhe qarkullimin mukozal."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-075",
+    "question": "Cila nga alternativat nuk është një terapi e pranueshme për largimin e një bllokimi me ushqim në ezofag?",
+    "answers": [
+      "Administrimi i sedativëve për të zvogëluar spazmën e ezofagut",
+      "Duke larguar bllokimin me presion me një tub nazogastrik",
+      "Administrimi i qetësuesve dhe lavazhit me ujë të ngrohtë përmes tubit nazogastrik",
+      "Lavazh duke përdorur një tub nazogastrik me anestezi të përgjithshme"
+    ],
+    "correct": 1,
+    "explanation": "Shtytja e bllokimit me presion rrezikon ruptura dhe nekrozë të ezofagut; largimi bëhet me lavazh të kujdesshëm pas qetësimit."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-076",
+    "question": "Me çfarë diete duhet të ushqehet një kale menjëherë pas largimit të një bllokimi ezofagal ushqimor që shkakton dëmtim të moderuar të mukozës?",
+    "answers": [
+      "Tërshërë",
+      "Bar të cilësisë së mirë",
+      "Jonxhë alfaalfa",
+      "Ushqim në formë qulli"
+    ],
+    "correct": 3,
+    "explanation": "Pas dëmtimit të mukozës jepet ushqim në formë qulli (mash) për disa ditë, që të mos irritohet ezofagu dhe të mos ripërsëritet bllokimi."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-077",
+    "question": "Mëzat me ulçer të mukozës skuamoze të stomakut manifestojnë:",
+    "answers": [
+      "Depresion akut ose vdekje të papritur",
+      "Distension abdominal dhe refluks nazogastrik",
+      "Dhimbje barku me shtrirje në pozicion dorsal",
+      "Diarre, rritje të dobët dhe mbulesë të ashpër të qimeve"
+    ],
+    "correct": 3,
+    "explanation": "Te mëzat ulçera e mukozës skuamoze shfaqet me diarre, rritje të dobët, qime të ashpra dhe bruksizëm, jo me kolikë akute."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-078",
+    "question": "Cila prej gjendjeve të mëposhtme nuk lidhet me shfaqjen e diarresë tek kuajt?",
+    "answers": [
+      "Koliti",
+      "Grumbullim i rërës",
+      "Obstipacion",
+      "Bllokim ezofagal"
+    ],
+    "correct": 2,
+    "explanation": "Obstipacioni karakterizohet nga mungesë e defekimit, pra është e kundërta e diarresë."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-079",
+    "question": "Cili është konstatimi klinik më i qëndrueshëm tek kuajt me duodenit-jejunit proksimal?",
+    "answers": [
+      "Dhembje të forta të barkut",
+      "Refluks i bollshëm nazogastrik",
+      "Gjetje normale në ekzaminim rektal",
+      "Temperaturë e lartë"
+    ],
+    "correct": 1,
+    "explanation": "Shenja më konstante e duodenit-jejunitit proksimal është refluksi i bollshëm nazogastrik, shpesh mbi 8-10 litra."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-080",
+    "question": "Cila është terapia më e rëndësishme për kuajt me jejunit-duodenit proksimal?",
+    "answers": [
+      "Analgjezikë për të kontrolluar dhimbjet",
+      "Preparate për të stimuluar lëvizshmërinë e zorrëve",
+      "Zbrazje të stomakut me sondë nazoezofagale",
+      "Trajtim me Penicilinë G"
+    ],
+    "correct": 2,
+    "explanation": "Trajtimi kryesor është zbrazja e vazhdueshme e stomakut me sondë, që parandalon rupturën gastrike nga refluksi."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-081",
+    "question": "Cilat janë konstatimet më të zakonshme klinike në kuajt që shfaqin peritonit të përhapur hiperakut që rezulton nga shpimi i zorrëve?",
+    "answers": [
+      "Toksemi e thellë, dobësi, takikardi, pamjaftueshmëri e qarkullimit të gjakut dhe progresion i shpejtë drejt vdekjes",
+      "Humbje peshe kronike, dhimbje barku intermitente, ethe e shkallës së ulët, anoreksi e pjesshme, një frekuencë pak e rritur e punës së zemrës",
+      "Depresion, shqetësim, hipofagi dhe temperaturë, rrahjet e zemrës dhe frekuenca e frymëmarrjes normale.",
+      "Ashit, edemë të gjymtyrëve, edemë ventral të barkut dhe humbje kronike në peshë"
+    ],
+    "correct": 0,
+    "explanation": "Shpimi i zorrës jep peritonit septik hiperakut me toksemi të thellë, takikardi, kolaps qarkullues dhe ngordhje brenda pak orësh."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-082",
+    "question": "Kuinidina është një nga preparatet kardio vaskulare më të zakonshme që përdoren në kuaj për trajtimin e fibrilacionit atrial. Cili nga efektet e më poshtme nuk shkaktohet nga ky preparat?",
+    "answers": [
+      "Zvogëlon përcjellshmërinë në zemër",
+      "Zgjat fazën refraktare në zemër",
+      "Zvogëlon nxitjen e nyjes sinusale",
+      "Stimulon tonin vagal (vagusin)"
+    ],
+    "correct": 3,
+    "explanation": "Kuinidina ka veprim vagolitik (antikolinergjik), pra e ul tonin vagal, nuk e stimulon atë."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-083",
+    "question": "Zhurma sistolike që dëgjohet dorzalisht dhe kaudalisht nga puncta optima e valvulës atrioventrikulare të majtë formohet nga:",
+    "answers": [
+      "Pamjaftueshmëria e valvulës mitrale (bikuspidale )",
+      "Pamjaftueshmëria e valvulës së aortës",
+      "Regurgitacioni i valvulës pulmonare",
+      "Pamjaftueshmëria e valvulës trikuspidale"
+    ],
+    "correct": 0,
+    "explanation": "Puncta optima e valvulës mitrale ndodhet në anën e majtë; zhurma sistolike që rrezaton dorsokaudalisht prej saj tregon pamjaftueshmëri mitrale."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-084",
+    "question": "Cila prej dëmtimeve të valvulave të zemrës në kuaj progreson më shpejt duke shkaktuar simptoma klinike që kanë lidhje me performancën fizike:",
+    "answers": [
+      "Pamjaftueshmëria e valvulës trikuspidale",
+      "Stenoza e valvulës pulmonare",
+      "Pamjaftueshmëria e valvulës mitrale",
+      "Pamjaftueshmëria e valvulës së aortës"
+    ],
+    "correct": 2,
+    "explanation": "Pamjaftueshmëria mitrale rrit shpejt presionin në atriumin e majtë dhe në qarkullimin pulmonar, prandaj progreson më shpejt drejt uljes së performancës."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-085",
+    "question": "Një mëz 2 vjeçar që ka garuar sukseshëm në të kaluarën, shfaq papritur një rënie të performancës fizike. Menjëherë pas garës u krye askultimi i zemrës dhe konstatohet që rritmi nuk është i rregullt dhe tonet e zemrës janë me intensitet të ndryshueshëm. Megjithëse frekuenca e rritur e punës së zemrës u kthye në normë brenda 3 orëve pas garës, përsëri rritmi i punës së zemrës qëndroi i çrregullt. Cila është shkaku i mundshëm i shfaqjes së kësaj gjendjeje klinike?",
+    "answers": [
+      "Fibrilacioni atrial",
+      "Blloku atrivetrikular i shkallës së dytë",
+      "Pamjaftueshmëria e valvulës trikuspidale",
+      "Depolarizimi i parakohshëm ventrikular (ekstrasistolat)"
+    ],
+    "correct": 0,
+    "explanation": "Rrahje të parregullta me intensitet të ndryshueshëm të toneve dhe mungesë e tonit të katërt pas garës janë tipike për fibrilacionin atrial."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-086",
+    "question": "Cila shenjë klinike nuk shoqëron pezmatimin akut të miokardit?",
+    "answers": [
+      "Kolapsi",
+      "Aritmia",
+      "Disfagia",
+      "Vdekja e papritur"
+    ],
+    "correct": 2,
+    "explanation": "Disfagia është shenjë e aparatit tretës dhe nuk shoqëron miokarditin akut, i cili jep aritmi, kolaps dhe ngordhje të papritur."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-087",
+    "question": "Pezmatimi i valvulës mitrale ose endokarditi mural ventrikular nuk shoqërohet me:",
+    "answers": [
+      "Trombe ose emboli dytësore në mëlçi, veshkë dhe tru",
+      "Anoreksi dhe humbje në peshë",
+      "Zhurma kardiake, ethe, anemi dhe leukocitozë",
+      "Emboli pulmonare"
+    ],
+    "correct": 3,
+    "explanation": "Endokarditi i anës së majtë jep emboli sistemike (mëlçi, veshka, tru), jo emboli pulmonare, të cilat vijnë nga ana e djathtë."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-088",
+    "question": "Cila nga alternativat e mëposhtme është më karakterizuese për perikarditin në kuaj?",
+    "answers": [
+      "Simptoma klinike të ndryshme në varësi të sasisë dhe shkallës së grumbullimit të eksudatit në perikard dhe etiologjisë së sëmundjes",
+      "Pneumonia dhe pleuriti",
+      "Temperatura, anoreksia dhe humbja e peshës",
+      "Edema ventrale dhe dobësimi ose mungesa e toneve të zemrës"
+    ],
+    "correct": 0,
+    "explanation": "Tabloja klinike e perikarditit varet nga sasia e eksudatit, shpejtësia e grumbullimit dhe etiologjia, prandaj është shumë e ndryshueshme."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-089",
+    "question": "Cili nga efektet e veprimit të digoksinës nuk ndodh gjatë mjekimit të kuajve me pamjaftueshmëri të zemrës:",
+    "answers": [
+      "Ulja e frekuencës së punës së zemrës",
+      "Zvogëlimi i përcjellshmërisë së nyjes atrioventrikulare",
+      "Fuqizimi i tkurrjes së ventrikujve",
+      "Efekt ionotropik mbi qelizat e miokardit"
+    ],
+    "correct": 0,
+    "explanation": "Digoksina ka efekt të dobët mbi frekuencën në kuajt me pamjaftueshmëri; veprimi kryesor i saj është inotropik pozitiv dhe ngadalësim i përcjellshmërisë atrioventrikulare."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-090",
+    "question": "Duke patur parasysh sensitivitetin mikrobik, cili është antibiotiku i duhur kundër Streptococcus equi?",
+    "answers": [
+      "Gentamicina",
+      "Penicilina",
+      "Oksacilina",
+      "Amikacina"
+    ],
+    "correct": 1,
+    "explanation": "Streptococcus equi mbetet shumë i ndjeshëm ndaj penicilinës, e cila është antibiotiku i zgjedhur."
+  },
+  {
+    "id": "veterineri-semundjet-e-njethundrakeve-091",
+    "question": "Një mëz 2 vjeçar që ka garuar sukseshëm në të kaluarën, shfaq papritur një rënie të performancës fizike. Menjëherë pas garës u krye askultimi i zemrës dhe konstatohet që rritmi nuk është i rregullt dhe tonet e zemrës janë me intensitet të ndryshueshëm. Megjithëse frekuenca e rritur e punës së zemrës u kthye në normë brenda 3 orëve pas garës, përsëri rritmi i punës së zemrës qëndroi i çrregullt. Cila është mënyra më e mirë e menaxhimit të këtij rasti?",
+    "answers": [
+      "Mëzi nuk lejohet të marr pjesë në kompeticione (gara ) sportive në të ardhmen",
+      "Presim 24 orë, më pas realizojmë një elektrokardiogramë, nëse arritmia vazhdon fillojmë trajtimin me kuinidinë sulfat",
+      "Mëzi mbahet në gjendje qetësie për 3 muaj, nëse nuk shfaqen ndryshime në zemër rrifillojmë seancat stërvitore",
+      "Fillojmë mjekimin me digoksinë dhe furozemidë"
+    ],
+    "correct": 1,
+    "explanation": "Fibrilacioni atrial pa sëmundje strukturore kontrollohet duke konfirmuar aritminë me EKG pas 24 orësh dhe, nëse vazhdon, me konvertim me kuinidinë sulfat."
+  }
+]

@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "veterineri-kirurgji-veterinare-001",
+    "question": "Kur operacioni synon vetëm eleminimin e shenjave kryesore që rrezikojnë jetën e kafshës por jo shkaktarëve, atëhere operacioni quhet:",
+    "answers": [
+      "Radikal",
+      "Paliativ",
+      "Plastik",
+      "Septik"
+    ],
+    "correct": 1,
+    "explanation": "Operacioni paliativ heq vetëm shenjat që rrezikojnë jetën, pa e prekur shkakun; radikali e heq vetë shkakun e sëmundjes."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-002",
+    "question": "Përgjithësisht ndërhyrjet kirurgjikale me gjak realizohen duke kaluar në tre etapa të njëpasnjëshme. Cila prej tyre nuk është pjesë e këtyre etapave:",
+    "answers": [
+      "Kontrolli radiologjik",
+      "Afrimi operator",
+      "Kryerja e ndërhyrjes kirurgjikale",
+      "Mbyllja e plagës operatore"
+    ],
+    "correct": 0,
+    "explanation": "Kontrolli radiologjik është procedurë diagnostike paraoperatore; tri etapat e ndërhyrjes janë afrimi, akti kirurgjikal dhe mbyllja e plagës."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-003",
+    "question": "Cila nga patologjitë e mëposhtme nuk është infeksion kirurgjikal lokal?",
+    "answers": [
+      "Forunculi",
+      "Abscesi",
+      "Septicemia",
+      "Flegmona"
+    ],
+    "correct": 2,
+    "explanation": "Septicemia është infeksion i përgjithshëm me përhapje në gjak; forunkuli, abscesi dhe flegmona janë procese lokale."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-004",
+    "question": "Për të përshpejtuar procesin e pjekjes dhe çarjes së një abscesi aplikohet pomada me:",
+    "answers": [
+      "Antibiotik",
+      "Icthiol",
+      "Prednison",
+      "Antimycotik"
+    ],
+    "correct": 1,
+    "explanation": "Pomada me ihtiol ka veprim maturues: rrit qarkullimin lokal dhe përshpejton pjekjen e kolateralizimin e abscesit."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-005",
+    "question": "Me cilën nga patologjitë e mëposhtme nuk kryhet diagnoza diferenciale për absces?",
+    "answers": [
+      "Hematoma",
+      "Hernie",
+      "Ulçer korneale",
+      "Tumore"
+    ],
+    "correct": 2,
+    "explanation": "Ulçera korneale është patologji e syrit, pa asnjë ngjashmëri klinike me fryrjen e butë të abscesit."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-006",
+    "question": "Cila prej substancave të mëposhtme konsiderohet si Antiseptike (Anti-kundër, sepsis- qelbëzim)?",
+    "answers": [
+      "Prednisolon",
+      "Amoxacyclinë",
+      "Lidocainë",
+      "Atropinë"
+    ],
+    "correct": 1,
+    "explanation": "Ndër substancat e listuara vetëm amoksicilina vepron kundër baktereve shkaktare të qelbëzimit."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-007",
+    "question": "Diagnostikimi i fistulës realizohet nëpërmjet njërës prej teknikave të mëposhtme:",
+    "answers": [
+      "Kyretimi",
+      "Drenazhimi",
+      "Kontrastografi",
+      "Kauterizimi"
+    ],
+    "correct": 2,
+    "explanation": "Fistulografia (kontrastografia) tregon drejtimin, gjatësinë dhe fundin e kanalit fistuloz."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-008",
+    "question": "Cila nga situatat e mëposhtme nuk konsiderohet infeksion kirurgjikal i përgjithshëm:",
+    "answers": [
+      "Bakteriemi",
+      "Septicemi",
+      "Antisepsi",
+      "Pyemi"
+    ],
+    "correct": 2,
+    "explanation": "Antisepsia është masë mbrojtëse, jo infeksion; bakteriemia, septicemia dhe piemia janë forma të infeksionit të përgjithshëm."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-009",
+    "question": "Mungesa e mikrobeve patogjene në indet e gjalla quhet:",
+    "answers": [
+      "Asepsi",
+      "Sterilizim",
+      "Antiseptik",
+      "Sepsis"
+    ],
+    "correct": 0,
+    "explanation": "Asepsia është gjendja e mungesës së mikrobeve patogjene në indet e gjalla dhe tërësia e masave për ta ruajtur atë."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-010",
+    "question": "Cila prej substancave të mëposhtme nuk përdoret për përpunimin dhe përgatitjen e fushës operatore?",
+    "answers": [
+      "Alkooli",
+      "Azot i lëngshëm",
+      "Betadina",
+      "Tinktura e Jodit"
+    ],
+    "correct": 1,
+    "explanation": "Azoti i lëngshëm përdoret për kriokirurgji, jo për përgatitjen e fushës operatore."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-011",
+    "question": "Prania e mikrobeve patogjene ose të toksinave të tyre në indet e gjalla quhet:",
+    "answers": [
+      "Asepsi",
+      "Dezifektim",
+      "Sepsis",
+      "Sterilizim"
+    ],
+    "correct": 2,
+    "explanation": "Sepsis quhet prania e mikrobeve patogjene ose e toksinave të tyre në indet e gjalla."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-012",
+    "question": "Cila nga patologjitë e mëposhtme konsiderohet dëmtim i hapur i indeve?",
+    "answers": [
+      "Hernie",
+      "Kontuzion",
+      "Luksacion",
+      "Plagë"
+    ],
+    "correct": 3,
+    "explanation": "Plaga është dëmtim i hapur me prishje të vazhdimësisë së lëkurës; hernia, kontuzioni dhe luksacioni janë dëmtime të mbyllura."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-013",
+    "question": "Cila nga trajtimet e mëposhtme konsiderohet si ndërhyrje kirurgjikale pa gjak?",
+    "answers": [
+      "Enterotomi",
+      "Imobilizim i jashtëm i frakturës",
+      "Rumenocentezis",
+      "Torakotomi interkostale"
+    ],
+    "correct": 1,
+    "explanation": "Imobilizimi i jashtëm i frakturës kryhet pa prerje indesh, pra është ndërhyrje pa gjak."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-014",
+    "question": "Shërimi i plagëve kirurgjikale të freskëta dhe sterile konsiderohet si shërim:",
+    "answers": [
+      "Me ind granulimi",
+      "Me shtrirje primare",
+      "Me shtrirje sekondare",
+      "Shërim cikatrizues"
+    ],
+    "correct": 1,
+    "explanation": "Plagët kirurgjikale sterile me buzë të afruara shërohen me shtrirje (intensio) primare, pa ind granulimi."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-015",
+    "question": "Procesi i shkatërrimit të mikroorganizmave në paisje dhe instrumenta quhet:",
+    "answers": [
+      "Sterilizim",
+      "Antisepsi",
+      "Kauterizim",
+      "Sepsis"
+    ],
+    "correct": 0,
+    "explanation": "Sterilizimi është shkatërrimi i të gjitha formave mikrobike, përfshirë sporet, në instrumente dhe pajisje."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-016",
+    "question": "Koha e largimit të drenazhit në një plagë të infektuar është:",
+    "answers": [
+      "1-2 ditë",
+      "4-5 ditë",
+      "Një javë",
+      "Mbi 10 ditë"
+    ],
+    "correct": 1,
+    "explanation": "Drenazhi hiqet pas 4-5 ditësh, kur sekrecioni është pakësuar; mbajtja më gjatë e mban të hapur rrugën e infeksionit."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-017",
+    "question": "Cili nga penjtë për qepje është i tretshëm?",
+    "answers": [
+      "Nailon",
+      "Silk",
+      "Catgut chromik",
+      "Tefkon"
+    ],
+    "correct": 2,
+    "explanation": "Katguti kromik është fije natyrale e absorbueshme; najloni, mëndafshi dhe teflon janë të paabsorbueshëm."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-018",
+    "question": "Në rastet e mungesës së komplikimeve gjatë shërimit të plagëve operatore, pas sa ditësh nga operacioni duhen larguar penjtë e qepjes?",
+    "answers": [
+      "2-3 ditë",
+      "4-5 ditë",
+      "7-10 ditë",
+      "15- 17 ditë"
+    ],
+    "correct": 2,
+    "explanation": "Në ecuri normale penjtë hiqen 7-10 ditë pas operacionit, kur plaga ka fituar forcë të mjaftueshme."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-019",
+    "question": "Cila nga elementët e mëposhtëm nuk është pjesë e një hernie?",
+    "answers": [
+      "Unaza ose porta herniale",
+      "Qeska herniale",
+      "Përmbajtja e hernies",
+      "Membrana pyogene"
+    ],
+    "correct": 3,
+    "explanation": "Hernia përbëhet nga porta, qeska dhe përmbajtja; membrana piogjene i përket abscesit."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-020",
+    "question": "Në rastin e hernies umbilikale, nuk është pjesë e përmbajtjes herniale:",
+    "answers": [
+      "Dhjami",
+      "Veshka",
+      "Zorrët",
+      "Omenta"
+    ],
+    "correct": 1,
+    "explanation": "Veshka është organ retroperitoneal i fiksuar, prandaj nuk futet kurrë në qeskën e hernies umbilikale."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-021",
+    "question": "Cilat nga patologjitë kirurgjikale të mëposhtme nuk bën pjesë në dëmtimet e mbyllura të indeve?",
+    "answers": [
+      "Kontuzioni",
+      "Flegmona intersticiale",
+      "Plagë prerëse",
+      "Luksacioni"
+    ],
+    "correct": 2,
+    "explanation": "Plaga prerëse është dëmtim i hapur; kontuzioni, flegmona intersticiale dhe luksacioni ndodhin pa prishje të vazhdimësisë së lëkurës."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-022",
+    "question": "Inflamacioni i njëkohshëm i disa artikulacioneve njihet me emrin:",
+    "answers": [
+      "Bursit",
+      "Poliarthrit",
+      "Pseudoarthros",
+      "Tendosinovit"
+    ],
+    "correct": 1,
+    "explanation": "Inflamacioni i njëkohshëm i disa artikulacioneve quhet poliartrit."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-023",
+    "question": "Cila nga patologjitë e mëposhtme të kockave nuk është me karakter inflamativ?",
+    "answers": [
+      "Periostit",
+      "Osteomielit",
+      "Osteit",
+      "Osteomalaci"
+    ],
+    "correct": 3,
+    "explanation": "Osteomalacia është çrregullim metabolik i mineralizimit, jo proces inflamator."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-024",
+    "question": "Përdorimi i teknikës me të ftohtë, për të shkatërruar indet e nekrotizuara quhet:",
+    "answers": [
+      "Kirurgji kozmetike",
+      "Kriokirurgji",
+      "Kirurgji ortopedike",
+      "Kirurgji profilaktike"
+    ],
+    "correct": 1,
+    "explanation": "Kriokirurgjia përdor temperatura shumë të ulëta për shkatërrimin e indeve të sëmura ose të nekrotizuara."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-025",
+    "question": "Cila nga procedurat e mëposhtme nuk konsiderohet endoskopi?",
+    "answers": [
+      "Laringoscopi",
+      "Bronkoscopi",
+      "Intubim endotrakeal",
+      "Artroscopi"
+    ],
+    "correct": 2,
+    "explanation": "Intubimi endotrakeal është procedurë anestezie për kalimin e gazeve, jo ekzaminim vizual i brendësisë."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-026",
+    "question": "Inflamacioni i kanalit dhe palcës së kockave të gjata njihet si:",
+    "answers": [
+      "Periostit",
+      "Osteit",
+      "Osteomielit",
+      "Rakitizëm"
+    ],
+    "correct": 2,
+    "explanation": "Osteomieliti është inflamacioni i palcës dhe kanalit medullar të kockës."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-027",
+    "question": "Cila nga gjakderdhjet e mëposhtme nuk konsiderohet hemorragji e brendshme?",
+    "answers": [
+      "Hemothorax",
+      "Hemoperitoneum",
+      "Hemarthrosis",
+      "Hematuri"
+    ],
+    "correct": 3,
+    "explanation": "Hematuria është dalje gjaku me urinë, pra hemorragji e jashtme; hemotoraksi, hemoperitoneumi dhe hemartrozi janë të brendshme."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-028",
+    "question": "Cila nga procedurat e mëposhtme nuk konsiderohet punksion?",
+    "answers": [
+      "Rumenocentesis",
+      "Gastroectomy",
+      "Cistocentesis",
+      "Thoracocentesis"
+    ],
+    "correct": 1,
+    "explanation": "Gastrektomia është heqje kirurgjikale e stomakut, jo shpim me gjilpërë për nxjerrje përmbajtjeje."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-029",
+    "question": "Grumbullimi i ajrit në brendësi të kavitetit torakal njihet si:",
+    "answers": [
+      "Hemothorax",
+      "Pyothorax",
+      "Pneumothorax",
+      "Hydrothorax"
+    ],
+    "correct": 2,
+    "explanation": "Grumbullimi i ajrit në kavitetin torakal quhet pneumotoraks."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-030",
+    "question": "Në cilin rast të ndërhyrjes kirurgjikale rekomandohet hapja e kavitetit abdominal në linea alba (Laparotomi postumbilikale ) në kafshët e shoqërimit?",
+    "answers": [
+      "Gastrotomi",
+      "Hernie diafragmatike",
+      "Splenectomi",
+      "Ovariohisterectomi"
+    ],
+    "correct": 3,
+    "explanation": "Ovariohisterektomia te kafshët e shoqërimit kryhet me laparotomi mediane postumbilikale, që jep akses të barabartë në të dy brirët e mitrës."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-031",
+    "question": "Në cilin rast të ndërhyrjes kirurgjikale për fiksimin e abomazit gjatë zhvendosjes së tij, rekomandohet që hapja e kavitetit abdominal në ripërtypësa të kryhet me teknikën:",
+    "answers": [
+      "Laparotomi në linea alba",
+      "Laparotomi paralumbalis destra",
+      "Laparotomi paracostalis",
+      "Laparotomi paralumbalis sinistra"
+    ],
+    "correct": 1,
+    "explanation": "Abomazopeksia pas zhvendosjes kryhet me laparotomi paralumbale të djathtë, nga ku abomazi kapet dhe fiksohet në murin ventral."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-032",
+    "question": "Për cilën nga patologjitë e mëposhtme në ripërtypësa, nuk kërkohet hapja e kavitetit abdominal (Laparotomi abdominale )?",
+    "answers": [
+      "Perikardit traumatik",
+      "Zhvendosje e abomazit",
+      "Rumenotomi",
+      "Invaginacion i zorrës"
+    ],
+    "correct": 0,
+    "explanation": "Perikarditi traumatik trajtohet me qasje torakale (perikardiotomi), jo me hapje të kavitetit abdominal."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-033",
+    "question": "Trajtimi kirurgjikal i timpanisë së rumenit në gjedhë realizohet nëpërmjet kryerjes së:",
+    "answers": [
+      "Rumenotomisë",
+      "Fistulës ruminale",
+      "Rumenocentesis",
+      "Intubim endotrakeal"
+    ],
+    "correct": 2,
+    "explanation": "Timpania akute zgjidhet me rumenocentezë/trokarizim, që çliron menjëherë gazin dhe shpëton kafshën."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-034",
+    "question": "Për cilën prej shkaqeve të mëposhtme ndodh deformimi i kockave të gjata pas lindjes?",
+    "answers": [
+      "Dëmtimi i kërcit të rritjes",
+      "Fraktura",
+      "Mungesa e kalciumit",
+      "Osteomieliti"
+    ],
+    "correct": 0,
+    "explanation": "Dëmtimi i kërcit të rritjes (pllakës epifizare) ndalon rritjen në gjatësi në njërën anë, duke shkaktuar deformim progresiv të kockës."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-035",
+    "question": "Procedura e bashkimit të kockave të thyera njihet si:",
+    "answers": [
+      "Fluidoterapi",
+      "Kateterizim",
+      "Kriokirurgji",
+      "Osteosintezë"
+    ],
+    "correct": 3,
+    "explanation": "Bashkimi kirurgjikal i segmenteve të kockës së thyer quhet osteosintezë."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-036",
+    "question": "Cilët nga indet e mëposhtme kanë aftësi rigjeneruese minimale pas dëmtimit dhe trajtimit kirurgjikal të tyre?",
+    "answers": [
+      "Kockat",
+      "Indi tendinoz",
+      "Indi nervor",
+      "Zorrët"
+    ],
+    "correct": 2,
+    "explanation": "Indi nervor ka aftësi rigjeneruese minimale; neuronet e humbura nuk zëvendësohen."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-037",
+    "question": "Hapja e kavitetit abdominal nga procesi ksifoid deri në cikatricen umbilikale konsiderohet:",
+    "answers": [
+      "Laparotomi dorsale",
+      "Laparotomi parakostale",
+      "Laparotomi paramediane",
+      "Laparotomi preumbilikale"
+    ],
+    "correct": 3,
+    "explanation": "Prerja nga procesi ksifoid deri te kërthiza quhet laparotomi preumbilikale."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-038",
+    "question": "Si konsiderohet aftësia shëruese e kockave të thyera?",
+    "answers": [
+      "E shkëlqyer",
+      "E mirë",
+      "E dobët",
+      "Shumë e dobët"
+    ],
+    "correct": 0,
+    "explanation": "Kocka është ind me aftësi shëruese të shkëlqyer: rigjenerohet plotësisht me strukturë të njëjtë, pa cikatricë."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-039",
+    "question": "Cila nga teknikat e mëposhtme nuk është e përshtatshme për ndalimin e hemorragjisë?",
+    "answers": [
+      "Lidhja (Legatura) e enës gjakore",
+      "Elektrokoagulimi",
+      "Kyretimi",
+      "Shtypja (tamponimi)"
+    ],
+    "correct": 2,
+    "explanation": "Kyretimi është pastrim mekanik i indeve të sëmura; ai nuk ndalon hemorragjinë, përkundrazi mund ta shkaktojë atë."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-040",
+    "question": "Ndërlikimi që nuk vërehet gjatë procesit të shërimit të një kocke të thyer pas imobilizimit është:",
+    "answers": [
+      "Ngjitje në pozicion jo normal",
+      "Ngjitje e vonuar",
+      "Mosngjitje e frakturës (Pseudoarthrosis)",
+      "Luksacion i kockave"
+    ],
+    "correct": 3,
+    "explanation": "Luksacioni është zhvendosje artikulare dhe nuk është ndërlikim i shërimit të frakturës së imobilizuar."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-041",
+    "question": "Cila nga metodat e ndalimit të hemorragjisë aplikohet në rastin e përdorimit të tamponave të njomura me adrenalinë në fushën operatore?",
+    "answers": [
+      "Metoda fizike",
+      "Metoda kimike",
+      "Metoda biologjike",
+      "Metoda mekanike"
+    ],
+    "correct": 1,
+    "explanation": "Adrenalina vepron përmes vazokonstriksionit, pra është metodë kimike e ndalimit të hemorragjisë."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-042",
+    "question": "Cila nga teknikat e mëposhtme nuk është pjesë e metodës mekanike të ndalimit të hemorragjisë?",
+    "answers": [
+      "Tamponimi i fushës operatore",
+      "Pincimi i enës së gjakut",
+      "Lidhja (Legatura ) e enës së gjakut",
+      "Përdorimi i elektrokauterit"
+    ],
+    "correct": 3,
+    "explanation": "Elektrokauteri e ndalon gjakderdhjen me nxehtësi, pra bën pjesë në metodat fizike."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-043",
+    "question": "Cila nga karekteristikat e mëposhtme nuk është e vërtetë për penjtë që përdoren për qepjen e indeve?",
+    "answers": [
+      "Të jenë plotësisht të sterilizueshëm",
+      "Të rezistojnë ndaj forcës tërheqëse të indeve",
+      "Të luftojnë infeksionin e plagës",
+      "Të jenë të pranueshëm nga indet ku përdoren"
+    ],
+    "correct": 2,
+    "explanation": "Penjtë nuk kanë veti antimikrobike; ata duhet të jenë sterilë, rezistentë dhe të tolerueshëm nga indet."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-044",
+    "question": "Cila nga komplikacionet e mëposhtme nuk vërehet në reaksionet transfuzionale që ndodhin gjatë kryerjes së transfuzionit të gjakut në kafshë?",
+    "answers": [
+      "Anafilaksi",
+      "Hemolizë",
+      "Hipokalcemi",
+      "Septicemi"
+    ],
+    "correct": 3,
+    "explanation": "Septicemia nuk është reaksion transfuzional, por komplikacion i kontaminimit; reaksionet janë hemoliza, anafilaksia dhe hipokalcemia nga citrati."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-045",
+    "question": "Moszbritja e testikujve në rajonin skrotal, pas lindjes njihet si:",
+    "answers": [
+      "Anomali congenitale",
+      "Criptorchisem",
+      "Hernie inguinale",
+      "Hernie scrotale"
+    ],
+    "correct": 1,
+    "explanation": "Moszbritja e testikujve në skrotum quhet kriptorkidizëm."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-046",
+    "question": "Në rastin e hernies inguinale dhe scrotale, struktura që duhet qepur dhe mbyllur hermetikisht është:",
+    "answers": [
+      "Cipa e dyfishtë që mbështjell testikulin",
+      "Kordoni spermatik",
+      "Unaza e brendshme inguinale",
+      "Unaza e jashtme inguinale"
+    ],
+    "correct": 3,
+    "explanation": "Mbyllja hermetike e unazës së jashtme inguinale pengon rikthimin e organeve në qeskën herniale."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-047",
+    "question": "Prerja e cilës shtresë mbështjellëse të testikujve e diferencon kastrimin e hapur nga kastrimi i mbyllur?",
+    "answers": [
+      "Tunika vaginale viscerale",
+      "Tunika vaginale e dyfishtë",
+      "Tunika spermatike",
+      "Tunika parietale testikulare"
+    ],
+    "correct": 3,
+    "explanation": "Në kastrimin e hapur pritet tunika vaginale parietale dhe testikuli nxirret jashtë saj; në atë të mbyllur ajo lihet e paprekur."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-048",
+    "question": "Cili prej ligamenteve të traktit riprodhues femëror duhet shkëputur për të ndihmuar nxjerrjen e vezores gjatë ovariohisteroektomisë?",
+    "answers": [
+      "Ligamenti suspensor",
+      "Ligamenti proper",
+      "Ligamenti uteroovarik",
+      "Ligamenti i gjërë"
+    ],
+    "correct": 0,
+    "explanation": "Ligamenti suspensor i vezores duhet këputur për të nxjerrë vezoren jashtë plagës dhe për ta parë qartë pediklin vaskular."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-049",
+    "question": "Pseudoartroza është një difekt i ngjitjes së kockave të thyera që nuk ndodh për shkakun e mëposhtëm:",
+    "answers": [
+      "Distanca e madhe e segmenteve të frakturës",
+      "Lëvizshmëria e vazhdueshme e segmenteve të frakturës",
+      "Si pasojë e dëmtimit të muskujve",
+      "Vendosja e indeve të buta midis segmenteve të frakturës"
+    ],
+    "correct": 2,
+    "explanation": "Pseudoartroza lind nga distanca e madhe, lëvizshmëria e vazhdueshme ose interpozimi i indeve të buta; dëmtimi i muskujve nuk e pengon ngjitjen."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-050",
+    "question": "Në diegiet e Shkallës III, pasoja më e lehtë që nuk rrezikon jetën e pacientit është:",
+    "answers": [
+      "Hemorragjia",
+      "Intoksikacioni",
+      "Infeksioni kirurgjikal",
+      "Shocku dolorik"
+    ],
+    "correct": 0,
+    "explanation": "Në diegiet e shkallës III enët e gjakut janë të trombozuara, prandaj hemorragjia është e papërfillshme; rreziku vjen nga shoku, toksemia dhe infeksioni."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-051",
+    "question": "Cila nga teknikat e mëposhtme kirurgjikale nuk përdoret për të siguruar imobilizim (palëvizshmëri) të segmenteve kockore të thyera?",
+    "answers": [
+      "Përdorimi i shufrave endomedullare prej çeliku inoksidabël",
+      "Përdorimi i fiksatorëve të jashtëm",
+      "Përdorimi i pllakave me vida fiksuese prej çeliku inoksidabël",
+      "Përdorimi i elektrokauterit për riakutizimin e procesit"
+    ],
+    "correct": 3,
+    "explanation": "Elektrokauteri nuk siguron imobilizim; fiksimi arrihet me shufra endomedulare, fiksatorë të jashtëm ose pllaka me vida."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-052",
+    "question": "Paraqitet rasti i një qeni të racës Labrador Retriver me një situatë klinike të tillë: enjtje akute dhe rrjedhje në artikulacionin e djathtë të karpit. Radiografitë tregojnë ndryshime degjenerative minimale të karpit të djathtë dhe enjtje të indeve të buta rreth artikulacionit radiokarpal. Nga vlerësimi i lëngut sinovial të artikulacionit të djathtë karpal janë marrë rezultatet e mëposhtme: numuri i plotë i qelizave 150,000 qeliza/µ, 90% neutrofile të segmentuara, 10% monocite, koagula mucine. Cili është shkaktari më i mundshëm i këtyre rezultateve?",
+    "answers": [
+      "Artrit traumatik",
+      "Artrit degjenerativ",
+      "Artrit septic",
+      "Artrit reumatizmal"
+    ],
+    "correct": 2,
+    "explanation": "Numri shumë i lartë i qelizave me mbi 90% neutrofile të segmentuara dhe fryrje akute tregon artrit septik."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-053",
+    "question": "Fiksimi i kafshëve nëpërmjet përdorimit të substancave miorelaksante nënkupton:",
+    "answers": [
+      "Fiksim fizik të kafshëve",
+      "Fiksim elektrik të kafshëve",
+      "Fiksim kimik të kafshëve",
+      "Fiksim me mjete rrethanore"
+    ],
+    "correct": 2,
+    "explanation": "Fiksimi me substanca miorelaksante dhe qetësuese quhet fiksim kimik."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-054",
+    "question": "Mbidozimi aksidental nga substancat analgjezike mund të korrigjohet nëpërmjet injektimit të:",
+    "answers": [
+      "Antisedan",
+      "Detomidinë",
+      "Doxapram",
+      "Naloxon"
+    ],
+    "correct": 3,
+    "explanation": "Naloksoni është antagonist i opioideve dhe e kthen menjëherë depresionin nga mbidozimi i analgjezikëve narkotikë."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-055",
+    "question": "Polamivet është specialitet neuroleptanalgjezik i përbërë nga kombinimi:",
+    "answers": [
+      "Atropinë dhe Fentanil",
+      "Droperidol dhe Fentanil",
+      "Hioscinë dhe Methadone",
+      "Detomidinë dhe Pethidine"
+    ],
+    "correct": 1,
+    "explanation": "Polamiveti është kombinim i neuroleptikut droperidol me analgjezikun opioid fentanil."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-056",
+    "question": "Me cilën nga substancat e mëposhtme Diazepami (Valiumi) është fizikisht i pajtueshëm dhe mund të përzihet në të njëjtin injektor?",
+    "answers": [
+      "Atropinë",
+      "Fenotiazinik",
+      "Barbiturik",
+      "Ketaminë"
+    ],
+    "correct": 3,
+    "explanation": "Diazepami është fizikisht i pajtueshëm me ketaminën dhe përzihet rëndom në të njëjtin injektor për indukim."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-057",
+    "question": "Solucioni 2.5% i Novokainës përmban:",
+    "answers": [
+      "0.25 mg/ml Novokainë",
+      "2.5 mg/ml Novokainë",
+      "25 mg/ml Novokainë",
+      "250 mg/ml Novokainë"
+    ],
+    "correct": 2,
+    "explanation": "Solucioni 2,5% përmban 2,5 g në 100 ml, pra 25 mg/ml."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-058",
+    "question": "Mbështetur në forcën analgjezike, cila nga substancat e mëposhtme është analgjezik i fuqishëm?",
+    "answers": [
+      "Fentanil",
+      "Meperidinë",
+      "Morfinë",
+      "Xilazinë"
+    ],
+    "correct": 0,
+    "explanation": "Fentanili është rreth 100 herë më i fuqishëm se morfina, pra analgjeziku më i fortë i listës."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-059",
+    "question": "Në cilën situatë kirurgjikale është e papërshtatshme anestezia e përgjithshme me Ketaminë?",
+    "answers": [
+      "Cistotomi",
+      "Kastrim",
+      "Laparotomi",
+      "Torakotomi"
+    ],
+    "correct": 3,
+    "explanation": "Ketamina nuk siguron relaksim muskulor dhe nuk lejon ventilim të kontrolluar, prandaj është e papërshtatshme për torakotomi."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-060",
+    "question": "Mbidozimi i Ksilazinës mund të korrigjohet nëpërmjet injektimit të:",
+    "answers": [
+      "Antisedan",
+      "Detomidinë",
+      "Epinefrinë",
+      "Naloxon"
+    ],
+    "correct": 0,
+    "explanation": "Antisedani (atipamezoli) është antagonist specifik alfa-2 dhe e kthen efektin e ksilazinës."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-061",
+    "question": "Cila prej teknikave të mëposhtme anesetikë, nuk është pjesë e anestezisë spinale?",
+    "answers": [
+      "Anestezia epidurale",
+      "Anestezia subdurale",
+      "Anestezia disociative",
+      "Anestezia subarachnoidale"
+    ],
+    "correct": 2,
+    "explanation": "Anestezia disociative është anestezi e përgjithshme intravenoze; format spinale janë epidurale, subdurale dhe subarahnoidale."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-062",
+    "question": "Cila nga teknikat e mëposhtme nuk përdoret për anestezinë e murit anësor të barkut në rastin e rumenotomisë në ripërtypësa?",
+    "answers": [
+      "Anestezia paravertebrale",
+      "Anestezia infiltrative në vijën e prerjes",
+      "Anestezia paralumbale",
+      "Anestezia epidurale"
+    ],
+    "correct": 3,
+    "explanation": "Anestezia epidurale bllokon pjesën kaudale të trupit dhe nuk e anestezon murin anësor të barkut."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-063",
+    "question": "Cila nga teknikat e Anestezia paravertebrale të murit anësor të kavitetit abdominal në gjedhë nuk përdoret për të bllokuar nervat spinale që dalin nga proceset transversale të vertebrave lumbale:",
+    "answers": [
+      "Bllokimi në L1",
+      "Bllokimi në L2",
+      "Bllokimi në L3",
+      "Bllokimi në L4"
+    ],
+    "correct": 3,
+    "explanation": "Bllokimi paravertebral te gjedhi përfshin nervat T13, L1 dhe L2; L4 nuk inervon murin e flankut në zonën e rumenotomisë."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-064",
+    "question": "Për zgjatjen e efektit të veprimit të substancave anestetike lokale duhet që në tretësirën e tyre të shtohet një prej substancave të mëposhtëme:",
+    "answers": [
+      "Atropinë",
+      "Adrenalinë",
+      "Analginë",
+      "Amoxacyclinë"
+    ],
+    "correct": 1,
+    "explanation": "Adrenalina shkakton vazokonstriksion lokal, duke ngadalësuar thithjen e anestetikut dhe duke zgjatur veprimin e tij."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-065",
+    "question": "Cili prej anestetikëve inhalatorë të mëposhtëm është në gjendje të gaztë?",
+    "answers": [
+      "Halotani",
+      "Metoxyfluorani",
+      "Oksid Azoti (N O) 2",
+      "Enfluorani"
+    ],
+    "correct": 2,
+    "explanation": "Oksidi i azotit është i vetmi anestetik i listuar që ruhet dhe jepet në gjendje të gaztë; të tjerët janë të avullueshëm."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-066",
+    "question": "Cila është teknika që përdoret për futjen e gazeve në mushkëri gjatë anestezisë inhalatore?",
+    "answers": [
+      "Trakeostomi",
+      "Sondim gastrik",
+      "Torakocentesis",
+      "Intubim endotrakeal"
+    ],
+    "correct": 3,
+    "explanation": "Gazet anestetike futen në mushkëri përmes tubit endotrakeal, i cili siguron rrugë të lirë e të mbrojtur ajrore."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-067",
+    "question": "Cila nga substancat e mëposhtme përdoret për eutanazi?",
+    "answers": [
+      "Sucinilcolina",
+      "Sulfati i magnezit",
+      "Eutanal",
+      "Atropinë"
+    ],
+    "correct": 2,
+    "explanation": "Eutanali (preparat barbiturik i koncentruar) është produkti i regjistruar për eutanazi."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-068",
+    "question": "Cili nga operacionet e mëposhtme për hapjen e një organi dhe largimin e një trupi të huaj në brendësi të tij nuk është korrekt si emërtesë?",
+    "answers": [
+      "Cistotomi",
+      "Enterotomi",
+      "Gastroectomi",
+      "Rumenotomi"
+    ],
+    "correct": 2,
+    "explanation": "Gastrektomia do të thotë heqje e stomakut; hapja e tij për nxjerrjen e trupit të huaj quhet gastrotomi."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-069",
+    "question": "Cili është emërtimi i saktë i ndërhyrjes për largimin kirurgjikal të shpretkës?",
+    "answers": [
+      "Splenotomi",
+      "Splenectomi",
+      "Splenopexy",
+      "Splenoscopi"
+    ],
+    "correct": 1,
+    "explanation": "Heqja kirurgjikale e shpretkës quhet splenektomi."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-070",
+    "question": "Inflamacioni i trupit të vertebrës dhe i artikulacioneve intervertebrale njihet me emrin:",
+    "answers": [
+      "Luksacion intervertebral",
+      "Frakturë e procesit transversal",
+      "Spondiloartrit",
+      "Hernie diskale"
+    ],
+    "correct": 2,
+    "explanation": "Inflamacioni i trupit të vertebrave dhe i artikulacioneve ndërvertebrale quhet spondiloartrit."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-071",
+    "question": "Cili është termi i saktë kirurgjikal i qepjes së stomakut në murin anësor të kavitetit abdominal në rastet e përdredhjes së stomakut?",
+    "answers": [
+      "Gastrotomy",
+      "Gastropexy",
+      "Gastroskopi",
+      "Gastroectomi"
+    ],
+    "correct": 1,
+    "explanation": "Qepja e stomakut në murin e barkut për të parandaluar ripërdredhjen quhet gastropeksi."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-072",
+    "question": "Cili është termi i saktë kirurgjikal për rastin e hapjes së përhershme të trakesë në pjesën ventrale të qafës:",
+    "answers": [
+      "Trakeotomy",
+      "Trakeopexy",
+      "Trakeoskopi",
+      "Trakeostomi"
+    ],
+    "correct": 3,
+    "explanation": "Hapja e përhershme e trakesë në qafë quhet trakeostomi; trakeotomia është prerja e përkohshme."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-073",
+    "question": "Grumbullimi i gjakut poshtë lëkurës së llapës së veshit njihet me termin:",
+    "answers": [
+      "Otit kronik",
+      "Otohematomë",
+      "Hemangiomë",
+      "Hemartrosis"
+    ],
+    "correct": 1,
+    "explanation": "Grumbullimi i gjakut midis lëkurës dhe kërcit të llapës së veshit quhet otohematomë."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-074",
+    "question": "Teknika e bashkimit të segmenteve të zorrëve pas largimit të një pjese të nekrotizuar, njihet si:",
+    "answers": [
+      "Enterotomi",
+      "Invaginacion i zorrës",
+      "Anastomozë e zorrëve",
+      "Enteropexy"
+    ],
+    "correct": 2,
+    "explanation": "Bashkimi i dy segmenteve të zorrës pas rezeksionit quhet anastomozë."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-075",
+    "question": "Shtresa e ezofagut që reziston më shumë qepjes gjatë ezofagotomisë është:",
+    "answers": [
+      "Adventicia",
+      "Mukoza",
+      "Submukoza",
+      "Shtresa muskulare e lëmuar"
+    ],
+    "correct": 2,
+    "explanation": "Submukoza është shtresa më e fortë e ezofagut dhe mban penjtë; mukoza dhe muskulatura çahen lehtë."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-076",
+    "question": "Cila prej nyjeve limfatike të shtrira kaudalisht deri te gjëndra e pestë mamare duhet të largohet gjatë mastektomisë unilaterale të gjirit?",
+    "answers": [
+      "Pudentale",
+      "Perineale sipërfaqsore",
+      "Inguinale",
+      "Pudento-epigastike"
+    ],
+    "correct": 2,
+    "explanation": "Gjatë mastektomisë që përfshin gjëndrën e pestë hiqet edhe nyja limfatike inguinale, ku drenon ky kuadrant."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-077",
+    "question": "Bllokimi i gjëndrës së pështymës (mukocele salivare ) kërkon largimin e:",
+    "answers": [
+      "Gjëndrës parotis",
+      "Gjëndrës submaxillare",
+      "Gjëndrës sublinguale",
+      "Gjëndrës zigomatike"
+    ],
+    "correct": 1,
+    "explanation": "Mukocelja salivare kërkon heqjen e kompleksit mandibular-sublingual, pra edhe të gjëndrës submandibulare (submaksilare)."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-078",
+    "question": "Cila prej bllokimit të gjëndrave të pështymës njihet me emrin ranula salivare?",
+    "answers": [
+      "Mandibulare",
+      "Parotide",
+      "Sublinguale",
+      "Zigomatike"
+    ],
+    "correct": 2,
+    "explanation": "Mukocelja e gjëndrës sublinguale që del nën gjuhë quhet ranula."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-079",
+    "question": "Gjatë zhvendosjes së abomazit, pas ripozicionimit duhet të kryhet procedura kirurgjikale e mëposhtme:",
+    "answers": [
+      "Abomazotomi",
+      "Abomazopexy",
+      "Abomazocentesis",
+      "Abomazoscopi"
+    ],
+    "correct": 1,
+    "explanation": "Pas ripozicionimit abomazi fiksohet me abomazopeksi, që të mos zhvendoset sërish."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-080",
+    "question": "Cili është emërtimi i saktë i hapjes së fshikës urinare gjatë nxjerrjes së gurëve urinarë?",
+    "answers": [
+      "Cistoscopi",
+      "Cistocentesis",
+      "Cistotomi",
+      "Cistopexy"
+    ],
+    "correct": 2,
+    "explanation": "Hapja kirurgjikale e fshikëzës së urinës për nxjerrjen e gurëve quhet cistotomi."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-081",
+    "question": "Paretet korneale të thundrës në lopë rriten afërsisht:",
+    "answers": [
+      "2-4 mm në muaj",
+      "6-8 mm në muaj",
+      "10-12 mm në muaj",
+      "14-16 mm në muaj"
+    ],
+    "correct": 1,
+    "explanation": "Pareti kornal i thundrës te lopa rritet rreth 6-8 mm në muaj."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-082",
+    "question": "Prerjet e thundrave në lopë duhet të realizohen periodikisht:",
+    "answers": [
+      "Çdo 3 muaj",
+      "Çdo 6 muaj",
+      "Çdo 9 muaj",
+      "Çdo 12 muaj"
+    ],
+    "correct": 1,
+    "explanation": "Prerja korrigjuese e thundrave kryhet të paktën çdo 6 muaj, para dhe pas periudhës së kullotjes."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-083",
+    "question": "Kryerja e trakeostomisë së përkohshme në kuaj realizohet në rastin e:",
+    "answers": [
+      "Edemës pulmonare",
+      "Tumoreve të laringut",
+      "Bllokimit të rrugëve të sipërme të frymëmarjes",
+      "Torakotomisë interkostale"
+    ],
+    "correct": 2,
+    "explanation": "Trakeostomia e përkohshme bëhet kur rrugët e sipërme janë të bllokuara dhe kafsha rrezikon asfiksinë."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-084",
+    "question": "Për cilën arsye duhet të evitohet sa më shumë që të jetë e mundur hapja e ezofagut në brendësi të rajonit torakal në rastet e bllokimit nga trupa të huaj (ezofagotomi intratorakale )?",
+    "answers": [
+      "Ngushton aortën",
+      "Traumatizon trakenë",
+      "Shkakton hernie diafragmatike",
+      "Rrezikon infeksion intratorakal"
+    ],
+    "correct": 3,
+    "explanation": "Ezofagu intratorakal nuk ka seroze dhe shërohet keq; dalja e përmbajtjes shkakton mediastinit e pleurit fatal."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-085",
+    "question": "Forma më e rëndë e dëmtimit të kafazit të kraharorit gjatë depërtimit të ajrit në brendësi të tij, e cila pasohet me vdekjen e shpejtë të pacientit është:",
+    "answers": [
+      "Pneumotoraksi i hapur",
+      "Pneumotoraksi i mbyllur",
+      "Pneumotoraksi valvular",
+      "Pleuriti akut"
+    ],
+    "correct": 2,
+    "explanation": "Pneumotoraksi valvular lejon hyrjen e ajrit pa dalje, duke rritur progresivisht presionin, duke shtypur mushkërinë dhe enët e mëdha."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-086",
+    "question": "Cila nga patologjitë e mëposhtme të shpretkës nuk është arsye për largimin operator të saj (Splenectomi)?",
+    "answers": [
+      "Përdredhja e shpretkës",
+      "Reaksione autoimune",
+      "Tumor i shpretkës",
+      "Sëmundje parazitare"
+    ],
+    "correct": 3,
+    "explanation": "Sëmundjet parazitare të shpretkës trajtohen me terapi specifike; përdredhja, tumori dhe disa çrregullime imune janë indikacione kirurgjikale."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-087",
+    "question": "Cila nga patologjitë e mëposhtme të stomakut në kafshët monogastrike nuk trajtohet në rrugë kirurgjikale?",
+    "answers": [
+      "Inflamacioni i stomakut",
+      "Përdredhja dhe dilatimi i stomakut",
+      "Ulçera gastrike",
+      "Trupat e huaj në stomak"
+    ],
+    "correct": 0,
+    "explanation": "Gastriti është proces inflamator që trajtohet me terapi medikamentoze, jo kirurgjikalisht."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-088",
+    "question": "Cila nga teknikat e mëposhtme kirurgjikale duhet të aplikohet në rastin e largimit të trupit të huaj në zorrë?",
+    "answers": [
+      "Rezeksion intestinal",
+      "Enterotomi",
+      "Enteropexy",
+      "Anastomozë e zorrëve"
+    ],
+    "correct": 1,
+    "explanation": "Trupi i huaj pa nekrozë të murit hiqet me enterotomi, pra me hapje dhe qepje të zorrës pa rezeksion."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-089",
+    "question": "Largimi vetëm i vezoreve për sterilizimin në mace njihet si:",
+    "answers": [
+      "Sectio Cesare",
+      "Ovarioectomi",
+      "Ovariohisterectomi",
+      "Trajtim Hormonal"
+    ],
+    "correct": 1,
+    "explanation": "Heqja vetëm e vezoreve quhet ovariektomi; ovariohisterektomia përfshin edhe mitrën."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-090",
+    "question": "Në cilën nga patologjitë e mëposhtme të organeve të riprodhimit në kafshët e shoqërimit nuk realizohet largimi operativ i vezores së bashku me mitrën (Ovariohisterectomi):",
+    "answers": [
+      "Piometër",
+      "Tumor i vezoreve",
+      "Prolaps i mitrës",
+      "Tumor vaginal"
+    ],
+    "correct": 2,
+    "explanation": "Prolapsi i mitrës korrigjohet me ripozicionim dhe fiksim, duke ruajtur organet; ovariohisterektomia nuk është zgjidhja e parë."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-091",
+    "question": "Cila nga teknikat kirurgjikale aplikohet për largimin e gurëve urinare në fshikën e urinës:",
+    "answers": [
+      "Kateterizim",
+      "Cistotomi",
+      "Cistocentesis",
+      "Uretrostomi perineale"
+    ],
+    "correct": 1,
+    "explanation": "Gurët e fshikëzës hiqen me cistotomi; cistocenteza dhe kateterizimi nuk i nxjerrin dot ata."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-092",
+    "question": "Kur nuk respektohen rigorozisht rregullat e asepsisë gjatë rumenotomisë, komplikacioni më i shpeshtë postoperator është:",
+    "answers": [
+      "Hernia inguinale",
+      "Përdredhja e mitrës",
+      "Fistula ruminale",
+      "Zhvendosja e abomazit"
+    ],
+    "correct": 2,
+    "explanation": "Mosrespektimi i asepsisë dhe fiksimi i gabuar i rumenit në plagë çon në formimin e fistulës ruminale."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-093",
+    "question": "Cili është faktori më i rëndësishëm predispozues për zhvendosjen e abomazit në gjedhë?",
+    "answers": [
+      "Boshatisja e kavitetit abdominal pas lindjes",
+      "Invaginacioni i zorrëve",
+      "Timpania e rumenit",
+      "Tejmbushja e rumenit"
+    ],
+    "correct": 0,
+    "explanation": "Pas pjelljes kaviteti abdominal mbetet i zbrazët dhe atonia e abomazit me grumbullim gazi lejon zhvendosjen e tij."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-094",
+    "question": "Dëmtimi më i rëndë që vërehet në rastin e luksacionit koksofemoral është:",
+    "answers": [
+      "Thyerja e kokës së femorit",
+      "Dëmtimi i muskujve obturatore",
+      "Këputja e Ligamentit rotond",
+      "Nekroza aseptike e kokës së femorit"
+    ],
+    "correct": 2,
+    "explanation": "Luksacioni koksofemoral shoqërohet detyrimisht me këputjen e ligamentit rotond, që e mban kokën e femurit brenda acetabulumit."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-095",
+    "question": "Komplikacioni më i rëndë postoperator që bashkëshoqëron korrigjimin kirurgjikal të hernies diafragmatike është:",
+    "answers": [
+      "Insuficencë hepatike",
+      "Edemë pulmonare",
+      "Fibrilacion arterial",
+      "Hemoragji nga plaga diafragmatike"
+    ],
+    "correct": 1,
+    "explanation": "Riekspansioni i shpejtë i mushkërisë së kolapsuar pas korrigjimit jep edemë pulmonare, komplikacionin më të rëndë postoperator."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-096",
+    "question": "Zmadhimi i kolonit në mace (megakolon) më shpesh shoqërohet me:",
+    "answers": [
+      "Prania e një mase jashtë lumenit siç është adenokarcinoma",
+      "Prania e një mase brenda lumenit siç është trupi i huaj",
+      "Displazi e pelvisit",
+      "Traumë lumbosakrale"
+    ],
+    "correct": 2,
+    "explanation": "Te macet megakoloni lidhet më shpesh me ngushtim të kanalit pelvik nga fraktura të konsoliduara keq, pra displazi/deformim pelvik."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-097",
+    "question": "Bllokimi i pjesës cervikale të ezofagut nga trupa të huaj mund të korrigjohet nëpërmjet afrimit operator në:",
+    "answers": [
+      "Pjesën dorsale të ezofagut",
+      "Pjesën laterale të ezofagut",
+      "Në brazdën jugulare",
+      "Në pjesën vetrale të rajonit cervikal, duke sposuar trakenë"
+    ],
+    "correct": 3,
+    "explanation": "Ezofagu cervikal është në të majtë dhe ventral; qasja bëhet ventralisht në qafë duke zhvendosur trakenë anash."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-098",
+    "question": "Çifti i arterieve dhe venave që duhet të lokalizohen, të izolohen, të lidhen dhe të priten gjatë largimit të gjëndrës së pestë mamare në mace është:",
+    "answers": [
+      "Pudentoepigastrike",
+      "Kaudale e thellë epigastrike",
+      "Inguinale",
+      "Pudente e jashtme"
+    ],
+    "correct": 3,
+    "explanation": "Gjëndra e pestë mamare furnizohet nga arteria dhe vena pudende e jashtme, të cilat duhen izoluar, lidhur dhe prerë."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-099",
+    "question": "Shenja klinike më e zakonshme që lidhet me stenozën pilorike është:",
+    "answers": [
+      "Ptializëm",
+      "Anoreksi",
+      "Vjellja",
+      "Dhimbje abdominale"
+    ],
+    "correct": 2,
+    "explanation": "Stenoza pilorike pengon zbrazjen e stomakut, prandaj shenja kryesore është vjellja e përsëritur pas ushqimit."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-100",
+    "question": "Cila nga patologjitë e mëposhtme nuk prek thundrat:",
+    "answers": [
+      "Tylom (Limax)",
+      "Bursit precarpal",
+      "Ulcera soleare",
+      "Dermatitis Digitalis (DD/Mortellaro/ Sëmundja e luleshtrydhes)"
+    ],
+    "correct": 1,
+    "explanation": "Bursiti prekarpal është patologji e artikulacionit të karpit, jo e thundrës."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-101",
+    "question": "Dëmtimi më i shpeshtë dhe më i rëndë i thundrave në njëthundrakë njihet si:",
+    "answers": [
+      "Tendinit i fleksorit sipërfaqësor",
+      "Laminit",
+      "Luksacion i falangës I",
+      "Bursit i ekstensorit të përbashkët të gishtërinjve"
+    ],
+    "correct": 1,
+    "explanation": "Laminiti (pododermatiti aseptik difuz) është dëmtimi më i shpeshtë dhe më i rëndë i thundrave te njëthundrakët."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-102",
+    "question": "Cila nga procedurat e mëposhtme rekomandohet për trajtimin e tendinitit kronik në kuaj:",
+    "answers": [
+      "Fluidoterapi",
+      "Përdorim i pomadave antiinflamatore",
+      "Riakutizim i procesit",
+      "Qepje e tendinit"
+    ],
+    "correct": 2,
+    "explanation": "Në tendinitin kronik procesi riakutizohet (me kauterizim ose injektime irrituese) që të rifillojë rigjenerimi i indit."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-103",
+    "question": "Qëllimi kryesor i largimit kirurgjikal të mitrës të mbushur me eksudat qelbëzor (Piometër) është:",
+    "answers": [
+      "Për të ndryshuar sjelljen e kafshës",
+      "Për diagnostikim",
+      "Për të rikthyer sistemin riprodhues të kafshës në gjendje normale",
+      "Për qëllime mjekuese, pavarësisht humbjes së aftësive riprodhuese të kafshës"
+    ],
+    "correct": 3,
+    "explanation": "Piometri është gjendje jetërrezikuese septike; ovariohisterektomia kryhet për të shpëtuar kafshën, duke pranuar humbjen e aftësisë riprodhuese."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-104",
+    "question": "Cili nga faktorët predispozues të mëposhtëm nuk përbën shkak për këputjen e ligamentit kryqor kranial në qen:",
+    "answers": [
+      "Qen obez",
+      "Qen i racave të mëdha",
+      "Qen me moshë 8 muajsh",
+      "Qen impulsiv që kërcen dhe vrapon gjithmonë"
+    ],
+    "correct": 2,
+    "explanation": "Qeni 8-muajsh ka ligament të shëndoshë e elastik; këputja prek qentë e rritur, obezë, të racave të mëdha dhe shumë aktivë."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-105",
+    "question": "Në qentë me nekrozë aseptike të kokës së femurit, anamneza përfshin të gjitha alternativat e mëposhtme me përjashtim të:",
+    "answers": [
+      "Qen lodër ose racë e vogël",
+      "Qen me moshë 3-4 vjeç",
+      "Shpërthim gradual me shtim të çalimit",
+      "Unilateral ose bilateral"
+    ],
+    "correct": 1,
+    "explanation": "Nekroza aseptike (Legg-Calve-Perthes) prek qentë e racave lodër në moshën 4-11 muajsh, jo në moshën 3-4 vjeç."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-106",
+    "question": "Të gjitha trajtimet e mëposhtme për luksacionin koksofemoral janë të sukseshme me përjashtim:",
+    "answers": [
+      "Fashimi Ehmer",
+      "Fiksimi transartikular me kapse",
+      "Kapsulorafi",
+      "Qepje e ligamentit rotond"
+    ],
+    "correct": 3,
+    "explanation": "Ligamenti rotond nuk qepet kurrë: ai është i shkurtër, intraartikular dhe pa mundësi shërimi funksional."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-107",
+    "question": "Cila prej alternativave të mëposhtme nuk përbën indikacion për korrigjimin emergjent të një hernie diafragmatike (herniorafi)?",
+    "answers": [
+      "Grumbullimi i gjakut dhe ajrit në toraks",
+      "Insuficencë e rëndë respiratore nga organe të pranishme në hapsirën torakale",
+      "Bllokim i stomakut në brendësi të toraksit, duke rritur akumulimin e gazit",
+      "Cianozë persistente pavarësisht oksigjenoterapisë dhe fluidoterapisë"
+    ],
+    "correct": 0,
+    "explanation": "Hemotoraksi dhe pneumotoraksi stabilizohen fillimisht me drenazh; urgjenca kirurgjikale lind nga insuficienca respiratore dhe shtypja e organeve."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-108",
+    "question": "Cili është shkaku më i mundshëm i regurgitacionit në një mace 1-2 muaj pas ovariohisteroektomisë:",
+    "answers": [
+      "Zmadhim i ezofagut si rrjedhojë e efekteve të substancave preanestetike",
+      "Ngushtim i ezofagut si rrjedhojë e refluksit ezofagal",
+      "Çrregullimi i inervimit vagal",
+      "Hipersensititviteti ndaj ushqimit të dhënë në shtëpi në ndryshim nga ushqimi i dhënë në klinikë."
+    ],
+    "correct": 1,
+    "explanation": "Refluksi gastroezofageal gjatë anestezisë shkakton ezofagit dhe më pas striktura, të cilat shfaqen me regurgitacion javë ose muaj më vonë."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-109",
+    "question": "Një nga komplikacionet më të rëndësishme që lidhet me vendosjen e trakeotubit gjatë trakeostomisë së përkohshme është:",
+    "answers": [
+      "Emfizemë subkutane",
+      "Pneumomediastinum",
+      "Bllokim i tubit me mukus",
+      "Paralizë e laringut si rrjedhojë e gacmimit të nervit laryngeal"
+    ],
+    "correct": 2,
+    "explanation": "Trakeotubi bllokohet lehtë nga mukusi dhe kruste, prandaj kërkon pastrim e kontroll të vazhdueshëm."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-110",
+    "question": "Ngushtimi i trakesë pas kryerjes së trakeotomisë në kuaj është më shumë pasojë e:",
+    "answers": [
+      "Përdorimit të penjëve të paabsorbueshëm",
+      "Tensionit në vijën e qepjes",
+      "Pranisë së mikroorganizmave në lumenin e trakesë",
+      "Vendosjes së nyjeve shumë larg njëra tjetrës"
+    ],
+    "correct": 1,
+    "explanation": "Tensioni i tepërt në vijën e qepjes shkakton nekrozë, granulim të tepërt dhe cikatrizim stenozues të trakesë."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-111",
+    "question": "Procedura kirugjikale që zgjidhet për korrigjimin e konstipacionit kronik bashkëshoqëruar me megakolon është:",
+    "answers": [
+      "Kolonektomi e pjesshme",
+      "Largimi i një rripi gjatësor të kolonit për të zvogluar diametrin e lumenit",
+      "Kolonopeksi",
+      "Kolonektomi e plotë"
+    ],
+    "correct": 0,
+    "explanation": "Megakoloni i pakthyeshëm trajtohet me kolonektomi subtotale (të pjesshme) me anastomozë, që heq segmentin e padisfunksional."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-112",
+    "question": "Cili prej nervave mund të dëmtohet më shpesh gjatë ndërhyrjes kirurgjikale për korrigjimin e frakturës proksimale të femurit ose frakturës pelvike?",
+    "answers": [
+      "Nervi obturator",
+      "Nervi perineal",
+      "Nervi ishiatik",
+      "Nervi pudent"
+    ],
+    "correct": 2,
+    "explanation": "Nervi ishiatik kalon pranë acetabulumit dhe femurit proksimal, prandaj dëmtohet më shpesh gjatë këtyre ndërhyrjeve."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-113",
+    "question": "Komplikacioni më i zakonshëm dhe më serioz pas uretrostomisë perineale është :",
+    "answers": [
+      "Urinim i pavullnetshëm",
+      "Ngushtimi uretral",
+      "Formimi i gurëve urinarë",
+      "Inflamacion i fshikës së urinës"
+    ],
+    "correct": 1,
+    "explanation": "Komplikacioni më i shpeshtë dhe më serioz i uretrostomisë perineale është ngushtimi (stenoza) i stomës."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-114",
+    "question": "Korrigjimi i prolapsit të mitrës nëpërmjet laparotomisë, kur duhet të ruhen aftësitë riprodhuese të kafshës realizohet nëpërmjet teknikës kirugjikale të mëposhtme:",
+    "answers": [
+      "Kryerja e një histerektomie unilaterale për të paksuar volumin uterin në këtë mënyrë prolapsi ka më pak mundësi që të rizhvillohet",
+      "Kryerja e një ovariohisteroektomie unilaterale",
+      "Qepja e trupit të mitrës ose të çdo briri të mitrës në murin lateral të trupit",
+      "Lidhja dhe prerja e brirëve të mitrës"
+    ],
+    "correct": 2,
+    "explanation": "Kur ruhen aftësitë riprodhuese, mitra fiksohet me histeropeksi në murin lateral të barkut, duke penguar riprolapsin."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-115",
+    "question": "Procedura kirurgjikale e zgjedhur për trajtimin e një tumori mamar të pranishëm në një gjëndër gjiri është:",
+    "answers": [
+      "Rezeksioni vetëm i masës tumorale",
+      "Mastektomia rajonale",
+      "Ovariohisteroektomi",
+      "Mastektomia laterale e një rrjeshti me largimin edhe të nyjeve limfatike rajonale"
+    ],
+    "correct": 1,
+    "explanation": "Për një tumor të kufizuar në një gjëndër kryhet mastektomi rajonale, që heq gjëndrën e prekur dhe ato me të njëjtën drenazh limfatike."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-116",
+    "question": "Inflamacioni i kornesë njihet si:",
+    "answers": [
+      "Scleritis",
+      "Cheratitis",
+      "Cheratoconjunctivitis",
+      "Uveitis"
+    ],
+    "correct": 1,
+    "explanation": "Inflamacioni i kornesë quhet keratit."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-117",
+    "question": "Në cilat patologji të syrit është i kundërindikuar përdorimi lokal i kortikosteroideve:",
+    "answers": [
+      "Uveitis",
+      "Episcleritis",
+      "Glaukomë",
+      "Ulçer korneale"
+    ],
+    "correct": 3,
+    "explanation": "Kortikosteroidet ngadalësojnë epitelizimin dhe nxisin kolagjenazat, prandaj janë rreptësisht të kundërindikuar në ulçerën korneale."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-118",
+    "question": "Cila prej teknikave të mëposhtme diagnostike në Oftalmologji përdoret për të matur presionin (tensionin) e syrit në rastin e Glaukomës:",
+    "answers": [
+      "Testi Schirmer",
+      "Testi i Fluoresceinës",
+      "Tonometria",
+      "Testi i Fenolit të kuq"
+    ],
+    "correct": 2,
+    "explanation": "Tonometria mat presionin intraokular dhe është ekzaminimi bazë për diagnozën e glaukomës."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-119",
+    "question": "Verbimi në fazën e fundit të glaukomës është rezultat i dëmtimit të:",
+    "answers": [
+      "Kornesë",
+      "Retinës",
+      "Lentes kristaline",
+      "Nervit optik"
+    ],
+    "correct": 3,
+    "explanation": "Presioni i lartë i vazhdueshëm atrofizon nervin optik dhe qelizat ganglionare, duke sjellë verbim të pakthyeshëm."
+  },
+  {
+    "id": "veterineri-kirurgji-veterinare-120",
+    "question": "Katarakti (Cataract) është sëmundje e syrit që prek:",
+    "answers": [
+      "Sklerën",
+      "Kornenë",
+      "Lentën kristaline",
+      "Konjuktivën"
+    ],
+    "correct": 2,
+    "explanation": "Katarakti është turbullimi i lentes kristaline."
+  }
+]

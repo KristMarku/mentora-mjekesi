@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "farmaci-biofarmaci-001",
+    "question": "Supozimet mbi të cilat ngrihen modelet farmakokinetike kompartimentale janë:",
+    "answers": [
+      "Procesi që e sjell barin në kompartiment mund të jetë i rendit të parë ose të dytë",
+      "Procesi që e sjell barin në kompartiment është i rendit zero",
+      "Kompartimenti mund ta ndryshojë vëllimin e tij në kohë",
+      "Përqendrimi i barit në kompartiment është në përpjesëtim të drejtë me dozën e marrë"
+    ],
+    "correct": 3,
+    "explanation": "Në modelet lineare përqendrimi është në përpjesëtim të drejtë me dozën."
+  },
+  {
+    "id": "farmaci-biofarmaci-002",
+    "question": "Ne modelet kompartimentale nje kompartiment i korrespondon:",
+    "answers": [
+      "Një indi të veçantë",
+      "Sistemit të qarkullimit të gjakut",
+      "Një indi apo grupi indesh me fluks të përafërt të gjakut",
+      "Një indi me vaskularizim më të lartë"
+    ],
+    "correct": 2,
+    "explanation": "Kompartimenti bashkon indet me perfuzion të ngjashëm."
+  },
+  {
+    "id": "farmaci-biofarmaci-003",
+    "question": "Parametrat farmakokinetik që nxirren në bazë të modeleve fiziologjike kanë karakteristikë se:",
+    "answers": [
+      "Janë parametra abstrakte që nuk i korrespondojnë realitetit",
+      "Për llogaritjen e këtyre parametrave është e mjaftueshme të njihet vetëm përqendrimi urinar i barit.",
+      "Përftohen duke u bazuar në studimet në kafshë",
+      "Jane parametra më pak të besueshëm sesa ata që nxirren në bazë të modeleve kompartimentale"
+    ],
+    "correct": 2,
+    "explanation": "Modelet fiziologjike ndërtohen nga të dhënat në kafshë."
+  },
+  {
+    "id": "farmaci-biofarmaci-004",
+    "question": "Modelet fiziologjike kanë karakteristikë se:",
+    "answers": [
+      "Janë më larg realitetit se ata kompartimentale",
+      "Përmes tyre nuk mund të studiohet ndikimi i patologjive të ndryshme mbi parametrat farmakokinetike",
+      "Janë të vështirë për t'u realizuar krahasuar me modelet kompartimentale sepse kërkojnë më shumë informacion farmakokinetik",
+      "Janë të thjeshtë për t'u realizuar sepse nuk kanë nevojë për shumë informacion farmakokinetik"
+    ],
+    "correct": 2,
+    "explanation": "Kërkojnë shumë të dhëna anatomike e fiziologjike."
+  },
+  {
+    "id": "farmaci-biofarmaci-005",
+    "question": "Përthithja e shpejtë dhe e plotë e barnave ka përparësi sepse:",
+    "answers": [
+      "Veprimi i barit bëhet më i zgjatur",
+      "Veprimi i barit fillon më shpejt",
+      "Lidhja me proteinat plazmatike fuqizohet",
+      "Eliminimi i barit kryhet më ngadalë"
+    ],
+    "correct": 1,
+    "explanation": "Përthithja e shpejtë e shkurton kohën e fillimit të efektit."
+  },
+  {
+    "id": "farmaci-biofarmaci-006",
+    "question": "Në cilat nga mënyrat e mëposhtme të administrimit të barit kërkohet një fazë paraprake përthithjeje:",
+    "answers": [
+      "Injeksioni intramuskular",
+      "Administrimi me perfuzion intravenoz",
+      "Injeksioni bolus intravenoz",
+      "Administrimi intraarterial"
+    ],
+    "correct": 0,
+    "explanation": "Injeksioni intramuskular kërkon përthithje nga vendi i injektimit."
+  },
+  {
+    "id": "farmaci-biofarmaci-007",
+    "question": "Transporti pasiv i barnave përmes membranave qelizore ndikohet nga:",
+    "answers": [
+      "Forma farmaceutike e përdorur",
+      "Natyra lipofile apo hidrofile e barit",
+      "Madhësia e grimcave të barit në formulimin farmaceutik",
+      "Numri i enzimave permeaza të pranishme në membranë"
+    ],
+    "correct": 1,
+    "explanation": "Transporti pasiv varet nga lipofilia."
+  },
+  {
+    "id": "farmaci-biofarmaci-008",
+    "question": "Gradienti i përqendrimit të barit ndikon në transportin:",
+    "answers": [
+      "pasiv",
+      "aktiv",
+      "të aminoacideve",
+      "të barit L-dopa"
+    ],
+    "correct": 0,
+    "explanation": "Difuzioni pasiv ndjek gradientin e përqendrimit."
+  },
+  {
+    "id": "farmaci-biofarmaci-009",
+    "question": "Shumica e barnave që merren nga goja përthithen kryesisht nga:",
+    "answers": [
+      "Zorra e hollë",
+      "Stomaku",
+      "Mëlçia",
+      "Tubulat renal"
+    ],
+    "correct": 0,
+    "explanation": "Zorra e hollë ka sipërfaqen më të madhe përthithëse."
+  },
+  {
+    "id": "farmaci-biofarmaci-010",
+    "question": "Levizja e barit nga vendi i administrimit per ne sistemin e qarkullimit te gjakut quhet:",
+    "answers": [
+      "Metabolizëm",
+      "Përthithje",
+      "Shpërndarje",
+      "Biotransformim"
+    ],
+    "correct": 1,
+    "explanation": "Ky proces është përthithja."
+  },
+  {
+    "id": "farmaci-biofarmaci-011",
+    "question": "Barnat që administrohen në rrugë intravenoze shfaqin biodisponibilitet:",
+    "answers": [
+      "Të pjesshëm",
+      "Me vlerë 75%",
+      "Të plotë",
+      "Me vlerë 50%"
+    ],
+    "correct": 2,
+    "explanation": "Rruga intravenoze jep biodisponibilitet të plotë."
+  },
+  {
+    "id": "farmaci-biofarmaci-012",
+    "question": "Biodisponibiliteti i një bari i dhënë nga një produkt krahasuar me një produkt standard të njohur i cili përmban të njëjtin bar dhe të administruar në të njëjtën rrugë quhet:",
+    "answers": [
+      "Farmakokinetikë e një bari",
+      "Biodisponibilitet relativ i një bari",
+      "Biodisponibilitet absolut i një bari",
+      "Biodisponibilitet standard i barit"
+    ],
+    "correct": 1,
+    "explanation": "Krahasimi me një produkt standard jep biodisponibilitetin relativ."
+  },
+  {
+    "id": "farmaci-biofarmaci-013",
+    "question": "Shkalla e përthithjes sistemike të barit nuk ndikohet nga:",
+    "answers": [
+      "Rruga e administrimit të barit",
+      "Fluksi i gjakut në vendin e përthithjes",
+      "Madhësia e sipërfaqes përthithëse",
+      "Përqendrimi i barit në vendin e veprimit"
+    ],
+    "correct": 3,
+    "explanation": "Përqendrimi në vendin e veprimit është pasojë, jo shkak i përthithjes."
+  },
+  {
+    "id": "farmaci-biofarmaci-014",
+    "question": "Sipërfaqja përthithëse e murit të zorrëve rritet dukshëm për shkak të elementëve të mëposhtëm strukturor:",
+    "answers": [
+      "Palave rrethore të mukozës intestinale dhe vileve.",
+      "Palave rrethore të mukozës intestinale dhe mikrovileve.",
+      "Palave rrethore të mukozës intestinale, vileve dhe mikrovileve",
+      "Enëve të gjakut që vaskularizojnë intestinin"
+    ],
+    "correct": 2,
+    "explanation": "Palat, vilet dhe mikrovilet e shumëfishojnë sipërfaqen."
+  },
+  {
+    "id": "farmaci-biofarmaci-015",
+    "question": "Një bar do të kalojë me lehtësi membranat qelizore nëse molekulat që e përbëjnë atë janë:",
+    "answers": [
+      "Të tretshme në lipide",
+      "Të jonizuara",
+      "Më të mëdha se poret e membranës",
+      "Polare"
+    ],
+    "correct": 0,
+    "explanation": "Liposolubiliteti lehtëson kalimin."
+  },
+  {
+    "id": "farmaci-biofarmaci-016",
+    "question": "Lëvizshmëria gastrike është e rëndësishme në fillimin e veprimit të barnave sepse:",
+    "answers": [
+      "Shton metabolizimin e barit",
+      "Zvogëlon shkallën e lidhjes së barit me proteinat plazmatike",
+      "Ndikon në shpejtësinë dhe shkallën e kontaktit të barit me mukozën intestinale.",
+      "Frenon sekretimin aktiv në tubulat renal"
+    ],
+    "correct": 2,
+    "explanation": "Zbrazja gastrike përcakton kontaktin me mukozën intestinale."
+  },
+  {
+    "id": "farmaci-biofarmaci-017",
+    "question": "Mbi shpejtësinë e zbrazjes së stomakut nuk ndikon:",
+    "answers": [
+      "Gjendja emocionale e pacientit",
+      "Temperatura e ushqimit",
+      "Aftësia ekskretuese e veshkave",
+      "Aktiviteti fizik i pacientit"
+    ],
+    "correct": 2,
+    "explanation": "Funksioni ekskretues i veshkave nuk ndikon në zbrazjen gastrike."
+  },
+  {
+    "id": "farmaci-biofarmaci-018",
+    "question": "Mbi lëvizshmërinë gastrointestinale ndikon cili nga faktorët e mëposhtëm:",
+    "answers": [
+      "Patologjitë e traktit gastrointestinal",
+      "Aftësia e barit të administruar për t'u fiksuar në inde",
+      "Administrimi i një bari që lidhet fort me proteinat plazmatike",
+      "Administrimi i një bari që lidhet dobët me proteinat plazmatike"
+    ],
+    "correct": 0,
+    "explanation": "Patologjitë gastrointestinale e ndryshojnë motilitetin."
+  },
+  {
+    "id": "farmaci-biofarmaci-019",
+    "question": "Duke u bazar në teorinë e pH-shpërndarjes, barnat acide të dobëta do të përthithen më mirë në:",
+    "answers": [
+      "Ileum",
+      "Jejunum",
+      "Kolon",
+      "Stomak"
+    ],
+    "correct": 3,
+    "explanation": "Acidet e dobëta janë të pajonizuara në stomak."
+  },
+  {
+    "id": "farmaci-biofarmaci-020",
+    "question": "Cila nga format e mëposhtme farmaceutike është më e përshtatshme për përthithje nga ana e mukozës gastrointestinale?",
+    "answers": [
+      "drazhe",
+      "kapsulë",
+      "pezulli",
+      "tretësirë"
+    ],
+    "correct": 3,
+    "explanation": "Tretësira nuk kërkon as zbërthim, as tretje."
+  },
+  {
+    "id": "farmaci-biofarmaci-021",
+    "question": "Sipërfaqja specifike e një bari rritet me:",
+    "answers": [
+      "rritjen e madhësisë së grimcave të tij",
+      "zvogëlimin e madhësisë së grimcave të tij",
+      "përdorimin e veshjeve enterosolvente",
+      "përdorimin e formave farmaceutike me çlirim gradual"
+    ],
+    "correct": 1,
+    "explanation": "Grimcat më të vogla rrisin sipërfaqen specifike."
+  },
+  {
+    "id": "farmaci-biofarmaci-022",
+    "question": "Sipërfaqja efektive e barnave është:",
+    "answers": [
+      "e barabartë me sipërfaqen specifike",
+      "ajo pjesë e sipërfaqes specifike që njomet nga tretësi",
+      "ajo pjesë e sipërfaqes specifike që nuk njomet nga tretësi",
+      "ajo pjesë e barit që kalon membranat qelizore"
+    ],
+    "correct": 1,
+    "explanation": "Sipërfaqja efektive është pjesa e njomur."
+  },
+  {
+    "id": "farmaci-biofarmaci-023",
+    "question": "Shtimi i lëndëve tensiovepruese në formën farmaceutike ndikon:",
+    "answers": [
+      "gjithmonë në rritjen e përthithjes",
+      "gjithmonë në zvogëlimin e përthithjes",
+      "pozitivisht ose negativisht mbi përthithjen në varësi të përqendrimit të tyre",
+      "në uljen e sipërfaqes efektive të barnave hidrofobe"
+    ],
+    "correct": 2,
+    "explanation": "Efekti varet nga përqendrimi (nën ose mbi PMK)."
+  },
+  {
+    "id": "farmaci-biofarmaci-024",
+    "question": "Dukuria e polimorfizmit ka të bëjë me:",
+    "answers": [
+      "praninë e grimcave me madhësi të ndryshme në formën farmaceutike",
+      "praninë e lëndëve tensiovepruese në formën farmaceutike",
+      "vendosjen e ndryshme të molekulave në rrjetin kristalor të lëndës",
+      "praninë e formave të ndryshme kripore të një bari"
+    ],
+    "correct": 2,
+    "explanation": "Polimorfizmi është renditje e ndryshme kristalore."
+  },
+  {
+    "id": "farmaci-biofarmaci-025",
+    "question": "Format metastabël kanë përparësi biofarmaceutike pasi:",
+    "answers": [
+      "kanë veti kimike të ndryshme nga format stabël",
+      "kanë shpejtësi tretjeje më të madhe se format stabël",
+      "kanë veti farmakologjike më të mira se format stabël",
+      "lidhen më pak me proteinat plazmatike se format stabël"
+    ],
+    "correct": 1,
+    "explanation": "Format metastabile treten më shpejt."
+  },
+  {
+    "id": "farmaci-biofarmaci-026",
+    "question": "Për një bar me tretshmëri të ulët në ujë, intensifikimi i çlirimit të tij nga forma farmaceutike mund të realizohet duke:",
+    "answers": [
+      "rritur madhësinë e grimcave të barit",
+      "përdorur një promedikament të patretshëm në ujë",
+      "zgjedhur një formë të hidratuar të barit",
+      "e formuluar barin si dispersion molekular në një mbartës inert të tretshëm në ujë"
+    ],
+    "correct": 3,
+    "explanation": "Dispersioni i ngurtë molekular rrit tretjen."
+  },
+  {
+    "id": "farmaci-biofarmaci-027",
+    "question": "Me biodisponibilitet të barit kuptojmë:",
+    "answers": [
+      "Shkallën e kalimit të barit nga forma farmaceutike në tretësirë",
+      "Shpejtësinë e depërtimit të barit në membranat biologjike",
+      "Shkallën e metabolizimit të barit gjatë kalimit fillestar në mëlçi",
+      "Shkallën dhe shpejtësinë me të cilën bari bëhet i disponueshëm në vendin e veprimit"
+    ],
+    "correct": 3,
+    "explanation": "Biodisponibiliteti është shkalla dhe shpejtësia e disponueshmërisë."
+  },
+  {
+    "id": "farmaci-biofarmaci-028",
+    "question": "Bioekuivalenca e barnave përcaktohet në mënyrë më të përshtatshme duke u bazuar mbi:",
+    "answers": [
+      "të dhënat e biodisponibilitetit të barnave",
+      "rezultatet terapeutike të përftuara nga barnat",
+      "rezultatet klinike të përftuara nga barnat",
+      "të dhënat e përftuara nga provat fiziko-kimike të barnave"
+    ],
+    "correct": 0,
+    "explanation": "Bioekuivalenca vlerësohet me të dhënat e biodisponibilitetit."
+  },
+  {
+    "id": "farmaci-biofarmaci-029",
+    "question": "Biodisponibiliteti i barnave nuk mund të vlerësohet përmes:",
+    "answers": [
+      "Studimit të efekteve anësore të barnave",
+      "Studimit të përgjigjes terapeutike",
+      "Studimit të nivelit plazmatik të barit",
+      "Studimeve in vitro"
+    ],
+    "correct": 3,
+    "explanation": "Provat in vitro nuk e matin biodisponibilitetin."
+  },
+  {
+    "id": "farmaci-biofarmaci-030",
+    "question": "Një ndër parametrat që vlerësojnë biodisponibilitetin e një bari gjatë studimit të nivelit plazmatik të tij është:",
+    "answers": [
+      "Sipërfaqja nën lakore (AUC)",
+      "Kohezgjatja e efektit",
+      "Klirensi i barit",
+      "Koha e fillimit të efektit"
+    ],
+    "correct": 0,
+    "explanation": "AUC shpreh shkallën e përthithjes."
+  },
+  {
+    "id": "farmaci-biofarmaci-031",
+    "question": "Cili nga parametrat e mëposhtëm shpreh vetëm shpejtësinë e përthithjes së barit:",
+    "answers": [
+      "Përqendrimi i pikut (Cmax)",
+      "Koha e pikut (tmax)",
+      "Sipërfaqja nën lakore (AUC ose SNL)",
+      "Konstantja e eleminimit (ke)"
+    ],
+    "correct": 1,
+    "explanation": "tmax tregon vetëm shpejtësinë."
+  },
+  {
+    "id": "farmaci-biofarmaci-032",
+    "question": "Cili nga parametrat e mëposhtëm është tregues vetëm i shkallës së përthithjes së barit:",
+    "answers": [
+      "Përqendrimi i pikut (Cmax)",
+      "Koha e pikut (tmax)",
+      "Sipërfaqja nën lakore (AUC ose SNL)",
+      "Gjysmëjeta e barit (t1/2)"
+    ],
+    "correct": 2,
+    "explanation": "AUC tregon vetëm shkallën."
+  },
+  {
+    "id": "farmaci-biofarmaci-033",
+    "question": "Cili nga parametrat e mëposhtëm ka varësi të dyfishtë si nga shkalla ashtu edhe nga shpejtësia e përthithjes së barit:",
+    "answers": [
+      "Përqendrimi i pikut (Cmax)",
+      "Koha e pikut (tmax)",
+      "Sipërfaqja nën lakore (AUC ose SNL)",
+      "Klirensi i barit (Cl)"
+    ],
+    "correct": 0,
+    "explanation": "Cmax varet nga të dyja."
+  },
+  {
+    "id": "farmaci-biofarmaci-034",
+    "question": "Faktorët që rrisin përthithjen e barit nga forma farmaceutike ndikojnë në:",
+    "answers": [
+      "Rritjen e biodisponibilitetit të barit",
+      "Uljen e biodisponibilitetit të barit",
+      "Nuk ndikojnë mbi biodisponibilitetin e barit",
+      "E modifikojnë biodisponibilitetin në mënyrë të paparashikueshme"
+    ],
+    "correct": 0,
+    "explanation": "Rritja e përthithjes rrit biodisponibilitetin."
+  },
+  {
+    "id": "farmaci-biofarmaci-035",
+    "question": "Mungesa e bioekuivalencës mes dy produkteve farmaceutike rrezikon më seriozisht pacientin kur:",
+    "answers": [
+      "Bari ka dritare të gjerë terapeutike",
+      "Bari është një produkt OTC (që jepet pa recetë)",
+      "Bari ka dritare të ngushtë terapeutike",
+      "Bari përdoret nga një grupmoshë 30-40 vjeçare."
+    ],
+    "correct": 2,
+    "explanation": "Dritarja e ngushtë terapeutike e bën rrezikun kritik."
+  },
+  {
+    "id": "farmaci-biofarmaci-036",
+    "question": "Përgatesa e cila është autorizuar për t'u hedhur në treg për herë të parë në bazë të dokumentacionit të plotë të paraqitur quhet bar:",
+    "answers": [
+      "Xhenerik",
+      "Shumëburimësh",
+      "OTC",
+      "Patentë"
+    ],
+    "correct": 3,
+    "explanation": "Produkti origjinal me dosje të plotë është bari patentë."
+  },
+  {
+    "id": "farmaci-biofarmaci-037",
+    "question": "Cili nga tipet e mëposhtëm të kembimit të barnave është në kompetencën e farmacistit:",
+    "answers": [
+      "këmbimi xhenerik",
+      "këmbimi terapeutik",
+      "këmbim klinik",
+      "këmbim farmakologjik"
+    ],
+    "correct": 0,
+    "explanation": "Farmacisti mund të bëjë këmbim xhenerik."
+  },
+  {
+    "id": "farmaci-biofarmaci-038",
+    "question": "Protokolli i studimit të bioekuivalencës mes dy barnave zakonisht është ai i tipit:",
+    "answers": [
+      "retrospektiv",
+      "observacional",
+      "crossover (model i kryqëzuar)",
+      "me kohort"
+    ],
+    "correct": 2,
+    "explanation": "Përdoret modeli i kryqëzuar."
+  },
+  {
+    "id": "farmaci-biofarmaci-039",
+    "question": "Dy produkte farmaceutike mund të ndërkëmbehen atëhere kur ata:",
+    "answers": [
+      "Janë ekuivalentë farmaceutik",
+      "Janë alternativë farmaceutik",
+      "Janë barna cilësore, efikase dhe të sigurta",
+      "Janë bioekuivalente"
+    ],
+    "correct": 3,
+    "explanation": "Ndërkëmbimi kërkon bioekuivalencë."
+  },
+  {
+    "id": "farmaci-biofarmaci-040",
+    "question": "Rëndësia klinike e ndryshimeve në biodisponibilitet mes dy produkteve farmaceutike varet nga:",
+    "answers": [
+      "shpejtësia e eliminimit të tyre",
+      "natyra e sëmundjes për të cilën përdoren",
+      "shkalla e shpërndarjes së tyre",
+      "afiniteti për indet"
+    ],
+    "correct": 1,
+    "explanation": "Rëndësia varet nga natyra e sëmundjes."
+  },
+  {
+    "id": "farmaci-biofarmaci-041",
+    "question": "Për vlerësimin e bioekuivalencës janë të domosdoshme edhe njohuritë mbi:",
+    "answers": [
+      "kiminë klinike",
+      "statistikën mjekësore",
+      "farmakoekonominë",
+      "farmakovigjilencën"
+    ],
+    "correct": 1,
+    "explanation": "Nevojiten njohuri të statistikës mjekësore."
+  },
+  {
+    "id": "farmaci-biofarmaci-042",
+    "question": "Të gjitha karakteristikat e mëposhtme lidhen me proçesin e transportit të lehtësuar të barnave PËRVEÇ:",
+    "answers": [
+      "mekanizmi i transportit ngopet në përqendrime të larta të barit",
+      "proçesi nuk nevojit energji",
+      "nëse dy komponime transportohen me të njëjtin mekanizëm, njëri do të frenojë në mënyrë konkuruese transportin e tjetrit",
+      "bari e përshkon membranën kundër gradientit të përqendrimit dhe proçesi ka nevojë për energji qelizore"
+    ],
+    "correct": 3,
+    "explanation": "Lëvizja kundër gradientit me energji është transport aktiv."
+  },
+  {
+    "id": "farmaci-biofarmaci-043",
+    "question": "Cila nga rrugët e mëposhtme të administrimit e ekspozon më shumë barin ndaj efektit të kalimit fillestar:",
+    "answers": [
+      "Intravenoze",
+      "Transdermale",
+      "Orale",
+      "Sublinguale"
+    ],
+    "correct": 2,
+    "explanation": "Rruga orale e ekspozon më shumë ndaj kalimit të parë."
+  },
+  {
+    "id": "farmaci-biofarmaci-044",
+    "question": "Barnat mund të çlirohen ngadalë nga rezervat indore të organizmit për periudha të gjata kohe. Rezervuari indor që mbart sasinë më të madhe të barbituratit tiopental është:",
+    "answers": [
+      "Indi yndyror",
+      "Mushkëria",
+      "Mëlçia",
+      "Muskuli"
+    ],
+    "correct": 0,
+    "explanation": "Tiopentali rishpërndahet në indin yndyror."
+  },
+  {
+    "id": "farmaci-biofarmaci-045",
+    "question": "Cila nga rrugët e mëposhtme të ekskretimit të barnave është më pak e rëndësishme?",
+    "answers": [
+      "Rruga biliare",
+      "Veshkore",
+      "Mushkërore",
+      "Me qumësht"
+    ],
+    "correct": 3,
+    "explanation": "Ekskretimi me qumësht është sasiorisht i papërfillshëm."
+  },
+  {
+    "id": "farmaci-biofarmaci-046",
+    "question": "Nëse një bar administrohet si regjim shumëdozësh në intervale dozimi të barabarta me gjysmëjetën e tij të eleminimit, numri i dozave të nevojshme në mënyrë që përqendrimi plazmatik të arrijë gjendjen e qëndrueshme është:",
+    "answers": [
+      "2-3",
+      "4-5",
+      "6-7",
+      "8-9"
+    ],
+    "correct": 1,
+    "explanation": "Gjendja e qëndrueshme arrihet pas 4–5 gjysmëjetash."
+  },
+  {
+    "id": "farmaci-biofarmaci-047",
+    "question": "Parametri farmakokinetik që reflekton më mirë sasinë e barit që arrin në indin target pas administrimit oral të barit është:",
+    "answers": [
+      "Përqendrimi plazmatik pik",
+      "Koha për arritjen e përqendrimit pik",
+      "Prodhimi i vëllimit të shpërndarjes me konstanten e eleminimit",
+      "Sipërfaqja nën lakoren përqendrim-kohë"
+    ],
+    "correct": 3,
+    "explanation": "AUC pasqyron ekspozimin total."
+  },
+  {
+    "id": "farmaci-biofarmaci-048",
+    "question": "Të gjitha reaksionet e mëposhtme janë biotransformuese të fazës së parë, PËRVEÇ:",
+    "answers": [
+      "Formimi i sulfoksideve",
+      "Nitro reduktimi",
+      "Hidroliza e estereve",
+      "Sulfato-konjugimi"
+    ],
+    "correct": 3,
+    "explanation": "Sulfato-konjugimi është faza e dytë."
+  },
+  {
+    "id": "farmaci-biofarmaci-049",
+    "question": "Produktet medikamnetoze mund të emërtohen në mënyra të ndryshme. Nga emërtimet e mëposhtme, cili është ai që konsiderohet zyrtar, dhe i referohet vetëm një bari dhe jo një produkti të veçantë të prodhuar nga një kompani e veçantë:",
+    "answers": [
+      "Emri i perbashket nderkombetar",
+      "Emri patentë",
+      "Emri tregtar",
+      "Emri pronësor"
+    ],
+    "correct": 0,
+    "explanation": "Emri ndërkombëtar jopronësor është zyrtar."
+  },
+  {
+    "id": "farmaci-biofarmaci-050",
+    "question": "Një formëdoze orale e veshur me çlirim enterik mund të përdoret për të evituar të gjithë problemet e mëposhtme, PËRVEÇ:",
+    "answers": [
+      "Irritimin e mukozës gastrike",
+      "Shkatërrimin e barit nga lëngjet gastrike apo nga enzimat digjestive",
+      "Shijen e papëlqyeshme të barit",
+      "Variabilitetin në përthithje të shkaktuar nga variacionet në kohën e zbrazjes gastrike"
+    ],
+    "correct": 2,
+    "explanation": "Veshja enterike nuk e maskon shijen në gojë; për këtë shërben veshja e zakonshme."
+  },
+  {
+    "id": "farmaci-biofarmaci-051",
+    "question": "Të gjitha thëniet e mëposhtme lidhur me lidhjen e barit me proteinat plazmatike janë të vërteta PËRVEÇ:",
+    "answers": [
+      "Barnat acide lidhen zakonisht me albuminat plazmatike; barnat bazike lidhen më me preference me alfa1-glukoproteinën acide",
+      "Lidhja e barit me proteinat plazmatike është një proçes i kthyeshëm",
+      "Fraksioni i lidhur i barit në plazëm është inaktiv dhe zakonisht i padisponueshëm për shpërndarje indore",
+      "Lidhja me proteinat plazmatike zakonisht rrit filtrimin glomerular në veshka"
+    ],
+    "correct": 3,
+    "explanation": "Bari i lidhur nuk filtrohet në glomerul."
+  },
+  {
+    "id": "farmaci-biofarmaci-052",
+    "question": "Përqindja më e madhe e dozës së një bari të administruar nga goja do të përthithet në zorrën e hollë. Gjithsesi, bazuar mbi faktin se transporti pasiv i formës së pajonizuar të një bari përcakton shkallën e tij të përthithjes, cili nga komponimet e mëposhtme do të përthithet më mirë në zorrën e hollë:",
+    "answers": [
+      "Ampicilina (pKa=2.5)",
+      "Aspirina (pKa= 3.0)",
+      "Varfarina (pKa= 5.0)",
+      "Propranololi (pKa = 9.4)"
+    ],
+    "correct": 3,
+    "explanation": "Baza me pKa 9.4 është më e pajonizuar në pH-në alkaline të zorrës krahasuar me acidet e dobëta."
+  },
+  {
+    "id": "farmaci-biofarmaci-053",
+    "question": "Cili nga reaksionet e mëposhtme të biotransformimit nuk është reaksion biotransformimi i fazës së dytë?",
+    "answers": [
+      "Glukuronimi",
+      "Sulfatimi",
+      "Acetilimi",
+      "Hidroliza"
+    ],
+    "correct": 3,
+    "explanation": "Hidroliza është faza e parë."
+  },
+  {
+    "id": "farmaci-biofarmaci-054",
+    "question": "Cili nga reaksionet e mëposhtme të biotransformimit është i fazës së dytë dhe jo të parë?",
+    "answers": [
+      "Oksidimi",
+      "Reduktimi",
+      "Konjugimi",
+      "Dezaminimi"
+    ],
+    "correct": 2,
+    "explanation": "Konjugimi është faza e dytë."
+  },
+  {
+    "id": "farmaci-biofarmaci-055",
+    "question": "Cili nga organet ose indet e mëposhtme përbën organin kryesor biotransformues të ksenobiotikëve?",
+    "answers": [
+      "Lëkura",
+      "Veshkat",
+      "Mushkëritë",
+      "Mëlçia"
+    ],
+    "correct": 3,
+    "explanation": "Mëlçia është organi kryesor."
+  },
+  {
+    "id": "farmaci-biofarmaci-056",
+    "question": "Lidhur me sistemin metabolizues mikrozomial të barnave, një pacient përdorues kronik i barbiturateve do të nevojisë dozë më të madhe bari për të përftuar të njëjtin efekt për shkak të cilit prej koncepteve të mëposhtme?",
+    "answers": [
+      "Induktimit enzimatik të shtuar",
+      "Induktimit enzimatik të reduktuar",
+      "Frenimit enzimatik të shtuar",
+      "Frenimit enzimatik të reduktuar"
+    ],
+    "correct": 0,
+    "explanation": "Barbituratet induktojnë enzimat."
+  },
+  {
+    "id": "farmaci-biofarmaci-057",
+    "question": "Një litër përmban 1000 mg të një bari. Pas një ore, në një litër kemi 900 mg të tij. Cili është klirensi për këtë bar?",
+    "answers": [
+      "100 ml",
+      "100 ml/orë",
+      "1 mg/ml",
+      "100 mg"
+    ],
+    "correct": 1,
+    "explanation": "Klirensi është vëllim për njësi kohe: 100 ml/orë."
+  },
+  {
+    "id": "farmaci-biofarmaci-058",
+    "question": "Nëse një bar me gjysmëjetë 2 orë jepet me një dozë fillestare prej 8 mcg/ml, sa bar do të mbetet në organizëm pas 6 orësh? (supozojmë kinetikë të rendit të parë)",
+    "answers": [
+      "8 mcg/ml",
+      "4 mcg/ml",
+      "2 mcg/ml",
+      "1 mcg/ml"
+    ],
+    "correct": 3,
+    "explanation": "Pas tri gjysmëjetash mbetet 1/8 e dozës: 1 mcg/ml."
+  },
+  {
+    "id": "farmaci-biofarmaci-059",
+    "question": "Ksenobiotikët konsiderohen substanca:",
+    "answers": [
+      "Endogjene",
+      "Toksina",
+      "Ligandë",
+      "Ekzogjene"
+    ],
+    "correct": 3,
+    "explanation": "Ksenobiotikët janë substanca ekzogjene."
+  },
+  {
+    "id": "farmaci-biofarmaci-060",
+    "question": "Cili nga të mëposhtmit nuk është një veprim i organizmit mbi barin?",
+    "answers": [
+      "Përthithja",
+      "Shpërndarja",
+      "Metabolizimi",
+      "Efektet anësore"
+    ],
+    "correct": 3,
+    "explanation": "Efektet anësore janë veprim i barit mbi organizmin."
+  },
+  {
+    "id": "farmaci-biofarmaci-061",
+    "question": "Nëse nje bar lidhet 80% me proteinat plazmatike, sa përqind mendoni se është forma e lirë?",
+    "answers": [
+      "20%",
+      "40%",
+      "80%",
+      "100%"
+    ],
+    "correct": 0,
+    "explanation": "Mbetet 20% e lirë."
+  },
+  {
+    "id": "farmaci-biofarmaci-062",
+    "question": "Cili nga pohimet e meposhtëm përshkruan përqendrimin minimal efektiv?",
+    "answers": [
+      "Përqendirmi më i vogël i barit që mund të përcaktohet eksperimentalisht",
+      "Përqendrimi më i vogël i barit që arrin në inde",
+      "Përqendrimi më i vogël i barit që jep efekte anësore",
+      "Përqendrimi më i vogël i barit që jep efekt"
+    ],
+    "correct": 3,
+    "explanation": "Përqendrimi minimal efektiv jep efektin më të vogël të dukshëm."
+  },
+  {
+    "id": "farmaci-biofarmaci-063",
+    "question": "Nëse membrana qelizore që bari duhet të përshkojë e dyfishon trashësinë e saj, atëhere kalimi pasiv i barit përmes saj do të:",
+    "answers": [
+      "Rritet",
+      "Reduktohet",
+      "Nuk do të ndryshojë",
+      "Jetë i menjëhershëm"
+    ],
+    "correct": 1,
+    "explanation": "Sipas ligjit të Fick-ut, trashësia e dyfishtë e përgjysmon fluksin."
+  },
+  {
+    "id": "farmaci-biofarmaci-064",
+    "question": "Cili nga konceptet e mëposhtëm shpreh sasinë e barit të përthithur kundrejt sasisë së barit të administruar?",
+    "answers": [
+      "Bioekuivalenca",
+      "Biodisponibiliteti",
+      "Bioinekuivalenca",
+      "Raporti i ekstraktimit"
+    ],
+    "correct": 1,
+    "explanation": "Ky është biodisponibiliteti."
+  },
+  {
+    "id": "farmaci-biofarmaci-065",
+    "question": "Cili nga kriteret e mëposhtëm nuk nevojitet të plotësohet për të dëshmuar bioekuivalencën?",
+    "answers": [
+      "I njëjti përbërës aktiv",
+      "E njëjta dozë ose përqendrim",
+      "E njëjta formë farmaceutike",
+      "Të njëjtat efekte anësore"
+    ],
+    "correct": 3,
+    "explanation": "Efektet anësore nuk janë kriter i bioekuivalencës."
+  },
+  {
+    "id": "farmaci-biofarmaci-066",
+    "question": "Cila nga rrugët e mëposhtme të administrimit paraqet me siguri biodisponibilitet 100%?",
+    "answers": [
+      "inhalatore",
+      "rektale",
+      "transdermale",
+      "intravenoze"
+    ],
+    "correct": 3,
+    "explanation": "Rruga intravenoze jep 100%."
+  },
+  {
+    "id": "farmaci-biofarmaci-067",
+    "question": "Cili nga të mëposhtmit nuk është një proçes farmakokinetik?",
+    "answers": [
+      "Përndryshimi kimik i barit nga enzimat hepatike",
+      "Largimi i barit përmes urinës",
+      "Kalimi i barit nga trakti gastrointestinal për në qarkullimin e përgjithshëm të gjakut",
+      "Dilatacioni që bari shkakton në enët koronare të gjakut"
+    ],
+    "correct": 3,
+    "explanation": "Vazodilatacioni është efekt farmakodinamik."
+  },
+  {
+    "id": "farmaci-biofarmaci-068",
+    "question": "Cila nga format e mëposhtme të barit mund të prodhojë përgjigje terapeutike në receptorët e indit muskulor?",
+    "answers": [
+      "Bari i lidhur me albuminat e plazmës",
+      "Bari i përqendruar në lëngun biliar",
+      "Bari i përqendruar në urinë",
+      "Bari i palidhur me proteinat plazmatike"
+    ],
+    "correct": 3,
+    "explanation": "Vepron vetëm fraksioni i lirë."
+  },
+  {
+    "id": "farmaci-biofarmaci-069",
+    "question": "Shumica e barnave janë acide të ______ ose baza të_____:",
+    "answers": [
+      "Fortë, forta",
+      "Fortë, bobëta",
+      "Dobët, dobëta",
+      "Dobët, forta"
+    ],
+    "correct": 2,
+    "explanation": "Shumica janë acide ose baza të dobëta."
+  },
+  {
+    "id": "farmaci-biofarmaci-070",
+    "question": "Nëse pH=pKa, sa përqind e një baze të dobët do të jetë e pajonizuar?",
+    "answers": [
+      "99%",
+      "90%",
+      "50%",
+      "10%"
+    ],
+    "correct": 2,
+    "explanation": "Në pH = pKa, 50% janë të jonizuara."
+  },
+  {
+    "id": "farmaci-biofarmaci-071",
+    "question": "Ndikimi mbi ekskretimin e barit jashtë tubulit renal mund të realizohet përmes:",
+    "answers": [
+      "Acidifikimit të urinës",
+      "Rregullimit të pH urinar për të protonizuar barnat acide të dobët",
+      "Rregullimit të pH urinar për të deprotonizuar barnat bazike të dobët",
+      "Rregullimit të pH urinar për të jonizuar barin"
+    ],
+    "correct": 3,
+    "explanation": "Jonizimi pengon ripërthithjen dhe shton ekskretimin."
+  },
+  {
+    "id": "farmaci-biofarmaci-072",
+    "question": "Për cilin nga barnat e mëposhtëm ekskretimi urinar shpejtohet më ndjeshëm përmes acidifikimit të urinës:",
+    "answers": [
+      "Acide të dobët me pKa= 5.5",
+      "Acide të dobët me pKa= 3.5",
+      "Baza të dobëta me pKa= 7.5",
+      "Baza të dobëta me pKa= 7.1"
+    ],
+    "correct": 2,
+    "explanation": "Bazat jonizohen në urinë acide dhe ekskretohen; pKa 7.5 jonizohet më shumë."
+  },
+  {
+    "id": "farmaci-biofarmaci-073",
+    "question": "Biodisponibiliteti abosult ka të bëjë me përqindjen apo fraksionin e barit të administruar që arrin sistemin e qarkullimit të gjakut, krahasuar me cilën rrugë administrimi?",
+    "answers": [
+      "Orale",
+      "Intravenoze",
+      "Cerebrospinale",
+      "Intratekale"
+    ],
+    "correct": 1,
+    "explanation": "Krahasimi bëhet me rrugën intravenoze."
+  },
+  {
+    "id": "farmaci-biofarmaci-074",
+    "question": "Cili organ është zakonisht përgjegjës per \"efektin e kalimit fillestar\" (first pass)?",
+    "answers": [
+      "Truri",
+      "Zemra",
+      "Veshka",
+      "Mëlçia"
+    ],
+    "correct": 3,
+    "explanation": "Mëlçia është organi i kalimit të parë."
+  },
+  {
+    "id": "farmaci-biofarmaci-075",
+    "question": "Cili nga indet e mëposhtëm e merr barin më ngadalë?",
+    "answers": [
+      "Mëlçia",
+      "Veshka",
+      "Muskuli",
+      "Yndyra"
+    ],
+    "correct": 3,
+    "explanation": "Indi yndyror ka perfuzion të ulët."
+  },
+  {
+    "id": "farmaci-biofarmaci-076",
+    "question": "Cili bar do të kalojë më lehtë barrierën hematoencefalike përmes difuzionit pasiv?",
+    "answers": [
+      "Me përmasa të mëdha dhe i tretshëm në yndyrna",
+      "Me përmasa të mëdha dhe i patretshëm në yndyrna",
+      "Me përmasa të vogla dhe i tretshëm në yndyrna",
+      "Me përmasa të vogla dhe i patretshëm në yndyrna"
+    ],
+    "correct": 2,
+    "explanation": "Molekula e vogël dhe lipofile kalon më lehtë."
+  },
+  {
+    "id": "farmaci-biofarmaci-077",
+    "question": "Barnat acide të dobët tentojnë të lidhen kryesisht me:",
+    "answers": [
+      "Eritrocitet",
+      "Albuminat e plazmës",
+      "Globulinat e plazmës",
+      "Alfa 1 glikoproteinën"
+    ],
+    "correct": 1,
+    "explanation": "Acidet lidhen me albuminat."
+  },
+  {
+    "id": "farmaci-biofarmaci-078",
+    "question": "Barnat bazike të dobët tentojnë të lidhen kryesisht me:",
+    "answers": [
+      "Albuminat e plazmës",
+      "Leukocitet",
+      "Eritrocitet",
+      "Globulinat e plazmës"
+    ],
+    "correct": 3,
+    "explanation": "Bazat lidhen me α1-glikoproteinën acide, pjesë e globulinave."
+  },
+  {
+    "id": "farmaci-biofarmaci-079",
+    "question": "Reduktimi i lidhjes së barit me proteinat plazmatike do të çojë në:",
+    "answers": [
+      "Rënie të përqendrimit të palidhur të barit",
+      "Rritje të përqendrimit të barit të lirë",
+      "Rënie të klirensit të përgjithshëm",
+      "Fuqizim të ciklit enterohepatik"
+    ],
+    "correct": 1,
+    "explanation": "Më pak lidhje do të thotë më shumë bar i lirë."
+  },
+  {
+    "id": "farmaci-biofarmaci-080",
+    "question": "Cili nga organet e mëposhtme mund të grumbullojë barna të tretshëm në yndyrna?",
+    "answers": [
+      "Mëlçia",
+      "Veshka",
+      "Yndyra",
+      "Shpretka"
+    ],
+    "correct": 2,
+    "explanation": "Indi yndyror grumbullon barnat lipofile."
+  },
+  {
+    "id": "farmaci-biofarmaci-081",
+    "question": "Cili nga vendet e mëposhtme ka fluks të lartë gjaku dhe është vend ekskretimi për barnat?",
+    "answers": [
+      "Mëlçia",
+      "Veshka",
+      "Yndyra",
+      "Sistemi nervor qendror"
+    ],
+    "correct": 1,
+    "explanation": "Veshka ka fluks të lartë dhe është vend ekskretimi."
+  },
+  {
+    "id": "farmaci-biofarmaci-082",
+    "question": "Cili nga përqendrimet e mëposhtëm të barit është më i përdorshmi në përcaktimin e eleminimit të barit në tërësi nga organizmi?",
+    "answers": [
+      "Përqendrimi i barit në lëngun biliar",
+      "Përqendrimi i barit në feçe",
+      "Përqendrimi i barit në gjak",
+      "Përqendrimi i barit në sistemin nervor qendror"
+    ],
+    "correct": 2,
+    "explanation": "Përqendrimi në gjak përdoret për eliminimin total."
+  },
+  {
+    "id": "farmaci-biofarmaci-083",
+    "question": "Cilat janë njesitë e klirensit të një bari?",
+    "answers": [
+      "mg/ml",
+      "mg/orë",
+      "ml/orë",
+      "1/orë"
+    ],
+    "correct": 2,
+    "explanation": "Klirensi matet në vëllim për njësi kohe."
+  },
+  {
+    "id": "farmaci-biofarmaci-084",
+    "question": "Cilat janë njësitë e konstantes pjesore të eleminimit të barnave?",
+    "answers": [
+      "mg/ml",
+      "mg/orë",
+      "ml/orë",
+      "1/orë"
+    ],
+    "correct": 3,
+    "explanation": "Konstantja matet në njësi të kundërta të kohës."
+  },
+  {
+    "id": "farmaci-biofarmaci-085",
+    "question": "Cilat janë njësitë e përqendrimit të barit në fazë stacionare (në gjendjen e qëndrueshme)?",
+    "answers": [
+      "mg/ml",
+      "mg/orë",
+      "ml/orë",
+      "1/orë"
+    ],
+    "correct": 0,
+    "explanation": "Përqendrimi matet në masë për vëllim."
+  },
+  {
+    "id": "farmaci-biofarmaci-086",
+    "question": "Cili nga elementet e mëposhtëm përbën një disavantazh të administrimit oral:",
+    "answers": [
+      "Kompliancë e ulët",
+      "Ekonomikisht e paleverdisshme",
+      "Bari mund të shkatërrohet në pH-in acid të stomakut",
+      "Metodë invasive"
+    ],
+    "correct": 2,
+    "explanation": "Acidi gastrik mund ta shkatërrojë barin."
+  },
+  {
+    "id": "farmaci-biofarmaci-087",
+    "question": "Cili nga elementët e mëposhtëm përbën një avantazh të administrimit oral?",
+    "answers": [
+      "Bari i marrë nga goja mund të irritojë stomakun",
+      "Bari i marrë nga goja mund të biotransformohet nga flora mikrobike intestinale",
+      "Bari i marrë nga goja mund të ndërveprojë me elementë të ndryshëm ushqimor",
+      "Bari i marrë nga goja paraqet kompliancë të mirë për pacientin"
+    ],
+    "correct": 3,
+    "explanation": "Rruga orale është më e pranueshme për pacientin."
+  },
+  {
+    "id": "farmaci-biofarmaci-088",
+    "question": "Cila nga vetitë e mëposhtme nuk është një veti e transportit të barnave përmes bartësve?",
+    "answers": [
+      "Transport i pangopur",
+      "Transport aktiv",
+      "Transport i frenueshëm",
+      "Transport që kërkon energji"
+    ],
+    "correct": 0,
+    "explanation": "Transporti me bartës është i ngopshëm."
+  },
+  {
+    "id": "farmaci-biofarmaci-089",
+    "question": "Forca lëvizëse e proçesit të difuzionit pasiv përmes membranave qelizore është:",
+    "answers": [
+      "Konsumi i energjisë",
+      "Transporti i lehtësuar",
+      "Gradient i përqendrimit të barit",
+      "Biotransformimi i barit"
+    ],
+    "correct": 2,
+    "explanation": "Forca lëvizëse është gradienti i përqendrimit."
+  },
+  {
+    "id": "farmaci-biofarmaci-090",
+    "question": "Proçesi ekskretues që ndikohet më shumë nga shkalla e jonizimit të barit është:",
+    "answers": [
+      "Ekskretimi me ajrin e ekspiruar",
+      "Ripërthithja tubular pasive në veshka",
+      "Ekskretimi me feçe",
+      "Sekretimi tubular aktiv në veshka"
+    ],
+    "correct": 1,
+    "explanation": "Ripërthithja tubulare varet nga jonizimi."
+  },
+  {
+    "id": "farmaci-biofarmaci-091",
+    "question": "Për barnat me raport të lartë të ekstraktimit hepatik, ndryshimi i biodisponibilitetit nga pacienti në pacient nuk mund t'i dedikohet ndryshimeve në:",
+    "answers": [
+      "Funksionin hepatik",
+      "Fluksin e gjakut në hepar",
+      "Praninë e sëmundjeve të heparit",
+      "Fluksin e gjakut në veshka"
+    ],
+    "correct": 3,
+    "explanation": "Fluksi renal nuk ndikon në ekstraktimin hepatik."
+  },
+  {
+    "id": "farmaci-biofarmaci-092",
+    "question": "Cilët nga faktorët e mëposhtëm të lidhur me përthithjen e barit nga trakti gastrointestinal nuk çon në përthithje të pjesshme?",
+    "answers": [
+      "Metabolizimi i barit nga flora gastrointestinale",
+      "Prania e ushqimit në trakktin gastrointestinal",
+      "Prania e ujit në traktin gastrointestinal",
+      "Paqëndrueshmëria e barit në mjedisin gastrik"
+    ],
+    "correct": 2,
+    "explanation": "Prania e ujit nuk e pakëson përthithjen."
+  },
+  {
+    "id": "farmaci-biofarmaci-093",
+    "question": "Cila nga alternativat e mëposhtme përbën një karakteristikë të administrimit intravaskular?",
+    "answers": [
+      "Më pak i parashikueshëm krahasuar me administrimin oral",
+      "I papranueshëm për pacientë në gjendje të pavetëdijshme",
+      "Shkalla e arritjes së barit në qarkullimin e përgjithshëm nuk ndikohet nga tretshmëria e barit në lengjet intestinale",
+      "Paraqet biodisponibilitet të ulët"
+    ],
+    "correct": 2,
+    "explanation": "Rruga intravaskulare e shmang tretjen në zorrë."
+  },
+  {
+    "id": "farmaci-biofarmaci-094",
+    "question": "Cila nga karakteristikat e mëposhtme nuk përbën një avantazh të administrimeve transdermale?",
+    "answers": [
+      "Përqendrim plazmatik relativisht konstant",
+      "Zakonisht incidencë e ulët e efekteve anësore",
+      "Kompliancë mesatarisht e mirë",
+      "Biodisponibilitet jo i plotë dhe i parashikueshëm"
+    ],
+    "correct": 3,
+    "explanation": "Biodisponibiliteti jo i plotë është disavantazh."
+  },
+  {
+    "id": "farmaci-biofarmaci-095",
+    "question": "Cili nga barnat e meposhtëm ka më shumë shanse për të kaluar membranat qelizore?",
+    "answers": [
+      "Bari i lidhur me proteinat plazmatike",
+      "Bari i ngarkuar me ngarkesë pozitive",
+      "Bari i ngarkuar me ngarkesë negative",
+      "Bari i pajonizuar"
+    ],
+    "correct": 3,
+    "explanation": "Forma e pajonizuar kalon më lehtë."
+  },
+  {
+    "id": "farmaci-biofarmaci-096",
+    "question": "Cili nga pohimet e mëposhtëm nuk ka të bëjë me efektin e kalimit fillestar (first pass)?",
+    "answers": [
+      "Biotransformimi i barit mund të ndodhë në murin intestinal",
+      "Efekti first pass mund të reduktojë biodisponibilitetin e barit",
+      "Efekti fist pass mund të reduktojë efikasitetin e barit",
+      "Efekti first pass mund të shtojë ndërveprimin e barit me komponentët ushqimor"
+    ],
+    "correct": 3,
+    "explanation": "Kalimi i parë nuk lidhet me ndërveprimet ushqimore."
+  },
+  {
+    "id": "farmaci-biofarmaci-097",
+    "question": "Cili nga faktorët e mëposhtëm nuk ndikon mbi vëllimin aparent të shpërndarjes?",
+    "answers": [
+      "Prania e sëmundjeve",
+      "pKa-ja e barit",
+      "shkalla e ndërveprimit të barit me receptorin e tij",
+      "shkalla e lidhjes së barit me proteinat plazmatike"
+    ],
+    "correct": 2,
+    "explanation": "Ndërveprimi me receptorin është farmakodinamik."
+  },
+  {
+    "id": "farmaci-biofarmaci-098",
+    "question": "Dy vende që konsiderohen më të rëndësishme për eleminimin e barit janë:",
+    "answers": [
+      "mushkëria dhe mëlçia",
+      "mëlçia dhe trakti gastrointestinal",
+      "veshkat dhe mëlçia",
+      "lëkura dhe mëlçia"
+    ],
+    "correct": 2,
+    "explanation": "Veshkat dhe mëlçia janë organet kryesore."
+  },
+  {
+    "id": "farmaci-biofarmaci-099",
+    "question": "Cila nga karakteristikat e mëposhtme i përket ekskretimit veshkor të barit?",
+    "answers": [
+      "Pothuaj të gjithë barnat filtrohen në glomerul",
+      "Barnat acide të dobët ekskretohen më lehtë kur mjedisi urinar është acid",
+      "Bazat e dobëta ekskretohen më lehtë kur mjedisi urinar është bazik",
+      "Barnat e lidhur me proteinat plazmatrike e kanë më të lehtë të filtrohen në veshka"
+    ],
+    "correct": 0,
+    "explanation": "Pothuajse të gjithë barnat e lirë filtrohen në glomerul."
+  },
+  {
+    "id": "farmaci-biofarmaci-100",
+    "question": "Cili është kuptimi i klirensit plazmatik?",
+    "answers": [
+      "Përqindja e barit që largohet nga plazma në njësinë e kohës",
+      "Vëllimi plazmatik hipotetik që pastrohet nga bari në njësinë e kohës përmes të gjitha proçeseve eleminuese në organizëm",
+      "Vëllimi plazmatik hipotetik që pastrohet nga bari në një minutë gjatë kalimit në mëlçi",
+      "Vëllimi plazmatik hipotetik që pastrohet nga bari në një minutë gjatë kalimit në veshkë"
+    ],
+    "correct": 1,
+    "explanation": "Klirensi është vëllimi hipotetik i pastruar në njësi kohe."
+  },
+  {
+    "id": "farmaci-biofarmaci-101",
+    "question": "Cili nga faktorët e mëposhtëm nuk vlerëson biodisponibilitetin e barit?",
+    "answers": [
+      "Vlera e sipërfaqes nën lakoren C/t (përqendrim/kohë)",
+      "Përqendrimi plazmatik maksimal",
+      "Dritarja terapeutike",
+      "Koha për arritjen e përqendrimit maksimal"
+    ],
+    "correct": 2,
+    "explanation": "Dritarja terapeutike nuk e mat biodisponibilitetin."
+  },
+  {
+    "id": "farmaci-biofarmaci-102",
+    "question": "Cili është kuptimi i gjysmëjetës biologjike të barit?",
+    "answers": [
+      "Koha gjatë së cilës gjysma e barit biotransformohet në organizëm",
+      "Koha gjatë së cilës realizohet gjysma e efektit biologjik",
+      "Koha gjatë së cilës gjysma e barit çlirohet nga lidhja me proteinat plazmatike",
+      "Koha gjatë së cilës sasia e barit në organizëm përgjysmohet"
+    ],
+    "correct": 3,
+    "explanation": "Gjysmëjeta është koha e përgjysmimit të sasisë në organizëm."
+  },
+  {
+    "id": "farmaci-biofarmaci-103",
+    "question": "Cilat janë pasojat e të qenit bar i lidhur me proteinat plazmatike?",
+    "answers": [
+      "Krijohet një depozitë e barit dhe mund të zgjatet koha e veprimit të tij",
+      "Rritet mundësia e barit për t'u filtruar në glomerulat",
+      "Ulet mundësia për ndërveprime",
+      "Rritet mundësia për t'u grumbulluar në indet yndyrore"
+    ],
+    "correct": 0,
+    "explanation": "Lidhja krijon depo dhe e zgjat veprimin."
+  },
+  {
+    "id": "farmaci-biofarmaci-104",
+    "question": "Ekskretimi veshkor i bazave të dobëta:",
+    "answers": [
+      "Reduktohet përmes acidifikimit të urinës",
+      "Fuqizohet përmes acidifikimit të urinës",
+      "Nuk ndryshon përmes modifikimeve të pH-it urinar",
+      "Mund të rritet nga administrimi i bikarbonatit të natriumit"
+    ],
+    "correct": 1,
+    "explanation": "Urina acide i jonizon bazat dhe shton ekskretimin."
+  },
+  {
+    "id": "farmaci-biofarmaci-105",
+    "question": "Kur përcaktohet një regjim dozimi, cili nga faktorët e mëposhtëm duhet mbajtur parasysh?",
+    "answers": [
+      "Gjysmëjeta biologjike",
+      "Vëllimi urinar i ekskretuar",
+      "Numri i metabolitëve të ekskretuar",
+      "Sasia e eksipientëve të përthithur nga forma farmaceutike"
+    ],
+    "correct": 0,
+    "explanation": "Gjysmëjeta përcakton intervalin e dozimit."
+  },
+  {
+    "id": "farmaci-biofarmaci-106",
+    "question": "Cila nga thëniet e mëposhtme e përshkruan më mirë farmakokinetikën e barit?",
+    "answers": [
+      "Studimi i arritjes së barit në vendin e tij të veprimit dhe se si kjo rrugë e barit ndikohet nga faktorë të ndryshëm",
+      "Studimi i modelimit të barit përmes modelimit molekular të bazuar mbi grupet farmakofore të tij",
+      "Studimi i ndërveprimit të barit me vendin e tij të veprimit në nivel molekular",
+      "Studimi i grupeve funksionale të rëndësishme për lidhjen e barit në vendin e tij të veprimit dhe identifikimi i grupeve farmakofore"
+    ],
+    "correct": 0,
+    "explanation": "Farmakokinetika studion rrugën e barit në organizëm."
+  },
+  {
+    "id": "farmaci-biofarmaci-107",
+    "question": "Cili nga infeksionet e mëposhtme mund të trajtohet në rrugë orale përmes një agjenti antibakterial me polaritet të lartë?",
+    "answers": [
+      "Infeksion në sistemin nervor qendror",
+      "Infeksion në veshka",
+      "Infeksion në traktin gastrointestinal",
+      "Infeksion në mushkëri"
+    ],
+    "correct": 2,
+    "explanation": "Bari polar nuk përthithet dhe vepron lokalisht në zorrë."
+  },
+  {
+    "id": "farmaci-biofarmaci-108",
+    "question": "Cili nga pohimet e mëposhtme lidhur me barrierën hematoencefalike është i gabuar?",
+    "answers": [
+      "Muret e kapilarëve që ushqejnë trurin janë shumë të ngjeshur pas njëri-tjetrit dhe nuk lejojnë kalimin e barnave për në këtë organ",
+      "Barnat me natyrë hidrofobe kalojnë më lehte se barnat hidrofile përmes barrierës hematoencefalike",
+      "Barnat polare kalojnë mjaft thjesht përmes barrierës hematoencefalike me difuzion pasiv",
+      "Disa barna shfrytëzojnë mekanizma të transportit aktiv për të kaluar në tru"
+    ],
+    "correct": 2,
+    "explanation": "Barnat polare nuk e kalojnë lehtë barrierën."
+  },
+  {
+    "id": "farmaci-biofarmaci-109",
+    "question": "Parametri farmakokinetik që vlerëson më mirë proçesin e eleminimit të barnave është:",
+    "answers": [
+      "Vëllimi aparent i shpërndarjes",
+      "Fraksioni i mbetur nga doza",
+      "Klirensi i përgjithshëm",
+      "Sipërfaqja nën lakore"
+    ],
+    "correct": 2,
+    "explanation": "Klirensi total shpreh eliminimin."
+  },
+  {
+    "id": "farmaci-biofarmaci-110",
+    "question": "Parametri farmakokinetik që vlerëson më mirë proçesin e shpërndarjes së barit në organizëm është:",
+    "answers": [
+      "Gjysmëjeta biologjike",
+      "Vëllimi aparent i shpërndarjes",
+      "Konstantja pjesore e eleminimit",
+      "Klirensi plazmatik"
+    ],
+    "correct": 1,
+    "explanation": "Vëllimi aparent i shpërndarjes shpreh shpërndarjen."
+  },
+  {
+    "id": "farmaci-biofarmaci-111",
+    "question": "Cila nga tipet e mëposhtme të lidhjeve kimike nuk ekziston zakonisht në lidhjen e barnave me proteinat plazmatike?",
+    "answers": [
+      "Lidhje Van Der Vals",
+      "Lidhje hidrofobe",
+      "Lidhje kovalente",
+      "Lidhje hidrogjenore"
+    ],
+    "correct": 2,
+    "explanation": "Lidhjet kovalente janë të rralla dhe të pakthyeshme."
+  },
+  {
+    "id": "farmaci-biofarmaci-112",
+    "question": "Bari konsiderohet i lidhur në shkallë të lartë me proteinat plazmatike kur ai lidhet me proteinat:",
+    "answers": [
+      "Mbi 90%",
+      "Mbi 70%",
+      "Mbi 50%",
+      "Mbi 10%"
+    ],
+    "correct": 0,
+    "explanation": "Mbi 90% quhet lidhje e lartë."
+  },
+  {
+    "id": "farmaci-biofarmaci-113",
+    "question": "Bari konsiderohet i lidhur në shkallë të ulët me proteinat plazmatike kur ai lidhet me proteinat:",
+    "answers": [
+      "Nën 10%",
+      "Nën 20%",
+      "Nën 50%",
+      "Nën 60%"
+    ],
+    "correct": 1,
+    "explanation": "Nën 20% quhet lidhje e ulët."
+  },
+  {
+    "id": "farmaci-biofarmaci-114",
+    "question": "Nëse për një të rritur normal klirensi total është 200 ml/min dhe klirensi veshkor është 10 ml/min, mund të themi se:",
+    "answers": [
+      "Bari biotransformohet në shkallë të lartë",
+      "Ekskretimi veshkor është i theksuar",
+      "Bari nuk lidhet me proteinat plazmatike",
+      "Bari përqendrohet në indet yndyrore"
+    ],
+    "correct": 0,
+    "explanation": "Klirensi joveshkor mbizotërues tregon metabolizëm të lartë."
+  },
+  {
+    "id": "farmaci-biofarmaci-115",
+    "question": "Rruga kryesore e administrimit të një bari për të realizuar një efekt lokal është:",
+    "answers": [
+      "Orale",
+      "Topike",
+      "Parenterale",
+      "Subkutane"
+    ],
+    "correct": 1,
+    "explanation": "Efekti lokal arrihet me administrim topik."
+  },
+  {
+    "id": "farmaci-biofarmaci-116",
+    "question": "Rruga më efikase dhe e shpejtë për të administruar një bar me qëllim arritjen e një efekti sistemik është:",
+    "answers": [
+      "Topike",
+      "Orale",
+      "Bolus intravenoz",
+      "Transdermale"
+    ],
+    "correct": 2,
+    "explanation": "Bolusi intravenoz është më i shpejti."
+  },
+  {
+    "id": "farmaci-biofarmaci-117",
+    "question": "Administrim intravaskular i një bari do të thotë administrimi i tij në cilën nga mënyrat e mëposhtme:",
+    "answers": [
+      "Në rrugë orale",
+      "Në rrugë inhalatore",
+      "Në rrugë intramuskulare",
+      "Në rrugë intravenoze"
+    ],
+    "correct": 3,
+    "explanation": "Intravaskular do të thotë intravenoz."
+  },
+  {
+    "id": "farmaci-biofarmaci-118",
+    "question": "Katër proçeset kryesore farmakokinetike janë:",
+    "answers": [
+      "Receptorët, kanalet jonike, sistemet e transportit dhe enzimat",
+      "Administrimi, përthithja, metabolizimi dhe eleminimi",
+      "Përthithja, shpërndarja, biotransformimi dhe ekskretimi",
+      "Stomaku, hepari, veshkat dhe mushkëritë"
+    ],
+    "correct": 2,
+    "explanation": "Proceset janë përthithja, shpërndarja, biotransformimi dhe ekskretimi."
+  },
+  {
+    "id": "farmaci-biofarmaci-119",
+    "question": "Kalimi i barnave në veshkë mund të përshkruhet si:",
+    "answers": [
+      "Sekretim pasiv dhe ripërthithje pasive",
+      "Sekretim aktiv dhe ripërthithje pasive",
+      "Sekretim aktiv dhe ripërthithje aktive",
+      "Sekretim pasiv dhe ripërthithje aktive"
+    ],
+    "correct": 1,
+    "explanation": "Në veshkë ka sekretim aktiv dhe ripërthithje pasive."
+  },
+  {
+    "id": "farmaci-biofarmaci-120",
+    "question": "Konstantja e ndarjes vaj / ujë të një bari ndikon:",
+    "answers": [
+      "Në përpjesëtim të drejtë mbi shpejtësinë e difuzionit pasiv përmes membranave",
+      "Në përpjesëtim të zhdrejtë mbi shpejtësinë e difuzionit pasiv përmes membranave",
+      "Në përpjesëtim të drejtë mbi shpejtësinë e transportit aktiv përmes membranave",
+      "Në përpjesëtim të zhdrejtë mbi shpejtësinë e transportit aktiv përmes membranave"
+    ],
+    "correct": 0,
+    "explanation": "Lipofilia rrit difuzionin pasiv."
+  },
+  {
+    "id": "farmaci-biofarmaci-121",
+    "question": "Klirensi i kreatininës është tregues i funksionalitetit:",
+    "answers": [
+      "Hepatik",
+      "Biliar",
+      "Veshkor",
+      "Mushkëror"
+    ],
+    "correct": 2,
+    "explanation": "Klirensi i kreatininës mat funksionin veshkor."
+  },
+  {
+    "id": "farmaci-biofarmaci-122",
+    "question": "Doza fillestare ngarkesë në një regjim shumëdozësh synon:",
+    "answers": [
+      "Uljen e efekteve anësore",
+      "Ndryshimin e gjysmëjetës biologjike",
+      "Arritjen sa më të shpejtë të niveleve efektive të përqendrimit të barit",
+      "Rritjen e aftësisë së barit për të ndërvepruar me receptorët"
+    ],
+    "correct": 2,
+    "explanation": "Doza ngarkesë e arrin shpejt nivelin efektiv."
+  },
+  {
+    "id": "farmaci-biofarmaci-123",
+    "question": "Regjimi i administrimit (regjimi i dozimit) të një bari bazohet kryesisht mbi:",
+    "answers": [
+      "Ritmin e eleminimit",
+      "Ritmin e qarkullimit enterohepatik",
+      "Ritmin e grumbullimit të tij drejt indeve periferike",
+      "Ritmin e përshkueshmërisë së membranës hematoencefalike"
+    ],
+    "correct": 0,
+    "explanation": "Regjimi bazohet në ritmin e eliminimit."
+  },
+  {
+    "id": "farmaci-biofarmaci-124",
+    "question": "Koha e arritjes së përqendrimit maksimal (pik) pas administrimit oral varet nga:",
+    "answers": [
+      "Ka dhe Kel (konstantja e përthithjes dhe konstantja e eleminimit)",
+      "Kel (konstantja e eleminimit)",
+      "Kel dhe F (konstantja e eleminimit dhe biodisponibiliteti)",
+      "Vshp (vëllimi aparent i shpërndarjes)"
+    ],
+    "correct": 0,
+    "explanation": "tmax varet nga ka dhe kel."
+  },
+  {
+    "id": "farmaci-biofarmaci-125",
+    "question": "Cili nga faktorët e mëposhtëm nuk ndikon mbi klirensin veshkor të barnave?",
+    "answers": [
+      "Numri i nefroneve funksionale",
+      "Prania e sëmundjeve të veshkës",
+      "Fluksi i gjakut në veshka",
+      "Biodisponibiliteti i administrimit oral (F)"
+    ],
+    "correct": 3,
+    "explanation": "Biodisponibiliteti oral nuk ndikon në klirensin veshkor."
+  },
+  {
+    "id": "farmaci-biofarmaci-126",
+    "question": "Cili nga faktorët e mëposhtëm nuk ndikon mbi sekretimin aktiv tubular në veshka?",
+    "answers": [
+      "Prania e heteroatomeve në molekulën e barit",
+      "Ngopja e enzimave transportuese",
+      "Shkalla e lidhjes së barit me proteinat plazmatike",
+      "Fluksi veshkor i gjakut"
+    ],
+    "correct": 0,
+    "explanation": "Heteroatomet nuk janë faktor i sekretimit tubular."
+  },
+  {
+    "id": "farmaci-biofarmaci-127",
+    "question": "Cili është tipi i lidhjes kimike që mbizotëron gjatë kalimit të barit lipofil në membranat qelizore?",
+    "answers": [
+      "Kovalente",
+      "Elektrostatike",
+      "Hidrofobe",
+      "Hidrogjenore"
+    ],
+    "correct": 2,
+    "explanation": "Mbizotërojnë ndërveprimet hidrofobe."
+  },
+  {
+    "id": "farmaci-biofarmaci-128",
+    "question": "Cila nga mënyrat e mëposhtme të kalimit të barnave përmes membranave qelizore paraqet një proçes të ngopshëm?",
+    "answers": [
+      "Difuzioni pasiv",
+      "Difuzioni përmes poreve të membranës",
+      "Difuzioni lipidik",
+      "Transporti aktiv"
+    ],
+    "correct": 3,
+    "explanation": "Transporti aktiv është i ngopshëm."
+  },
+  {
+    "id": "farmaci-biofarmaci-129",
+    "question": "Bari A i tipit bazë e dobët ka pKa= 6.5. Nëse pH i mjedisit është 9.5, bari gjendet kryesisht në formë:",
+    "answers": [
+      "Pothuaj plotësisht të jonizuar",
+      "Pothuaj plotësisht të pajonizuar",
+      "50% të jonizuar",
+      "50% të pajonizuar"
+    ],
+    "correct": 1,
+    "explanation": "Në pH shumë mbi pKa, baza është e pajonizuar."
+  },
+  {
+    "id": "farmaci-biofarmaci-130",
+    "question": "Cila nga lidhjet e mëposhtme kimike konsiderohet si \"më e forta\"?",
+    "answers": [
+      "Van Der Vals",
+      "Dipolare",
+      "Hidrofobe",
+      "Kovalente"
+    ],
+    "correct": 3,
+    "explanation": "Lidhja kovalente është më e forta."
+  },
+  {
+    "id": "farmaci-biofarmaci-131",
+    "question": "Proçesi gjatë të cilit një substancë inglobohet nga muri qelizor brenda një vezikule dhe në këtë mënyrë arrin të hyjë brenda qelizës quhet:",
+    "answers": [
+      "Ekzocitozë",
+      "Difuzion i thjeshtë",
+      "Difuzion i lehtësuar",
+      "Endocitozë"
+    ],
+    "correct": 3,
+    "explanation": "Ky proces është endocitoza."
+  },
+  {
+    "id": "farmaci-biofarmaci-132",
+    "question": "Dëmtimet apo patologjitë e cilit nga organet e mëposhtme do të ndikonin më shumë në biotransformimin e fazës së dytë?",
+    "answers": [
+      "Lëkurës",
+      "Mushkërive",
+      "Mëlçisë",
+      "Traktit gastrointestinal"
+    ],
+    "correct": 2,
+    "explanation": "Konjugimet kryhen kryesisht në mëlçi."
+  },
+  {
+    "id": "farmaci-biofarmaci-133",
+    "question": "Përthithja e përbërësit aktiv zakonisht është e pavarur nga:",
+    "answers": [
+      "Përmasat e molekulës",
+      "Tretshmëria",
+      "pH i mjedist",
+      "pika e shkrirjes e përbërësit aktiv"
+    ],
+    "correct": 3,
+    "explanation": "Pika e shkrirjes nuk ndikon drejtpërdrejt në përthithje."
+  },
+  {
+    "id": "farmaci-biofarmaci-134",
+    "question": "Cila nga rrugët e mëposhtme të administrimit konsiderohet si \"invazive\"?",
+    "answers": [
+      "Administrimi subkutan",
+      "Administrimi okular",
+      "Administrimi nazal",
+      "Administrimi rektal"
+    ],
+    "correct": 0,
+    "explanation": "Administrimi subkutan shpon lëkurën."
+  },
+  {
+    "id": "farmaci-biofarmaci-135",
+    "question": "Cili nga pohimet e mëposhtëm të lidhur me biodisponibilitetin është i saktë?",
+    "answers": [
+      "Biodisponibiliteti relativ vlerësohet përmes përgatesave intravaskulare",
+      "Administrimi i një perfuzioni përbën bazën krahasuese për biodisponibilitetin",
+      "Njësia e biodisponibilitetit është mg/orë",
+      "Biodisponibiliteti është ajo pjesë e barit që ushtron efekt terapeutik pas çlirimit me një shpejtësi të caktuar nga forma farmaceutike, pas përthithjes dhe arritjes së vendit të veprimit"
+    ],
+    "correct": 3,
+    "explanation": "Biodisponibiliteti përfshin çlirimin, përthithjen dhe arritjen në vendin e veprimit."
+  },
+  {
+    "id": "farmaci-biofarmaci-136",
+    "question": "Cili nga faktorët e mëposhtëm ka më shumë ndikim mbi përthithjen e një formëdoze orale nga trakti gastrointestinal?",
+    "answers": [
+      "Ndryshimi i pH-it përgjatë traktit gastrointestinal",
+      "Kalimi i ngadalshëm përmes ezofagut",
+      "Sipërfaqja përthithëse e kolonit",
+      "Sipërfaqja e kavitetit oral"
+    ],
+    "correct": 0,
+    "explanation": "Ndryshimi i pH-it përcakton jonizimin dhe përthithjen."
+  },
+  {
+    "id": "farmaci-biofarmaci-137",
+    "question": "Cili nga pohimet e mëposhtëm lidhur me ekskretimin është i gabuar?",
+    "answers": [
+      "Organe të tjera përveç veshkës mund të marrin pjesë në ekskretimin e barit",
+      "Dalja e barit në qumështin e gjirit nuk quhet proçes ekskretimi",
+      "Vlera e klirensit përbën një karakteristikë të ekskretimit",
+      "Vlera e klirensit renal jep informacione lidhur me funksionimin e veshkës"
+    ],
+    "correct": 1,
+    "explanation": "Kalimi në qumësht është ekskretim."
+  },
+  {
+    "id": "farmaci-biofarmaci-138",
+    "question": "Cili nga pohimet e mëposhtëm lidhur me proçesin e shpërndarjes së barit është i saktë?",
+    "answers": [
+      "Shpërndarja e barit ndodh gjithnjë përpara çlirimit nga forma farmaceutike",
+      "Shpërndarja është një proçes që tregon se sa ka arritur bari në qarkullimin sistemik",
+      "Shpërndarja është një proçes që varet nga shkalla dhe shpejtësia e perfuzimit të indeve dhe organeve me gjak",
+      "Përqendrimi i barit në fund të proçesit të shpërndarjes është i njëjtë kudo në të gjithë organizmin"
+    ],
+    "correct": 2,
+    "explanation": "Shpërndarja varet nga perfuzioni i indeve."
+  },
+  {
+    "id": "farmaci-biofarmaci-139",
+    "question": "Cila nga zonat e traktit gastrointestinal ka pH>8?",
+    "answers": [
+      "Stomaku",
+      "Duodeni",
+      "Kaviteti oral",
+      "Jejunumi"
+    ],
+    "correct": 3,
+    "explanation": "Pjesa distale e zorrës së hollë arrin pH mbi 8."
+  },
+  {
+    "id": "farmaci-biofarmaci-140",
+    "question": "Cili nga faktorët fiziologjik të mëposhtëm nuk ndikon dukshëm mbi përgjigjen biologjike të barit në një të rritur të shëndetshëm?",
+    "answers": [
+      "Vetitë lipofile apo hidrofile të barit",
+      "Shpejtësia e zbrazjes gastrike",
+      "Efekti i kalimit fillestar (first pass)",
+      "Gjendja fizke në përgjithësi"
+    ],
+    "correct": 0,
+    "explanation": "Lipofilia është veti e barit, jo faktor fiziologjik."
+  },
+  {
+    "id": "farmaci-biofarmaci-141",
+    "question": "Cili nga përkufizimet e mëposhtëm i përket indeksit terapeutik (dritares terapeutike) të një bari?",
+    "answers": [
+      "Diferenca mes dozës toksike dhe dozës efektive",
+      "Diferenca mes barit të biotransformuar pas efektit të kalimit fillestar dhe sasisë totale të barit",
+      "Diferenca mes përqendrimit fillestar plazmatik dhe klirensit të barit",
+      "Diferenca mes dozës së administruar dhe përqendrimit plazmatik të barit"
+    ],
+    "correct": 0,
+    "explanation": "Indeksi terapeutik është largësia mes dozës toksike dhe asaj efektive."
+  },
+  {
+    "id": "farmaci-biofarmaci-142",
+    "question": "Cili/cilët nga parametrat e mëposhtëm nevojitet për të vërtetuar bioekuivalencën mes dy përgatesave?",
+    "answers": [
+      "Klirensi i përgjithshëm",
+      "Cmax",
+      "tmax",
+      "SNL (AUC), Cmax dhe tmax"
+    ],
+    "correct": 3,
+    "explanation": "Kërkohen AUC, Cmax dhe tmax."
+  },
+  {
+    "id": "farmaci-biofarmaci-143",
+    "question": "Cili nga pohimet e mëposhtëm lidhur me regjimet shumëdozëshe të administrimit është i saktë?",
+    "answers": [
+      "Kur aplikohen doza shumëfishe, luhatja e përqendrimeve plazmatike nuk duhet të kalojë vlerën 5%",
+      "Komplianca e pacientit rritet nga zgjatja e intervalit kohor ndërmjet marrjes së dozave",
+      "Doza e parë në çdo regjim shumëdozësh merret e lartë në vlerë, pasuar nga dozat e tjera më të ulëta",
+      "Në rast të harrimit të një doze në një regjim shumëdozësh, nuk ka ndryshime në efektin terapeutik"
+    ],
+    "correct": 1,
+    "explanation": "Intervale më të gjata e përmirësojnë kompliancën."
+  },
+  {
+    "id": "farmaci-biofarmaci-144",
+    "question": "Cili nga pohimet e mëposhtëm lidhur me jonizimin e barit është i saktë?",
+    "answers": [
+      "Jonizimi i barit luan vetëm një rol të vogël në efektin e barit",
+      "Forma e pajonizuar e barit kalon më thjesht përmes membranave qelizore në sajë të karakterit lipofil të këtyre të fundit",
+      "Shkalla e jonizmit të barit është e pavarur nga pH-i i mjedisit ku bari ndodhet",
+      "Shkalla e jonizimit varet në radhë të parë nga përmasat e molekulës së barit"
+    ],
+    "correct": 1,
+    "explanation": "Forma e pajonizuar kalon më lehtë membranat lipidike."
+  },
+  {
+    "id": "farmaci-biofarmaci-145",
+    "question": "Cili nga proçeset e mëposhtme është një proçes eleminues i barit nga organizmi?",
+    "answers": [
+      "Çlirimi i barit nga forma farmaceutike",
+      "Biotransformimi i barit në metabolit inaktiv",
+      "Përthithja e barit në qarkullimin sistemik",
+      "Grumbullimi i barit lipofil në indin yndyror"
+    ],
+    "correct": 1,
+    "explanation": "Biotransformimi është proces eliminimi."
+  },
+  {
+    "id": "farmaci-biofarmaci-146",
+    "question": "Cilët janë proçeset farmakokinetike që pëson bari në organizëm pas administrimit intravenoz?",
+    "answers": [
+      "Përthithje, shpërndarje, biotransformim, ekskretim",
+      "Përthithje, shpërndarje, ekskretim",
+      "Përthithje, shpërndarje, biotransformim",
+      "Shpërndarje, biotransformim, ekskretim"
+    ],
+    "correct": 3,
+    "explanation": "Pas administrimit intravenoz nuk ka fazë përthithjeje."
+  },
+  {
+    "id": "farmaci-biofarmaci-147",
+    "question": "Cili nga pohimet e mëposhtëm është i saktë në momentin kur është arritur tmax pas një administrimi oral?",
+    "answers": [
+      "Në këtë kohë shpejtësia e përthithjes është e barabartë me shpejtësinë e eleminimit",
+      "Në këtë kohë shpejtësia e përthithjes është më e ulët se shpejtësia e eleminimit",
+      "Në këtë kohë shpejtësia e eleminimit është më e ulët se shpejtësia e përthithjes",
+      "Që nga ky moment konstantja e përthithjes vjen duke u rritur"
+    ],
+    "correct": 0,
+    "explanation": "Te tmax shpejtësia e përthithjes barazon atë të eliminimit."
+  },
+  {
+    "id": "farmaci-biofarmaci-148",
+    "question": "Njësia e konstantes së përthithjes së barit gjatë administrimit oral (ka ose kp) është:",
+    "answers": [
+      "L",
+      "Mg/ml",
+      "Orë -1",
+      "Ml/orë"
+    ],
+    "correct": 2,
+    "explanation": "Konstantja matet në orë⁻¹."
+  },
+  {
+    "id": "farmaci-biofarmaci-149",
+    "question": "Këmbimin e një bari me një bar tjetër të së njëjtës klasë farmakologjike mund t'a bëjë vetëm:",
+    "answers": [
+      "Mjeku",
+      "Farmacisti",
+      "Infermieri",
+      "Mamia"
+    ],
+    "correct": 0,
+    "explanation": "Këmbimi terapeutik është kompetencë e mjekut."
+  },
+  {
+    "id": "farmaci-biofarmaci-150",
+    "question": "Cila nga rrugët e mëposhtme të administrimit nuk konsiderohet \"invazive\"?",
+    "answers": [
+      "Intramuskulare (në muskul)",
+      "Sublinguale (nën gjuhë)",
+      "Subkutane (nën lëkurë)",
+      "Intravenoze (në venë)"
+    ],
+    "correct": 1,
+    "explanation": "Rruga sublinguale nuk e shpon lëkurën."
+  }
+]

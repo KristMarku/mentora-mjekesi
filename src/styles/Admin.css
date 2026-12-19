@@ -1,5 +1,5 @@
 .adminOverlay { position:fixed; inset:0; z-index:30; display:grid; place-items:center; padding:18px; background:rgba(13,18,32,.58); }
-.adminOverlay--page { position:relative; min-height:100svh; box-sizing:border-box; z-index:1; padding:24px; background:var(--page-bg); }
+.adminOverlay--page { position:relative; min-height:100svh; box-sizing:border-box; z-index:1; padding:24px; background:var(--page-gradient); }
 .adminOverlay--page .adminPanel { width:min(100%,1000px); max-height:none; min-height:min(70vh,760px); }
 .adminPanel { width:min(100%,760px); max-height:min(85vh,780px); overflow:auto; padding:26px; border:1px solid var(--border); border-radius:16px; color:var(--ink); background:var(--surface); box-shadow:var(--shadow); }
 .adminHeader { display:flex; justify-content:space-between; align-items:flex-start; gap:16px; }

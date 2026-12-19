@@ -1,0 +1,578 @@
+[
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-001",
+    "question": "Trajtimi me Metronidazol është trajtimi i parapëlqyer për:",
+    "answers": [
+      "Gingivitin ulceronekrotik",
+      "Gingivitin destruktiv",
+      "Gingivitin juvenil",
+      "Gingivitin kronik"
+    ],
+    "correct": 0,
+    "explanation": "Metronidazoli vepron mbi anaerobët e florës fuzospiroketale të gingivitit ulceronekrotik."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-002",
+    "question": "Gingiviti ulceronekrotik shfaqet më shumë në moshat:",
+    "answers": [
+      "Deri 20 vjeç",
+      "Mbi 50 vjeç",
+      "30-40 vjeç",
+      "20-30 vjeç"
+    ],
+    "correct": 3,
+    "explanation": "Gingiviti ulceronekrotik prek më shpesh të rinjtë 20–30 vjeç (stres, duhan, higjienë e dobët)."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-003",
+    "question": "Një kapsulë Acyclovir përmban:",
+    "answers": [
+      "600 mg",
+      "325 mg",
+      "200 mg",
+      "675 mg"
+    ],
+    "correct": 2,
+    "explanation": "Kapsula/tableta standarde e aciklovirit është 200 mg."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-004",
+    "question": "Nisorali në trajtimin e kandidozave orale përdoret zakonisht në dozat:",
+    "answers": [
+      "1 g në ditë",
+      "400 mg në ditë",
+      "600 mg në ditë",
+      "200 mg në ditë"
+    ],
+    "correct": 3,
+    "explanation": "Ketokonazoli (Nizoral) jepet zakonisht 200 mg në ditë."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-005",
+    "question": "Fungilina është emri tregtar i:",
+    "answers": [
+      "Nistatinës",
+      "Amfotericinës B",
+      "Ankotilit",
+      "Klotrimasolit"
+    ],
+    "correct": 1,
+    "explanation": "Fungilina është amfotericina B."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-006",
+    "question": "Paradontiti agresiv (juvenil):",
+    "answers": [
+      "Nuk gjendet asnjëherë në disa pjestarë të një familjeje",
+      "Prek vetëm pacientët me mungesë të higjenës së gojës",
+      "Mund të vërehet në pacientë me higjenë të mirë të gojës",
+      "Nuk shoqërohet me detruksion të kockës alveolare"
+    ],
+    "correct": 2,
+    "explanation": "Paradontiti agresiv mund të shfaqet edhe me higjienë të mirë, sepse lidhet me patogjenë specifikë dhe predispozitë."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-007",
+    "question": "Në përbërje të florës mikrobike shkaktare të gingivitit akut ulçero-nekrotik mbizotëron:",
+    "answers": [
+      "Streptococcus mutans",
+      "Streptococcus beta-hemolitik",
+      "Simbioza fuzospiroketale",
+      "Staphilococcus aureus"
+    ],
+    "correct": 2,
+    "explanation": "Mbizotëron simbioza fuzospiroketale (Fusobacterium dhe spiroketa)."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-008",
+    "question": "Karakteristika kryesore e paraqitjes klinike të gingivostomatitit herpetik primar është shfaqja:",
+    "answers": [
+      "E bulave në dyshemenë e gojës",
+      "E ulçeracionëve në mukozën e faringut",
+      "E nëuropatisë post-herpetike",
+      "E ulçerave/erozionëve multiple në gingivën e ngjitur dhe zona të tjera të mukozës orale"
+    ],
+    "correct": 3,
+    "explanation": "Gingivostomatiti herpetik primar jep ulçera/erozione të shumta në gingivën e ngjitur dhe mukozë."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-009",
+    "question": "Trajtimi i lezioneve orale simptomatike të liken planus fillon me:",
+    "answers": [
+      "Ciklofosfamid",
+      "Salazopirinë",
+      "Kortikosteroidë topikale dhe antimykotikë",
+      "Amoksicilinë"
+    ],
+    "correct": 2,
+    "explanation": "Liken planusi simptomatik trajtohet fillimisht me kortikosteroidë topikalë, shpesh me antimykotik."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-010",
+    "question": "Eritoplakia është një:",
+    "answers": [
+      "Formë e liken planus eroziv",
+      "Variant anatomik",
+      "Formë alergjie",
+      "Lezion oral me ngjyrë të kuqe me ndryshime displazike"
+    ],
+    "correct": 3,
+    "explanation": "Eritroplakia është lezion i kuq me ndryshime displazike dhe potencial të lartë malinj."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-011",
+    "question": "Keiliti aktinik vërehet më tëpër në:",
+    "answers": [
+      "Pacientët me anëmi ferrodefiçitare",
+      "Pacientët me lichen planus oral",
+      "Femrat që përdorin buzëkuq",
+      "Personat që punojnë në ambjentë të jashtme me diell (marinarë, bujq)"
+    ],
+    "correct": 3,
+    "explanation": "Keiliti aktinik vjen nga ekspozimi kronik ndaj diellit."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-012",
+    "question": "Qelizat \"target\" (shënjestër) në infeksionin me virusin HIV janë:",
+    "answers": [
+      "Limfocitet CD4+",
+      "Eosinofilet",
+      "Neutrofilet",
+      "Limfocitet CD8+"
+    ],
+    "correct": 0,
+    "explanation": "HIV sulmon limfocitet CD4+."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-013",
+    "question": "Përdorimi i antibiotikëve është pjesë e domosdoshme e planit të trajtimit të:",
+    "answers": [
+      "Gingivitit nga pllaka bakteriale",
+      "Gingivitit ulçero-nekrotik me prekje të gjendjes së përgjithshme",
+      "Paradontopatisë së thellë",
+      "Leukoplakisë"
+    ],
+    "correct": 1,
+    "explanation": "Antibiotikët nevojiten kur gingiviti ulçero-nekrotik prek gjendjen e përgjithshme (temperaturë, limfadenopati)."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-014",
+    "question": "Shpëlarja e gojës me me klorheksidinë mund të shkaktojë:",
+    "answers": [
+      "Temperaturë",
+      "Ngjyrim të dhëmbëve",
+      "Zmadhim të gjendrave limfatike submandibulare",
+      "Të vjella dhe diarre"
+    ],
+    "correct": 1,
+    "explanation": "Klorheksidina ngjyros dhëmbët dhe gjuhën."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-015",
+    "question": "Lingua villosa i detyrohet zgjatjes së:",
+    "answers": [
+      "Papilave filiforme",
+      "Papilave fungiforme",
+      "Papilave foliatë",
+      "Papilave circumvallatae"
+    ],
+    "correct": 0,
+    "explanation": "Gjuha me qime vjen nga zgjatja e papilave filiforme."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-016",
+    "question": "Stomatiti protetik kandidozik mund të mjekohet me:",
+    "answers": [
+      "Nistatinë per os",
+      "Nistatinë topikal",
+      "Kortizonikë",
+      "Antibiotikë"
+    ],
+    "correct": 1,
+    "explanation": "Stomatiti protetik kandidozik trajtohet me nistatinë topikale (dhe higjienë të protezës)."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-017",
+    "question": "Aftet rekurrente:",
+    "answers": [
+      "Shoqërohen me dhimbje",
+      "Shoqërohen me temperaturë të lartë",
+      "Paraprihen nga vezikula orale",
+      "Hasen më shpesh në moshën mbi 40 vjeç"
+    ],
+    "correct": 0,
+    "explanation": "Aftet rekurrente janë të dhimbshme."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-018",
+    "question": "Klorheksidina xhel përmban:",
+    "answers": [
+      "0.12 % klorheksidinë",
+      "10%",
+      "4.2%",
+      "2%"
+    ],
+    "correct": 3,
+    "explanation": "Xheli i klorheksidinës zakonisht është 1–2% (opsioni 2%)."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-019",
+    "question": "Grupi i tetraciklinave është mjekim i parapëlqyer për:",
+    "answers": [
+      "Gingivitin hipertrofik",
+      "Paradontitin juvenil",
+      "Gingivitin ulceroz",
+      "Paradontitin kronik"
+    ],
+    "correct": 1,
+    "explanation": "Tetraciklinat veprojnë mirë mbi A. actinomycetemcomitans në paradontitin juvenil."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-020",
+    "question": "Gingiviti herpetik që shfaqet edhe me manifestime genitale shkaktohet nga:",
+    "answers": [
+      "Virus herpes simplex tipi I",
+      "Coxackie A 16",
+      "Virus herpes simplex tipi II",
+      "Coxackie A 5"
+    ],
+    "correct": 2,
+    "explanation": "HSV tip II lidhet me lezionet genitale."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-021",
+    "question": "Pemfigus vulgaris është",
+    "answers": [
+      "Sëmundje virusale",
+      "Sëmundje bakteriale",
+      "Me natyrë të panjohur",
+      "Sëmundje autoimune"
+    ],
+    "correct": 3,
+    "explanation": "Pemfigusi vulgar është sëmundje autoimune (antitrupa ndaj desmogleinës)."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-022",
+    "question": "Morbus Behxhet është përshkruar për herë të pare në vitin:",
+    "answers": [
+      "1923",
+      "1934",
+      "1940",
+      "1937"
+    ],
+    "correct": 3,
+    "explanation": "Behçet e përshkroi sëmundjen në 1937."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-023",
+    "question": "Operacion me lembo muko-periostale bëhen në xhepa paradontale me thellësi:",
+    "answers": [
+      "Mbi 6mm",
+      "Deri 3mm",
+      "Deri 4mm",
+      "Deri 2mm"
+    ],
+    "correct": 0,
+    "explanation": "Operacionet me lembo indikohen në xhepa mbi 6 mm."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-024",
+    "question": "Kanceri intraoral mund të manifestohet klinikisht:",
+    "answers": [
+      "Vetëm në pacientët duhanpirës",
+      "Me lezione buloze e më pas erozive",
+      "Vetëm në formën ulçerative",
+      "Si ulçeracion dhe/ose tumefaksion dhe/ose lezion të kuq dhe/ose lezion të bardhë"
+    ],
+    "correct": 3,
+    "explanation": "Kanceri oral mund të shfaqet si ulçerë, tumefaksion, lezion i kuq ose i bardhë."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-025",
+    "question": "Sindroma Behçet karakterizohet nga:",
+    "answers": [
+      "Ulçera orale me strie likenide dhe papula kutane",
+      "Ulçera orale dhe bula kutanë",
+      "Afte orale, ulçera genitale, uveit dhe eritema nodosum",
+      "Pllaka të kuqe në mukozën orale"
+    ],
+    "correct": 2,
+    "explanation": "Behçet: afte orale, ulçera genitale, uveit dhe eritemë nodoze."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-026",
+    "question": "Në rastin e një pacienti me leukoplaki:",
+    "answers": [
+      "Lezioni trajtohet me gargarë me klorheksidinë",
+      "Nuk kryhet biopsi, mjafton mbajtja e lezionit nën observim",
+      "Është e nevojshme kryerja e biopsisë dhe ekzaminimi histopatologjik",
+      "Lezioni trajtohet me antibiotikë"
+    ],
+    "correct": 2,
+    "explanation": "Leukoplakia kërkon biopsi dhe ekzaminim histopatologjik."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-027",
+    "question": "Paciente femër 58 vjeçare, paraqitet me ulçeracione në gojë dhe diagnostikohet me Pemfigoid të membranave mukoze (cikatricial). Është e rëndësishme që pacientën ta referoni për një kontroll tek:",
+    "answers": [
+      "Kardiologu",
+      "Okulisti",
+      "Ortopedi",
+      "Kirurgu i përgjithshëm"
+    ],
+    "correct": 1,
+    "explanation": "Pemfigoidi i membranave mukoze prek konjunktivën dhe rrezikon shikimin, prandaj referohet te okulisti."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-028",
+    "question": "Hiperplazi gingivare mund të japë:",
+    "answers": [
+      "Paracetamoli",
+      "Metronidazoli",
+      "Amoksicilina",
+      "Nifedipina"
+    ],
+    "correct": 3,
+    "explanation": "Nifedipina (bllokues i kanaleve të kalciumit) shkakton hiperplazi gingivale."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-029",
+    "question": "Femër 50 vjeçe, paraqitet me ndjesi djegie të gingivave, të shtuar nga ngacmues mekanikë dhe kimikë. Në ekzaminim intraoral shihen zona të gingivës së ngjitur me ngjyrë të kuqe të ndezur e të shkëlqyeshme. Mund të dyshohet për:",
+    "answers": [
+      "Gingivit ulçero-nekrotik",
+      "Paradontit",
+      "Gingivit nga pllaka bakteriale",
+      "Gingivit deskuamativ"
+    ],
+    "correct": 3,
+    "explanation": "Gingiva e kuqe, e shkëlqyeshme dhe me djegie te gruaja e moshës së mesme sugjeron gingivit deskuamativ."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-030",
+    "question": "Mashkull 24 vjeç, HIV+, paraqitet me dhimbje dhe hemoragji nga gingivat shkaktuar nga ngacmues, si dhe halitosis. Në ekzaminim intraoral shihet ulçeracion dhe dekapitim i majave të papilave. Mund të dyshohet për:",
+    "answers": [
+      "Gingivit ulçero-nekrotik",
+      "Gingivit nga pllaka bakteriale",
+      "Gingivit deskuamativ",
+      "Gingivostomat herpetik primar"
+    ],
+    "correct": 0,
+    "explanation": "Dhimbja, hemorragjia, halitoza dhe dekapitimi i papilave te HIV+ janë tipike për gingivitin ulçero-nekrotik."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-031",
+    "question": "Pllaka bakteriale në ditët e para të formimit të saj:",
+    "answers": [
+      "Përmban afërsisht të njëjtin numër bakteresh Gram+ sa Gram-",
+      "Përmban më shumë baktere Gram -",
+      "Përmban më shumë baktere Gram +",
+      "Nuk përmban baktere"
+    ],
+    "correct": 2,
+    "explanation": "Pllaka e re mbizotërohet nga kokët Gram+."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-032",
+    "question": "Vezikula të vendosura përgjatë një dege të nervit V kranial janë shenjë e:",
+    "answers": [
+      "Eritemes poliforme",
+      "Herpes zoster",
+      "Gingivostomatitit herpetik primar",
+      "Pemfigus vulgaris"
+    ],
+    "correct": 1,
+    "explanation": "Vezikulat përgjatë një dege të trigeminalit janë herpes zoster."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-033",
+    "question": "Eritema multiforme mund të paraqitet në gojë me:",
+    "answers": [
+      "Ulçeracionë të mukozës orale",
+      "Ulçeracionë në trajtë të kratëri të papilave interdentare",
+      "Pllaka të bardha hiperkeratotike",
+      "Nuk shoqërohet me asnjë lezion në gojë"
+    ],
+    "correct": 0,
+    "explanation": "Eritema multiforme jep ulçeracione të mukozës orale dhe krusta në buzë."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-034",
+    "question": "Cili nga mikroorganizmat e mëposhtëm mendohet se shkakton paradontitin juvenil:",
+    "answers": [
+      "Streptokoku mutans",
+      "Bacili actinomycetëmcomitans",
+      "Simbiosa fuzo spiroketale",
+      "Treponema microdentium"
+    ],
+    "correct": 1,
+    "explanation": "Paradontiti juvenil lidhet me Actinobacillus actinomycetemcomitans."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-035",
+    "question": "Qelizat e Tzankut janë tipike për:",
+    "answers": [
+      "Dermatitin herpetiform",
+      "Morbus Behxhet",
+      "Eritemen polimorfe",
+      "Pemfigus vulgaris"
+    ],
+    "correct": 3,
+    "explanation": "Qelizat akantolitike Tzanck janë tipike për pemfigusin vulgar."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-036",
+    "question": "Herpangina dallohet nga gingivostomatiti herpetik primar (GSH) sepse:",
+    "answers": [
+      "Vezikulat janë të vendosura më posterior se në GSH",
+      "Temperatura është zakonisht më e lartë se në GSH",
+      "Vezikulat orale janë më të mëdha se në GSH",
+      "Prek moshat e rritura"
+    ],
+    "correct": 0,
+    "explanation": "Në herpanginë vezikulat janë në pjesën e pasme (qiellza e butë, faringu), pa gingivit."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-037",
+    "question": "Gingiviti hiperplasik vërehet:",
+    "answers": [
+      "Pas moshes 60 vjeç",
+      "Pas marrjes së penicilinës",
+      "Pas marrjes së hipoglicemikëve",
+      "Në moshën e pubertetit dhe gjatë shtatzanisë"
+    ],
+    "correct": 3,
+    "explanation": "Gingiviti hiperplazik shoqërohet me ndryshimet hormonale (puberteti, shtatzënia)."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-038",
+    "question": "Epulisi gravidar ka prirje:",
+    "answers": [
+      "Të transformohet në tumor malinj",
+      "Të zvogëlohet deri zhduket para lindjes",
+      "Të zmadhohet gjatë shtatzanisë, por të zvogëlohet deri zhduket spontanisht pas lindjes",
+      "Të shoqërohet me destruksion të shpejtë të kockës alveolare"
+    ],
+    "correct": 2,
+    "explanation": "Epulisi gravidar rritet në shtatzëni dhe regredon pas lindjes."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-039",
+    "question": "Që të vendoset diagnoza e paradontitit kronik nevojitet domosdoshmërisht prania e:",
+    "answers": [
+      "Fistulës",
+      "Lëvizshmërisë së dhëmbëve",
+      "Dhimbjes së gingivave",
+      "Xhepit paradontal"
+    ],
+    "correct": 3,
+    "explanation": "Diagnoza e paradontitit kronik kërkon xhepin paradontal (humbje lidhjeje)."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-040",
+    "question": "Guri subgingivar:",
+    "answers": [
+      "Lokalizohet më shpesh në afërsi të derdhjeve të duktuseve salivarë",
+      "Është kalçifikim i pllakës bakteriale paraekzisituese",
+      "Ka ngjyrë më të çelët se guri supragingivar",
+      "Është më pak i aderuar me sipërfaqen e dhëmbit se guri supragingivar"
+    ],
+    "correct": 1,
+    "explanation": "Guri subgingival është kalcifikim i pllakës subgingivale paraekzistuese."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-041",
+    "question": "Për trajtimin e stomatitit protetik kandidozik përdoret:",
+    "answers": [
+      "Aciklovir",
+      "Nistatinë topikal",
+      "Amoxicilinë",
+      "Griseofulvinë"
+    ],
+    "correct": 1,
+    "explanation": "Stomatiti protetik kandidozik trajtohet me nistatinë topikale."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-042",
+    "question": "Papilat foliate:",
+    "answers": [
+      "Gjenden në sipërfaqen ventrale të gjuhës",
+      "Gjenden në sipërfaqen laterale të gjuhës",
+      "Formojnë trajtën e shkronjës V në sipërfaqen dorsale të gjuhës",
+      "Janë 15 në numër dhe gjenden në majën e gjuhës"
+    ],
+    "correct": 1,
+    "explanation": "Papilat foliate ndodhen në anët laterale të gjuhës."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-043",
+    "question": "Diagnoza e afteve rekurrentë bazohet zakonisht në:",
+    "answers": [
+      "Aspektët histopatologjike",
+      "Paraqitjen klinike",
+      "Ekzaminimet laboratorike",
+      "Ekzaminimet radiologjike"
+    ],
+    "correct": 1,
+    "explanation": "Aftet rekurrente diagnostikohen klinikisht."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-044",
+    "question": "Një lezion i mukozës së gojës që nuk zhduket në mënyrë spontane brenda 15 ditëve:",
+    "answers": [
+      "Duhet mbajtur nën kontroll çdo tre muaj",
+      "Duhet mbajtur nën kontroll çdo muaj",
+      "Duhet dyshuar për kancer oral dhe pacienti duhet dërguar për referim tek specialist përkatës",
+      "Duhet trajtuar me anti-inflamatorë"
+    ],
+    "correct": 2,
+    "explanation": "Lezioni që nuk shërohet brenda 2 javësh duhet dyshuar për malinjitet dhe referuar."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-045",
+    "question": "Papilat circumvallatë:",
+    "answers": [
+      "Gjenden në sipërfaqen dorsale të gjuhës",
+      "Janë dy në numër",
+      "Gjenden në sipërfaqet anësore të gjuhës",
+      "Gjenden në sipërfaqen ventrale të gjuhës"
+    ],
+    "correct": 0,
+    "explanation": "Papilat cirkumvalate janë në sipërfaqen dorsale, në formë V-je para sulkusit terminal."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-046",
+    "question": "Faktor predispozues për paradontopati është:",
+    "answers": [
+      "Higjena e mirë e gojës",
+      "Hipertënsioni arterial",
+      "Anemia ferrodeficitare",
+      "Diabeti mellitus"
+    ],
+    "correct": 3,
+    "explanation": "Diabeti mellitus është faktor predispozues për paradontopati."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-047",
+    "question": "Gjerësia e ligamentit periodontal është:",
+    "answers": [
+      "0.2-0.4mm",
+      "0.1-0.2mm",
+      "0.4-0.6mm",
+      "1-2mm"
+    ],
+    "correct": 0,
+    "explanation": "Ligamenti periodontal ka rreth 0.2–0.4 mm gjerësi."
+  },
+  {
+    "id": "stomatologji-semundje-mukozes-gojes-048",
+    "question": "Lezione prekanceroze (me potencial malinjizimi) janë:",
+    "answers": [
+      "Herpes labialis",
+      "Aftet rekurrentë",
+      "Kandidoza akute pseudomembranoze",
+      "Eritroplakia"
+    ],
+    "correct": 3,
+    "explanation": "Eritroplakia është lezioni me potencial më të lartë malinjizimi."
+  }
+]

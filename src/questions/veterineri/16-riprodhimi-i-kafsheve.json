@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-001",
+    "question": "Cili nga hormonet e mëposhtëm prodhohet nga Hipotalamusi?",
+    "answers": [
+      "Hormoni Luteinizuës",
+      "Hormoni PGF 2- α",
+      "Hormoni Oksitocinë",
+      "Hormoni Tiroksinë"
+    ],
+    "correct": 2,
+    "explanation": "Oksitocina sintetizohet në bërthamat e hipotalamusit dhe ruhet e çlirohet nga neurohipofiza."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-002",
+    "question": "Cili nga hormonet e mëposhtëm prodhohet nga Adenohipofiza?",
+    "answers": [
+      "17 β- Estradioli",
+      "Prolaktina",
+      "Testosteroni",
+      "Relaksina"
+    ],
+    "correct": 1,
+    "explanation": "Prolaktina prodhohet nga qelizat laktotrope të adenohipofizës dhe nxit laktogjenezën."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-003",
+    "question": "Cili nga hormone e mëposhtëm prodhohet nga endometra (mitra) e lopës ciklike?",
+    "answers": [
+      "Hormoni folikulostimulues",
+      "Hormoni PGF 2- α",
+      "Hormoni Melatoninë",
+      "Hormoni Somatotrop"
+    ],
+    "correct": 1,
+    "explanation": "Endometra e lopës ciklike prodhon PGF2-alfa, e cila shkakton luteolizën e trupit të verdhë në fund të ciklit."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-004",
+    "question": "Cili nga hormonet e mëposhtëm nxit maturimin dhe çarjen e folikulës së grafit?",
+    "answers": [
+      "Hormoni Luteinizus",
+      "17 α- Estardioli",
+      "Progesteroni",
+      "Insulina"
+    ],
+    "correct": 0,
+    "explanation": "Pikun e hormonit luteinizues ndjek maturimi përfundimtar dhe çarja e folikulës së Grafit, pra ovulimi."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-005",
+    "question": "Cilin nga hormonet prodhohet nga trupi i verdhë?",
+    "answers": [
+      "Prolaktina",
+      "17 α- Estardioli",
+      "Progesteroni",
+      "PGF 2- α"
+    ],
+    "correct": 2,
+    "explanation": "Trupi i verdhë prodhon progesteron, i cili përgatit endometrën dhe mban barrsmërinë."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-006",
+    "question": "Cili nga hormonet e mëposhtëm prodhohet nga Folikula e Grafit?",
+    "answers": [
+      "Progesteroni",
+      "Prostaglandina F2- α",
+      "Estradioli",
+      "Hormoni Folikulo-Stimuluës"
+    ],
+    "correct": 2,
+    "explanation": "Qelizat granuloze të folikulës së Grafit prodhojnë estradiol, përgjegjës për shenjat e afshit."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-007",
+    "question": "Sa zgjat mesatarisht afshi në lopë?",
+    "answers": [
+      "6 orë",
+      "18 orë",
+      "30 orë",
+      "36 orë"
+    ],
+    "correct": 1,
+    "explanation": "Afshi te lopa zgjat mesatarisht rreth 18 orë, me variacion 12-24 orë."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-008",
+    "question": "Kur ndodh ovulimi në lopë?",
+    "answers": [
+      "Rreth 6 orë pas fillimit të afshit",
+      "Rreth 12 orë pas fillimit të afshit",
+      "Rreth 12 orë pas mbarimit të afshit",
+      "Rreth 24 orë pas fillimit të afshit"
+    ],
+    "correct": 2,
+    "explanation": "Ovulimi te lopa ndodh rreth 12 orë pas përfundimit të afshit, pra rreth 30 orë nga fillimi i tij."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-009",
+    "question": "Me cilin nga hormonet e mëposhtme bëhet sinkronizimi i afshit në lopë me prani të trupit të verdhë në vezore?",
+    "answers": [
+      "Duke përdorur Progesteron",
+      "Duke përdorur Oksitocinë",
+      "Duke përdorur Serumin e Palave Barrëse (SPB)",
+      "Duke përdorur Prostaglandinë F2-α"
+    ],
+    "correct": 3,
+    "explanation": "Kur ka trup të verdhë funksional, PGF2-alfa e shkatërron atë dhe sjell afsh brenda 2-4 ditësh."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-010",
+    "question": "Cili nga kombinimet e mëposhtme përdoret për nxitjen e aktivitetit ovarik në lopë?",
+    "answers": [
+      "Gn-RH + Progesteron",
+      "Prostaglandinë F2-α + Progesteron",
+      "Prolaktinë + Progesteron",
+      "Oksitocinë + Progesteron"
+    ],
+    "correct": 0,
+    "explanation": "Kombinimi Gn-RH + progesteron rivendos aktivitetin ovarik te lopët anestrale, duke nxitur valën folikulare dhe duke zëvendësuar fazën luteale."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-011",
+    "question": "Cili nga kombinimet e mëposhtme përdoret për sinkronizimin e afshit dhe ovulimit në lopë?",
+    "answers": [
+      "Gn-RH + Progresteron + Prostoglandinë F2- α + Prolaktinë",
+      "Gn-RH + Progresteron + Prostoglandinë F2- α + Estradiol",
+      "Gn-RH + Progresteron + Prostoglandinë F2- α + Gn-RH",
+      "Gn-RH + Progresteron + Prostoglandinë F2- α + Melatoninë"
+    ],
+    "correct": 2,
+    "explanation": "Protokolli Ovsynch i plotë është Gn-RH - progesteron - PGF2-alfa - Gn-RH, ku Gn-RH i dytë sinkronizon ovulimin."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-012",
+    "question": "Cili nga hormonet e mëposhtme përdoret për superovulimin në lopë?",
+    "answers": [
+      "Hormoni luteinizues (HL)",
+      "Prostoglandina F2-α (PGF 2-α)",
+      "Progesteroni (P4)",
+      "Serumi i Pelave Barrëse (SPB)"
+    ],
+    "correct": 3,
+    "explanation": "Serumi i pelave barrëse (eCG/PMSG) ka veprim të zgjatur FSH-like, prandaj përdoret për superovulim."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-013",
+    "question": "Cili nga hormonet e mëposhtme përdoret krahas inseminimit artificial në lopë?",
+    "answers": [
+      "Prostoglandinë F2-α",
+      "Hormonin Gn-RH",
+      "17 β Estradiolin",
+      "Relaksinë"
+    ],
+    "correct": 1,
+    "explanation": "Gn-RH jepet në momentin e inseminimit për të siguruar pikun e LH dhe ovulimin në kohë."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-014",
+    "question": "Në cilën pjesë të traktit gjenital hidhet materiali biologjik gjatë inseminimit artificial në lopë?",
+    "answers": [
+      "Në fundin e vaginës",
+      "Në qafën e mitrës",
+      "Në trupin e mitrës",
+      "Në bririn e mitrës"
+    ],
+    "correct": 2,
+    "explanation": "Materiali gjenetik depozitohet në trupin e mitrës, menjëherë pas qafës, që sperma të shpërndahet njëlloj në të dy brirët."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-015",
+    "question": "Sa duhet të jetë temperatura e shkrirjës së materialit gjenetik pas nxjerrjes nga kontenjeri (IA lopë)?",
+    "answers": [
+      "150 C",
+      "250 C",
+      "270 C",
+      "370 C"
+    ],
+    "correct": 3,
+    "explanation": "Shkrirja kryhet në ujë me temperaturë 37°C, e njëjtë me temperaturën e trupit."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-016",
+    "question": "Sa duhet të jetë koha e shkrirjes së materialit gjenetik pas nxjerrjes nga kontenjeri (IA lopë)?",
+    "answers": [
+      "10 - 40 sekonda",
+      "40 - 60 sekonda",
+      "60 - 120 sekonda",
+      "120 – 180 sekonda"
+    ],
+    "correct": 0,
+    "explanation": "Koha e shkrirjes në 37°C është e shkurtër, rreth 10-40 sekonda; zgjatja e saj dëmton membranën e spermatozoidëve."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-017",
+    "question": "Pas sa minutash rritet shkalla e fertilitetit kur materiali gjenetik depozitohet në traktin gjenital të lopës pas montimit të mikrosheringës?",
+    "answers": [
+      "10 - 20 minuta",
+      "20 - 40 minuta",
+      "40 - 60 minuta",
+      "60 – 120 minuta"
+    ],
+    "correct": 0,
+    "explanation": "Pas montimit të mikroseringës inseminimi duhet kryer brenda 10-20 minutash, sepse pas kësaj kohe lëvizshmëria dhe fertiliteti bien."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-018",
+    "question": "Si trajtohen lopët me ciste folikulare?",
+    "answers": [
+      "Duke injektuar Estrogjenë",
+      "Duke injektuar PGF 2 -α",
+      "Duke injektuar Gn-RH",
+      "Duke injektuar Serum të Pelave Barëse (SPB)"
+    ],
+    "correct": 2,
+    "explanation": "Gn-RH nxit pikun e LH, i cili luteinizon cisten folikulare dhe rivendos ciklin normal."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-019",
+    "question": "Si trajtohen lopët me trup të verdhë persistent?",
+    "answers": [
+      "Duke injektuar PGF 2 -α",
+      "Duke injektuar Gn-RH",
+      "Duke injektuar Estrogjenë",
+      "Duke injektuar Progesteron"
+    ],
+    "correct": 0,
+    "explanation": "Trupi i verdhë persistent shkatërrohet me PGF2-alfa, që sjell afsh brenda pak ditësh."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-020",
+    "question": "Si veprohet me një viç femër që lind nga një pjellje binjakë me viç mashkull në lopë?",
+    "answers": [
+      "Mbahet për remont",
+      "Trajtohet me hormone",
+      "Trajtohet me rrugë kirurgjikale",
+      "Skartohet për mish"
+    ],
+    "correct": 3,
+    "explanation": "Viçi femër binjak me një mashkull është freemartin: ka organe gjenitale të pazhvilluara dhe është steril, prandaj skartohet për mish."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-021",
+    "question": "Cila është domethënia klinike e kthimeve 25-35 ditë pas inseminimit në lopë?",
+    "answers": [
+      "Mos-fekondim",
+      "Ngordhje embrionale",
+      "Afsh mbi barrën",
+      "Ngodhje fetale"
+    ],
+    "correct": 1,
+    "explanation": "Kthimet në afsh me interval më të gjatë se cikli normal (25-35 ditë) tregojnë ngordhje embrionale pas njohjes maternale të barrës."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-022",
+    "question": "Aderencat Burso-Ovarike (ABO), janë për shkak të:",
+    "answers": [
+      "trajtimit hormonal",
+      "shtypjes me dorë të trupit të verdhë",
+      "ushqimeve të njëanshme",
+      "prodhimtarisë së lartë të qumështit"
+    ],
+    "correct": 1,
+    "explanation": "Shtypja ose heqja manuale e trupit të verdhë shkakton hemorragji dhe inflamacion lokal, duke çuar në aderenca burso-ovarike."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-023",
+    "question": "Cila është karakteristika klinike e ngordhjeve embrionale të “rreme”?",
+    "answers": [
+      "Kthime në cikle të rregullta",
+      "Shkurtimi i ciklit estral",
+      "Zgjatje e ciklit estral",
+      "Rrjedhje vaginale të pista"
+    ],
+    "correct": 2,
+    "explanation": "Ngordhjet embrionale \"të rreme\" shfaqen me zgjatje të ciklit estral, sepse trupi i verdhë mbahet për një kohë më të gjatë."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-024",
+    "question": "Kur bëhet inseminimi artificial në lopë?",
+    "answers": [
+      "Në fillim të afshit",
+      "Në mes të afshit",
+      "Në fund të afshit",
+      "Pas përfundimit të afshit"
+    ],
+    "correct": 2,
+    "explanation": "Duke qenë se ovulimi ndodh rreth 12 orë pas mbarimit të afshit, inseminimi kryhet në fundin e afshit (rregulli mëngjes-mbrëmje)."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-025",
+    "question": "Sa zgjat cikli estral në pela (mesatarisht)?",
+    "answers": [
+      "17 ditë",
+      "21 ditë",
+      "24 ditë",
+      "27 ditë"
+    ],
+    "correct": 1,
+    "explanation": "Cikli estral i pelës zgjat mesatarisht 21 ditë."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-026",
+    "question": "Sa zgjat afshi në pela (mesatarisht)?",
+    "answers": [
+      "1 ditë",
+      "2 ditë",
+      "5 ditë",
+      "10 ditë"
+    ],
+    "correct": 2,
+    "explanation": "Afshi te pela është i gjatë, mesatarisht 5 ditë (4-7 ditë)."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-027",
+    "question": "Ovulimi në pela ndodh (mesatarisht):",
+    "answers": [
+      "12 - 24 orë para përfundimit të afshit",
+      "24 - 48 orë para përfundimit të afshit",
+      "12 - 24 orë pas përfundimit të afshit",
+      "24 - 48 orë pas përfundimit të afshit"
+    ],
+    "correct": 1,
+    "explanation": "Ovulimi te pela ndodh 24-48 orë para përfundimit të afshit."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-028",
+    "question": "Depozitimi i materialit gjenetik gjatë inseminimit artificial në pela bëhet në:",
+    "answers": [
+      "vaginë",
+      "fillim të qafës së mitrës",
+      "fund të qafës së mitrës",
+      "mitër"
+    ],
+    "correct": 3,
+    "explanation": "Te pela inseminimi është intrauterin: pipeta kalon qafën e mitrës dhe sperma lëshohet në trupin e mitrës."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-029",
+    "question": "Sa duhet të jetë diametri i folikulës së Grafit në momentin e inseminimit artificial në pela (matje ekografike)?",
+    "answers": [
+      "Rreth 5 mm",
+      "Rreth 15 mm",
+      "Rreth 25 mm",
+      "Rreth 40 mm"
+    ],
+    "correct": 3,
+    "explanation": "Folikula preovulatore te pela arrin diametër rreth 35-45 mm përpara ovulimit."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-030",
+    "question": "Cili hormon përdoret krahas inseminimit artificial në pela për të sinkronizuar ovulimin?",
+    "answers": [
+      "Gonadotropina Korionike Humane (GCH/HCG)",
+      "Progesteron (P4)",
+      "Prostoglandinë (PGF2-α)",
+      "Estrogjenë (E2)"
+    ],
+    "correct": 0,
+    "explanation": "hCG ka veprim LH-like dhe jepet kur folikula ka arritur madhësinë e duhur, për të sinkronizuar ovulimin brenda 36-48 orëve."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-031",
+    "question": "Serumi i Pelave Barrëse prodhohet nga:",
+    "answers": [
+      "Trupi i verdhë primarë",
+      "Trupat e verdhë sekondarë",
+      "Kupat e endometrës",
+      "Fetusi"
+    ],
+    "correct": 2,
+    "explanation": "Gonadotropina korionike ekuine prodhohet nga kupat e endometrës, struktura me origjinë fetale në murin e mitrës."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-032",
+    "question": "Kur është koha e marrjes së SPB gjatë barrsmërisë në pela?",
+    "answers": [
+      "1 - 40 ditë të barrës",
+      "50 - 150 ditë të barrës",
+      "150 - 250 ditë të barrës",
+      "250 - 330 ditë të barrës"
+    ],
+    "correct": 1,
+    "explanation": "Kupat endometriale funksionojnë rreth ditës 40-150 të barrës, prandaj gjaku merret në periudhën 50-150 ditë."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-033",
+    "question": "Sa zgjat cikli estral në dele (mesatarisht)?",
+    "answers": [
+      "14 ditë",
+      "17 ditë",
+      "21 ditë",
+      "24ditë"
+    ],
+    "correct": 1,
+    "explanation": "Cikli estral i deles zgjat mesatarisht 17 ditë."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-034",
+    "question": "Sa zgjat afshi në dele (mesatarisht)?",
+    "answers": [
+      "6 - 12 orë",
+      "12 - 24 orë",
+      "24 - 40 orë",
+      "40 - 60 orë"
+    ],
+    "correct": 2,
+    "explanation": "Afshi te delja zgjat mesatarisht 24-36 orë, deri në 40 orë."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-035",
+    "question": "Cili metodë ka efikasitet më të lartë në riprodhimin e programuar në dele?",
+    "answers": [
+      "Trajtimi horemonal",
+      "Trajtimi ushqimor",
+      "Faktori “dash”",
+      "Fotoperioda"
+    ],
+    "correct": 0,
+    "explanation": "Trajtimi hormonal (sfungjerë me progestagjen + eCG) jep sinkronizim të saktë dhe lejon riprodhim të programuar brenda e jashtë sezonit."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-036",
+    "question": "Cili kombinim hormonal aplikohet për sinkronizimin e afshit brënda dhe jashtë sezonit të ndërzimit në dele?",
+    "answers": [
+      "Serumi i Pelave Barëse (SPB ) + Prostaglandinë F2-α",
+      "Estrogjenë (E2) + Progresteronë",
+      "Progresteronë (P4) + Foligonë (eCG)",
+      "Prostaglandinë F2-α + Oksitocinë"
+    ],
+    "correct": 2,
+    "explanation": "Kombinimi progesteron/progestagjen me sfungjer vaginal plus foligon (eCG) përdoret si brenda ashtu edhe jashtë sezonit të ndërzimit."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-037",
+    "question": "Sa është koha e qëndrimit të tamponit në vaginën e deleve gjatë sinkronizimit të afshit në sezonin e riprodhimit?",
+    "answers": [
+      "7 ditë",
+      "10 ditë",
+      "14 ditë",
+      "17 ditë"
+    ],
+    "correct": 2,
+    "explanation": "Sfungjeri vaginal me progestagjen qëndron 14 ditë, kohë e mjaftueshme për të zëvendësuar fazën luteale."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-038",
+    "question": "Kur injektohet Foligoni (eCG ose SPB) gjatë sinkronizimit të afshit në dele?",
+    "answers": [
+      "12 orë para heqjes së tamponit vaginal",
+      "Në momentin e heqjes së tamponit vaginal",
+      "12 orë pas heqjes së tamponit vaginal",
+      "24 orë pas heqjes së tamponit vaginal"
+    ],
+    "correct": 1,
+    "explanation": "Foligoni injektohet në momentin e heqjes së sfungjerit, kur rënia e progesteronit lejon zhvillimin e valës folikulare."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-039",
+    "question": "Sa kohë pas trajtimit hormonal (afshi i sinkronizuar) duhet të bëhet ndërzimi natyral tek delet?",
+    "answers": [
+      "12 orë pas heqjes së tamponit vaginal",
+      "24 orë pas heqjes së tamponit vaginal",
+      "36 orë pas heqjes së tamponit vaginal",
+      "48 orë pas heqjes së tamponit vaginal"
+    ],
+    "correct": 3,
+    "explanation": "Pas heqjes së sfungjerit afshi shfaqet rreth 36-48 orë më vonë, prandaj ndërzimi natyral planifikohet në orën e 48-të."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-040",
+    "question": "Ku depozitohet sperma gjatë inseminimit artificial në dele (metoda me vaginoskop)?",
+    "answers": [
+      "Në vaginë",
+      "Në hyrje të cerviksit",
+      "Në trupin e mitrës",
+      "Në mitër"
+    ],
+    "correct": 1,
+    "explanation": "Me vaginoskop sperma depozitohet në hyrje të cerviksit, pasi qafa e mitrës te delja dhe dhia nuk kalohet lehtë."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-041",
+    "question": "Ku depozitohet sperma gjatë inseminimit artificial në dhi (metoda me vaginoskop)?",
+    "answers": [
+      "Në vaginë",
+      "Në hyrje të cerviksit",
+      "Në trupin e mitrës",
+      "Në mitër"
+    ],
+    "correct": 1,
+    "explanation": "Edhe te dhia metoda me vaginoskop lejon depozitim vetëm në hyrje të cerviksit."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-042",
+    "question": "Sa zgjat cikli estral në dhi (mesatarisht)?",
+    "answers": [
+      "14 ditë",
+      "17 ditë",
+      "21 ditë",
+      "24 ditë"
+    ],
+    "correct": 2,
+    "explanation": "Cikli estral i dhisë zgjat mesatarisht 21 ditë."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-043",
+    "question": "Sa zgjat afshi në dhi (mesatarisht)?",
+    "answers": [
+      "6 - 12 orë",
+      "12 - 24 orë",
+      "24 - 36 orë",
+      "36 - 48 orë"
+    ],
+    "correct": 3,
+    "explanation": "Afshi te dhia është më i gjatë se te delja, mesatarisht 36-48 orë."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-044",
+    "question": "Kush ka efikasitet më të lartë në riprodhimin e programuar në dhi?",
+    "answers": [
+      "Të ushqyerit + faktori “Cjap”",
+      "Të ushqyerit + fotoperioda",
+      "Të ushqyerit + trajtimi hormonal",
+      "Të ushqyerit + pa trajtime të veçanta"
+    ],
+    "correct": 2,
+    "explanation": "Kombinimi i të ushqyerit të mirë (flushing) me trajtimin hormonal jep rezultatet më të larta në riprodhimin e programuar."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-045",
+    "question": "Cili kombinim hormonal aplikohet për sinkronizimin e afshit brenda sezonit të ndërzimit në dhi (trajtimi afat-shkurtër)?",
+    "answers": [
+      "Progesteron (P4) + Foligon (eCG, SPB ) + Prostaglandinë F2-α",
+      "Progesteron (P4) + Estrogjenë (E2) + Oksitocinë",
+      "Progesteron (P4) + Prostaglandinë F2-α + Prolaktinë",
+      "Progesteron (P4) + Prostaglandinë F2-α + Melatoninë"
+    ],
+    "correct": 0,
+    "explanation": "Protokolli afatshkurtër përdor progesteron me sfungjer, eCG dhe PGF2-alfa, e cila heq trupin e verdhë brenda sezonit."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-046",
+    "question": "Kur injektohet SPB ose eCG tek dhitë me afsh të sinkronizuar jashtë sezonit të ndërzimit?",
+    "answers": [
+      "12 orë para heqjes së tamponit vaginal",
+      "24 orë para heqjes së tamponit vaginal",
+      "36 orë para heqjes së tamponit vaginal",
+      "48 orë para heqjes së tamponit vaginal"
+    ],
+    "correct": 3,
+    "explanation": "Jashtë sezonit eCG jepet 48 orë para heqjes së sfungjerit, që të nxisë zhvillimin folikular në një vezore joaktive."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-047",
+    "question": "Sa kohë pas trajtimit hormonal (afshi i sinkronizuar) duhet të bëhet ndërzimi natyral tek dhitë?",
+    "answers": [
+      "12 orë pas heqjes së tamponit vaginal",
+      "24 orë pas heqjes së tamponit vaginal",
+      "36 orë pas heqjes së tamponit vaginal",
+      "48 orë pas heqjes së tamponit vaginal"
+    ],
+    "correct": 1,
+    "explanation": "Te dhitë afshi shfaqet më herët se te delet, prandaj ndërzimi natyral bëhet rreth 24 orë pas heqjes së sfungjerit."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-048",
+    "question": "Sa zgjat cikli estral në dosa (mesatarisht)?",
+    "answers": [
+      "14 ditë",
+      "17 ditë",
+      "21 ditë",
+      "24 ditë"
+    ],
+    "correct": 2,
+    "explanation": "Cikli estral i dosës zgjat mesatarisht 21 ditë."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-049",
+    "question": "Sa zgjat afshi në dosa (mesatarisht)?",
+    "answers": [
+      "10 - 12 orë",
+      "12 - 24 orë",
+      "24 - 36 orë",
+      "36 - 48 orë"
+    ],
+    "correct": 3,
+    "explanation": "Afshi te dosa zgjat mesatarisht 36-48 orë, me variacion sipas moshës."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-050",
+    "question": "Kurba më e lartë e fertilitetit është kur dosat i inseminojmë:",
+    "answers": [
+      "1 - 12 orë pas fillimit të afshit",
+      "12 - 24 orë pas fillimit të afshit",
+      "24 - 36 orë pasfillimit të afshit",
+      "36 - 48 orë pas fillimit të afshit"
+    ],
+    "correct": 1,
+    "explanation": "Ovulimi te dosa ndodh rreth 36-40 orë pas fillimit të afshit, prandaj fertiliteti maksimal arrihet me inseminim 12-24 orë pas fillimit."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-051",
+    "question": "Cili nga shenjat klinike tregon se dosa është në momentin më të mirë për t’u inseminuar?",
+    "answers": [
+      "Ulja e oreksit",
+      "Lëvizjet e shpeshta",
+      "Refleksi i palëvizshmerisë",
+      "Kërcimi mbi dosat e tjera"
+    ],
+    "correct": 2,
+    "explanation": "Refleksi i palëvizshmërisë (qëndrimi i ngurtë nën presionin e shpinës) tregon momentin optimal për inseminim."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-052",
+    "question": "Sa zgjat cikli estral në bushtra (mesatarisht)?",
+    "answers": [
+      "2 muaj",
+      "3 muaj",
+      "4 muaj",
+      "6 muaj"
+    ],
+    "correct": 3,
+    "explanation": "Bushtra është monoestrale sezonale: cikli përsëritet çdo 6 muaj mesatarisht."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-053",
+    "question": "Sa zgjat afshi në bushtra (mesatarisht)?",
+    "answers": [
+      "3 ditë",
+      "6 ditë",
+      "9 ditë",
+      "12 ditë"
+    ],
+    "correct": 2,
+    "explanation": "Estrusi te bushtra zgjat mesatarisht 9 ditë (5-13 ditë)."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-054",
+    "question": "Në cilën fazë të ciklit estral është bushtra me rrjedhje sero-hemoragjike?",
+    "answers": [
+      "Anestrus",
+      "Proestrus",
+      "Diestrus/metaestrus",
+      "Estrus"
+    ],
+    "correct": 1,
+    "explanation": "Rrjedhja sero-hemorragjike është shenja tipike e proestrusit, nën veprimin e estrogjeneve."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-055",
+    "question": "Cilat qeliza dominojnë në një strishe vaginale gjatë afshit në bushtra?",
+    "answers": [
+      "Qeliza intermediale",
+      "Qelizat superficiale anukleare",
+      "Qeliza parabazale",
+      "Qeliza gjaku (eritrocite)"
+    ],
+    "correct": 1,
+    "explanation": "Gjatë estrusit, nën veprimin maksimal të estrogjeneve, dominojnë qelizat superficiale anukleare (të keratinizuara)."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-056",
+    "question": "Cilat qeliza dominojnë në një strishe vaginale gjatë anestrusit në bushtra?",
+    "answers": [
+      "Qelizat intermediale",
+      "Qelizat superficiale",
+      "Qelizat e kuqe të gjakut (eritrocite)",
+      "Qelizat e bardha të gjakut (leukocite)"
+    ],
+    "correct": 0,
+    "explanation": "Në anestrus mungon stimulimi estrogjenik, prandaj strishoja përmban qeliza intermediale dhe parabazale me pak numër."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-057",
+    "question": "Cilat qeliza janë karakteristike në një strishe vaginale gjatë metastrus në bushtra të ndërzyera/iseminuara?",
+    "answers": [
+      "Qelizat parabazale",
+      "Qelizat superficiale",
+      "Qelizat e kuqe të gjakut (eritrocite)",
+      "Material biologjik (spermatozoidë)"
+    ],
+    "correct": 3,
+    "explanation": "Te bushtrat e inseminuara, prania e spermatozoidëve në strisho konfirmon aktin e inseminimit në metestrus të hershëm."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-058",
+    "question": "Cilat janë qelizat karakteristike në një strishe vaginale gjatë proestrusit në bushtra?",
+    "answers": [
+      "Qelizat intermediale",
+      "Qelizat parabazale",
+      "Eritrocitet",
+      "Leukocitet"
+    ],
+    "correct": 2,
+    "explanation": "Në proestrus strishoja karakterizohet nga prania e shumtë e eritrociteve së bashku me qeliza intermediale."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-059",
+    "question": "Cila skemë përdoret për nxitjen dhe sinkronizimin e afshit në bushtra jashtë sezonit të ndërzimit?",
+    "answers": [
+      "Gonadotropina Serumit të Pelave Barrse + Gonadotropina Korionike Humane",
+      "Progresteron + Gonadotropina Korionike Humane",
+      "Progresteron + Gonadotropina Serumit të Pelave Barrse",
+      "Gonadotropina Korionike Humane + Estrogjenë"
+    ],
+    "correct": 0,
+    "explanation": "Jashtë sezonit afshi nxitet me eCG (veprim FSH-like) e ndjekur nga hCG, që siguron ovulimin."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-060",
+    "question": "Kur është momenti më i mirë për inseminimin artificial me spermë të ngrirë të bushtrës në afsh?",
+    "answers": [
+      "1 – 2 ditë pas fillimit të afshit",
+      "2 – 4 ditë pas fillimit të afshit",
+      "5 – 7 ditë pas fillimit të afshit",
+      "8 – 10 ditë pas fillimit të afshit"
+    ],
+    "correct": 2,
+    "explanation": "Me spermë të ngrirë, që mbijeton pak orë, inseminimi bëhet 5-7 ditë pas fillimit të afshit, kur ovocitet janë të maturuara."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-061",
+    "question": "Sa zgjat cikli estral në mace (mesatarisht)?",
+    "answers": [
+      "7 ditë",
+      "10 ditë",
+      "14 ditë",
+      "21 ditë"
+    ],
+    "correct": 3,
+    "explanation": "Cikli estral i maces, kur nuk ndodh ovulimi, përsëritet mesatarisht çdo 21 ditë."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-062",
+    "question": "Sa zgjat afshi në mace (mesatarisht)?",
+    "answers": [
+      "2 ditë",
+      "4 ditë",
+      "6 ditë",
+      "8 ditë"
+    ],
+    "correct": 2,
+    "explanation": "Afshi te macja zgjat mesatarisht rreth 6 ditë nëse nuk ndodh çiftimi."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-063",
+    "question": "Cila është shenja kryesore gjatë kntrollit rektal për barsmërinë në lopë 75 ditë pas inseminimit?",
+    "answers": [
+      "Asimetria e brirëve të mitrës",
+      "Prova negative e tërheqjes",
+      "Prania e placentomave",
+      "Vibrimi i arteries uterine-media (AUM)"
+    ],
+    "correct": 2,
+    "explanation": "Rreth ditës 75 placentomat (kotiledonet) janë të dallueshme me palpim, ndërsa fremitusi i arteries uterine shfaqet më vonë."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-064",
+    "question": "Kontrolli rektal tek lopët fillon nga:",
+    "answers": [
+      "Vezoret",
+      "Oviduktet",
+      "Brirët e mitrës",
+      "Cerviksi"
+    ],
+    "correct": 3,
+    "explanation": "Ekzaminimi rektal te lopa fillon nga cerviksi, si pikë orientimi e qartë, dhe vazhdon drejt mitrës e vezoreve."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-065",
+    "question": "Kontrolli rektal tek pelat fillon nga:",
+    "answers": [
+      "Vezoret",
+      "Oviduktet",
+      "Brirët e mitrës",
+      "Cerviksi"
+    ],
+    "correct": 0,
+    "explanation": "Te pela ekzaminimi fillon nga vezoret, të cilat janë të mëdha, të palpueshme lehtë dhe japin informacionin kryesor mbi fazën e ciklit."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-066",
+    "question": "Barsmëria në kafshët bujqësore fillon në:",
+    "answers": [
+      "Vaginë",
+      "Ovidukte",
+      "Brirët e mitrës",
+      "Vezore"
+    ],
+    "correct": 1,
+    "explanation": "Fekondimi ndodh në ampulën e oviduktit, pra barrsmëria fillon atje."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-067",
+    "question": "Sa ditë pas fekondimit mund t’i mbledhim zigotat e lira në mitrën e lopës?",
+    "answers": [
+      "2-4 ditë pas fekondimit",
+      "4-6 ditë pas fekondimit",
+      "6-8 ditë pas fekondimit",
+      "8-10 ditë pas fekondimit"
+    ],
+    "correct": 2,
+    "explanation": "Zigotat/embrionet e lira mblidhen me shpëlarje të mitrës ditën e 6-8 pas fekondimit, para implantimit."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-068",
+    "question": "Kur ndodh formimi i cipave fetale gjatë barsmërisë tek lopët?",
+    "answers": [
+      "1 - 15 ditë pas fekondimit",
+      "15 - 35 ditë pas fekondimit",
+      "35 - 45 ditë pas fekondimit",
+      "45 - 60 ditë pas fekondimit"
+    ],
+    "correct": 1,
+    "explanation": "Cipat fetale formohen dhe diferencohen në periudhën 15-35 ditë pas fekondimit."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-069",
+    "question": "Cili është veprimi praktik i gabuar tek një lopë me diagnozën”afsh mbi barrën”?",
+    "answers": [
+      "Trajtimi hormonal",
+      "Inseminimi artificial",
+      "Trajtimi ushqimore",
+      "Ndërzimi natyral"
+    ],
+    "correct": 1,
+    "explanation": "Te lopa me \"afsh mbi barrën\" inseminimi artificial është gabim i rëndë: kalimi i pipetës nëpër qafën e mbyllur dëmton barrën dhe shkakton dështim."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-070",
+    "question": "Tek cila kafshë është karakteristike Pseudobarsmëria?",
+    "answers": [
+      "Lopa",
+      "Dosa",
+      "Bushtra",
+      "Pela"
+    ],
+    "correct": 2,
+    "explanation": "Pseudobarrsmëria është tipike për bushtrën, sepse trupi i verdhë funksionon njëlloj te bushtrat barse dhe jo barse."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-071",
+    "question": "Në cilën shenjë klinike bazohemi për vendosjen e doagnozës “Pseudobarrsmëri” në bushtra?",
+    "answers": [
+      "Mungesa e oreksit",
+      "Madhësia e barkut",
+      "Zmadhimi i gjirit",
+      "Ndryshimi i sjelljes"
+    ],
+    "correct": 2,
+    "explanation": "Zhvillimi i gjirit me prodhim qumështi është shenja klinike kryesore e pseudobarrsmërisë."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-072",
+    "question": "Si do ta trajtoni një bushtër me Pseudobarsmëri?",
+    "answers": [
+      "Duke e tratuar me Androgjene",
+      "Duke e trajtuar me Estrogjene",
+      "Duke e trajtuar me Progesteon",
+      "Duke e trajtuar me SPB (Serumin e Pelave Barrëse)"
+    ],
+    "correct": 0,
+    "explanation": "Androgjenët (ose antiprolaktinikët) ndërpresin veprimin e prolaktinës dhe e ndalin laktacionin e rremë."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-073",
+    "question": "Cili është shkaku i mumifikimit fetal?",
+    "answers": [
+      "Hormonal",
+      "Mikrobik",
+      "Gjenetik",
+      "Ushqimor"
+    ],
+    "correct": 1,
+    "explanation": "Mumifikimi fetal lidhet më shpesh me infeksione (BVD, leptospira, herpesvirus), të cilat vrasin fetusin pa hapje të cerviksit."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-074",
+    "question": "Si veprohet në rastet kur kemi një diagnozë “mumifikim fetal” në lopë?",
+    "answers": [
+      "Shtojmë racionin ushqimor",
+      "Nxisim procesin e pjelljes",
+      "Presim datën e pjelljes",
+      "E trajtojmë me antibiotikë"
+    ],
+    "correct": 1,
+    "explanation": "Fetusi i mumifikuar nuk del vetvetiu sepse mungon sinjali fetal; duhet nxitur procesi i pjelljes me luteolizë."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-075",
+    "question": "Cili nga hormonet e mëposhtëm nxit pjelljen tek një lopë me diagnozën “mumifikim fetal”?",
+    "answers": [
+      "Progesteron (P4)",
+      "Gn-RH",
+      "SPB",
+      "PGF 2-α"
+    ],
+    "correct": 3,
+    "explanation": "PGF2-alfa e shkatërron trupin e verdhë, hap cerviksin dhe nxit tkurrjet që nxjerrin fetusin e mumifikuar."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-076",
+    "question": "Si veprohet tek kafshët shumë-fetale (dosa, bushtra dhe mace), kur diagnostikohen me fetues të mumifikuar gjatë barrës (diagnozë ekografike)?",
+    "answers": [
+      "Shtojmë racionin ushqimor",
+      "Nxisim procesin e pjelljes",
+      "Presim datën e pjelljes",
+      "Paksojmë racionin ushqimor"
+    ],
+    "correct": 2,
+    "explanation": "Te kafshët shumëfetale fetusi i mumifikuar nxirret bashkë me pjellën në datën normale; ndërhyrja e parakohshme rrezikon të gjithë pjellën."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-077",
+    "question": "Përdredhja e mitrës gjatë barsmërisë është me ferkuencë më të lartë në:",
+    "answers": [
+      "pela",
+      "lopë",
+      "dele",
+      "dhi"
+    ],
+    "correct": 1,
+    "explanation": "Përdredhja e mitrës është më e shpeshtë te lopa, për shkak të mitrës së rëndë dhe të varur me ligamente të gjata."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-078",
+    "question": "Si veprohet në raste e përdredhjes së mitrës para afatit të pjelljes me viç të gjallë (mosha e barrës 260 ditë tek lopa)?",
+    "answers": [
+      "Aplikohet shpërdredhja e mitrës dhe vazhdimi i barrsmërisë",
+      "Aplikohet shpërdredhja e mitrës dhe nxitja e pjelljes",
+      "Aplikohet shpërdredhja e mitrës dhe anestezia e përgjithëshme",
+      "Aplikohet shpërdredhja e mitrës dhe ndërprerja e ushqimit"
+    ],
+    "correct": 0,
+    "explanation": "Me viç të gjallë dhe barrë 260-ditëshe, pas shpërdredhjes barrsmëria lihet të vazhdojë deri në afat."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-079",
+    "question": "Cila është shenja klinike kryesore në përdredhjën e mitrës gjatë barsmërisë në lopë?",
+    "answers": [
+      "Shtimi i lëvizjeve",
+      "Shtimi i ritmit të frymëmarrjës",
+      "Shformimi i buzëve të vulvës",
+      "Shtimi i rrahjeve të zemrës"
+    ],
+    "correct": 2,
+    "explanation": "Përdredhja tërheq vaginën dhe vulvën, duke shformuar buzët e vulvës dhe duke bllokuar hapjen e kanalit të pjelljes."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-080",
+    "question": "Cili nga veprimet nuk aplikohet gjatë përdredhjës së mitrës me viç të gjallë (mosha e barrës >275 ditë tek lopa)?",
+    "answers": [
+      "Prova e rrotullimit",
+      "Laparatomia",
+      "Prerja e Çezarit",
+      "Trajtimi hormonal para shpërdredhjes"
+    ],
+    "correct": 3,
+    "explanation": "Trajtimi hormonal nuk ka vend në përdredhjen e mitrës; aplikohet prova e rrotullimit, laparotomia ose prerja e Cezarit."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-081",
+    "question": "Si veprohet në rastet e përsëritura të prolapsit të vaginës para pjelljes?",
+    "answers": [
+      "Qepja e vulvës",
+      "Shtimi i ushqimit",
+      "Shtimi i lëvizjeve",
+      "Trajtimi me hormone"
+    ],
+    "correct": 0,
+    "explanation": "Në prolapset e përsëritura vaginale para pjelljes aplikohet qepja e vulvës (teknika Buhner), e cila hiqet në fillim të pjelljes."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-082",
+    "question": "Faza e tretë e pjelljes mungon tek:",
+    "answers": [
+      "pela",
+      "lopa",
+      "dosa",
+      "delja"
+    ],
+    "correct": 2,
+    "explanation": "Te dosa dyshekët fetalë dalin bashkë me gicat gjatë fazës së dytë, prandaj faza e tretë nuk dallohet si fazë më vete."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-083",
+    "question": "Anestezia epidurale në gjedhë kryhet në mes të vertebrës:",
+    "answers": [
+      "1 dhe 2 Lumbale",
+      "2 dhe 3 Lumbale",
+      "1 dhe 2 Koksigale",
+      "2 dhe 3 Koksigale"
+    ],
+    "correct": 2,
+    "explanation": "Anestezia epidurale kaudale te gjedhi kryhet midis vertebrës së parë dhe të dytë koksigeale."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-084",
+    "question": "Anestezia epidurale në kuaj kryhet në mes të vertebrës:",
+    "answers": [
+      "1 dhe 2 Lumbale",
+      "1 dhe 2 Koksigale",
+      "2 dhe 3 Koksigale",
+      "2 dhe 3 Lumbale"
+    ],
+    "correct": 1,
+    "explanation": "Te kuajt anestezia epidurale kryhet midis vertebrës së parë dhe të dytë koksigeale."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-085",
+    "question": "Anestezia epidurale në dhën dhe dhi kryhet në mes të vertebrës:",
+    "answers": [
+      "1 dhe 2 Lumbale",
+      "2 dhe 3 Lumbale",
+      "2 dhe 3 Koksigale",
+      "1 dhe 2 Sakrale"
+    ],
+    "correct": 2,
+    "explanation": "Te delet dhe dhitë anestezia epidurale kaudale kryhet midis vertebrës së dytë dhe të tretë koksigeale."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-086",
+    "question": "Anestezia epidurale tek derri kryhet në mes të vertebrës:",
+    "answers": [
+      "të fundit Lumbale dhe të parë Sakrale",
+      "1 dhe 2 Lumbale",
+      "2 dhe 3 Koksigale",
+      "1 dhe 2 Sakrale"
+    ],
+    "correct": 0,
+    "explanation": "Te derri palca shpinore shtrihet më kaudalisht, prandaj epidurali bëhet në hapësirën lumbosakrale."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-087",
+    "question": "Anestezia epidurale tek qeni kryhet në mes të vertebrës:",
+    "answers": [
+      "1 dhe 2 Lumbale",
+      "së fundit Lumbale dhe të parës Sakrale",
+      "2 dhe 3 Koksigale",
+      "1 dhe 2 Sakrale"
+    ],
+    "correct": 1,
+    "explanation": "Te qeni epidurali kryhet në hapësirën lumbosakrale, midis vertebrës së fundit lumbale dhe të parës sakrale."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-088",
+    "question": "Procesi i pjelljes në kafshë nxitet nga:",
+    "answers": [
+      "Mitra e mëmës",
+      "Mëlçia e fetusit",
+      "Hipotalamusi i mëmës",
+      "Hipotalamusi i fetusit"
+    ],
+    "correct": 3,
+    "explanation": "Sinjali i pjelljes niset nga hipotalamusi i fetusit: ACTH fetal nxit kortizolin, i cili ndryshon raportin progesteron/estrogjen."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-089",
+    "question": "Kur duhet të bëhet dhënja e kulloshtrës tek të porsalindurit?",
+    "answers": [
+      "1 - 2 orë pas lindjes",
+      "2 - 3 orë pas lindjes",
+      "3 - 4 orë pas lindjes",
+      "4 - 5 orë pas lindjes"
+    ],
+    "correct": 0,
+    "explanation": "Kulloshtra duhet dhënë brenda 1-2 orëve pas lindjes, kur zorra ende thith imunoglobulinat të paprekura."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-090",
+    "question": "Tek një lopë gjatë pjelljës me diagnozën “ngushtësia e pelvisit” me viç të gjallë aplikohet:",
+    "answers": [
+      "trajtimi hormonal",
+      "tërheqja e fetusit me forcë",
+      "prerja e Çezarit (operacioni)",
+      "Fetotomia"
+    ],
+    "correct": 2,
+    "explanation": "Me pelvis të ngushtë dhe viç të gjallë, rruga e vetme e sigurt është prerja e Cezarit."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-091",
+    "question": "Tek një lopë gjatë pjelljës me diagnozën “placentoma gjigande” me viç të gjallë ose të ngordhur aplikohet:",
+    "answers": [
+      "fetotomia",
+      "prerja e Çezarit",
+      "tërheqja e fetusit me forcë",
+      "trajtimi hormonal"
+    ],
+    "correct": 1,
+    "explanation": "Placentomat gjigante pengojnë shkëputjen dhe kalimin e fetusit, prandaj zgjidhja është prerja e Cezarit."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-092",
+    "question": "Tek një lopë gjatë pjelljës me diagnozën “ngushtësia e vulvës” me viç të gjallë aplikohet:",
+    "answers": [
+      "prerja e Çezarit (operacioni)",
+      "tërheqja e fetusit me forcë",
+      "vulvotomia",
+      "Fetotomia"
+    ],
+    "correct": 2,
+    "explanation": "Ngushtësia e vulvës zgjidhet me vulvotomi (episiotomi), e ndjekur nga qepja pas nxjerrjes së viçit."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-093",
+    "question": "Tek një lopë gjatë pjelljës me diagnozën “stenoza cervikale shkalla 4” me viç të gjallë ose të ngordhur aplikohet:",
+    "answers": [
+      "prerja e Çezarit",
+      "tërheqja e fetusit me forcë",
+      "Fetotomia",
+      "trajtimi hormonal"
+    ],
+    "correct": 0,
+    "explanation": "Stenoza cervikale e shkallës së katërt nuk lejon hapje; nxjerrja bëhet vetëm me prerje të Cezarit."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-094",
+    "question": "Mpleksja e kordonit umbelikal haset më shpesh tek:",
+    "answers": [
+      "qengjat",
+      "gicat",
+      "kecat",
+      "kotelet"
+    ],
+    "correct": 0,
+    "explanation": "Mpleksja e kordonit umbilikal haset më shpesh te qengjat, për shkak të kordonit relativisht të gjatë dhe pjellës së shumëfishtë."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-095",
+    "question": "Tek një lopë gjatë pjelljës me diagnozën “fetus absolutisht i madh” me viç të gjallë aplikohet:",
+    "answers": [
+      "trajtimi hormonal",
+      "tërheqja e fetusit me forcë",
+      "Fetotomia",
+      "prerja e Çezarit"
+    ],
+    "correct": 3,
+    "explanation": "Fetusi absolutisht i madh me viç të gjallë kërkon prerje të Cezarit; tërheqja me forcë dëmton nënën dhe viçin."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-096",
+    "question": "Kur vendoset diagnoza mbetje e shtratit në lopë?",
+    "answers": [
+      "1- 4 orë pas daljes së fetusit",
+      "4 - 8 orë pas daljes së fetusit",
+      "8 – 12 orë pas daljes së fetusit",
+      "12 - 24 orë pas daljes së fetusit"
+    ],
+    "correct": 2,
+    "explanation": "Te lopa mbetja e shtratit diagnostikohet kur dyshekët nuk dalin brenda 8-12 orësh nga nxjerrja e fetusit."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-097",
+    "question": "Kur vendoset diagnoza mbetje e shtratit në pela?",
+    "answers": [
+      "1 - 2 orë pas daljes së fetusit",
+      "2 - 4 orë pas daljes së fetusit",
+      "4 - 6 orë pas daljes së fetusit",
+      "6 - 8 orë pas daljes së fetusit"
+    ],
+    "correct": 1,
+    "explanation": "Te pela dyshekët duhet të dalin shumë shpejt; mbetja diagnostikohet pas 2-4 orësh dhe konsiderohet urgjencë për shkak të laminitit."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-098",
+    "question": "Kur vendoset diagnoza mbetje e shtratit në dele-dhi?",
+    "answers": [
+      "1 - 2 orë pas daljes së fetusit",
+      "2 - 6 orë pas daljes së fetusit",
+      "6 - 12 orë pas daljes së fetusit",
+      "12 - 24 orë pas daljes së fetusit"
+    ],
+    "correct": 1,
+    "explanation": "Te delet dhe dhitë mbetja e shtratit diagnostikohet kur dyshekët nuk dalin brenda 2-6 orësh."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-099",
+    "question": "Cila skemë e trajtimit përdoret në pela me mbetje shtrati?",
+    "answers": [
+      "Injektimi i sol. fiziologjik + Oksitocinë 50 UI",
+      "Injektimi i glukonatit të kalciumit + Progesteron",
+      "Injektimi i glukozës (40 %) + PGF 2-alfa",
+      "Injektimi i glukozës (40 %) + Progesteron"
+    ],
+    "correct": 0,
+    "explanation": "Te pela përdoret infuzion me serum fiziologjik dhe oksitocinë në doza të larta (deri 50 UI), për tkurrje të fuqishme uterine."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-100",
+    "question": "Prerja e Çezarit bëhet në anën e djathtë të barkut gjatë pjelljes kur:",
+    "answers": [
+      "fetusi është apsolutisht i madh",
+      "kemi përdredhje të mitrës",
+      "kemi stenozë të cerviksit",
+      "emi fetus monstruozë"
+    ],
+    "correct": 1,
+    "explanation": "Prerja e Cezarit bëhet nga ana e djathtë kur mitra është e përdredhur, sepse qasja nga e majta nuk e lejon reduktimin."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-101",
+    "question": "Cili nga preparatet antimikrobikë është më efektiv në trajtimin e metritit akut me rrugë intrauterinë?",
+    "answers": [
+      "Penicilina",
+      "Oxitetraciklina",
+      "Aminoglikozidet",
+      "Nitrofurazoni"
+    ],
+    "correct": 1,
+    "explanation": "Oksitetraciklina ruan aktivitetin edhe në mjedisin me qelb e eksudat të mitrës, prandaj preferohet për përdorim intrauterin."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-102",
+    "question": "Cili nga preparatet antimikrobikë duhet të përzgjidhet gjatë metritit akut me rrugë paranterale?",
+    "answers": [
+      "Penicilina",
+      "Oxitetraciklina",
+      "Aminoglikozidet",
+      "Nitrofurazoni"
+    ],
+    "correct": 0,
+    "explanation": "Në metritin akut me rrugë parenterale penicilina është zgjedhja e parë, e efektshme ndaj Trueperella pyogenes dhe anaerobëve."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-103",
+    "question": "Cili nga preparatet antimikrobikë duhet të përzgjidhet për trajtimin e metritit kronik me rrugë paranterale?",
+    "answers": [
+      "Oxitetraciklina",
+      "Penicilina",
+      "Nitrofurazoni",
+      "Aminoglikozide"
+    ],
+    "correct": 0,
+    "explanation": "Në metritin kronik preferohet oksitetraciklina parenterale, që depërton mirë në indin e trashur e të fibrozuar."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-104",
+    "question": "Cili nga hormonet ka efikasitet më të lartë në trajtimin e piometrës në kafshë?",
+    "answers": [
+      "Okcitocina",
+      "Estrogjenët",
+      "PGF 2-alfa",
+      "Progesteroni"
+    ],
+    "correct": 2,
+    "explanation": "PGF2-alfa shkatërron trupin e verdhë, hap cerviksin dhe nxit tkurrjet që zbrazin qelbin - trajtimi bazë i piometrës."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-105",
+    "question": "Cila është terapia antimikrobike pas largimit të qelbit gjatë piometrës në lopë?",
+    "answers": [
+      "Aminoglikozide",
+      "Oxitetraciklina",
+      "Nitrofurazoni",
+      "Penicilina"
+    ],
+    "correct": 1,
+    "explanation": "Pas zbrazjes së qelbit vazhdohet me oksitetraciklinë, e cila mbulon florën e përzier gram-pozitive e gram-negative të mitrës."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-106",
+    "question": "Cili nga hormonet ka efikasitet më të lartë në parandalimin e mbetjës së shtratit në kafshë?",
+    "answers": [
+      "PGF 2 -alfa",
+      "Oksitocinë",
+      "Progesteron",
+      "Estrogjenë"
+    ],
+    "correct": 1,
+    "explanation": "Oksitocina e dhënë menjëherë pas pjelljes nxit tkurrjet e mitrës dhe shkëputjen e dyshekëve, duke parandaluar mbetjen e tyre."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-107",
+    "question": "Sa kohë i duhet një lope për të zhvilluar involucionin e plotë të mitrës (racat e qumështit)?",
+    "answers": [
+      "25 - 30 ditë pas pjelljes",
+      "30 - 40 ditë pas pjelljes",
+      "40 - 50 ditë pas pjelljes",
+      "55 - 60 ditë pas pjelljes"
+    ],
+    "correct": 1,
+    "explanation": "Te racat e qumështit involucioni i plotë i mitrës përfundon rreth 30-40 ditë pas pjelljes."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-108",
+    "question": "Sa kohë i duhet një lope për të zhvilluar involucionin e plotë të mitrës (racat e mishit)?",
+    "answers": [
+      "25 - 30 ditë pas pjelljes",
+      "30 - 40 ditë pas pjelljes",
+      "40 - 50 ditë pas pjelljes",
+      "55 - 60 ditë pas pjelljes"
+    ],
+    "correct": 0,
+    "explanation": "Te racat e mishit, me prodhim më të ulët qumështi dhe stres metabolik më të vogël, involucioni përfundon më shpejt, 25-30 ditë."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-109",
+    "question": "Sa ditë pas pjelljes shfaqet afshi i parë në pela?",
+    "answers": [
+      "rreth 5 ditë pas pjelljes",
+      "rreth 9 ditë pas pjelljes",
+      "rreth 15 ditë pas pjelljes",
+      "rreth 21 ditë pas pjelljes"
+    ],
+    "correct": 1,
+    "explanation": "Afshi i parë te pela (\"foal heat\") shfaqet rreth ditës së 9-të pas pjelljes."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-110",
+    "question": "Ovulimi i parë në lopë zakonisht ndodh:",
+    "answers": [
+      "20 -30 ditë pas pjelljes",
+      "30 - 40 ditë pas pjelljes",
+      "40 - 50 ditë pas pjelljes",
+      "50 - 60 ditë pas pjelljes"
+    ],
+    "correct": 0,
+    "explanation": "Ovulimi i parë pas pjelljes te lopa ndodh zakonisht 20-30 ditë pas pjelljes, shpesh pa shenja të dukshme afshi."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-111",
+    "question": "Në cilën fazën të ciklit estral bëhet transferimi i embrioneve tek lopët?",
+    "answers": [
+      "Proestrusit",
+      "Estrusit",
+      "Diestrusit",
+      "Metaestrus"
+    ],
+    "correct": 2,
+    "explanation": "Embrionet transferohen në diestrus, kur trupi i verdhë është funksional dhe progesteroni ka përgatitur endometrën."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-112",
+    "question": "Në cilën ditë të ciklit estral bëhet transferimi i embrioneve tek lopët (dita 1 konsiderohet dita e afshit)?",
+    "answers": [
+      "Ndërmjet ditëve 1 dhe 2 të ciklit",
+      "Ndërmjet ditëve 2 dhe 4 të ciklit",
+      "Ndërmjet ditëve 4 dhe 6 të ciklit",
+      "Ndërmjet ditëve 6 dhe 8 të ciklit"
+    ],
+    "correct": 3,
+    "explanation": "Transferimi kryhet ditën 6-8 të ciklit, në sinkroni me moshën e embrionit që transferohet."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-113",
+    "question": "Çfarë nënkuptoni me termin Servis-Periodë?",
+    "answers": [
+      "Periudhën nga pjellja deri në afshin e parë",
+      "Periudhën nga pjellja deri në inseminimin e parë",
+      "Periudhën nga pjellja deri në inseminimin fekonduës",
+      "Periudhën nga inseminimi fekondues deri në pjellje"
+    ],
+    "correct": 2,
+    "explanation": "Servis-perioda është intervali nga pjellja deri te inseminimi fekondues, pra deri te ngjizja e re."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-114",
+    "question": "Sa duhet të jetë Servis-Perioda (SP) në një femër që nuk vuan nga shterpësia (mesatarisht në ditë)?",
+    "answers": [
+      "85 ditë",
+      "95 ditë",
+      "105 ditë",
+      "115 ditë"
+    ],
+    "correct": 0,
+    "explanation": "Në një femër pa probleme riprodhuese servis-perioda normale është rreth 85 ditë."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-115",
+    "question": "Sa duhet të jetë indeksi i inseminimit (II) në një femër që nuk vuan nga shterpësia (mesatarisht në doza spermë)?",
+    "answers": [
+      "1.5 – 1.7 doza spermë",
+      "1.8 – 2.0 doza spermë",
+      "2.1 – 2.3 doza spermë",
+      "2.3 – 2.5 doza spermë"
+    ],
+    "correct": 0,
+    "explanation": "Indeksi normal i inseminimit është 1,5-1,7 doza spermë për një barrsmëri."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-116",
+    "question": "Si bëhet trajtimi i mastiteve klinike në kafshë?",
+    "answers": [
+      "Trajtim lokal",
+      "Trajtim të përgjithshëm",
+      "Trajtim i kombinuar",
+      "Trajtim simptomatik"
+    ],
+    "correct": 2,
+    "explanation": "Mastiti klinik trajtohet në mënyrë të kombinuar: terapi intramamare lokale plus terapi e përgjithshme parenterale dhe mbështetëse."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-117",
+    "question": "Si është gjendja e përgjithëshme e kafshëve me mastit subklinikë (lopë)?",
+    "answers": [
+      "Normale",
+      "E përkeqësuar",
+      "E rëndë",
+      "Shumë e rëndë (kolaps)"
+    ],
+    "correct": 0,
+    "explanation": "Në mastitin subklinik gjendja e përgjithshme është normale; ndryshojnë vetëm numri i qelizave somatike dhe përbërja e qumështit."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-118",
+    "question": "Kur mjekohen lopët me mastiti subklinik gjatë laktacionit të fundit?",
+    "answers": [
+      "24 orë para tharjes",
+      "12 orë para tharjes",
+      "Mjeljen e fundit",
+      "12 orë pas mjeljes së fundit"
+    ],
+    "correct": 2,
+    "explanation": "Trajtimi i mastitit subklinik bëhet në mjeljen e fundit, pra me terapinë e tharjes, kur antibiotiku qëndron gjatë në gji."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-119",
+    "question": "Cili nga hormonet stimulon çlirimin e përmbajtjes së gjirit me mastit para trajtimit intramamarë?",
+    "answers": [
+      "Estrogjenë",
+      "Oksitocinë",
+      "Progesterone",
+      "Prostoglandinë"
+    ],
+    "correct": 1,
+    "explanation": "Oksitocina nxit ejeksionin e qumështit dhe zbrazjen e plotë të çerekut të prekur përpara futjes së preparatit intramamar."
+  },
+  {
+    "id": "veterineri-riprodhimi-i-kafsheve-120",
+    "question": "Cila është karakteristika klinike e cisteve luteinike (trupit të verdhë persistent) në lopë?",
+    "answers": [
+      "Zgjatja e afshit",
+      "Cikle estrale të shpeshta",
+      "Ndërprerja e ciklit estral",
+      "Shkurtimi i afshit"
+    ],
+    "correct": 2,
+    "explanation": "Cistet luteinike prodhojnë progesteron të vazhdueshëm, prandaj bllokojnë ciklin dhe lopa shfaqet anestrale."
+  }
+]

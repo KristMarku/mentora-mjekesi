@@ -1,0 +1,608 @@
+[
+  {
+    "id": "veterineri-parazitologji-001",
+    "question": "Të ushqyerit në një habitat të përbashkët është karakteristikë e marëdhënieve?",
+    "answers": [
+      "Parazitare.",
+      "Komensale.",
+      "Mutualiste.",
+      "Asnjë prej tyre."
+    ],
+    "correct": 1,
+    "explanation": "Komensalizmi do të thotë ndarje e të njëjtit habitat dhe burimi ushqimor, ku njëri përfiton e tjetri nuk dëmtohet. Parazitizmi kërkon dëmtim të bujtësit, ndërsa mutualizmi përfitim të dyanshëm."
+  },
+  {
+    "id": "veterineri-parazitologji-002",
+    "question": "Bujtësi tek i cili zhvillohen stadet larvore dhe aseksuale është i njohur si:",
+    "answers": [
+      "Bujtës përfundimtar",
+      "Bujtës i ndërmjetëm",
+      "Rezervuar",
+      "Vektor"
+    ],
+    "correct": 1,
+    "explanation": "Bujtësi i ndërmjetëm strehon stadet larvore dhe shumëzimin aseksual; bujtësi përfundimtar strehon formën e rritur dhe riprodhimin seksual."
+  },
+  {
+    "id": "veterineri-parazitologji-003",
+    "question": "Cila nga përgjigjet për karakteristikat e sëmundjeve parazitare është e gabuar?",
+    "answers": [
+      "Karakteri kronik.",
+      "Karakteri epidemiologjik.",
+      "Karakteri sezonal.",
+      "Patologji e species."
+    ],
+    "correct": 3,
+    "explanation": "Sëmundjet parazitare kanë karakter kronik, sezonal dhe epidemiologjik; \"patologji e species\" nuk është karakteristikë e tyre, pasi shumë parazitë prekin disa specie dhe janë zoonotikë."
+  },
+  {
+    "id": "veterineri-parazitologji-004",
+    "question": "Me cilën nga teknikat e mëposhtme ngjason teknika Vajda?",
+    "answers": [
+      "Teknika e ngjitësit celofan",
+      "Teknika Knott e modifikuar.",
+      "Teknika Baermann.",
+      "Teknikan e hematokritit (Buffy coat)."
+    ],
+    "correct": 2,
+    "explanation": "Teknika Vajda, si teknika Baermann, bazohet në migrimin aktiv të larvave nga feçet drejt ujit dhe mbledhjen e tyre në fund të enës."
+  },
+  {
+    "id": "veterineri-parazitologji-005",
+    "question": "Cila nga emërtesat e mëposhtme është e gabuar?",
+    "answers": [
+      "Setaria spp..",
+      "Schistosoma bovis Sonsino, 1876.",
+      "Parascaris equorum (sin. A. equorum) (Goeze, 1782) Yorke & Maplestone, 1926.",
+      "Gjinia Acanthocephalus Koelreuther, 1771."
+    ],
+    "correct": 0,
+    "explanation": "Emërtimi binominal kërkon gjini + specie; \"Setaria spp.\" pa autor dhe pa specie të përcaktuar nuk përbën emërtesë të rregullt sipas nomenklaturës zoologjike."
+  },
+  {
+    "id": "veterineri-parazitologji-006",
+    "question": "Cili nga grupet e mëposhtme përdor pseudopodet për të lëvizur?",
+    "answers": [
+      "Ciliatët",
+      "Flagjelatët.",
+      "Amebat.",
+      "Asnjë prej tyre."
+    ],
+    "correct": 2,
+    "explanation": "Amebat lëvizin me pseudopode (lëvizje amebike); ciliatët me qerpikë dhe flagjelatët me kamzhik."
+  },
+  {
+    "id": "veterineri-parazitologji-007",
+    "question": "Cili stad i zhvillimit të Entamoeba histolitica është i lëvizshëm:",
+    "answers": [
+      "Trofozoidi.",
+      "Forma pre-cistike.",
+      "Forma cistike.",
+      "Asnjë prej tyre."
+    ],
+    "correct": 0,
+    "explanation": "Trofozoiti është forma vegjetative, e lëvizshme dhe invazive; format cistike dhe pre-cistike janë të palëvizshme dhe shërbejnë për rezistencë e transmetim."
+  },
+  {
+    "id": "veterineri-parazitologji-008",
+    "question": "Leishmanioza viscerale e pamjekuar në qen është:",
+    "answers": [
+      "5-10% fatale.",
+      "25-45% fatale.",
+      "75-90% fatale.",
+      "jo fatale."
+    ],
+    "correct": 2,
+    "explanation": "Leishmanioza viscerale kanine pa trajtim ka prognozë shumë të rëndë, me vdekshmëri rreth 75-90%, për shkak të dëmtimit renal dhe shkatërrimit të sistemit imunitar."
+  },
+  {
+    "id": "veterineri-parazitologji-009",
+    "question": "Shkaktari i tripanosomozës së kuajve (durinës) është përfaqësues i grupit:",
+    "answers": [
+      "Salivar.",
+      "Sterkolar.",
+      "Gjenital.",
+      "Asnjë prej tyre."
+    ],
+    "correct": 2,
+    "explanation": "Trypanosoma equiperdum, shkaktari i durinës, transmetohet drejtpërdrejt gjatë kopulimit, pra bën pjesë në grupin gjenital, jo në atë salivar apo sterkolar të transmetuar nga mizat."
+  },
+  {
+    "id": "veterineri-parazitologji-010",
+    "question": "Recidivat tek sporozoarët e gjakut i atribohen?",
+    "answers": [
+      "Hipnozoiteve.",
+      "Bradizoiteve.",
+      "Takizoiteve.",
+      "Sporozoiteve."
+    ],
+    "correct": 0,
+    "explanation": "Hipnozoitet janë format e fjetura në hepatocite që riaktivizohen pas muajsh dhe japin recidivat; takizoitet e bradizoitet i përkasin Toxoplasma-s."
+  },
+  {
+    "id": "veterineri-parazitologji-011",
+    "question": "Toksoplazmoza është sëmundje e:",
+    "answers": [
+      "Primatëve.",
+      "Qenve.",
+      "Maceve.",
+      "Ruminantëve."
+    ],
+    "correct": 2,
+    "explanation": "Macet (felidët) janë bujtësi përfundimtar i Toxoplasma gondii dhe të vetmit që hedhin ooçiste me feçe; speciet e tjera janë bujtës të ndërmjetëm."
+  },
+  {
+    "id": "veterineri-parazitologji-012",
+    "question": "Identifiko kujt paraziti i përket foto e mëposhtme e gjetur në feҁet e ruminantëve me ekzaminimin McMaster (zmadhimi 1000 X)?",
+    "answers": [
+      "Babesia bigemina.",
+      "Sarcocystis spp..",
+      "Cryptosporidium spp..",
+      "Eimeria spp.."
+    ],
+    "correct": 3,
+    "explanation": "Ooçisti i sporuluar përmban 4 sporociste (me nga 2 sporozoitë) — strukturë tipike e Eimeria spp. Isospora ka vetëm 2 sporociste, Cryptosporidium është shumë më i vogël e pa sporociste të dallueshme.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-012.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 12"
+  },
+  {
+    "id": "veterineri-parazitologji-013",
+    "question": "Identifiko kujt paraziti i përket pamja e mëposhtme e gjetur në feҁe me ekzaminimin McMaster (zmadhimi 1000 X)?",
+    "answers": [
+      "Giardia spp..",
+      "Eimeria spp..",
+      "Isospora spp..",
+      "Sarcocystis spp.."
+    ],
+    "correct": 2,
+    "explanation": "Ooçisti ka 2 sporociste, formulë tipike e Isospora (Cystoisospora) spp.; Eimeria do të kishte 4.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-013.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 13"
+  },
+  {
+    "id": "veterineri-parazitologji-014",
+    "question": "Cili nga përfaqësuesit në vijim është jo flagjelat?",
+    "answers": [
+      "Leishmania.",
+      "Trikomonat.",
+      "Histomonat.",
+      "Amebat."
+    ],
+    "correct": 3,
+    "explanation": "Amebat lëvizin me pseudopode dhe nuk kanë kamzhik; Leishmania, trikomonat dhe histomonat janë flagjelatë."
+  },
+  {
+    "id": "veterineri-parazitologji-015",
+    "question": "Identifiko cilit parazit i përket veza e mëposhtme e gjetur në ruminantë me ekzaminimin McMaster (zmadhimi 20 X)?",
+    "answers": [
+      "Trichuris spp..",
+      "Nematodirus spp.",
+      "Strongyloides spp.",
+      "Strongylus spp.."
+    ],
+    "correct": 0,
+    "explanation": "Veza në formë fuçie (limoni) me tapa bipolare në të dy polet është pamja patognomonike e Trichuris spp.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-015.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 15"
+  },
+  {
+    "id": "veterineri-parazitologji-016",
+    "question": "Identifiko cilit parazit i përket veza e mëposhtme e gjetur në ruminantë me ekzaminimin McMaster (zmadhimi 10 X)?",
+    "answers": [
+      "Strongyloides spp..",
+      "Nematodirus spp.",
+      "Trichuris spp.",
+      "Strongylus spp.."
+    ],
+    "correct": 1,
+    "explanation": "Veza shumë e madhe, elipsoidale, me bërthama të pakta dhe të mëdha brenda, është tipike për Nematodirus spp.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-016.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 16"
+  },
+  {
+    "id": "veterineri-parazitologji-017",
+    "question": "Identifiko cilit parazit i përket veza e mëposhtme e gjetur në ruminantë me ekzaminimin McMaster (zmadhimi 400 X)?",
+    "answers": [
+      "Fasciola hepatica.",
+      "Anoplocephala spp..",
+      "Moniezia spp..",
+      "Taenia spp.."
+    ],
+    "correct": 2,
+    "explanation": "Veza trekëndore-piriforme me aparat piriform dhe oncosferë në qendër është karakteristikë e cestodeve anoplocefalide të ruminantëve — Moniezia spp.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-017.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 17"
+  },
+  {
+    "id": "veterineri-parazitologji-018",
+    "question": "Identifiko cilit parazit i përket veza e mëposhtme e gjetur në ruminantë në ekzaminimin e feҁeve?",
+    "answers": [
+      "Dictyocaulus spp..",
+      "Strongyloides spp..",
+      "Nematodirus spp..",
+      "Strongylus spp.."
+    ],
+    "correct": 3,
+    "explanation": "Vezë elipsoidale me cipë të hollë dhe morulë qelizore brenda, me pole të lira — pamja tipike e vezëve strongilate (Strongylus/strongilat gastrointestinalë).",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-018.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 18"
+  },
+  {
+    "id": "veterineri-parazitologji-019",
+    "question": "Identifiko cilit parazit i përket veza e mëposhtme e gjetur në ekzaminimin koproskopik në ruminantë?",
+    "answers": [
+      "Dictyocaulus spp..",
+      "Strongylus spp..",
+      "Capilaria spp..",
+      "Fasciola hepatica."
+    ],
+    "correct": 3,
+    "explanation": "Veza e madhe, e verdhë-kafe, operkulare (me kapak në njërin pol) është karakteristike për Fasciola hepatica.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-019.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 19"
+  },
+  {
+    "id": "veterineri-parazitologji-020",
+    "question": "Identifiko cilit parazit i përket veza e mëposhtme e gjetur në ekzaminimin koproskopik në ekuinë?",
+    "answers": [
+      "Oxyuris equi.",
+      "Parascaris equorum.",
+      "Dictyocaulus arnfieldi.",
+      "Strongylus equinus."
+    ],
+    "correct": 1,
+    "explanation": "Veza sferike me cipë të trashë, kafe dhe sipërfaqe të gropëzuar, e gjetur te kuajt, i përket Parascaris equorum.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-020.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 20"
+  },
+  {
+    "id": "veterineri-parazitologji-021",
+    "question": "Identifiko cilit parazit i përket veza e mëposhtme e gjetur në ekzaminimin koproskopik në ekuinë (zmadhimi 400 X)?",
+    "answers": [
+      "Monezia spp..",
+      "Taenia spp..",
+      "Anoplocephala spp..",
+      "Strongylus vulgaris."
+    ],
+    "correct": 2,
+    "explanation": "Veza me kontur këndor (në formë D-je) dhe me aparat piriform që rrethon oncosferën është tipike për Anoplocephala spp. te kuajt.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-021.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 21"
+  },
+  {
+    "id": "veterineri-parazitologji-022",
+    "question": "Identifiko cilit parazit i përket veza e mëposhtme e gjetur në ekzaminimin koproskopik në ekuinë?",
+    "answers": [
+      "Oxyuris equi.",
+      "Parascaris equorum.",
+      "Strongilat gastrointestinal.",
+      "Strongylus edentatus."
+    ],
+    "correct": 2,
+    "explanation": "Veza elipsoidale me cipë të hollë dhe morulë në brendësi, në feçet e kuajve, i përket strongilateve gastrointestinalë.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-022.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 22"
+  },
+  {
+    "id": "veterineri-parazitologji-023",
+    "question": "Identifiko cilit parazit i përket veza e mëposhtme e gjetur në ekzaminimin koproskopik në ekuinë (metoda e ngjitësit celofan)?",
+    "answers": [
+      "Parascaris equorum.",
+      "Pseudoparazit (Polen pishe )",
+      "Oksiuris equi.",
+      "Strongilat gastrointestinal."
+    ],
+    "correct": 2,
+    "explanation": "Marrja me shirit ngjitës celofan nga rajoni perianal dhe veza asimetrike me kapak janë tipike për Oxyuris equi.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-023.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 23"
+  },
+  {
+    "id": "veterineri-parazitologji-024",
+    "question": "Identifiko cilit parazit i përket veza e mëposhtme e gjetur në ekzaminimin koproskopik në monogastrikë?",
+    "answers": [
+      "Strongyloides ransoni.",
+      "Ascaris suum.",
+      "Trichuris suis.",
+      "Strongylus spp.."
+    ],
+    "correct": 3,
+    "explanation": "Vezë elipsoidale me cipë të hollë dhe përmbajtje morulare — pamja e zakonshme e vezëve strongilate.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-024.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 24"
+  },
+  {
+    "id": "veterineri-parazitologji-025",
+    "question": "Identifiko cilit parazit i përket veza e mëposhtme e gjetur në ekzaminimin koproskopik në monogastrikë?",
+    "answers": [
+      "Strongyloides ransoni.",
+      "Ascaris suum (lumbricoides).",
+      "Metastrongylus apri.",
+      "Trichuris suis."
+    ],
+    "correct": 1,
+    "explanation": "Veza sferike, kafe, me cipë të trashë dhe sipërfaqe të mamilizuar (të gungëzuar) është pamja klasike e Ascaris suum.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-025.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 25"
+  },
+  {
+    "id": "veterineri-parazitologji-026",
+    "question": "Identifiko cilit parazit i përket veza e mëposhtme e gjetur në ekzaminimin koproskopik në derra?",
+    "answers": [
+      "Strongyloides ransoni.",
+      "Ascaris suum.",
+      "Metastrongylus apri.",
+      "Trichuris suis."
+    ],
+    "correct": 0,
+    "explanation": "Veza e vogël, elipsoidale, me cipë shumë të hollë dhe me larvë tashmë të formuar brenda, është karakteristike për Strongyloides ransomi te derrat.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-026.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 26"
+  },
+  {
+    "id": "veterineri-parazitologji-027",
+    "question": "Identifiko cilit parazit i përket veza e mëposhtme e gjetur në ekzaminimin koproskopik në derra?",
+    "answers": [
+      "Ascaris suum.",
+      "Metastrongylus apri.",
+      "Strongyloides ransoni.",
+      "Trichuris suis."
+    ],
+    "correct": 3,
+    "explanation": "Veza në formë fuçie me tapa të qarta bipolare, në feçet e derrit, i përket Trichuris suis.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-027.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 27"
+  },
+  {
+    "id": "veterineri-parazitologji-028",
+    "question": "Identifiko cilit parazit i përket pamja e mëposhtme e gjetur në ekzaminimin e gjakut në mishngrënës?",
+    "answers": [
+      "Strongyloides stercolaris.",
+      "Toxocara canis.",
+      "Aelurostrongylus abstrusus.",
+      "Dirofilaria immitis."
+    ],
+    "correct": 3,
+    "explanation": "Në gjak gjendet mikrofilarja, stadi larvor i Dirofilaria immitis; parazitët e tjerë të listuar nuk kalojnë në qarkullimin e gjakut si mikrofilarje.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-028.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 28"
+  },
+  {
+    "id": "veterineri-parazitologji-029",
+    "question": "Identifiko cilit parazit i përket pamja e mëposhtme e gjetur në ekzaminimin e rrjedhjeve të hundës ose feҁe në mishngrënës?",
+    "answers": [
+      "Strongyloides stercolaris.",
+      "Toxocara canis..",
+      "Capilaria spp..",
+      "Trichuris vulpis."
+    ],
+    "correct": 2,
+    "explanation": "Veza në formë fuçie me tapa bipolare asimetrike dhe cipë të vrazhdë, e gjetur në rrjedhjet e hundës ose feçe, i përket Capillaria spp.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-029.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 29"
+  },
+  {
+    "id": "veterineri-parazitologji-030",
+    "question": "Identifiko cilit parazit i përket pamja e mëposhtme e gjetur në ekzaminimin e feҁeve në mishngrënës?",
+    "answers": [
+      "Taenia spp., ose Echinococcus spp..",
+      "Mesocestoides lineatum.",
+      "Toxocara canis.",
+      "Dipylidium caninum."
+    ],
+    "correct": 3,
+    "explanation": "Pamja tregon një paketë (kapsulë) vezësh me shumë oncosfera brenda — tipar ekskluziv i Dipylidium caninum.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-030.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 30"
+  },
+  {
+    "id": "veterineri-parazitologji-031",
+    "question": "Identifiko cilit parazit i përket pamja e mëposhtme e gjetur në ekzaminimin e feҁeve në mishngrënës?",
+    "answers": [
+      "Mesocestoides lineatum.",
+      "Taenia spp., ose Echinococcus spp..",
+      "Toxascaris leonina.",
+      "Toxocara canis."
+    ],
+    "correct": 3,
+    "explanation": "Veza sferike me cipë të trashë e të gropëzuar dhe me një qelizë të vetme të errët brenda është pamja klasike e Toxocara canis.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-031.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 31"
+  },
+  {
+    "id": "veterineri-parazitologji-032",
+    "question": "Identifiko cilit parazit i përket pamja e mëposhtme e gjetur në ekzaminimin e feҁeve në mishngrënës?",
+    "answers": [
+      "Taenia spp., ose Echinococcus spp..",
+      "Mesocestoides lineatum.",
+      "Toxocara canis.",
+      "Spirometra spp.."
+    ],
+    "correct": 0,
+    "explanation": "Embriofora e trashë me strijacione radiale rreth oncosferës hexakante është pamja tipike e vezëve teniide (Taenia spp./Echinococcus spp.), të padallueshme mikroskopikisht mes tyre.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-032.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 32"
+  },
+  {
+    "id": "veterineri-parazitologji-033",
+    "question": "Identifiko cilit parazit i përket pamja e mëposhtme e gjetur në ekzaminimin e feҁeve në mishngrënës?",
+    "answers": [
+      "Taenia spp. ose Echinococcus spp..",
+      "Mesocestoides lineatum.",
+      "Dipylidium caninum.",
+      "Ancylostoma ose Uncinaria spp."
+    ],
+    "correct": 3,
+    "explanation": "Veza elipsoidale me cipë të hollë dhe me 4-8 blastomere brenda është tipike për ankilostomatidet (Ancylostoma/Uncinaria spp.).",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-033.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 33"
+  },
+  {
+    "id": "veterineri-parazitologji-034",
+    "question": "Identifiko cilit parazit i përket pamja e mëposhtme e gjetur në ekzaminimin e feҁeve, sputumit dhe lëngut trakeal në mishngrënës?",
+    "answers": [
+      "Paragonimus spp..",
+      "Ancylostoma spp..",
+      "Toxocara cati.",
+      "Toxascaris leonina."
+    ],
+    "correct": 0,
+    "explanation": "Veza e madhe operkulare, kafe e artë, e gjetur në sputum, lëng trakeal dhe feçe, i përket trematodit pulmonar Paragonimus spp.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-034.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 34"
+  },
+  {
+    "id": "veterineri-parazitologji-035",
+    "question": "Identifiko cilit parazit i përket pamja e mëposhtme e gjetur në ekzaminimin e feҁeve në mishngrënës?",
+    "answers": [
+      "Mesocestoides lineatum.",
+      "Taenia spp., ose Echinococcus spp..",
+      "Toxascaris leonina.",
+      "Toxocara canis."
+    ],
+    "correct": 2,
+    "explanation": "Veza ovale me cipë të lëmuar e të trashë dhe me qelizë qendrore që nuk e mbush plotësisht guaskën është tipike për Toxascaris leonina; Toxocara canis e ka cipën e gropëzuar.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-035.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 35"
+  },
+  {
+    "id": "veterineri-parazitologji-036",
+    "question": "Identifiko cilit parazit i përket pamja e mëposhtme e gjetur në zorrët e holla në monogastrikë?",
+    "answers": [
+      "Mesocestoides lineatum.",
+      "Taenia spp., ose Echinococcus spp..",
+      "Macracanthorhynchus hirudinaceus.",
+      "Toxocara canis."
+    ],
+    "correct": 2,
+    "explanation": "Prania e proboshidës me grepa dhe trupi i gjatë bardhosh në zorrën e hollë të derrit identifikon akantocefalin Macracanthorhynchus hirudinaceus.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-036.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 36"
+  },
+  {
+    "id": "veterineri-parazitologji-037",
+    "question": "Identifiko cilit parazit i përket pamja e mëposhtme e gjetur në ekzaminimin e lëkurës në mishngrënës?",
+    "answers": [
+      "Ixodes spp.",
+      "Argas spp..",
+      "Rhipicephalus sanguineus.",
+      "Boophilus spp.."
+    ],
+    "correct": 2,
+    "explanation": "Rriqra kafe e qenit me baza kapitulumi hexagonale dhe sy, parazit tipik i mishngrënësve, është Rhipicephalus sanguineus.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-037.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 37"
+  },
+  {
+    "id": "veterineri-parazitologji-038",
+    "question": "Identifiko shkaktarin e zgjebes në foton e mëposhtme.",
+    "answers": [
+      "Psoroptes spp.",
+      "Chorioptes spp..",
+      "Sarcoptes spp..",
+      "Demodex spp.."
+    ],
+    "correct": 3,
+    "explanation": "Trupi i zgjatur si puro me këmbë të shkurtra e të trasha në pjesën e përparme është morfologji ekskluzive e Demodex spp.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-038.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 38"
+  },
+  {
+    "id": "veterineri-parazitologji-039",
+    "question": "Identifiko shkaktarin e zgjebes së syve dhe kokës.",
+    "answers": [
+      "Sarcoptes spp..",
+      "Notoedres spp..",
+      "Psoroptes spp.",
+      "Chorioptes spp.."
+    ],
+    "correct": 1,
+    "explanation": "Notoedres spp. shkakton zgjebën e kokës, veshëve dhe qafës (sidomos te macja); ka trup të rrumbullakët dhe pedicele të shkurtra e të pasegmentuara me ventuza.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-039.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 39"
+  },
+  {
+    "id": "veterineri-parazitologji-040",
+    "question": "Identifiko shkaktarin e zgjebes të pareteve të kanalit të veshit.",
+    "answers": [
+      "Sarcoptes spp..",
+      "Notoedres spp..",
+      "Psoroptes spp.",
+      "Otodectes spp.."
+    ],
+    "correct": 3,
+    "explanation": "Otodectes cynotis jeton në kanalin e dëgjimit të jashtëm dhe shkakton otakariazën; ka pedicele të shkurtra e të pasegmentuara me ventuza në këmbë.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-040.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 40"
+  },
+  {
+    "id": "veterineri-parazitologji-041",
+    "question": "Identifiko shkaktarin e zgjebes së thellë të lëkurës?",
+    "answers": [
+      "Sarcoptes spp..",
+      "Notoedres spp..",
+      "Psoroptes spp.",
+      "Otodectes spp.."
+    ],
+    "correct": 0,
+    "explanation": "Sarcoptes spp. gërmon galeri në thellësi të epidermës (zgjeba e thellë, me kruajtje intensive); trupi është i rrumbullakët me spina dorsale dhe këmbë të shkurtra.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-041.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 41"
+  },
+  {
+    "id": "veterineri-parazitologji-042",
+    "question": "Identifiko ektopaparazitin e shpendëve në pamjen vijuese.",
+    "answers": [
+      "Ornithonyssus spp..",
+      "Notoedres spp..",
+      "Psoroptes spp.",
+      "Dermanyssus spp.."
+    ],
+    "correct": 0,
+    "explanation": "Mburoja dorsale e ngushtë dhe e hollë drejt pjesës së pasme, me pllakë anale ku anusi ndodhet në pjesën e përparme, është tipike për Ornithonyssus spp.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-042.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 42"
+  },
+  {
+    "id": "veterineri-parazitologji-043",
+    "question": "Identifiko parazitin e zgjebes në dhen:",
+    "answers": [
+      "Sarcoptes spp..",
+      "Notoedres spp..",
+      "Psoroptes spp.",
+      "Chorioptes spp.."
+    ],
+    "correct": 2,
+    "explanation": "Psoroptes ovis është shkaktari i zgjebës psoroptike të dhenve; dallohet nga pedicelet e gjata e të segmentuara me ventuza në formë kupe.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-043.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 43"
+  },
+  {
+    "id": "veterineri-parazitologji-044",
+    "question": "Identifiko parazitin e shpendëve.",
+    "answers": [
+      "Felicola spp..",
+      "Haematopinus spp..",
+      "Trichodectes spp..",
+      "Menacanthus ose Menopon spp.."
+    ],
+    "correct": 3,
+    "explanation": "Menacanthus/Menopon spp. janë morrat brejtës (Mallophaga) të shpendëve, me kokë të gjerë trekëndore më të gjerë se toraksi.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-044.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 44"
+  },
+  {
+    "id": "veterineri-parazitologji-045",
+    "question": "Identifiko parazitin në foto.",
+    "answers": [
+      "Trichodectes spp..",
+      "Haematopinus spp..",
+      "Linognathus spp..",
+      "Phthirus spp.."
+    ],
+    "correct": 3,
+    "explanation": "Trupi shumë i gjerë e i shkurtër, pothuajse sa gjerë aq i gjatë, me këmbë të fuqishme dhe thonj të mëdhenj kapës, është morfologjia tipike e Phthirus spp.",
+    "image": "/question-images/veterineri/parazitologji/veterineri-parazitologji-045.png",
+    "imageAlt": "Mikrofotografi e preparatit parazitologjik te pyetja 45"
+  }
+]

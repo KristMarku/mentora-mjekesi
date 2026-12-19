@@ -1,0 +1,1034 @@
+[
+  {
+    "id": "stomatologji-njohuri-materiale-001",
+    "question": "Çfarë vetie është kur oksidi zhvillohet dhe është i qëndrueshëm :",
+    "answers": [
+      "Veti fizike",
+      "Veti biologjike",
+      "Veti mekanike",
+      "Veti kimike"
+    ],
+    "correct": 3,
+    "explanation": "Formimi i një shtrese oksidi të qëndrueshme (pasivizimi) është reaksion me oksigjenin, pra veti kimike e materialit."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-002",
+    "question": "Kujt metali i mungon qëndrueshmëria:",
+    "answers": [
+      "Plumbit",
+      "Kromit",
+      "Zinkut",
+      "Kallajit"
+    ],
+    "correct": 0,
+    "explanation": "Plumbi është metal shumë i butë dhe me rezistencë mekanike të ulët, ndaj nuk ka qëndrueshmëri."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-003",
+    "question": "Kujt metali i përket Fortësia 1 kg/mm?",
+    "answers": [
+      "Kadmiumit",
+      "Kallajit",
+      "Bismuthit",
+      "Plumbit"
+    ],
+    "correct": 3,
+    "explanation": "Plumbi ka fortësi shumë të ulët, rreth 1 kg/mm², dhe gërvishtet edhe me thua."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-004",
+    "question": "Sa është kufiri i elasticitetit të materialeve:",
+    "answers": [
+      "0.0005 - 0.0018 %",
+      "0.5 - 0.18 %",
+      "0.05 - 0.18 %",
+      "0.005 - 0.018 %"
+    ],
+    "correct": 3,
+    "explanation": "Kufiri i elasticitetit korrespondon me një deformim shumë të vogël, rreth 0.005–0.018%, përtej të cilit deformimi bëhet i përhershëm."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-005",
+    "question": "Cili metal ka temperaturën e shkrirjes 320 gradë C:",
+    "answers": [
+      "Kadmiumi",
+      "Zinku",
+      "Kallaji",
+      "Argjendi"
+    ],
+    "correct": 0,
+    "explanation": "Kadmiumi shkrihet rreth 320 °C (zinku ~420 °C, kallaji ~232 °C, argjendi ~961 °C)."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-006",
+    "question": "Cilit metal i takon temperature e vlimit 778 gradë C:",
+    "answers": [
+      "Zinkut",
+      "Bakrit",
+      "Kadmiumit",
+      "Argjendit"
+    ],
+    "correct": 2,
+    "explanation": "Kadmiumi vlon rreth 770 °C; për këtë avullon lehtë dhe është toksik gjatë shkrirjes."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-007",
+    "question": "Kujt koncepti i referohet karakteristikës që shoqërohet me ngjyrën e objektit:",
+    "answers": [
+      "Ngjyrës",
+      "Vlerës",
+      "Pastërtisë",
+      "Nuancës"
+    ],
+    "correct": 3,
+    "explanation": "Nuanca (hue) është karakteristika që përcakton vetë ngjyrën e objektit (e kuqe, e verdhë etj.)."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-008",
+    "question": "Kujt koncepti i referohen rrezet predominuese ne syrin e njeriut:",
+    "answers": [
+      "Nuancës",
+      "Ngjyrës",
+      "Vlerës",
+      "Ndërtimit strukturor"
+    ],
+    "correct": 0,
+    "explanation": "Nuanca përcaktohet nga gjatësia e valës mbizotëruese që arrin në sy."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-009",
+    "question": "Çfarë Densiteti kanë keramikat feldshpatike:",
+    "answers": [
+      "2.4 gr/cm kub",
+      "2.14 gr/cm kub",
+      "1.7-2 gr/cm kub",
+      "2.97 gr/cm kub"
+    ],
+    "correct": 0,
+    "explanation": "Keramikat feldshpatike kanë densitet rreth 2.4 g/cm³."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-010",
+    "question": "Nga çfarë përbëhet gipsi i llojit të tretë:",
+    "answers": [
+      "Hemihidrat sulfat kalçiumi",
+      "Alfa hemihidrat i modifikuar sulfat kalçiumi",
+      "Alfa hemihidrat sulfat kalçiumi",
+      "Beta hemihidrat sulfat kalçiumi"
+    ],
+    "correct": 2,
+    "explanation": "Gipsi i tipit III (gur dentar) përbëhet nga alfa hemihidrat i sulfatit të kalciumit."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-011",
+    "question": "Nga çfarë përbëhet gipsi i llojit të katërt:",
+    "answers": [
+      "Alfa hemihidrat i modifikuar",
+      "Alfa hemihidrat sulfat kalçiumi",
+      "Hemihidrat sulfat kalçiumi",
+      "Beta hemihidrat sulfat kalçiumi"
+    ],
+    "correct": 0,
+    "explanation": "Gipsi i tipit IV (die stone) është alfa hemihidrat i modifikuar, me rezistencë të lartë dhe bymim të ulët."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-012",
+    "question": "Çfarë koefiçenti Bymimi ka allçia Begstone:",
+    "answers": [
+      "0.19%",
+      "0.9%",
+      "0.09%",
+      "0.15%"
+    ],
+    "correct": 2,
+    "explanation": "Gipsat e fortë si Begstone kanë koeficient bymimi shumë të ulët, rreth 0.09%."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-013",
+    "question": "Nëpërmjet kujt reaksioni formohet eugenati i Zinkut në Materialet e masës oksid zink eugenol:",
+    "answers": [
+      "Nëpërmjet reaksionit të oksid zinkut me ujin e pastës së katalizatorit",
+      "Nëpërmjet reaksionit të oksidit të zinkut me acetat zinkun",
+      "Nëpërmjet reaksionit të hidroksidit të zinkut me eugenolit",
+      "Nëpërmjet reaksionit të oksidit të zinkut me Balsam Peruan"
+    ],
+    "correct": 0,
+    "explanation": "Oksidi i zinkut fillimisht reagon me ujin (hidrolizë) dhe pastaj me eugenolin, duke formuar eugenatin e zinkut."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-014",
+    "question": "Për çfarë përdoren materialet e kompozicionit të nëngrupit të dytë:",
+    "answers": [
+      "Masë funksionale protezë totale",
+      "Masë për koronat xhaket",
+      "Masë funksionale protezë parciale",
+      "Masë për urat fikse"
+    ],
+    "correct": 0,
+    "explanation": "Masat me oksid zinku-eugenol përdoren për masën funksionale të protezës totale, sepse rrjedhin mirë mbi mukozën."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-015",
+    "question": "Cila veti e rëndësishme i takon materialit hidrokoloide reversibël:",
+    "answers": [
+      "Të derdhet lehtësisht",
+      "Temperature e kalimit nga gjendja sol në xhel të jetë sa më e afërt me temperaturën e trupit",
+      "Të mos tkurret",
+      "Të hiqet lehtësisht nga gipsi"
+    ],
+    "correct": 1,
+    "explanation": "Hidrokoloidi reverzibël duhet të kalojë nga sol në xhel në temperaturë të afërt me atë të trupit, që të mos djegë indet."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-016",
+    "question": "Për sa kohë ruhet materiali i Agar- agarit në vaskën e ruajtjes:",
+    "answers": [
+      "Për 7 ditë",
+      "Për 5 ditë",
+      "Për 10 ditë",
+      "Për 12 ditë"
+    ],
+    "correct": 0,
+    "explanation": "Agar-agari në vaskën e ruajtjes mund të mbahet rreth 7 ditë."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-017",
+    "question": "Cili është materiali dublues:",
+    "answers": [
+      "Stenti",
+      "Elastomeret",
+      "Oksid zink eugenolit",
+      "Kerri jeshil"
+    ],
+    "correct": 1,
+    "explanation": "Materialet dubluese janë hidrokoloidet reverzibël dhe elastomerët (silikonet), që riprodhojnë saktë modelin."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-018",
+    "question": "Cili lloj alginati është i tretshëm në ujë:",
+    "answers": [
+      "Alginat mangani",
+      "Alginat mangeziumi",
+      "Alginat kalçiumi",
+      "Alginat joduri"
+    ],
+    "correct": 1,
+    "explanation": "Alginatet e tretshme në ujë janë ato me jone monovalentë/magnezi; alginati i kalciumit është i patretshëm (xheli i ngurtësuar)."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-019",
+    "question": "Çfarë fleksibiliteti paraqesin alginatet nën një presion prej 1000 gr/cm katror:",
+    "answers": [
+      "22 - 25 %",
+      "5 - 8 %",
+      "10 - 20 %",
+      "8 - 9 %"
+    ],
+    "correct": 2,
+    "explanation": "Alginatet kanë fleksibilitet rreth 10–20% nën presion 1000 g/cm²."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-020",
+    "question": "Çfarë përfshin tipi i parë i alginatit:",
+    "answers": [
+      "Alginate ku transformi në xhel bëhet shumë shpejt",
+      "Alginate ku transfomimi në xhel bëhet normalisht",
+      "Alginate ku transformimi në xhel bëhet mesatarisht",
+      "Alginate ku transformimi bëhet shumë ngadalë"
+    ],
+    "correct": 0,
+    "explanation": "Alginati i tipit I ngurtësohet shpejt (fast set)."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-021",
+    "question": "Kush nga përgjigjet është e saktë në lidhje me nuancën:",
+    "answers": [
+      "I përket ndriçimit të objektit",
+      "I përket ngjyrës së objektit",
+      "Sa vlerë ka ngjyra e objektit",
+      "I përket karakteristikës që shoqërohet me ngjyrën e objektit"
+    ],
+    "correct": 3,
+    "explanation": "Nuanca është karakteristika që lidhet me vetë ngjyrën e objektit."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-022",
+    "question": "Cili aliazh përdoret për urat metal porcelan:",
+    "answers": [
+      "Aliazhi Kera 501",
+      "Aliazhi Wironium plus",
+      "Aliazhi vitalium",
+      "Aliazhi Wirocast"
+    ],
+    "correct": 0,
+    "explanation": "Kera 501 është aliazh për urat metal-porcelan."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-023",
+    "question": "Rezinat në materialet termo plastike futen:",
+    "answers": [
+      "Të pengojnë ngjitjen e materialit me lugën",
+      "Për t'i dhënë plasticitet materialit",
+      "Për t'i dhënë materialit faqe të lëmuara",
+      "Për të ndryshuar temperaturën"
+    ],
+    "correct": 1,
+    "explanation": "Rezinat në masat termoplastike u japin plasticitet dhe kohezion."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-024",
+    "question": "Plastmasat vetëpolimerizuese përdoren:",
+    "answers": [
+      "Për ribazimin e protezave",
+      "Për ektoprotezat",
+      "Si material dublues",
+      "Për endoprotezat"
+    ],
+    "correct": 0,
+    "explanation": "Plastmasat vetëpolimerizuese përdoren për ribazimin dhe riparimin e protezave."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-025",
+    "question": "Kallaji tretet në:",
+    "answers": [
+      "Acid klorhidrik i ngrohtë",
+      "Acid hekzacianur potasi",
+      "Acid nitric",
+      "Acid klorhidrik"
+    ],
+    "correct": 0,
+    "explanation": "Kallaji tretet në acid klorhidrik të ngrohtë."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-026",
+    "question": "Sa është dëndësia e metaleve fisnike:",
+    "answers": [
+      "1.7 - 2 gr/cm kub",
+      "10.4 - 17.5 gr/cm kub",
+      "4.51 gr/cm kub",
+      "2.97 gr/cm kub"
+    ],
+    "correct": 1,
+    "explanation": "Metalet fisnike kanë densitet të lartë, rreth 10.4–21.5 g/cm³."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-027",
+    "question": "Gipsi hidrokal hidhet në rivestiment në sasi:",
+    "answers": [
+      "30 - 35%",
+      "20 - 25%",
+      "40 - 60%",
+      "60 - 65%"
+    ],
+    "correct": 0,
+    "explanation": "Te rivestimentet me gips, gipsi (hidrokal) zë rreth 30–35%, pjesa tjetër është silicë."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-028",
+    "question": "Sa është fortësia e titanit:",
+    "answers": [
+      "180",
+      "160",
+      "195",
+      "220"
+    ],
+    "correct": 1,
+    "explanation": "Titani i pastër komercial ka fortësi Vickers rreth 160."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-029",
+    "question": "Kush nga aliazhet e mëposhtme përdoret për protezat e skeletuara:",
+    "answers": [
+      "Nikel krom",
+      "Wironium plus",
+      "Kera 501",
+      "Remanium Star"
+    ],
+    "correct": 1,
+    "explanation": "Wironium plus është aliazh krom-kobalt për protezat e skeletuara."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-030",
+    "question": "Procesi i derdhjes në vakum varet nga:",
+    "answers": [
+      "Krijimi i presionit negativ në cilindër",
+      "Rrjedhshmëria e metalit",
+      "Përçueshmëria elektrike",
+      "Sasia e metalit"
+    ],
+    "correct": 0,
+    "explanation": "Derdhja në vakum bazohet në presionin negativ në cilindër, që e tërheq metalin në formë."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-031",
+    "question": "Materialet e oksid zink eugenolit kanë acetat zinku:",
+    "answers": [
+      "1%",
+      "19%",
+      "15%",
+      "35%"
+    ],
+    "correct": 0,
+    "explanation": "Acetati i zinkut shtohet si përshpejtues në rreth 1%."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-032",
+    "question": "Përdorimi i gipsit është:",
+    "answers": [
+      "Material mase për protezat totale",
+      "Material mase e imët",
+      "Material mase për shinat në paradontozë",
+      "Material mase për protezat parciale"
+    ],
+    "correct": 0,
+    "explanation": "Gipsi përdoret si material mase për protezat totale te nofullat pa dhëmbë, sepse nuk shtyp mukozën."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-033",
+    "question": "Adezivi i UFI Gel P është:",
+    "answers": [
+      "Butanon",
+      "Celuloid",
+      "Platin",
+      "Salal"
+    ],
+    "correct": 0,
+    "explanation": "Adezivi i UFI Gel P është me bazë tretësi (butanon)."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-034",
+    "question": "Bazis Plate ka në përberje dyllra mikrokristaline:",
+    "answers": [
+      "67.5%",
+      "3%",
+      "12%",
+      "2.5%"
+    ],
+    "correct": 1,
+    "explanation": "Dylli bazë (Bazis Plate) përmban rreth 3% dyllë mikrokristalinë; pjesa kryesore është parafinë."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-035",
+    "question": "Për galvanizimin e protezave metalike dentare përdoret:",
+    "answers": [
+      "Hekzacianuri i platinit",
+      "Kripa e kallajit",
+      "Kripa trefishe e cianurit të kaliumit",
+      "Kripa e Nikelit"
+    ],
+    "correct": 2,
+    "explanation": "Për galvanizimin përdoret kripa trefishe e cianurit të kaliumit."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-036",
+    "question": "Çfarë përfshin tipi i dytë i alginatit:",
+    "answers": [
+      "Alginate ku transformimi në xhel bëhet shumë shpejt",
+      "Alginate ku transformimi në xhel bëhet mesatarisht",
+      "Alginate ku transformimi në xhel bëhet me ngadalë",
+      "Alginate ku transformimi në xhel bëhet normalisht"
+    ],
+    "correct": 3,
+    "explanation": "Alginati i tipit II ka ngurtësim normal."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-037",
+    "question": "Për çfarë shërben oksidi i zinkut në materialet polysulfide:",
+    "answers": [
+      "Për t'u derdhur lehtësisht modeli",
+      "Për të dhënë konsistencë fortësie materialit",
+      "Për ta bërë të lëmuar materialin",
+      "Për të përcaktuar shkallën e viskozitetit"
+    ],
+    "correct": 1,
+    "explanation": "Oksidi i zinkut në polisulfide shërben si mbushës që i jep konsistencë dhe fortësi materialit."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-038",
+    "question": "Pasta bazë e silikoneve të kondensimit quhet:",
+    "answers": [
+      "Dimetil silicone",
+      "Kopolimer",
+      "Diklorbenzeni",
+      "Polieter"
+    ],
+    "correct": 0,
+    "explanation": "Pasta bazë e silikoneve të kondensimit përmban polidimetilsiloksan."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-039",
+    "question": "Polieteret përdoren:",
+    "answers": [
+      "Në masat funksionale për përgatitjen e protezave totale",
+      "Si material për riparimin e protezës",
+      "Për derdhjen e masës",
+      "Si material për ribazimin e protezës"
+    ],
+    "correct": 0,
+    "explanation": "Polieteret përdoren për masat funksionale (dhe masat e sakta në protetikë)."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-040",
+    "question": "Temperatura e vlimit të dyllit të Bletës është:",
+    "answers": [
+      "350 gradë C",
+      "329 gradë C",
+      "236 gradë C",
+      "320 gradë C"
+    ],
+    "correct": 1,
+    "explanation": "Dylli i bletës ka temperaturë vlimi rreth 329 °C."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-041",
+    "question": "Dylli karnaub përzihet me dyllin e bletës në raportin:",
+    "answers": [
+      "2 : 1",
+      "1 : 1",
+      "1 : 2",
+      "1 : 3"
+    ],
+    "correct": 2,
+    "explanation": "Dylli karnauba përzihet me dyllin e bletës në raport 1:2 për të rritur pikën e shkrirjes."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-042",
+    "question": "Çfarë funksioni ka dylli kandelila:",
+    "answers": [
+      "Siguron saktësi të modelimit",
+      "Për të ulur tkurrjen",
+      "Për të ulur plasticitetin",
+      "Ndikon në intervalin e shkrirjes së produktit përfundimtar"
+    ],
+    "correct": 3,
+    "explanation": "Dylli kandelila ndikon në intervalin e shkrirjes së produktit përfundimtar."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-043",
+    "question": "Vëllimi i tkurrjes nga 80 deri në 20 gradë C i dyllit inlei është:",
+    "answers": [
+      "1 %",
+      "0.15 %",
+      "1.5 %",
+      "0.1 %"
+    ],
+    "correct": 0,
+    "explanation": "Dylli inlay ka tkurrje termike të konsiderueshme, rreth 1% nga 80 deri 20 °C, që duhet kompensuar."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-044",
+    "question": "Bazis Plate shërben si:",
+    "answers": [
+      "Material për të marrë masën",
+      "Material për riparimin e protezës",
+      "Material për derdhjen e masës",
+      "Material për përgatitjen e lugës individuale"
+    ],
+    "correct": 3,
+    "explanation": "Bazis Plate përdoret për lugët individuale dhe bazat e kafshimit."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-045",
+    "question": "Rezina sintetike në Bazis plate ka përmbajtjen:",
+    "answers": [
+      "25%",
+      "12%",
+      "3%",
+      "2.5%"
+    ],
+    "correct": 2,
+    "explanation": "Rezina sintetike në Bazis Plate është rreth 3%."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-046",
+    "question": "Në cilën temperaturë depolimerizohet polimeri:",
+    "answers": [
+      "400 gradë C",
+      "125 gradë C",
+      "250 gradë C",
+      "185 gradë C"
+    ],
+    "correct": 2,
+    "explanation": "Polimeri (PMMA) depolimerizohet rreth 250 °C."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-047",
+    "question": "Çfarë quhet kopolimerizim:",
+    "answers": [
+      "Reaksioni kimik përmes të cilit 1 monomer dhe polimer të ndryshëm bashkohen",
+      "Reaksioni kimik përmes të cilit dy polimere të ndryshëm bashkohen",
+      "Reaksioni kimik përmes të cilit dy monomer të ndryshëm bashkohen",
+      "Reaksioni kimik përmes të cilit 1 monomer dhe dy polimere bashkohen"
+    ],
+    "correct": 2,
+    "explanation": "Kopolimerizimi është bashkimi i dy monomerëve të ndryshëm në një zinxhir polimer."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-048",
+    "question": "Çfarë ndodh kur hidhet më tepër polimer:",
+    "answers": [
+      "Poroziteti i protezës",
+      "Rritjen e koefiçentit të përqendrimit të masës së plastmasës",
+      "Mbetje e molekulave të lira të monomerit",
+      "Zvogëlim i plasticitetit të brumit të plastmasës"
+    ],
+    "correct": 3,
+    "explanation": "Polimeri i tepërt e bën brumin të thatë dhe ul plasticitetin e tij."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-049",
+    "question": "Çfarë përqindje të sodës kaustike ka tretësira 86% e silikatit të sodiumit:",
+    "answers": [
+      "10%",
+      "86%",
+      "4%",
+      "22%"
+    ],
+    "correct": 2,
+    "explanation": "Tretësira e silikatit të natriumit përmban rreth 4% sodë kaustike."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-050",
+    "question": "Çfarë lloj muflimi përdoret në mikroparciale:",
+    "answers": [
+      "Të kombinuar",
+      "Indirekt",
+      "Direkt",
+      "Me shkallë"
+    ],
+    "correct": 2,
+    "explanation": "Te mikroparcialet përdoret muflimi direkt."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-051",
+    "question": "Në çfarë temperaturë transformohet siliciumi në kristobalit:",
+    "answers": [
+      "573 gradë C",
+      "105 gradë C",
+      "220 gradë C",
+      "106 gradë C"
+    ],
+    "correct": 2,
+    "explanation": "Kristobaliti kalon nga forma alfa në beta rreth 220 °C, me bymim të madh termik."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-052",
+    "question": "Sa është përqindja e Zinkut (Zn) në aliazhet e floririt 14 karat:",
+    "answers": [
+      "0.8 %",
+      "5.0 %",
+      "2.5 %",
+      "1.7 %"
+    ],
+    "correct": 3,
+    "explanation": "Aliazhet e floririt 14 karat kanë rreth 1.7% zink."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-053",
+    "question": "Çfarë është Maurevest Microflin:",
+    "answers": [
+      "Material mase",
+      "Material rivestimenti",
+      "Material saldimi",
+      "Material lustrues"
+    ],
+    "correct": 1,
+    "explanation": "Maurevest Microfine është material rivestimenti."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-054",
+    "question": "Kristobaliti hidhet në rivestiment në sasi:",
+    "answers": [
+      "20-25%",
+      "60-65%",
+      "40-60%",
+      "30-35%"
+    ],
+    "correct": 1,
+    "explanation": "Te rivestimentet kristobaliti zë rreth 60–65%."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-055",
+    "question": "Parafina hidhet në materialet termoplastike për:",
+    "answers": [
+      "Për t'i siguruar faqe të lëmuara",
+      "Për t'i siguruar plasticitet materialit",
+      "Për t'i siguruar elasticitet",
+      "Për t'i siguruar saktësi materialit"
+    ],
+    "correct": 0,
+    "explanation": "Parafina u jep masave termoplastike sipërfaqe të lëmuar."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-056",
+    "question": "Plastmasa elastike paraqet:",
+    "answers": [
+      "Polimetilsilakson",
+      "Dyrakryl",
+      "Metilmetakrilat",
+      "Superakryl"
+    ],
+    "correct": 0,
+    "explanation": "Plastmasat elastike janë me bazë silikoni (polimetilsiloksan)."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-057",
+    "question": "Saldatura e floririt 20 karat ka flori:",
+    "answers": [
+      "66.6%",
+      "83.3%",
+      "75.5%",
+      "87.5%"
+    ],
+    "correct": 1,
+    "explanation": "20 karat = 20/24 = 83.3% flori."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-058",
+    "question": "Polieteret përdoren për:",
+    "answers": [
+      "Masë në frakturat",
+      "Masë funksionale në protezat totale",
+      "Masë në protezat e njëpasnjëshme",
+      "Shinat në paradontozë"
+    ],
+    "correct": 1,
+    "explanation": "Polieteret përdoren për masat funksionale në protezat totale."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-059",
+    "question": "Koha dehidratuese e porcelanit gjatë pjekjes është në temperaturën:",
+    "answers": [
+      "500 gradë C-870 gradë C",
+      "490 gradë C-540 gradë C",
+      "94 gradë C-480 gradë C",
+      "870 gradë C-1065 gradë C"
+    ],
+    "correct": 2,
+    "explanation": "Faza e dehidratimit të porcelanit ndodh në rreth 94–480 °C."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-060",
+    "question": "Sa është rezistenca e aliazhit Y-TZP:",
+    "answers": [
+      "900-1200",
+      "700",
+      "300",
+      "7500"
+    ],
+    "correct": 0,
+    "explanation": "Y-TZP (zirkoni) ka rezistencë në përkulje rreth 900–1200 MPa."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-061",
+    "question": "Sa është zgjatja që merret si kufi elasticiteti:",
+    "answers": [
+      "0.0018% - 0.020%",
+      "0.06% - 0.18%",
+      "0.005%- 0.018%",
+      "0.2% - 0.6%"
+    ],
+    "correct": 2,
+    "explanation": "Si kufi elasticiteti merret zgjatja 0.005–0.018%."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-062",
+    "question": "Për protezat subtotale përdoret muflimi:",
+    "answers": [
+      "Indirekt",
+      "I kombinuar",
+      "Direkt",
+      "Me cilindër"
+    ],
+    "correct": 1,
+    "explanation": "Për protezat subtotale përdoret muflimi i kombinuar."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-063",
+    "question": "Sa është kufiri i elasticitetit te platini:",
+    "answers": [
+      "40 - 50 kg/mm katror",
+      "20-22 kg/mm katror",
+      "Mungon",
+      "16-20 kg/mm katror"
+    ],
+    "correct": 3,
+    "explanation": "Platini është metal i butë, me kufi elasticiteti rreth 16–20 kg/mm²."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-064",
+    "question": "Izolimi i muflave kur janë të ftohta bëhet:",
+    "answers": [
+      "Kalçifikohet",
+      "Uji i qelqit",
+      "Llaket",
+      "Silikat sodium"
+    ],
+    "correct": 3,
+    "explanation": "Muflat e ftohta izolohen me silikat natriumi."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-065",
+    "question": "Përdorimi i materialeve të oksid zink eugenolit:",
+    "answers": [
+      "Masë funksionale për protezat totale",
+      "Urat fikse",
+      "Për ektoprotezat",
+      "Masë për protezat parciale"
+    ],
+    "correct": 0,
+    "explanation": "Oksid zinku-eugenoli përdoret si masë funksionale për protezat totale."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-066",
+    "question": "Cili nga përbërësit e mëposhtëm përfshihet në materialet e papërpunuara që përdoren për të bërë porcelanin dentar:",
+    "answers": [
+      "Oksid zinku",
+      "Oksid titani",
+      "Alumina (Al2O3)",
+      "Oksid hekuri"
+    ],
+    "correct": 2,
+    "explanation": "Porcelani dentar përmban feldshpat, kuarc dhe aluminë (Al₂O₃)."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-067",
+    "question": "Cimara është porcelan për:",
+    "answers": [
+      "Urat Metal + Porcelan",
+      "Riparim",
+      "Inley - onley",
+      "Koronat xhaketë"
+    ],
+    "correct": 2,
+    "explanation": "Cimara përdoret për restaurime inlay-onlay."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-068",
+    "question": "Çfarë rivestimenti fosfatik përdoret për aliazhet jo fisnike:",
+    "answers": [
+      "Rivestiment fosfatik me silicium",
+      "Rivestiment fosfatik me grafit (karbon)",
+      "Rivestiment fosfatik me gips hidrokol",
+      "Rivestiment fosfatik pa grafit (karbon)"
+    ],
+    "correct": 3,
+    "explanation": "Për aliazhet jo fisnike përdoret rivestiment fosfatik pa grafit, sepse karboni ndot metalin."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-069",
+    "question": "Sa kohë mbahet cilindri në furrë në temperaturën 650 gradë C:",
+    "answers": [
+      "30 minuta",
+      "45 minuta",
+      "1.5 orë",
+      "60 minuta"
+    ],
+    "correct": 0,
+    "explanation": "Cilindri mbahet rreth 30 minuta në temperaturën përfundimtare."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-070",
+    "question": "Në sa grupe klasifikohet korrozioni:",
+    "answers": [
+      "Në katër grupe",
+      "Në pesë grupe",
+      "Në dy grupe",
+      "Në një grup"
+    ],
+    "correct": 2,
+    "explanation": "Korrozioni ndahet në 2 grupe: kimik dhe elektrokimik."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-071",
+    "question": "Çfarë paraqet korundi:",
+    "answers": [
+      "Oksid alumini",
+      "Koks",
+      "Kuarc",
+      "Mineral natyral i zi"
+    ],
+    "correct": 0,
+    "explanation": "Korundi është oksid alumini."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-072",
+    "question": "Çfarë përmbajnë saldatura e butë:",
+    "answers": [
+      "Kallaj",
+      "Flori",
+      "Zink",
+      "Platin"
+    ],
+    "correct": 0,
+    "explanation": "Saldatura e butë përmban kallaj (dhe plumb)."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-073",
+    "question": "Për çfarë përdoret Porcelani Targis vectris:",
+    "answers": [
+      "Për përgatitjen e protezave totale",
+      "Në korona të veçanta tek dhëmbët frontal",
+      "Për përgatitjen e protezës parciale",
+      "Për përgatitjen e koronave 3/4"
+    ],
+    "correct": 1,
+    "explanation": "Targis-Vectris përdoret për korona të veçanta te dhëmbët frontalë."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-074",
+    "question": "Në çfarë temperature ndodh koha e ndryshimeve kimike të porcelanit:",
+    "answers": [
+      "870 gradë C",
+      "94 gradë - 480 gradë C",
+      "1090 gradë C",
+      "1300 gradë C"
+    ],
+    "correct": 0,
+    "explanation": "Ndryshimet kimike të porcelanit ndodhin rreth 870 °C."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-075",
+    "question": "Sa faza kalon pjekja e porcelanit:",
+    "answers": [
+      "Në 4 faza",
+      "Në 3 faza",
+      "Në 5 faza",
+      "Në 6 faza"
+    ],
+    "correct": 1,
+    "explanation": "Pjekja e porcelanit kalon në 3 faza."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-076",
+    "question": "Në çfarë temperature kalon kuarci alfa në kuarc beta:",
+    "answers": [
+      "Në 105 gradë C",
+      "Në 220 gradë C",
+      "573 gradë C",
+      "Në 106 gradë C"
+    ],
+    "correct": 2,
+    "explanation": "Kuarci kalon nga forma alfa në beta në 573 °C."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-077",
+    "question": "Cili Aliazh floriri përdoret për urat metal porcelan:",
+    "answers": [
+      "Aliazhi i floririt 18 karat",
+      "Aliazhi i floririt 22 karat",
+      "Aliazhi i floririt 20 karat",
+      "Aliazhi Degudent H"
+    ],
+    "correct": 3,
+    "explanation": "Degudent H është aliazh floriri për urat metal-porcelan."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-078",
+    "question": "Çfarë metali përdoret për implantet:",
+    "answers": [
+      "Krom kobaldi",
+      "Aliazhi Palgar",
+      "Titanium",
+      "Ari i Bardhë"
+    ],
+    "correct": 2,
+    "explanation": "Titani përdoret për implantet sepse është biokompatibël dhe osteointegrohet."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-079",
+    "question": "Çfarë sasie Au kanë aliazhet e forta të floririt:",
+    "answers": [
+      "78 %",
+      "68 %",
+      "83 %",
+      "70 %"
+    ],
+    "correct": 0,
+    "explanation": "Aliazhet e forta të floririt kanë rreth 78% Au."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-080",
+    "question": "Çfarë pjese ka paladiumi në aliazhet e floririt me paladiumin:",
+    "answers": [
+      "220 pjesë",
+      "650 pjesë",
+      "70 pjesë",
+      "50 pjesë"
+    ],
+    "correct": 2,
+    "explanation": "Aliazhet flori-paladium përmbajnë rreth 70 pjesë paladium."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-081",
+    "question": "Çfarë përqindje ka platini në aliazhet Flori - Platin:",
+    "answers": [
+      "12.15 %",
+      "7.15 %",
+      "8.15 %",
+      "4.15 %"
+    ],
+    "correct": 2,
+    "explanation": "Aliazhet flori-platin përmbajnë rreth 8% platin."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-082",
+    "question": "Për çfarë përdoret aliazhi i argjendit me metalet fisnike:",
+    "answers": [
+      "Proteza të skeletuara",
+      "Kroshet e derdhura",
+      "Shtiftet",
+      "Urat fikse"
+    ],
+    "correct": 2,
+    "explanation": "Aliazhet e argjendit me metale fisnike përdoren për shtiftet."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-083",
+    "question": "Çfarë përqindje ka karboni në çelik:",
+    "answers": [
+      "0.3 %",
+      "0.4 - 1.6 %",
+      "1.7 - 5 %",
+      "2.7 - 2.9 %"
+    ],
+    "correct": 1,
+    "explanation": "Çeliku përmban rreth 0.4–1.6% karbon."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-084",
+    "question": "Çfarë përqindje ka karboni në gizë:",
+    "answers": [
+      "1.7 - 5 %",
+      "0.4 -1.6 %",
+      "2.7 - 2.9 %",
+      "0.3 %"
+    ],
+    "correct": 0,
+    "explanation": "Giza përmban rreth 1.7–5% karbon."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-085",
+    "question": "Çfarë aliazhi përdoret për protezat e skeletuara:",
+    "answers": [
+      "Zirkoni",
+      "Remanium CS",
+      "Kera 501",
+      "Wironit"
+    ],
+    "correct": 1,
+    "explanation": "Remanium CS është aliazh krom-kobalt për protezat e skeletuara."
+  },
+  {
+    "id": "stomatologji-njohuri-materiale-086",
+    "question": "Çfarë aliazhi përdoret për urat Metal - Porcelan:",
+    "answers": [
+      "Wirocast",
+      "Wironium",
+      "Remanium 2001",
+      "Vitalium"
+    ],
+    "correct": 2,
+    "explanation": "Remanium 2001 është aliazh nikel-krom për urat metal-porcelan."
+  }
+]

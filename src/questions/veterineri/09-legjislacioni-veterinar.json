@@ -1,0 +1,914 @@
+[
+  {
+    "id": "veterineri-legjislacioni-veterinar-001",
+    "question": "Akti ligjor quhet:",
+    "answers": [
+      "Një VKM.",
+      "Një urdhër Ministri.",
+      "Një ligj mbi një fushë të caktuar.",
+      "Një udhëzim."
+    ],
+    "correct": 2,
+    "explanation": "Akt ligjor është ligji i miratuar nga Kuvendi për një fushë të caktuar; VKM-ja, urdhri dhe udhëzimi janë akte nënligjore."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-002",
+    "question": "Akt nën ligjor quhet:",
+    "answers": [
+      "Kushtetuta.",
+      "Ligji mbi Ushqimin.",
+      "VKM-ja mbi rregullat e liçensimit për tregëtimin e PMV-ve.",
+      "Ligji mbi identifikim-regjistrimin e kafshëve."
+    ],
+    "correct": 2,
+    "explanation": "VKM-ja nxirret në zbatim të një ligji dhe ka fuqi më të ulët se ai, pra është akt nënligjor."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-003",
+    "question": "Ligji nr. 10465 dt. 29/09/2011 është:",
+    "answers": [
+      "Mbi ushqimin.",
+      "Mbi veterinarinë.",
+      "Mbi identifikim-regjistrimin.",
+      "Mbi peshkimin."
+    ],
+    "correct": 1,
+    "explanation": "Ligji nr. 10465, datë 29.09.2011 është ligji \"Për shërbimin veterinar në Republikën e Shqipërisë\"."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-004",
+    "question": "Legislacioni Veterinar zbatohet në fushën e:",
+    "answers": [
+      "Sigurisë ushqimore.",
+      "Veterinarisë.",
+      "Peshkimit.",
+      "Zooteknisë."
+    ],
+    "correct": 1,
+    "explanation": "Legjislacioni veterinar rregullon fushën e veterinarisë: shëndetin e kafshëve, mirëqenien, produktet mjekësore veterinare dhe kontrollin zyrtar."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-005",
+    "question": "Burimet për hartimin e Legislacionit Veterinar shqipëtar janë:",
+    "answers": [
+      "Të brendshme (nga përvoja e shërbimit veterinar).",
+      "Të jashtme (direktivat dhe rregulloret perkatëse nga vende të BE dhe OIE ).",
+      "Të brendshme dhe të jashtme.",
+      "Vetëm nga përkthimet e legjislacionit të BE-së."
+    ],
+    "correct": 2,
+    "explanation": "Legjislacioni veterinar shqiptar ndërtohet mbi përvojën e brendshme të shërbimit dhe mbi direktivat e rregulloret e BE-së e standardet e OIE-së."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-006",
+    "question": "Letra e Bardhë 2000, në fushën e sigurisë ushqimore është përmbledhje e legjislacionit:",
+    "answers": [
+      "Shqipëtar.",
+      "Amerikan.",
+      "Europian.",
+      "Anglez."
+    ],
+    "correct": 2,
+    "explanation": "Letra (Libri) e Bardhë e vitit 2000 është dokumenti themelues i politikës europiane të sigurisë ushqimore."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-007",
+    "question": "Cili është misioni i Urdhrit sipas ligjit 113/2015 për Urdhrit Profesional të mjekut veterinar?",
+    "answers": [
+      "Ruajtja e standarteve të larta në formimin, sjelljen profesionale dhe ushtrimin e profesionit të mjekut veterinar, duke garantuar mbrojtjen e shëndetit dhe mirëqenies së kafshëve si dhe mbrojtjen e shëndetit publik.",
+      "Hartimi i strategjisë për çrrënjosjen e sëmundjeve infektive",
+      "Hartimi i planit kombëtar të mbetjeve",
+      "Hartimi planit kombëtar të kontrollit"
+    ],
+    "correct": 0,
+    "explanation": "Misioni i Urdhrit sipas ligjit 113/2015 është ruajtja e standardeve të larta të formimit dhe sjelljes profesionale, duke garantuar shëndetin e mirëqenien e kafshëve dhe shëndetin publik."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-008",
+    "question": "Cila nga alternativat e mëposhtme sipas ligjit 113/2015 nuk është organ i urdhërit?",
+    "answers": [
+      "Asambleja e Përgjithshme",
+      "Këshilli Kombëtar",
+      "Komisioni Disiplinor",
+      "Komisioni i Zgjedhjeve të Përgjithshme"
+    ],
+    "correct": 3,
+    "explanation": "Organet e Urdhrit janë Asambleja e Përgjithshme, Këshilli Kombëtar dhe Komisioni Disiplinor; komisioni i zgjedhjeve nuk është organ i tij."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-009",
+    "question": "Në sa faza ka kaluar historiku i zhvillimit të shërbimit veterinar botëror:",
+    "answers": [
+      "3 faza.",
+      "6 faza.",
+      "4 faza.",
+      "5 faza."
+    ],
+    "correct": 2,
+    "explanation": "Historiku i shërbimit veterinar botëror ndahet në katër faza zhvillimi."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-010",
+    "question": "Kur është dekretuar ligji i parë veterinar në Shqipëri:",
+    "answers": [
+      "1 mars 1927",
+      "23 mars 1928",
+      "1 mars 1929",
+      "23 mars 1929"
+    ],
+    "correct": 1,
+    "explanation": "Ligji i parë veterinar shqiptar u dekretua më 23 mars 1928."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-011",
+    "question": "Një akt ligjor miratohet nga:",
+    "answers": [
+      "Parlamenti.",
+      "Presidenti.",
+      "Kryeministri.",
+      "Ministri."
+    ],
+    "correct": 0,
+    "explanation": "Aktet ligjore (ligjet) miratohen nga Kuvendi i Shqipërisë."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-012",
+    "question": "Një akt nënligjor miratohet nga:",
+    "answers": [
+      "Parlamenti.",
+      "Presidenti.",
+      "Kryeministri.",
+      "Drejtor Drejtorie i një Ministrie."
+    ],
+    "correct": 2,
+    "explanation": "VKM-ja, si akti nënligjor kryesor, miratohet nga Këshilli i Ministrave, i kryesuar nga Kryeministri."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-013",
+    "question": "Shërbimi veterinar në Shqipëri është:",
+    "answers": [
+      "Shërbimi veterinar privat.",
+      "Shërbimi veterinar shtetëror.",
+      "Shërbimi veterinar shtetëror dhe privat.",
+      "Shërbimi veterinar në stabilimentet e mbarështimit blegtoral."
+    ],
+    "correct": 2,
+    "explanation": "Shërbimi veterinar në Shqipëri funksionon i ndarë në komponentin shtetëror (kontrolli zyrtar) dhe atë privat (praktika klinike)."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-014",
+    "question": "Shërbimi veterinar shtetëror në Shqipëri nuk është i vendosur në:",
+    "answers": [
+      "Ministrinë e bujqësisë dhe AKVMB.",
+      "AKU.",
+      "Bashki",
+      "Prefekturë"
+    ],
+    "correct": 3,
+    "explanation": "Shërbimi veterinar shtetëror është i organizuar në Ministri, AKVMB, AKU dhe në njësitë e vetëqeverisjes vendore; në prefekturë nuk ka strukturë veterinare."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-015",
+    "question": "Autoriteti veterinar është:",
+    "answers": [
+      "AKU.",
+      "AKVMB.",
+      "MBZHR",
+      "ISUV"
+    ],
+    "correct": 1,
+    "explanation": "AKVMB (Autoriteti Kombëtar i Veterinarisë dhe Mbrojtjes së Bimëve) është autoriteti kompetent veterinar."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-016",
+    "question": "Laboratori Shtetëror i Kontrollit Veterinar të Barnave është i vendosur në:",
+    "answers": [
+      "AKU.",
+      "ISUV",
+      "Ministrinë e Bujqësisë.",
+      "AKVMD."
+    ],
+    "correct": 1,
+    "explanation": "Laboratori Shtetëror i Kontrollit Veterinar të Barnave funksionon pranë Institutit të Sigurisë Ushqimore dhe Veterinarisë."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-017",
+    "question": "Varësia teknike e PIK (Pika e Inspektimit Kufitar) është nga:",
+    "answers": [
+      "Ministria e Bujqësisë.",
+      "SPV (Struktura Përgjegjëse Veterinare ).",
+      "AKU-ja.",
+      "Drejtoria Rajonale."
+    ],
+    "correct": 1,
+    "explanation": "PIK-u varet teknikisht nga Struktura Përgjegjëse Veterinare, e cila përcakton procedurat dhe kërkesat e kontrollit kufitar."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-018",
+    "question": "Operatori i bisnesit importues njofton PIK (Pika e Inspektimit Kufitar) për ardhjen e ngarkesës, para:",
+    "answers": [
+      "24 orësh.",
+      "72 orësh.",
+      "48 orësh.",
+      "96 orësh."
+    ],
+    "correct": 0,
+    "explanation": "Operatori njofton PIK-un të paktën 24 orë para mbërritjes së ngarkesës, që të planifikohet kontrolli dokumentar, i identitetit dhe fizik."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-019",
+    "question": "Ligji mbi Shërbimin Veterinar ka për objekt:",
+    "answers": [
+      "Zootekninë.",
+      "Veterinarinë.",
+      "Identifikim-regjistrimin.",
+      "Peshkimin."
+    ],
+    "correct": 1,
+    "explanation": "Objekti i ligjit është organizimi dhe funksionimi i veterinarisë në Republikën e Shqipërisë."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-020",
+    "question": "Fusha e zbatimit të Ligjit mbi Shërbimin Veterinar, përfshin:",
+    "answers": [
+      "Mjekët veterinarë në sektorin shtetëror",
+      "Mjekët veterinarë në sektorin privat",
+      "Tërësia e trupës veterinare",
+      "Tërësia e trupës veterinare, pronarët e kafshëve dhe operatorët e mbarështimit të tyre."
+    ],
+    "correct": 3,
+    "explanation": "Ligji zbatohet për të gjithë trupën veterinare, për pronarët e kafshëve dhe për operatorët e mbarështimit, pra për çdo subjekt që prek shëndetin e kafshëve."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-021",
+    "question": "Për identifikim- regjistrimin e kafshëve dhe fermave, ligjërisht është përgjegjës:",
+    "answers": [
+      "SPV në Ministri",
+      "Drejtoritë Rajonale të Veterinarisë",
+      "ISUV",
+      "Pronarët e tyre"
+    ],
+    "correct": 3,
+    "explanation": "Detyrimi ligjor për identifikimin dhe regjistrimin e kafshëve dhe të fermës i takon pronarit; shërbimi veterinar e mbikëqyr dhe e verifikon atë."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-022",
+    "question": "Cilin veprim nuk duhet të kryejë veterineri zyrtar, kur konstaton një kafshë blegtorale të pa matrikulluar (e pa identifikuar):",
+    "answers": [
+      "E fut në karantinë",
+      "Ndalon hyrje-daljen (lëvizjen) e saj",
+      "Ndërmerr sanksione ndaj pronarit të kafshës sipas ligjit",
+      "E matrikullon atë"
+    ],
+    "correct": 3,
+    "explanation": "Veterineri zyrtar nuk e matrikullon vetë kafshën: ky është detyrim i pronarit; ai vendos karantinën, ndalon lëvizjen dhe zbaton sanksionet."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-023",
+    "question": "Brenda sa ditësh duhet njoftuar shërbimi veterinar (për regjistrim apo çregjistrim), nëse blihet një qen, apo ai humbet, ngordh, dhurohet apo shitet:",
+    "answers": [
+      "3 ditë",
+      "7 ditë",
+      "14 ditë",
+      "21 ditë"
+    ],
+    "correct": 1,
+    "explanation": "Çdo ndryshim statusi i qenit (blerje, humbje, ngordhje, dhurim, shitje) njoftohet brenda 7 ditësh për regjistrim ose çregjistrim."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-024",
+    "question": "Brenda sa orësh duhet njoftuar OIE-ja në rast konfirmimi të një sëmundjeje infektive zoonotike:",
+    "answers": [
+      "12 orë",
+      "24 orë",
+      "36 orë",
+      "72 orë"
+    ],
+    "correct": 1,
+    "explanation": "Sëmundjet e listuara dhe zoonozat njoftohen në OIE/WOAH brenda 24 orësh nga konfirmimi, përmes sistemit WAHIS."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-025",
+    "question": "Gjeni opsionin e gabuar për zonat dhe masat që vendos Shërbimi Veterinar rreth një vatre shpërthimi të një sëmundjeje infektive:",
+    "answers": [
+      "Zona intensive (me rreze 1 km nga vatra )",
+      "Zona e mbrojtur (me rreze 3 km nga vatra )",
+      "Zona e mbikqyrur (me rreze 10 km nga vatra )",
+      "Kontrolli dhe ndalimi i lëvizjes së kafshëve dhe produkteve nga zona e mbrojtur"
+    ],
+    "correct": 0,
+    "explanation": "Rreth vatrës vendosen zona e mbrojtur (3 km) dhe zona e mbikëqyrur (10 km); \"zonë intensive me rreze 1 km\" nuk parashikohet."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-026",
+    "question": "Shërbimi veterinar mund të buxhetohet nga:",
+    "answers": [
+      "Shteti, ministritë dhe drejtoritë.",
+      "BE dhe shteti.",
+      "Shteti dhe sektori privat.",
+      "Shteti, BE dhe sektori privat."
+    ],
+    "correct": 3,
+    "explanation": "Financimi i shërbimit veterinar vjen nga buxheti i shtetit, nga programet e BE-së dhe nga kontributi i sektorit privat (tarifat e shërbimeve)."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-027",
+    "question": "Sa ditë përpara janë të detyruar të njoftojnë shërbimin veterinar subjektet organizatore të konkurseve, panaireve apo shfaqjeve me kafshë:",
+    "answers": [
+      "3 ditë",
+      "7 ditë",
+      "10 ditë",
+      "15 ditë"
+    ],
+    "correct": 2,
+    "explanation": "Organizatorët e panaireve, konkurseve dhe shfaqjeve me kafshë njoftojnë shërbimin veterinar 10 ditë përpara."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-028",
+    "question": "Cila alternativë është e gabuar, lidhur me rastet e lëshimit të çertifikatës shëndetësore veterinare:",
+    "answers": [
+      "Lëvizja e kafshëve jashtë zonës administrative",
+      "Lëvizja e kafshëve jashtë kufijve shtetërorë",
+      "Lëvizja e kafshëve për në thertore",
+      "Lëvizja e kafshëve drejt tregut të zonës administrative"
+    ],
+    "correct": 3,
+    "explanation": "Lëvizja brenda të njëjtës njësi administrative nuk kërkon çertifikatë shëndetësore; ajo lëshohet për dalje jashtë zonës, jashtë kufijve dhe për në thertore."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-029",
+    "question": "Sa ditë e ka vlefshmërinë çertifikata shëndetësore veterinare, nga momenti i lëshimit:",
+    "answers": [
+      "3 ditë",
+      "5 ditë",
+      "7 ditë",
+      "10 ditë"
+    ],
+    "correct": 1,
+    "explanation": "Çertifikata shëndetësore veterinare ka afat vlefshmërie 5 ditë nga lëshimi, pasi gjendja shëndetësore mund të ndryshojë."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-030",
+    "question": "Nëse në kuadër të mbikqyrjes së zbatimit të Planit Kombëtar të Monitorimit të Mbetjeve, shërbimi veterinar konstaton një sasi mishi nga kafshë të trajtuara me PMV para kohës së pezullimit, ai:",
+    "answers": [
+      "Kryen trajtimin termik të mishit",
+      "Lejon konsumin me kusht të tij",
+      "Konservon mishin për një muaj",
+      "Ndalon tregëtimin e mishit"
+    ],
+    "correct": 3,
+    "explanation": "Mishi nga kafshë të therura para përfundimit të kohës së pezullimit përmban mbetje mbi kufirin e lejuar; tregtimi i tij ndalohet dhe produkti asgjësohet."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-031",
+    "question": "Plani Kombëtar i Monitorimit të Mbetjeve përgatitet nga:",
+    "answers": [
+      "AKU-ja.",
+      "Ministria Bujqësisë.",
+      "ISUV.",
+      "AKVMB-ja."
+    ],
+    "correct": 3,
+    "explanation": "Plani Kombëtar i Monitorimit të Mbetjeve hartohet nga autoriteti veterinar AKVMB dhe miratohet nga ministri."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-032",
+    "question": "Autorizimi apo çertifikata për tregëtimin e PMV-ve jepet nga:",
+    "answers": [
+      "AKU-ja.",
+      "AKVMB-ja.",
+      "ISUV.",
+      "Komisioni shtetëror i PMV-ve."
+    ],
+    "correct": 3,
+    "explanation": "Autorizimi/çertifikata e tregtimit të produkteve mjekësore veterinare jepet nga Komisioni Shtetëror i PMV-ve."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-033",
+    "question": "Sa zgjat procedura e miratimit dhe lëshimit të çertifikatës së tregëtimit të PMV nga Komisioni Shtetëror përkatës, prej momentit të dorëzimit të kërkesës nga subjekti:",
+    "answers": [
+      "1 muaj",
+      "3 muaj",
+      "7 muaj",
+      "9 muaj"
+    ],
+    "correct": 1,
+    "explanation": "Procedura e shqyrtimit të dosjes dhe lëshimit të çertifikatës së tregtimit zgjat deri në 3 muaj nga dorëzimi i kërkesës."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-034",
+    "question": "Çertifikata e tregtimit të PMV e lëshuar nga Komisioni Shtetëror i PMV-ve, është e vlefshme për:",
+    "answers": [
+      "1 vit",
+      "3 vjet",
+      "5 vjet",
+      "Përgjithmonë"
+    ],
+    "correct": 2,
+    "explanation": "Çertifikata e tregtimit të një PMV-je është e vlefshme 5 vjet dhe më pas duhet rinovuar."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-035",
+    "question": "Nëse për një PMV të caktuar nuk jepet koha e pezullimit të saj, atëhere afati minimal që zbatohet për mishin e pulave dhe të gjitarëve është:",
+    "answers": [
+      "7 ditë",
+      "12 ditë",
+      "21 ditë",
+      "28 ditë"
+    ],
+    "correct": 3,
+    "explanation": "Kur koha e pezullimit nuk është e përcaktuar, zbatohet afati minimal i sigurisë prej 28 ditësh për mishin e shpendëve dhe gjitarëve."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-036",
+    "question": "Farmacitë veterinare detyrohen ligjërisht ta ruajnë dokumentacionin e tyre:",
+    "answers": [
+      "1 vit",
+      "1,5 vjet",
+      "2 vjet",
+      "3 vjet"
+    ],
+    "correct": 3,
+    "explanation": "Dokumentacioni i farmacisë veterinare (blerje, shitje, recetat) ruhet të paktën 3 vjet për gjurmueshmëri."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-037",
+    "question": "Gjeni opsionin e gabuar, lidhur me rastet kur Komisioni Shtetëror i PMV pezullon çertifikatën e tregtimit të PMV:",
+    "answers": [
+      "Kur ka pretendime dhe denoncime nga tregëtuesit dhe rrjeti i farmacive",
+      "Kur PMV-ja nuk zotëron efektet terapeutike të përshkruara në udhëzimin e përdorimit",
+      "Kur PMV-ja tregtohet për një përdorim të ndaluar nga ligji",
+      "Kur kërkohet nga vetë mbajtësi i çertifikatës"
+    ],
+    "correct": 0,
+    "explanation": "Pretendimet e tregtuesve nuk janë bazë ligjore për pezullim; çertifikata pezullohet për mungesë efikasiteti, përdorim të ndaluar ose me kërkesë të vetë mbajtësit."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-038",
+    "question": "Vula e mjekut veterinar miratohet nga:",
+    "answers": [
+      "AKU-ja.",
+      "AKVMB-ja.",
+      "ISUV.",
+      "Komisioni shtetëror i PMV-ve."
+    ],
+    "correct": 1,
+    "explanation": "Vula e mjekut veterinar miratohet dhe regjistrohet nga autoriteti veterinar AKVMB."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-039",
+    "question": "Autorizimin për ushtrimin e aktivitetit të laboratorit veterinar rajonal e miraton:",
+    "answers": [
+      "Ministri",
+      "SPV-ja",
+      "ISUV",
+      "Komisioni shtetëror i PMV-ve"
+    ],
+    "correct": 0,
+    "explanation": "Autorizimi për funksionimin e laboratorit veterinar rajonal miratohet me urdhër të ministrit përgjegjës."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-040",
+    "question": "Vlerësimin e laboratorëve veterinarë rajonal të miratuar nga Ministri, e kryen:",
+    "answers": [
+      "Drejtoria Rajonale e Veterinarisë",
+      "ISUV",
+      "AKVMB-ja",
+      "Eksperti i Ministrit"
+    ],
+    "correct": 1,
+    "explanation": "ISUV, si laborator kombëtar referimi, kryen vlerësimin teknik dhe verifikimin e laboratorëve rajonalë."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-041",
+    "question": "Ligji Nr.9863, dt. 28.1.2008 ka për objekt:",
+    "answers": [
+      "Zootekninë",
+      "Veterinarinë",
+      "Qumështin e produktet e tij",
+      "Ushqimin"
+    ],
+    "correct": 3,
+    "explanation": "Ligji nr. 9863, datë 28.01.2008 është ligji \"Për ushqimin\"."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-042",
+    "question": "Gjeni opsionin e gabuar në lidhje me fushën e zbatimit të Ligjit mbi Ushqimin:",
+    "answers": [
+      "Prodhimi primar i formave të ndryshme ushqimore",
+      "Ushqimet e prodhuara apo përpunuara për qëllime përdorimi vetjak (jo për treg)",
+      "Ushqimet e përpunuara në linja të mekanizuara teknologjike",
+      "Ushqimet e shpërndara përmes rrjetit të kontrolluar të mjeteve të transportit"
+    ],
+    "correct": 1,
+    "explanation": "Ushqimet e prodhuara për konsum vetjak, jo për treg, janë të përjashtuara nga fusha e zbatimit të ligjit për ushqimin."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-043",
+    "question": "Analiza e riskut, në kuadër të sigurisë ushqimore kryhet nga:",
+    "answers": [
+      "ISUV",
+      "AKU",
+      "AKVMB",
+      "Ministria e Bujqësisë"
+    ],
+    "correct": 0,
+    "explanation": "Vlerësimi shkencor i riskut kryhet nga ISUV, si institucion i pavarur shkencor dhe laborator referimi."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-044",
+    "question": "Në kuadër të sigurisë ushqimore, risku menaxhohet nga:",
+    "answers": [
+      "ISUV dhe Ministri",
+      "AKU dhe Ministri",
+      "AKVMB",
+      "Ministria e Bujqësisë"
+    ],
+    "correct": 1,
+    "explanation": "Menaxhimi i riskut, pra marrja e masave dhe vendimeve, kryhet nga AKU dhe ministri përgjegjës."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-045",
+    "question": "Gjeni opsionin e gabuar lidhur me komponentët e analizës së riskut:",
+    "answers": [
+      "Vlerësimi i riskut",
+      "Dimensionimi i riskut",
+      "Menaxhimi i riskut",
+      "Komunikimi i riskut"
+    ],
+    "correct": 1,
+    "explanation": "Analiza e riskut ka tre komponentë: vlerësimin, menaxhimin dhe komunikimin e riskut; \"dimensionimi\" nuk ekziston."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-046",
+    "question": "Gjeni parimin e përgjithshëm ku bazohet analiza e riskut:",
+    "answers": [
+      "Parimi parandalues",
+      "Parimi i reciprocitetit",
+      "Parimi i komunikimit",
+      "Parimi i ndërvarësisë"
+    ],
+    "correct": 0,
+    "explanation": "Analiza e riskut mbështetet në parimin parandalues (precautionary principle): veprohet edhe kur të dhënat shkencore janë të paplota, nëse rreziku është i mundshëm."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-047",
+    "question": "Shpenzimet për marjen e mostrave në PIK dhe kryerjen e analizave laboratorike përballohen nga:",
+    "answers": [
+      "Importuesi",
+      "Transportuesi",
+      "Autoriteti Doganor",
+      "Kryhen falas"
+    ],
+    "correct": 0,
+    "explanation": "Kostot e marrjes së mostrave dhe analizave në PIK i përballon operatori importues i ngarkesës."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-048",
+    "question": "Modelet e çertifikatave veterinare ndërkombëtare në Shqipëri janë në gjuhë:",
+    "answers": [
+      "Shqipe.",
+      "Angleze.",
+      "Shumë gjuhëshe.",
+      "Shqip-Anglisht."
+    ],
+    "correct": 3,
+    "explanation": "Çertifikatat veterinare ndërkombëtare hartohen dygjuhëshe, shqip dhe anglisht, për t'u njohur nga autoritetet e vendit pritës."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-049",
+    "question": "Cilët janë përgjegjës për garantimin e sigurimit të kërkesave të ligjit për ushqimin, në stabilimentet e bizneset ushqimore:",
+    "answers": [
+      "Inspektorët veterinarë",
+      "Inspektorët e AKU-së",
+      "Veterinerët zyrtarë",
+      "Operatorët ushqimorë"
+    ],
+    "correct": 3,
+    "explanation": "Operatorët e biznesit ushqimor janë ligjërisht përgjegjës për sigurinë e ushqimit që prodhojnë dhe tregtojnë; organet shtetërore kryejnë kontrollin zyrtar."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-050",
+    "question": "Kush e kryen vlerësimin e përmbushjes se kushteve tekniko-teknologjike, higjieno-sanitare e veterinare, për të filluar veprimtarinë prodhuese operatorët e biznesit ushqimor:",
+    "answers": [
+      "Ministria e Bujqësisë",
+      "AKVMB",
+      "AKU",
+      "ISUV"
+    ],
+    "correct": 2,
+    "explanation": "AKU vlerëson përmbushjen e kushteve tekniko-teknologjike, higjieno-sanitare dhe veterinare përpara fillimit të veprimtarisë."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-051",
+    "question": "Cila kategori e mëposhtme është renditur gabimisht si “ushqime të reja”:",
+    "answers": [
+      "Ushqimet dhe përbërësit ushqimorë që origjinojnë nga prodhime bio",
+      "Ushqimet dhe përbërësit ushqimorë që përmbajnë OMGJ",
+      "Ushqimet dhe përbërësit ushqimorë që nuk përmbajnë OMGJ, ose ato me strukturë molekulare parësore të re, apo të modifikuar qëllimisht",
+      "Ushqimet dhe përbërësit ushqimorë të përbëra nga mikroorganizma, kërpudha e alga"
+    ],
+    "correct": 0,
+    "explanation": "Produktet bio nuk janë \"ushqime të reja\": ato janë ushqime tradicionale të prodhuara me metoda organike, me histori të gjatë konsumi."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-052",
+    "question": "Kostot e kryerjes së analizave laboratorike të mostrave të mara nga inspektorët për kontrollin zyrtar të ushqimit, mbulohet nga:",
+    "answers": [
+      "ISUV",
+      "AKU",
+      "Ministria",
+      "Kryhen falas"
+    ],
+    "correct": 1,
+    "explanation": "Kostot e analizave të mostrave të marra në kontrollin zyrtar mbulohen nga AKU, si organ i kontrollit."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-053",
+    "question": "Drejtori i përgjithshëm i AKU-së emërohet nga:",
+    "answers": [
+      "Ministria e Bujqësisë me propozim të ISUV",
+      "Presidenca me propozim të Ministrisë",
+      "Këshilli i Ministrave me propozim të Ministrisë",
+      "Parlamenti me propozim të Këshillit të Ministrave"
+    ],
+    "correct": 2,
+    "explanation": "Drejtori i Përgjithshëm i AKU-së emërohet nga Këshilli i Ministrave me propozim të ministrit përgjegjës."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-054",
+    "question": "Gjeni opsionin e renditur gabimisht si një kërkesë ligjore e prodhimit të qumështit për konsum dhe për produkte me bazë qumështi:",
+    "answers": [
+      "Gjendja e mirë shëndetsore e kafshëve prodhuese të qumështit",
+      "Gjendja optimale e fermës dhe lokaleve të mjeljes",
+      "Kryerja sipas standardeve e procesit të mjeljes, grumbullimit e transportit të qumështit",
+      "Gjendja numerike e kafshëve të fermës"
+    ],
+    "correct": 3,
+    "explanation": "Numri i kafshëve në fermë nuk është kërkesë ligjore për sigurinë e qumështit; kërkesat lidhen me shëndetin e kafshëve, lokalet dhe procesin e mjeljes e të transportit."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-055",
+    "question": "Gjatë transportit të qumështit të pasterizuar në cisterna, ambalazhe të vogla dhe bidonë, temperatura e tij duhet të jetë:",
+    "answers": [
+      "+ 6 °C",
+      "0 °C",
+      "+ 2 °C",
+      "+ 5 °C"
+    ],
+    "correct": 0,
+    "explanation": "Qumështi i pasterizuar ruhet dhe transportohet në zinxhir ftohje me temperaturë jo më të lartë se +6 °C."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-056",
+    "question": "Institucionet kryesore e vendim-marrëse, që përbëjnë strukturën më të rëndësishme të BE-së janë 3. Gjeni institucionin i përfshirë gabim si i tillë:",
+    "answers": [
+      "Parlamenti i Bashkimit Europian (PE )",
+      "Këshilli i Ministrave i BE (KiM)",
+      "Këshilli Administrativ i BE (KA )",
+      "Komisioni Ekonomik i Bashkimit Europian (KE )"
+    ],
+    "correct": 2,
+    "explanation": "Tri institucionet vendimmarrëse të BE-së janë Parlamenti, Këshilli i Ministrave dhe Komisioni; \"Këshilli Administrativ i BE\" nuk ekziston."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-057",
+    "question": "Cili nga institucionet e mëposhtme nuk përfshihet në strukturat e BE:",
+    "answers": [
+      "Gjykata Europiane e Auditimit",
+      "Gjykata Penale e Bashkimit Europian",
+      "Banka Europiane e Investimeve",
+      "Banka Europiane Qendrore"
+    ],
+    "correct": 1,
+    "explanation": "BE nuk ka \"Gjykatë Penale\"; ajo ka Gjykatën e Drejtësisë dhe Gjykatën e Auditimit, ndërsa gjykata penale ndërkombëtare është strukturë e OKB-së."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-058",
+    "question": "DG-SANCO, është strukturë:",
+    "answers": [
+      "Italiane",
+      "Franceze",
+      "E OIE-së.",
+      "Europiane"
+    ],
+    "correct": 3,
+    "explanation": "DG-SANCO është Drejtoria e Përgjithshme e Komisionit Europian për shëndetin dhe mbrojtjen e konsumatorit."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-059",
+    "question": "Në BE, funksionet e shërbimit veterinar janë nën juridiksionin e Komisionerit të:",
+    "answers": [
+      "Bujqësisë",
+      "Mjekësisë.",
+      "Arsimit",
+      "Financave"
+    ],
+    "correct": 1,
+    "explanation": "Funksionet veterinare në BE janë nën Komisionerin e shëndetit dhe sigurisë ushqimore, jo nën bujqësinë."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-060",
+    "question": "Cila prej strukturave të mëposhtme të BE-së ka fuqi e funksione ekzekutive?",
+    "answers": [
+      "Parlamenti Europian",
+      "Gjykata Europiane",
+      "Këshilli i Ministrave",
+      "Komisioni Europian"
+    ],
+    "correct": 3,
+    "explanation": "Komisioni Europian është organi ekzekutiv i BE-së: zbaton politikat, menaxhon buxhetin dhe propozon legjislacionin."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-061",
+    "question": "Cili nga opsionet e mëposhtme nuk përfshihet në objektivat e OIE?",
+    "answers": [
+      "Transparenca e situatës epizotologjike të kafshëve në nivel global",
+      "Informacion shkencor për përdorimin e metodave të kontrollit dhe çrrënjosjes së sëmundjeve",
+      "Siguria e tregëtisë ndërkombëtare të kafshëve dhe produkteve shtazore",
+      "Siguria e mbarështrimit të kafshëve dhe mjekimi i tyre"
+    ],
+    "correct": 3,
+    "explanation": "OIE/WOAH merret me shëndetin e kafshëve, transparencën epizootologjike dhe sigurinë e tregtisë; mbarështimi dhe mjekimi i kafshëve nuk janë objektiva të saj."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-062",
+    "question": "Mbikqyrjen e medikamenteve mjekësore dhe veterinare e kryen:",
+    "answers": [
+      "EFSA.",
+      "EMA.",
+      "FVO.",
+      "EAPHP."
+    ],
+    "correct": 1,
+    "explanation": "EMA (Agjencia Europiane e Barnave) autorizon dhe mbikëqyr barnat për njerëzit dhe për kafshët."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-063",
+    "question": "Vlerësimin e përputhshmërinë e sektorëve të ushqimit, veterinarisë dhe bimëve me standardet e BE-së, e realizon:",
+    "answers": [
+      "Zyra e Ushqimit dhe Veterinarisë (FVO)",
+      "Agjensia Europiane e Mjekësisë (EMEA )",
+      "Autoriteti apo Agjensia Europiane e Sigurisë Ushqimore (EFSA )",
+      "Qendra Europiane e Kontrollit të Sëmundjeve (ECDC )"
+    ],
+    "correct": 0,
+    "explanation": "Zyra e Ushqimit dhe Veterinarisë (FVO) kryen misione auditimi në vendet anëtare dhe të treta për përputhshmërinë me standardet e BE-së."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-064",
+    "question": "Qëndra e Organizatës Botërore të Shëndetit ndodhet në:",
+    "answers": [
+      "Zvicër.",
+      "Amerikë.",
+      "Itali.",
+      "Gjermani."
+    ],
+    "correct": 0,
+    "explanation": "Organizata Botërore e Shëndetësisë e ka selinë në Gjenevë, Zvicër."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-065",
+    "question": "FVO (Zyra e Ushqimit dhe Veterinarisë) është në përbërje të:",
+    "answers": [
+      "Komisionit Europian",
+      "Autoriteti Europian i Sigurisë Ushqimore (EFSA )",
+      "Komisioni i Bashkimit Europian (KE )",
+      "Drejtoria e Përgjithëshme e Shëndetit dhe Mbrojtjes së Konsumatorëve (DG-SANCO)"
+    ],
+    "correct": 3,
+    "explanation": "FVO funksionon si strukturë brenda DG-SANCO-s (sot DG SANTE)."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-066",
+    "question": "FVO (Zyra e Ushqimit dhe Veterinarisë) ndodhet në:",
+    "answers": [
+      "Bruksel.",
+      "Romë.",
+      "Dublin.",
+      "Riga."
+    ],
+    "correct": 2,
+    "explanation": "FVO e ka selinë në Grange, pranë Dublinit, në Irlandë."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-067",
+    "question": "FAO (Organizata e Bujqësisë dhe Ushqimit) ndodhet në:",
+    "answers": [
+      "Bruksel",
+      "Romë",
+      "Dublin",
+      "Riga"
+    ],
+    "correct": 1,
+    "explanation": "FAO e ka selinë në Romë, Itali."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-068",
+    "question": "Cila nga organizatat e mëposhtme ndërkombëtare është renditur gabimisht ndër ato që lidhen me veterinarinë:",
+    "answers": [
+      "Organizata Botërore e Shëndetësisë",
+      "Organizata Botërore e Shëndetit të Kafshëve",
+      "Organizata e Bujqësisë dhe Ushqimit",
+      "Organizata Europiane e Përmirësimit Racor"
+    ],
+    "correct": 3,
+    "explanation": "\"Organizata Europiane e Përmirësimit Racor\" nuk ekziston si organizatë ndërkombëtare e lidhur me veterinarinë."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-069",
+    "question": "OIE (Organizata Botërore e Shëndetit të Kafshëve ) ndodhet në:",
+    "answers": [
+      "Bruksel.",
+      "Romë.",
+      "Dublin.",
+      "Paris."
+    ],
+    "correct": 3,
+    "explanation": "OIE/WOAH e ka selinë në Paris, Francë."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-070",
+    "question": "Në cilën prej strukturave të mëposhtme ndodhet qëndra kombëtare e referencës laboratorike veterinare:",
+    "answers": [
+      "Laboratori i Tiranës",
+      "ISHP",
+      "UBT",
+      "ISUV"
+    ],
+    "correct": 3,
+    "explanation": "ISUV është laboratori kombëtar i referencës për veterinarinë dhe sigurinë ushqimore."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-071",
+    "question": "Ndarja apo kategorizimi i një grupi të caktuar kafshësh, nëpërmjet zbatimit të praktikave të posaçme manaxheriale që lidhen me zbatimin rigoroz të masave të biosigurisë, quhet:",
+    "answers": [
+      "Izolim",
+      "Zonim",
+      "Selektim shëndetësor",
+      "Popullim i targetuar"
+    ],
+    "correct": 2,
+    "explanation": "Ndarja e një grupi kafshësh sipas statusit shëndetësor përmes praktikave manaxheriale dhe biosigurisë rigoroze është selektim (ndarje) shëndetësor, i pavarur nga territori."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-072",
+    "question": "Cila nga përcaktimet e mëposhtëme nuk ka të bëjë me konceptin e karantinës:",
+    "answers": [
+      "Karantina erradikuese",
+      "Karantina stacionare",
+      "Karantina e ndërmjetme",
+      "Karantina permanente"
+    ],
+    "correct": 0,
+    "explanation": "Format e karantinës janë stacionare, e ndërmjetme dhe permanente; \"karantinë erradikuese\" nuk është koncept karantine por masë çrrënjosjeje."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-073",
+    "question": "Vendosja e karantinës veterinare urdhërohet nga:",
+    "answers": [
+      "Shërbimi veterinar Rajonal",
+      "SPV-ja",
+      "ISUV",
+      "Ministria e linjës."
+    ],
+    "correct": 3,
+    "explanation": "Karantina veterinare vendoset me urdhër të ministrit përgjegjës, në bazë të propozimit të strukturës veterinare."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-074",
+    "question": "Laboratori Shtetëror i Kontrollit të Medikamenteve Veterinare është pjesë e:",
+    "answers": [
+      "AKU-së",
+      "ISUV-it",
+      "SPV-së",
+      "Ministrisë së Bujqësisë"
+    ],
+    "correct": 1,
+    "explanation": "Laboratori Shtetëror i Kontrollit të Medikamenteve Veterinare funksionon brenda ISUV-it."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-075",
+    "question": "Minimumi i mirëqënies së kafshëve presupozon plotesimin e:",
+    "answers": [
+      "7 lirive.",
+      "8 lirive.",
+      "5 lirive.",
+      "3 lirive."
+    ],
+    "correct": 2,
+    "explanation": "Minimumi i mirëqenies përcaktohet nga plotësimi i pesë lirive themelore."
+  },
+  {
+    "id": "veterineri-legjislacioni-veterinar-076",
+    "question": "Procesi që përcakton një grupim kafshësh, me gjendje të njohur shëndetësore (normale apo e sëmurë), i vendosur apo i ndodhur në një territor gjeografik të përkufizuar me kufij të qartë natyralë ose artificialë, quhet:",
+    "answers": [
+      "Izolim",
+      "Zonim",
+      "Popullim i targetuar",
+      "Selektim shëndetësor"
+    ],
+    "correct": 1,
+    "explanation": "Zonimi është përcaktimi i një nënpopullate kafshësh me status të njohur shëndetësor brenda një territori me kufij të qartë natyralë ose artificialë."
+  }
+]

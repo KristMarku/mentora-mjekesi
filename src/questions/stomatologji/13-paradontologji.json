@@ -1,0 +1,2438 @@
+[
+  {
+    "id": "stomatologji-paradontologji-001",
+    "question": "Cili nga këta medikamente ka veprim antiviral?",
+    "answers": [
+      "Penicillina",
+      "Rovamicina",
+      "Eritromicina",
+      "Acyclovir"
+    ],
+    "correct": 3,
+    "explanation": "Acikloviri është antiviral (frenon ADN-polimerazën e herpesvirusit)."
+  },
+  {
+    "id": "stomatologji-paradontologji-002",
+    "question": "Cila nga sëmundjet e mëposhtme dermatologjike mund të shoqërohet me manifestime orale?",
+    "answers": [
+      "Aknët",
+      "Pemfigoidi i membranave mukoze",
+      "Pemfigus vulgaris",
+      "Lichen planus"
+    ],
+    "correct": 2,
+    "explanation": "Pemfigusi vulgar shfaqet shpesh fillimisht në gojë, para lëkurës."
+  },
+  {
+    "id": "stomatologji-paradontologji-003",
+    "question": "Halitoza (era e keqe e gojës) në afro 85% të rasteve shkaktohet nga:",
+    "answers": [
+      "Mikroorganizmat oralë",
+      "Sëmundje të stomakut",
+      "Sëmundje të veshkave",
+      "Sëmundje të mëlçisë"
+    ],
+    "correct": 0,
+    "explanation": "Rreth 85% e halitozës vjen nga mikroorganizmat oralë (gjuha, xhepat)."
+  },
+  {
+    "id": "stomatologji-paradontologji-004",
+    "question": "Gingiviti gravidar shfaqet:",
+    "answers": [
+      "Në gra shtatzëna me higjenë jo të mirë të gojës",
+      "Kryesisht në shtatzaninë e parë",
+      "Në të gjitha gratë shtatzëna",
+      "Në shtatzanitë e shoqëruara me preeklampsi"
+    ],
+    "correct": 0,
+    "explanation": "Gingiviti gravidar shfaqet kur ndryshimet hormonale shtohen mbi pllakën nga higjiena e dobët."
+  },
+  {
+    "id": "stomatologji-paradontologji-005",
+    "question": "Gingiviti i shkaktuar nga pllaka bakteriale karakterizohet nga:",
+    "answers": [
+      "Ekimoza punktiforme të gingivës së ngjitur",
+      "Dhimbje dhe lëvizshmëri të dhëmbëve",
+      "Eritemë dhe edemë e gingivës, shoqëruar me hemoragji spontane dhe/ose në sondim",
+      "Të gjitha simptomat e sipërpërmedura"
+    ],
+    "correct": 2,
+    "explanation": "Gingiviti nga pllaka jep eritemë, edemë dhe gjakderdhje spontane ose në sondim."
+  },
+  {
+    "id": "stomatologji-paradontologji-006",
+    "question": "Cili nga këta lezione konsiderohet prekanceroz?",
+    "answers": [
+      "Përgjigja A dhe B",
+      "Leukoplakia",
+      "Angioma kavernoze",
+      "Eritroplakia"
+    ],
+    "correct": 0,
+    "explanation": "Leukoplakia dhe eritroplakia janë lezione prekanceroze."
+  },
+  {
+    "id": "stomatologji-paradontologji-007",
+    "question": "Shkaku më i shpeshtë i xerostomisë është:",
+    "answers": [
+      "Përdorimi i medikamenteve xerogjene",
+      "Radioterapia",
+      "Mosha e vjetër",
+      "Sindroma Sjögren"
+    ],
+    "correct": 0,
+    "explanation": "Barnat kserogjene janë shkaku më i shpeshtë i kserostomisë."
+  },
+  {
+    "id": "stomatologji-paradontologji-008",
+    "question": "Gingiviti:",
+    "answers": [
+      "Është inflamacion i gingivave me etiologji bakteriale",
+      "Shkatohet nga të njëjtët agjentë etiologjikë si dhe kariesi",
+      "Është i parikthyeshëm",
+      "Nëse nuk trajtohet, avancon gjithnjë në paradontit të thellë"
+    ],
+    "correct": 0,
+    "explanation": "Gingiviti është inflamacion bakterial i gingivës."
+  },
+  {
+    "id": "stomatologji-paradontologji-009",
+    "question": "Një ulçer në mukozën e gojës mund të shkaktohet nga:",
+    "answers": [
+      "Rritja e fluksit të pështymës",
+      "Pakësimi i fluksit të pështymës",
+      "Traumat mekanike",
+      "Gurëzat"
+    ],
+    "correct": 2,
+    "explanation": "Trauma mekanike shkakton ulçera."
+  },
+  {
+    "id": "stomatologji-paradontologji-010",
+    "question": "Një ulçer në mukozën e gojës të jetë:",
+    "answers": [
+      "Leukoplaki",
+      "Kandidozë kronike hiperblazike",
+      "Aft rekurrent",
+      "Eritroplaki"
+    ],
+    "correct": 2,
+    "explanation": "Afti rekurrent paraqitet si ulçer."
+  },
+  {
+    "id": "stomatologji-paradontologji-011",
+    "question": "Sëmundjet paradontale:",
+    "answers": [
+      "Nuk prekin asnjëherë fëmijë nën moshën 12 vjeç",
+      "Kanë origjinë bakteriale dhe përfshijnë gingivitin dhe paradontitin",
+      "Kanë origjinë virale dhe përfshijnë gingivitin dhe paradontitin",
+      "Shkaktohen nga të njëjtat batëre si dhe kariesi dentar"
+    ],
+    "correct": 1,
+    "explanation": "Sëmundjet paradontale janë bakteriale dhe përfshijnë gingivitin e paradontitin."
+  },
+  {
+    "id": "stomatologji-paradontologji-012",
+    "question": "Agjenti më i shpeshtë etiologjik i gingivostomatitit herpetik primar është virusi:",
+    "answers": [
+      "Human Herpes Virus 3 (HHV3)",
+      "Human Herpes Virus 2 (HHV2)",
+      "Human Herpes Virus 1 (HHV1)",
+      "Human Herpes Virus 4 (HHV4)"
+    ],
+    "correct": 2,
+    "explanation": "Gingivostomatiti herpetik primar shkaktohet më shpesh nga HHV-1 (HSV-1)."
+  },
+  {
+    "id": "stomatologji-paradontologji-013",
+    "question": "Nuk bën pjesë në funksionët e pështymës:",
+    "answers": [
+      "Aktivitëti antibakterial",
+      "Funksioni lubrifikues",
+      "Shpërbërja e plotë e karbohidrateve që merren me anë të ushqimit",
+      "Nëutralizimi i acideve në gojë dhe ruajtja e PH-it"
+    ],
+    "correct": 2,
+    "explanation": "Pështyma nis, por nuk e përfundon, zbërthimin e karbohidrateve."
+  },
+  {
+    "id": "stomatologji-paradontologji-014",
+    "question": "Një lesion I kuq në mukozën e gojës mund të jetë:",
+    "answers": [
+      "Me natyrë traumatike",
+      "Leukoplaki homogjenë",
+      "Nevus melanotik",
+      "Linea alba"
+    ],
+    "correct": 0,
+    "explanation": "Lezioni i kuq mund të jetë traumatik."
+  },
+  {
+    "id": "stomatologji-paradontologji-015",
+    "question": "Cila nga këto patologji karakterizohet nga zgjatja e papilave filiforme të gjuhës?",
+    "answers": [
+      "Lingua villosa",
+      "Glositi rombik median",
+      "Gjuha gjeografike",
+      "Makroglosia"
+    ],
+    "correct": 0,
+    "explanation": "Lingua villosa vjen nga zgjatja e papilave filiforme."
+  },
+  {
+    "id": "stomatologji-paradontologji-016",
+    "question": "Cila nga format e mëposhtme është variant i leukoplakisë?",
+    "answers": [
+      "Vezikuloze",
+      "Homogjenë",
+      "Erozive",
+      "Ulceroze"
+    ],
+    "correct": 1,
+    "explanation": "Leukoplakia homogjene është variant klinik."
+  },
+  {
+    "id": "stomatologji-paradontologji-017",
+    "question": "Indet përbërëse të paradontit janë:",
+    "answers": [
+      "Gingiva, ligamenti periodontal, cementi dhe kocka alveolare",
+      "Gingiva, ligamenti periodontal dhe kocka alveolare",
+      "Ligamenti periodontal, cementi dhe kocka alveolare",
+      "Gingiva, ligamenti periodontal dhe cementi"
+    ],
+    "correct": 0,
+    "explanation": "Paradonti = gingiva, ligamenti periodontal, cementi dhe kocka alveolare."
+  },
+  {
+    "id": "stomatologji-paradontologji-018",
+    "question": "Cili nga këta lezione është i shkolitshëm nga mukoza orale?",
+    "answers": [
+      "Kandidoza akute pseudomembranoze",
+      "Lichen planus",
+      "Leukoplakia",
+      "Linea alba"
+    ],
+    "correct": 0,
+    "explanation": "Kandidoza pseudomembranoze shkolitet."
+  },
+  {
+    "id": "stomatologji-paradontologji-019",
+    "question": "Linja mukogingivare ndan:",
+    "answers": [
+      "Mukozën alveolare nga gingiva e lirë (marginale)",
+      "Mukozën palatinale nga gingiva e ngjitur",
+      "Gingivën e lirë nga gingiva e ngjitur",
+      "Mukozën alveolare nga gingiva e ngjitur"
+    ],
+    "correct": 3,
+    "explanation": "Linja mukogingivale ndan mukozën alveolare nga gingiva e ngjitur."
+  },
+  {
+    "id": "stomatologji-paradontologji-020",
+    "question": "Sipërfaqja dorsale e gjuhës mbulohet nga:",
+    "answers": [
+      "Mukozë veshëse (mbuluese)",
+      "Mukozë mastikatorë",
+      "Mukozë e specializuar",
+      "Epitel njështresor i sheshtë"
+    ],
+    "correct": 2,
+    "explanation": "Dorsumi i gjuhës ka mukozë të specializuar (papila, sytha shijeje)."
+  },
+  {
+    "id": "stomatologji-paradontologji-021",
+    "question": "Cilat fibra i përkasin ligamentit periodontal?",
+    "answers": [
+      "Fibrat cirkulare",
+      "Fibrat apikale",
+      "Fibrat transseptale",
+      "Fibrat dentogingivare"
+    ],
+    "correct": 1,
+    "explanation": "Fibrat apikale janë të ligamentit periodontal."
+  },
+  {
+    "id": "stomatologji-paradontologji-022",
+    "question": "Cilat fibra i përkasin gingivës?",
+    "answers": [
+      "Fibrat apikale",
+      "Fibrat suprakreshtale",
+      "Fibrat oblike",
+      "Fibrat circulare"
+    ],
+    "correct": 3,
+    "explanation": "Fibrat cirkulare janë fibra gingivale."
+  },
+  {
+    "id": "stomatologji-paradontologji-023",
+    "question": "Cementi:",
+    "answers": [
+      "Përmban fije nërvore",
+      "Shtresa të reja cementi formohen dhe depozitohen në mënyrë të vazhdueshme",
+      "Përmban enë gjaku dhe enë limfatike",
+      "Rimodelohet vazhdimisht, në mënyrë të ngjashme me kockën"
+    ],
+    "correct": 1,
+    "explanation": "Cementi depozitohet vazhdimisht dhe nuk ka nerva apo enë."
+  },
+  {
+    "id": "stomatologji-paradontologji-024",
+    "question": "Që të mos dëmtohen indet paradontale, punimet protetike fikse mund të vendosen nën gingivë:",
+    "answers": [
+      "Deri në 3mm",
+      "Deri në 2mm",
+      "Deri në 0.5mm",
+      "Deri në 4mm"
+    ],
+    "correct": 2,
+    "explanation": "Marginat nuk duhet të shkojnë më thellë se 0.5 mm nën gingivë, që të ruhet hapësira biologjike."
+  },
+  {
+    "id": "stomatologji-paradontologji-025",
+    "question": "Duhanpirja është faktor risku për:",
+    "answers": [
+      "Pemfigus vulgaris",
+      "Afte rekurrentë",
+      "Eritemë polimorfe",
+      "Paradontopati"
+    ],
+    "correct": 3,
+    "explanation": "Duhani është faktor rreziku për paradontopatinë."
+  },
+  {
+    "id": "stomatologji-paradontologji-026",
+    "question": "Herpes labialis:",
+    "answers": [
+      "Shkaktohet nga virusi varicella zoster",
+      "Mund të aktivizohet nga ekspozimi në diell",
+      "Lokalizohet vetëm në buzën e sipërme",
+      "Lokalizohet vetëm në buzën e poshtme"
+    ],
+    "correct": 1,
+    "explanation": "Ekspozimi në diell riaktivizon herpesin labial."
+  },
+  {
+    "id": "stomatologji-paradontologji-027",
+    "question": "Gingiviti gravidar zakonisht:",
+    "answers": [
+      "Nuk mjekohet",
+      "Mjekohet me anë të antibiotikëve",
+      "Mjekohet me anë të ndërhyrjes kirurgjikale",
+      "Mjekohet nëpërmjet eleminimit të pllakës dentare"
+    ],
+    "correct": 3,
+    "explanation": "Gingiviti gravidar trajtohet duke eliminuar pllakën."
+  },
+  {
+    "id": "stomatologji-paradontologji-028",
+    "question": "Atashmenti epitelial:",
+    "answers": [
+      "Përbëhet nga epitel i keratinizuar",
+      "Lidh dhëmbin me kockën alveolare",
+      "Lidh dhëmbin me gingivën",
+      "Nuk pëson ndryshime në paradontopatitë e thella"
+    ],
+    "correct": 2,
+    "explanation": "Atashmenti epitelial lidh dhëmbin me gingivën."
+  },
+  {
+    "id": "stomatologji-paradontologji-029",
+    "question": "Qelizat epiteliale të Malassez:",
+    "answers": [
+      "Gjenden në atashmentin epitelial",
+      "Gjenden në gingiva",
+      "Gjenden në kockën alveolare",
+      "Gjenden në ligamentin periodontal"
+    ],
+    "correct": 3,
+    "explanation": "Mbetjet epiteliale të Malassez ndodhen në ligamentin periodontal."
+  },
+  {
+    "id": "stomatologji-paradontologji-030",
+    "question": "Cili është faktori kryesor etiologjik i paradontopative?",
+    "answers": [
+      "Pllaka bakteriale",
+      "Gurëzat",
+      "Këllëfët defektozë",
+      "Mbushjet e varura"
+    ],
+    "correct": 0,
+    "explanation": "Pllaka bakteriale është faktori etiologjik kryesor."
+  },
+  {
+    "id": "stomatologji-paradontologji-031",
+    "question": "Linea alba:",
+    "answers": [
+      "Është lezion prekanceroz",
+      "Karakterizohet nga epitel i pakeratinizuar",
+      "Shkaktohet nga duhanpirja",
+      "Lokalizohet në mukozën bukale"
+    ],
+    "correct": 3,
+    "explanation": "Linea alba ndodhet në mukozën bukale, përgjatë vijës okluzale."
+  },
+  {
+    "id": "stomatologji-paradontologji-032",
+    "question": "Pllaka bakteriale përbëhet nga:",
+    "answers": [
+      "Mbeturina ushqimore",
+      "Koloni të organizuara bakteresh dhe nga proteina me origjinë salivare ose bakteriale",
+      "Depozitime të mukoproteinave salivare",
+      "Mbetje nekrotike"
+    ],
+    "correct": 1,
+    "explanation": "Pllaka është biofilm bakterial në matricë proteinash salivare dhe bakteriale."
+  },
+  {
+    "id": "stomatologji-paradontologji-033",
+    "question": "Në një pllakë dentare të sapoformuar mbizotërojnë mikroorganizmat:",
+    "answers": [
+      "Gram negative fakultative anaerobe",
+      "Gram positive anaerobe",
+      "Gram negative anaerobe",
+      "Gram pozitive fakultative anaerobe"
+    ],
+    "correct": 3,
+    "explanation": "Pllaka e re ka mbizotërim të Gram+ fakultativë anaerobë."
+  },
+  {
+    "id": "stomatologji-paradontologji-034",
+    "question": "Instrumentat e dorës që përdoren për heqjen e gurëzave emërtohen:",
+    "answers": [
+      "Pinca",
+      "Raspartor",
+      "Sonda paradontale",
+      "Graduarë"
+    ],
+    "correct": 3,
+    "explanation": "Gurëzat hiqen me graduarë (skalerë)."
+  },
+  {
+    "id": "stomatologji-paradontologji-035",
+    "question": "Thellimi i xhepit paradontal mund të bëhet nga:",
+    "answers": [
+      "Lëvizja e margos gingivare në drejtim të koronës",
+      "Migrimi i atashmentit epithelial në drejtim apikal",
+      "Lëvizja e margos gingivare në drejtim apikal",
+      "Forca tërheqëse e frenulumit"
+    ],
+    "correct": 1,
+    "explanation": "Xhepi thellohet nga migrimi apikal i atashmentit epitelial."
+  },
+  {
+    "id": "stomatologji-paradontologji-036",
+    "question": "Shkaktari kryesor i një gingiviti kronik është:",
+    "answers": [
+      "Sëmundjet e përgjithshme",
+      "Materia alba",
+      "Kutikula e fituar",
+      "Pllaka bakteriale"
+    ],
+    "correct": 3,
+    "explanation": "Pllaka bakteriale shkakton gingivitin kronik."
+  },
+  {
+    "id": "stomatologji-paradontologji-037",
+    "question": "Në gingivitin ulçeroz fillimisht ndodh:",
+    "answers": [
+      "Ulçerimi i gingivës marginale",
+      "Ulçerimi i faqeve të qiellzës",
+      "Ulçerimi i zonës retromolare",
+      "Ulçerimi i papilave interdentare"
+    ],
+    "correct": 3,
+    "explanation": "Gingiviti ulçeroz fillon te papilat interdentare."
+  },
+  {
+    "id": "stomatologji-paradontologji-038",
+    "question": "Foetor exoris (era e keqe e gojës) është më karakteristike në:",
+    "answers": [
+      "Gingivitin e pubertetit",
+      "Gingivitin ulceroz",
+      "Gingivitin gravidar",
+      "Gingivitin deskuamativ"
+    ],
+    "correct": 1,
+    "explanation": "Era e keqe është tipike për gingivitin ulçeroz."
+  },
+  {
+    "id": "stomatologji-paradontologji-039",
+    "question": "Vezikula të grupuara në formë buqetë janë karakteristike për:",
+    "answers": [
+      "Herpanginën",
+      "Herpes zoster",
+      "Herpesin rekurrent",
+      "Eritema polimorfe"
+    ],
+    "correct": 2,
+    "explanation": "Herpesi rekurrent jep vezikula të grupuara."
+  },
+  {
+    "id": "stomatologji-paradontologji-040",
+    "question": "Pemfigusi beninj i membranave mukoze haset më shpesh në moshat:",
+    "answers": [
+      "10-30 vjeç",
+      "20-30 vjeç",
+      "Mbi 50 vjeç",
+      "30-40 vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Pemfigoidi i membranave mukoze prek kryesisht të moshuarit mbi 50 vjeç."
+  },
+  {
+    "id": "stomatologji-paradontologji-041",
+    "question": "Përdorimi i kortizonikëve gjatë gjithë jetës është i detyrueshëm në:",
+    "answers": [
+      "Pemfigusi vulgar",
+      "Gingivostomatitët herpetike",
+      "Eritema polimorfe",
+      "Aftet rekurrentë"
+    ],
+    "correct": 0,
+    "explanation": "Pemfigusi vulgar kërkon kortikosteroidë afatgjatë."
+  },
+  {
+    "id": "stomatologji-paradontologji-042",
+    "question": "Shfaqja e shumë elementëve të ndryshëm njëkohësisht është karakteristikë e:",
+    "answers": [
+      "Pemfigusit beninj të membranave mukoze",
+      "Dermatitit herpetiform",
+      "Pemfigusit vulgar",
+      "Eritemes polimorfe"
+    ],
+    "correct": 3,
+    "explanation": "Eritema polimorfe jep lezione të shumëllojshme njëkohësisht."
+  },
+  {
+    "id": "stomatologji-paradontologji-043",
+    "question": "Cilat nga llojet e mëposhtme të afteve janë më sipërfaqësoret:",
+    "answers": [
+      "Aftet miliare",
+      "Aftet vulgare",
+      "Aftet communë (reaktive)",
+      "Manifestimet e Morbus Behçet"
+    ],
+    "correct": 0,
+    "explanation": "Aftet miliare (herpetiforme) janë të vogla dhe sipërfaqësore."
+  },
+  {
+    "id": "stomatologji-paradontologji-044",
+    "question": "Manifestimet gjenitale janë më shpesh shoqëruese të:",
+    "answers": [
+      "Afteve miliare",
+      "Afteve vulgare",
+      "Morbus Behçet",
+      "Afteve reactive"
+    ],
+    "correct": 2,
+    "explanation": "Behçet shoqërohet me ulçera genitale."
+  },
+  {
+    "id": "stomatologji-paradontologji-045",
+    "question": "Manifestimet nëurologjike, vaskulare, artikulare dhe ovulare janë karakteristikë e:",
+    "answers": [
+      "Afteve miliare",
+      "Afteve reaktive",
+      "Afteve vulgare",
+      "Morbus Behçet"
+    ],
+    "correct": 3,
+    "explanation": "Behçet ka manifestime neurologjike, vaskulare, artikulare dhe okulare."
+  },
+  {
+    "id": "stomatologji-paradontologji-046",
+    "question": "Kortizonikët \"per os\" mund të rekomandohen në trajtimin e:",
+    "answers": [
+      "Gingivitostomatitit herpetik",
+      "Gingivitit gravidar",
+      "Afteve rekurrente",
+      "Gingivitit ulçeroz"
+    ],
+    "correct": 2,
+    "explanation": "Aftet e rënda rekurrente mund të trajtohen me kortizonikë per os."
+  },
+  {
+    "id": "stomatologji-paradontologji-047",
+    "question": "Kandidoza orale në pjesën më të madhe të rasteve shkaktohet nga:",
+    "answers": [
+      "Candida cruscei",
+      "Candida tropicalis",
+      "Candida albicans",
+      "Candida paropsilosis"
+    ],
+    "correct": 2,
+    "explanation": "Candida albicans shkakton shumicën e rasteve."
+  },
+  {
+    "id": "stomatologji-paradontologji-048",
+    "question": "Kandidozat kronike vërehen më shumë:",
+    "answers": [
+      "Në mandibul poshtë një proteze të skeletuar",
+      "Në qiellzë poshtë një proteze të skeletuar",
+      "Në mandibul poshtë një proteze totale rezine",
+      "Në qiellzë poshtë një proteze totale rezine"
+    ],
+    "correct": 3,
+    "explanation": "Kandidoza kronike vërehet në qiellzë nën protezën totale rezine."
+  },
+  {
+    "id": "stomatologji-paradontologji-049",
+    "question": "Kandidozat akute pseudomembranoze vërehen më shumë në moshat:",
+    "answers": [
+      "10-20 vjeç",
+      "30-40 vjeç",
+      "0-10 vjeç",
+      "20-30 vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Kandidoza pseudomembranoze prek foshnjat."
+  },
+  {
+    "id": "stomatologji-paradontologji-050",
+    "question": "Kandidozat kronike vërehen më shumë në moshat:",
+    "answers": [
+      "Mbi 45 vjeç",
+      "0-15 vjeç",
+      "15-30 vjeç",
+      "30-45 vjeç"
+    ],
+    "correct": 0,
+    "explanation": "Kandidoza kronike prek mbi 45 vjeç (mbajtës protezash)."
+  },
+  {
+    "id": "stomatologji-paradontologji-051",
+    "question": "Për të parandaluar shfaqjen e kandidozës kronike, cila do të ishte këshilla më e vlefshme që i japim një pacienti me protezë totale:",
+    "answers": [
+      "Të mos hiqet proteza natën",
+      "Të hiqet proteza natën",
+      "Të shpëlajë gojën me solucion fiziologjik",
+      "Të shpëlajë gojën me çaj kamomil"
+    ],
+    "correct": 1,
+    "explanation": "Heqja e protezës natën parandalon kandidozën."
+  },
+  {
+    "id": "stomatologji-paradontologji-052",
+    "question": "Cili është regjioni ku vendosen më shumë gurëzat supragingivare:",
+    "answers": [
+      "Regjioni i premolarëve poshtë",
+      "Regjioni i frontalëve poshtë",
+      "Regjioni i premolarëve sipër",
+      "Regjioni i frontalëve sipër"
+    ],
+    "correct": 1,
+    "explanation": "Gurëzat supragingivale grumbullohen te frontalët e poshtëm, pranë kanalit Wharton."
+  },
+  {
+    "id": "stomatologji-paradontologji-053",
+    "question": "Cila është forma më e përhapur e paradontopative:",
+    "answers": [
+      "Paradontitët kronike",
+      "Gingivitët kronike",
+      "Gingivitët hipertrofike",
+      "Paradontiti juvenile"
+    ],
+    "correct": 1,
+    "explanation": "Gingiviti kronik është forma më e përhapur."
+  },
+  {
+    "id": "stomatologji-paradontologji-054",
+    "question": "Cila është shenja fillestare e fillimit të një paradontopatie sipërfaqësore:",
+    "answers": [
+      "Erozioni i gingivës",
+      "Hemoragjia gjatë furçimit",
+      "Hipertrofia gingivare",
+      "Ulçerimi i gingivës"
+    ],
+    "correct": 1,
+    "explanation": "Shenja e parë është gjakderdhja gjatë furçimit."
+  },
+  {
+    "id": "stomatologji-paradontologji-055",
+    "question": "Cili nga elementët e mëposhtëm është pjesë e paradontit veshës:",
+    "answers": [
+      "Gingiva",
+      "Kocka alveolare",
+      "Cementi i rrënjës",
+      "Fibrat periodontale"
+    ],
+    "correct": 0,
+    "explanation": "Gingiva është paradonti mbulues."
+  },
+  {
+    "id": "stomatologji-paradontologji-056",
+    "question": "Rezultatët më të mira në trajtimin e gingivitit ulçeroz merren nëse ai trajtohet:",
+    "answers": [
+      "Mbas 2 ditësh",
+      "Mbas 1 ditë",
+      "Sapo i sëmuri paraqitet në klinikë",
+      "Mbas 3 ditësh"
+    ],
+    "correct": 2,
+    "explanation": "Trajtimi i menjëhershëm jep rezultatet më të mira."
+  },
+  {
+    "id": "stomatologji-paradontologji-057",
+    "question": "Për largimin e pseudomembranave të gingivitit ulçeroz në përdorim një spray ajër- ujë. Në çfarë këndi duhet ta mbajmë shiringën kundrejt ulçeracionit:",
+    "answers": [
+      "80 gradë",
+      "60 gradë",
+      "90 gradë",
+      "45 gradë"
+    ],
+    "correct": 3,
+    "explanation": "Spraj mbahet rreth 45°."
+  },
+  {
+    "id": "stomatologji-paradontologji-058",
+    "question": "Cili nga medikamentet e mëposhtëm ndikon më shumë në hiperplazinë gingivare:",
+    "answers": [
+      "Levamisoli",
+      "Metronidazoli",
+      "Nifedipina (Adalati)",
+      "Penicilina"
+    ],
+    "correct": 2,
+    "explanation": "Nifedipina shkakton hiperplazi gingivale."
+  },
+  {
+    "id": "stomatologji-paradontologji-059",
+    "question": "Në klasifikimin e sëmundjeve të gjuhës lingua plikata hyn në grupin e:",
+    "answers": [
+      "Anomalive kongjenitale të gjuhës",
+      "Çrregullimeve nëurologjike të gjuhës",
+      "Inflamacioneve të gjuhës",
+      "Çrregullimeve papilare të gjuhës"
+    ],
+    "correct": 0,
+    "explanation": "Lingua plicata është anomali kongjenitale."
+  },
+  {
+    "id": "stomatologji-paradontologji-060",
+    "question": "Në klasifikimin e sëmundjeve të gjuhës \"Glosodinia\" hyn në grupin e:",
+    "answers": [
+      "Çrregullimeve papilare të gjuhës",
+      "Inflamacioneve të gjuhës",
+      "Çrregullimvee nëurologjike të gjuhës",
+      "Anomalive kongjenitale të gjuhës"
+    ],
+    "correct": 2,
+    "explanation": "Glosodinia është çrregullim neurologjik."
+  },
+  {
+    "id": "stomatologji-paradontologji-061",
+    "question": "Nëse një pacient i lan dhëmbët vetëm një herë në ditë, kur do të ishte larja më frytdhënëse për parandalimin e paradontopative:",
+    "answers": [
+      "Larja në darkë pas buke",
+      "Larja në mëngjes pas buke",
+      "Larja në drekë pas buke",
+      "Larja 1 herë në ditë në çfarëdo ore"
+    ],
+    "correct": 0,
+    "explanation": "Larja në mbrëmje heq pllakën para gjumit, kur pështyma pakësohet."
+  },
+  {
+    "id": "stomatologji-paradontologji-062",
+    "question": "Mundësia më e madhe për recidivë ekziston në rastin e:",
+    "answers": [
+      "Sëmundjes këmbë, dorë, gojë",
+      "Herpanginës",
+      "Herpes simplex",
+      "Herpes zoster"
+    ],
+    "correct": 2,
+    "explanation": "Herpes simplex jep më shpesh recidiva."
+  },
+  {
+    "id": "stomatologji-paradontologji-063",
+    "question": "Kandidoza akute pseudomembranoze hyn në grupin e sëmundjeve me:",
+    "answers": [
+      "Lezione ulçerative",
+      "Lezione të bardha",
+      "Lezione të kuqe",
+      "Lezione vezikuloze"
+    ],
+    "correct": 1,
+    "explanation": "Kandidoza pseudomembranoze jep lezione të bardha."
+  },
+  {
+    "id": "stomatologji-paradontologji-064",
+    "question": "Gingivitostomatititi herpetik hyn në grupin e sëmundjeve me:",
+    "answers": [
+      "Lezione të bardha",
+      "Lezione buloze",
+      "Lezione vezikuloze",
+      "Lezione papilare"
+    ],
+    "correct": 2,
+    "explanation": "Gingivostomatiti herpetik jep lezione vezikuloze."
+  },
+  {
+    "id": "stomatologji-paradontologji-065",
+    "question": "Gingiviti hipertrofik vërehet:",
+    "answers": [
+      "Në moshën e pubertetit dhe gjatë shtatzanisë",
+      "Pas moshës 60 vjeç",
+      "Pas marrjes së hipoglicemikëve",
+      "Pas marrjes së penicilinës"
+    ],
+    "correct": 0,
+    "explanation": "Gingiviti hipertrofik lidhet me pubertetin dhe shtatzëninë."
+  },
+  {
+    "id": "stomatologji-paradontologji-066",
+    "question": "Metronidazoli:",
+    "answers": [
+      "Nuk është i indikuar në trajtimin e gingivitit ulcero-nekrotik",
+      "Indikohet në trajtimin e gingiviti gravidar",
+      "Nuk mund të përdoret njëkohësisht me amoxicilinën",
+      "Mund të përdoret njëkohësisht me amoxicilinën"
+    ],
+    "correct": 3,
+    "explanation": "Metronidazoli mund të kombinohet me amoksicilinë."
+  },
+  {
+    "id": "stomatologji-paradontologji-067",
+    "question": "Hipertrofia gingivare mund të jetë manifestimi i parë i:",
+    "answers": [
+      "Insufiçencës kardiake",
+      "Leuçemisë akute",
+      "Pneumonisë bakteriale ose virale",
+      "Preeclamsisë tek gratë shtatzëna"
+    ],
+    "correct": 1,
+    "explanation": "Hipertrofia gingivale mund të jetë shenja e parë e leuçemisë akute."
+  },
+  {
+    "id": "stomatologji-paradontologji-068",
+    "question": "Keiliti angular:",
+    "answers": [
+      "Mund të favorizohet nga prania e protezave defektoze",
+      "Është formë e herpesit labial",
+      "Zakonisht është unilateral",
+      "Mjekohet me vitamin"
+    ],
+    "correct": 0,
+    "explanation": "Keiliti angular favorizohet nga protezat defektoze (ulja e dimensionit vertikal)."
+  },
+  {
+    "id": "stomatologji-paradontologji-069",
+    "question": "Në shumicën e rasteve xerostomia shkaktohet nga:",
+    "answers": [
+      "Përdorimi i antibiotikëve",
+      "Tumore beninje të gjendrave të pështymës",
+      "Përdorimi i medikamenteve që pakësojnë fluksin e pështymës (antihipertensivë, anksiolitikë)",
+      "Përdorimi i agjentëve kemioterapeutikë"
+    ],
+    "correct": 2,
+    "explanation": "Shumica e kserostomive vijnë nga barnat që ulin sekretimin."
+  },
+  {
+    "id": "stomatologji-paradontologji-070",
+    "question": "Një pacient 45 vjeç referon se që prej dy ditësh i është shfaqur një lezion i dhimbshëm në gojë. Në ekzaminim vërehet një ulçer e sheshtë, e rrumbullakët, e rrethuar nga një shirit eritematoz. Si duhet të veproni në një rast të tillë?",
+    "answers": [
+      "Ta referoni urgjentisht pacientin në një qendër të specializuar për të kryer biopsi ekscizionale.",
+      "Ta këshilloni të paraqitet përsëri për një vizitë rikontrolli pas 14 ditësh për të parë nëse lezioni është zhdukur në mënyrë spontane",
+      "Të merrni tampon për ekzaminim bakteriologjik",
+      "Ta mjekoni me kortizonik topical"
+    ],
+    "correct": 1,
+    "explanation": "Ulçera e re me shirit eritematoz rikontrollohet pas 14 ditësh; nëse s'shërohet, bëhet biopsi."
+  },
+  {
+    "id": "stomatologji-paradontologji-071",
+    "question": "Hiperplazia gingivare:",
+    "answers": [
+      "Haset shpesh në pacientë që trajtohen me antagonistë të kalçiumit",
+      "Haset shpesh në pacientët me proteza totale",
+      "Çon detyrimisht në rënien e dhëmbëve",
+      "Shoqërohet me dhimbje të gingivave"
+    ],
+    "correct": 0,
+    "explanation": "Hiperplazia gingivale shkaktohet shpesh nga antagonistët e kalciumit."
+  },
+  {
+    "id": "stomatologji-paradontologji-072",
+    "question": "Vezikula dhe bula dallohen nga:",
+    "answers": [
+      "Përmasat: vezikulat <5mm, ndërsa bulat >5mm",
+      "Përmbajtja: likid seroz për vezikulat dhe mukus për bulat",
+      "Indi në të cilin formohen: epiteli për vezikulat dhe indi lidhor për bulat",
+      "Shpërndarja: lezione difuze për vezikulat, një lezion i vetëm për bulat"
+    ],
+    "correct": 0,
+    "explanation": "Vezikulat janë < 5 mm, bulat > 5 mm."
+  },
+  {
+    "id": "stomatologji-paradontologji-073",
+    "question": "Lezionet orale të pemfigusit vulgar janë shumë të rëndësishme sepse:",
+    "answers": [
+      "Janë i vetmi manifestim i sëmundjes",
+      "Ndikojnë negativisht në prognozën e sëmundjes",
+      "Janë shpesh manifestimi i parë i sëmundjes",
+      "Përbëjnë kritërin kryesor për diagnostikimin e sëmundjes"
+    ],
+    "correct": 2,
+    "explanation": "Lezionet orale janë shpesh manifestimi i parë i pemfigusit."
+  },
+  {
+    "id": "stomatologji-paradontologji-074",
+    "question": "Ndër lezionet orale që shoqërohen më shpesh me HIV/AIDS është:",
+    "answers": [
+      "Ulçerat aspecifike",
+      "Kandidoza",
+      "Lichen planus",
+      "Tumefaksioni i gjendrave të pështymës"
+    ],
+    "correct": 1,
+    "explanation": "Kandidoza është lezioni oral më i shpeshtë në HIV."
+  },
+  {
+    "id": "stomatologji-paradontologji-075",
+    "question": "Epulis gravidar:",
+    "answers": [
+      "Zvogëlohet gjatë shtatzanisë",
+      "Shkaktohet nga baktere piogjenë",
+      "Lokalizohet në gingiva",
+      "Në shumicën e rasteve shoqërohet me dhimbje të forta"
+    ],
+    "correct": 2,
+    "explanation": "Epulisi gravidar lokalizohet në gingivë."
+  },
+  {
+    "id": "stomatologji-paradontologji-076",
+    "question": "Kutikula e fituar:",
+    "answers": [
+      "Shihet lehtë me sy të lirë",
+      "E ka origjinën nga fluidi gingivar",
+      "Përbëhet kryesisht nga lipide",
+      "Formohet shumë shpejt pas pastrimit dentar profesional"
+    ],
+    "correct": 3,
+    "explanation": "Pelikula riformohet shumë shpejt pas pastrimit."
+  },
+  {
+    "id": "stomatologji-paradontologji-077",
+    "question": "Variantet klinike të lichen planus oral janë si më poshtë:",
+    "answers": [
+      "Retikular, papular, në trajtë pllake, eroziv dhe pseudomembranoz",
+      "Retikular, papular, në trajtë pllake, eroziv dhe buloz",
+      "Retikular, papular, në trajtë pllake, purulent dhe buloz",
+      "Retikular, papular, në trajtë pllake, purulent dhe pseudomembranoz"
+    ],
+    "correct": 1,
+    "explanation": "Variantet: retikular, papular, pllakë, eroziv dhe buloz."
+  },
+  {
+    "id": "stomatologji-paradontologji-078",
+    "question": "Radioterapia e kokës dhe e qafës mund të shkaktojë:",
+    "answers": [
+      "Osteoradionekrozë",
+      "Pigmentim të mukozës orale",
+      "Reaksionë likenoide orale",
+      "Leukoplaki viloze"
+    ],
+    "correct": 0,
+    "explanation": "Radioterapia shkakton osteoradionekrozë."
+  },
+  {
+    "id": "stomatologji-paradontologji-079",
+    "question": "Karcinoma me qeliza skuamoze në fazat e hershme mund të shfaqet në trajtën e:",
+    "answers": [
+      "Një makule të kuqe në dyshemenë e gojës",
+      "Një bule të tejdukshme në mukozën labiale inferior",
+      "Gingivitit deskuamativ",
+      "Një pigmentimi në ngjyre kafe të palatum durum"
+    ],
+    "correct": 0,
+    "explanation": "Karcinoma e hershme mund të duket si makulë e kuqe në dysheme të gojës."
+  },
+  {
+    "id": "stomatologji-paradontologji-080",
+    "question": "Pigmentimi në ngjyrë të errët kafe i mukozës orale mund të vijë si pasojë e:",
+    "answers": [
+      "Leukoplakisë",
+      "Pigmentimit racor",
+      "Higjenës jo të mirë të gojës",
+      "Gingivitit"
+    ],
+    "correct": 1,
+    "explanation": "Pigmentimi racor jep ngjyrë kafe."
+  },
+  {
+    "id": "stomatologji-paradontologji-081",
+    "question": "Medikamenti kryesor që përdoret në trajtimin e lezioneve orale të pemfigusit është:",
+    "answers": [
+      "Stomakuran",
+      "Antimykotik topikal",
+      "Kortizonik topikal",
+      "Chlorhexidine në trajtë gargare"
+    ],
+    "correct": 2,
+    "explanation": "Pemfigusi trajtohet lokalisht me kortikosteroidë topikalë."
+  },
+  {
+    "id": "stomatologji-paradontologji-082",
+    "question": "Cili nga këta profile pacientësh paraqet riskun më të ulët për të zhvilluar karcinomë orale?",
+    "answers": [
+      "Femër, mbi 50 vjeç, duhanpirëse",
+      "Mashkull, mbi 50 vjeç, duhanpirës dhe përdorues i pijeve alkoolike",
+      "Mashkull, mbi 50 vjeç, duhanpirës",
+      "Mashkull, nën 30 vjeç, nuk përdor as duhan, as alkool"
+    ],
+    "correct": 3,
+    "explanation": "Mashkulli i ri pa duhan e alkool ka rrezikun më të ulët."
+  },
+  {
+    "id": "stomatologji-paradontologji-083",
+    "question": "Lichen planus është një sëmundje mukokutanë, pra:",
+    "answers": [
+      "Prek gjithnjë si lëkurën, ashtu edhe mukozat",
+      "Prek gjithnjë lëkurën dhe nganjëherë edhe mukozat",
+      "Mund të prekë si lëkurën, ashtu edhe mukozat",
+      "Prek gjithnjë mukozat dhe nganjëherë lëkurën"
+    ],
+    "correct": 2,
+    "explanation": "Liken planusi mund të prekë lëkurën ose mukozat."
+  },
+  {
+    "id": "stomatologji-paradontologji-084",
+    "question": "Ndër faktorët që favorizojnë lindjen e kandidozës orale është:",
+    "answers": [
+      "Trajtimi topikal me antiinflamatorë josteroidë",
+      "Trajtimi topikal me chlorhexidinë 0.2%",
+      "Përdorimi i antiaritmikëve",
+      "Trajtimi topikal me antiinflamatorë steroid"
+    ],
+    "correct": 3,
+    "explanation": "Steroidët topikalë favorizojnë kandidozën."
+  },
+  {
+    "id": "stomatologji-paradontologji-085",
+    "question": "Trajtimi i lichen planus me kortizonikë topikalë:",
+    "answers": [
+      "Sjell gjithnjë shërimin e sëmundjes",
+      "Favorizon shfaqjen e gingivostomatitit herpetik",
+      "Favorizon lindjen e kandidozës orale",
+      "Favorizon shfaqjen e eritemes polimorfe"
+    ],
+    "correct": 2,
+    "explanation": "Kortizonikët topikalë favorizojnë kandidozën."
+  },
+  {
+    "id": "stomatologji-paradontologji-086",
+    "question": "Gingivostomatiti herpetik primar prek kryesisht:",
+    "answers": [
+      "Moshat fëminore",
+      "Meshkujt në moshën e pubertetit",
+      "Femrat pas menopauzës",
+      "Femrat në moshën e pubertetit"
+    ],
+    "correct": 0,
+    "explanation": "Gingivostomatiti herpetik primar prek fëmijët."
+  },
+  {
+    "id": "stomatologji-paradontologji-087",
+    "question": "Për trajtimin e afteve rekurrentë mund të përdoren:",
+    "answers": [
+      "Antibiotikë",
+      "Medikamente imunosupresore",
+      "Antiviralë",
+      "Antimykotikë"
+    ],
+    "correct": 1,
+    "explanation": "Aftet trajtohen me imunomodulues/imunosupresorë (p.sh. kortikosteroidë)."
+  },
+  {
+    "id": "stomatologji-paradontologji-088",
+    "question": "Aftet rekurrentë:",
+    "answers": [
+      "Shkaktohen gjithnjë nga një sëmundje hematologjike",
+      "Paraqitën në trajtën e 2-3 ulçeracionëve rekurrentë në mukozën mbuluese",
+      "Trajtohen me anksiolitikë",
+      "Zakonisht nuk shoqërohen me ankesa subjektive"
+    ],
+    "correct": 1,
+    "explanation": "Aftet paraqiten si 2–3 ulçeracione në mukozën mbuluese."
+  },
+  {
+    "id": "stomatologji-paradontologji-089",
+    "question": "Sarkoma Kaposi mund të jetë manifestim i:",
+    "answers": [
+      "HIV/AIDS",
+      "Sindromës Sjögren",
+      "Sindromës Behçet",
+      "Sëmundjes së Addison"
+    ],
+    "correct": 0,
+    "explanation": "Sarkoma Kaposi është manifestim i HIV/AIDS."
+  },
+  {
+    "id": "stomatologji-paradontologji-090",
+    "question": "Lichen planus prek kryesisht:",
+    "answers": [
+      "Individët në moshën e pubertetit",
+      "Fëmijët emoshës 0-12 vjeç",
+      "Individët e moshës 20-30 vjeç",
+      "Individët e moshës 50-70 vjeç"
+    ],
+    "correct": 3,
+    "explanation": "Liken planusi prek kryesisht të rriturit e moshës së mesme e të moshuar."
+  },
+  {
+    "id": "stomatologji-paradontologji-091",
+    "question": "Me anë të sondës paradontale nuk mund të përcaktojmë:",
+    "answers": [
+      "Thellësinë e xhepave paraodontalë",
+      "Humbjen e atashmentit",
+      "Përmasat e retraksionit gingivar",
+      "Përmasat e destruksionit kockor"
+    ],
+    "correct": 3,
+    "explanation": "Destruksioni kockor vlerësohet radiologjikisht."
+  },
+  {
+    "id": "stomatologji-paradontologji-092",
+    "question": "Mund të dyshohet se një ulçer orale është shkaktuar nga një agjent traumatik nëse:",
+    "answers": [
+      "Zhduket pas eleminimit të agjentit traumatik",
+      "Ka përmasa më të vogla se 3cm",
+      "Është e padhimbshme dhe ka përmasa më të vogla se 3cm",
+      "Është e padhimbshme"
+    ],
+    "correct": 0,
+    "explanation": "Ulçera traumatike zhduket pas eliminimit të shkakut."
+  },
+  {
+    "id": "stomatologji-paradontologji-093",
+    "question": "Kandidoza kronike eritematoze paraqitet më shpesh në trajtën e:",
+    "answers": [
+      "Pllakave të bardha në sipërfaqen ventrale të gjuhës",
+      "Papulave të bardha në gingiva",
+      "Makulave të kuqe në palatum dhe/ose sipërfaqen dorsale të gjuhës",
+      "Lezioneve të kuqe në sipërfaqet laterale të gjuhës"
+    ],
+    "correct": 2,
+    "explanation": "Kandidoza eritematoze jep makula të kuqe në qiellzë/dorsum."
+  },
+  {
+    "id": "stomatologji-paradontologji-094",
+    "question": "Disa medikamente që përdoren në trajtimin e urgjencave mjekësore (p.sh. nytroglicerina për angina pectoris) mund të përthithen nga:",
+    "answers": [
+      "Mukoza gingivare",
+      "Mukoza bukale",
+      "Mukoza që mbulon sipërfaqen dorsale të gjuhës",
+      "Mukoza që mbulon dyshemenë e gojës"
+    ],
+    "correct": 3,
+    "explanation": "Nitroglicerina përthithet në mukozën e dyshemesë së gojës (sublingual)."
+  },
+  {
+    "id": "stomatologji-paradontologji-095",
+    "question": "Gingiviti i pubertetit:",
+    "answers": [
+      "Është sinonim me paradontitin juvenil (agresiv)",
+      "Ndeshet vetëm në pacientët me aparatë ortodontike",
+      "Zhvillohet vetëm nëse pacientët kanë higjenë jo të mirë orale",
+      "Ndeshet vetëm në pacientët me frymëmarrje orale"
+    ],
+    "correct": 2,
+    "explanation": "Gingiviti i pubertetit kërkon pllakë bakteriale."
+  },
+  {
+    "id": "stomatologji-paradontologji-096",
+    "question": "Gingiviti nga pllaka bakteriale zakonisht nuk shoqërohet me:",
+    "answers": [
+      "Hemoragji në sondim",
+      "Eritemë të gingivave",
+      "Edemë të gingivave",
+      "Dhimbje"
+    ],
+    "correct": 3,
+    "explanation": "Gingiviti nga pllaka zakonisht nuk dhemb."
+  },
+  {
+    "id": "stomatologji-paradontologji-097",
+    "question": "Gingiviti nga pllaka bakteriale shoqërohet me:",
+    "answers": [
+      "Lëvizshmëri të dhëmbëve",
+      "Edemë dhe eritemë të gingivave",
+      "Destruksion të kockës alveolare",
+      "Xhepa paradontalë"
+    ],
+    "correct": 1,
+    "explanation": "Gingiviti jep edemë dhe eritemë."
+  },
+  {
+    "id": "stomatologji-paradontologji-098",
+    "question": "Purpura në një pacient me leuçemi akute mund të shkaktohet nga:",
+    "answers": [
+      "Shtimi i numrit të trombociteve",
+      "Pakësimi i numrit të eritrociteve",
+      "Shtimi i numrit të eritrociteve",
+      "Pakësimi i numrit të trombociteve"
+    ],
+    "correct": 3,
+    "explanation": "Purpura vjen nga trombocitopenia."
+  },
+  {
+    "id": "stomatologji-paradontologji-099",
+    "question": "Lëvizshmëria e dhëmbëve mund të jetë pasojë e:",
+    "answers": [
+      "Gingivitit deskuamativ",
+      "Gingivitit nga pllaka bakteriale",
+      "Paradontitit të thellë",
+      "Gingivitostomatitit herpetik primar"
+    ],
+    "correct": 2,
+    "explanation": "Lëvizshmëria vjen nga paradontiti i thellë."
+  },
+  {
+    "id": "stomatologji-paradontologji-100",
+    "question": "Tërheqja e gingivave mund të jetë pasojë e:",
+    "answers": [
+      "Hiperplazisë gingivare",
+      "Paradontitit të thellë",
+      "Përdorimit të lëvizjeve vertikale gjatë furçimit të dhëmbëve",
+      "Përdorimit të lëvizjeve rrotatore gjatë furçimit të dhëmbëve"
+    ],
+    "correct": 1,
+    "explanation": "Paradontiti i thellë shkakton tërheqje gingivale."
+  },
+  {
+    "id": "stomatologji-paradontologji-101",
+    "question": "Çfarë kanë të përbashkët kandidoza akute pseudomembranoze dhe kandidoza kronike hiperplastike?",
+    "answers": [
+      "Në shumicën e rasteve shkaktohen nga Candida albicans",
+      "Janë lezione prekanceroze (me potencial malinjizimi)",
+      "Karakterizohen nga një pllakë e bardhë, që nuk shkolitet nga mukoza orale",
+      "Karakterizohen nga eritema e mukozës orale"
+    ],
+    "correct": 0,
+    "explanation": "Të dyja shkaktohen kryesisht nga Candida albicans."
+  },
+  {
+    "id": "stomatologji-paradontologji-102",
+    "question": "Cementi primar:",
+    "answers": [
+      "Përmban qeliza",
+      "Formohet pas eruptimit të dhëmbëve",
+      "Formohet gjatë proçesit të formimit të rrënjëve",
+      "Në të nuk inserohen fibra Sharpey"
+    ],
+    "correct": 2,
+    "explanation": "Cementi primar formohet gjatë formimit të rrënjës."
+  },
+  {
+    "id": "stomatologji-paradontologji-103",
+    "question": "Fibrat Sharpey:",
+    "answers": [
+      "Inserohen vetëm në cement",
+      "Inserohen vetëm tek kocka alveolare",
+      "Gjenden në gingiva",
+      "Inserohen në cement dhe tek kocka alveolare"
+    ],
+    "correct": 3,
+    "explanation": "Fibrat Sharpey futen në cement dhe në kockë."
+  },
+  {
+    "id": "stomatologji-paradontologji-104",
+    "question": "Chlorhexidina mund përdoret në këto përqëndrime si solucion për gargarë:",
+    "answers": [
+      "0.12%",
+      "0.12% dhe 0.2%",
+      "0.2 %",
+      "2%"
+    ],
+    "correct": 1,
+    "explanation": "Klorheksidina për gargarë përdoret 0.12% dhe 0.2%."
+  },
+  {
+    "id": "stomatologji-paradontologji-105",
+    "question": "Pomada me aciclovir ose penciclovir shërben për mjekimin e:",
+    "answers": [
+      "Herpanginës",
+      "Gingivostomatititit herpetik primar",
+      "Herpes labialis",
+      "Afteve rekurrente"
+    ],
+    "correct": 2,
+    "explanation": "Pomada me aciklovir trajton herpesin labial."
+  },
+  {
+    "id": "stomatologji-paradontologji-106",
+    "question": "Femrat preken më shpesh se meshkujt nga:",
+    "answers": [
+      "Gingiviti ulcero nekrotik",
+      "Leukoplakia",
+      "Eritroplakia",
+      "Lichen planus"
+    ],
+    "correct": 3,
+    "explanation": "Liken planusi prek më shumë gratë."
+  },
+  {
+    "id": "stomatologji-paradontologji-107",
+    "question": "Leukoplakia:",
+    "answers": [
+      "Në shumicën e rasteve nuk është e nevojshme kryerja e biopsisë",
+      "Karakterizohet nga lezione bilaterale",
+      "Mund të transformohet në tumor malinj",
+      "Karakterizohetnga prania e pllakave të kuqe"
+    ],
+    "correct": 2,
+    "explanation": "Leukoplakia mund të malinjizohet."
+  },
+  {
+    "id": "stomatologji-paradontologji-108",
+    "question": "Mukoza palatinale preket më shpesh nga:",
+    "answers": [
+      "Leukoplakia",
+      "Lichen planus",
+      "Aftet rekurrentë",
+      "Kandidoza"
+    ],
+    "correct": 3,
+    "explanation": "Kandidoza prek më shpesh qiellzën (nën protezë)."
+  },
+  {
+    "id": "stomatologji-paradontologji-109",
+    "question": "Cili nga këto pohime është i vërtetë për duhanin:",
+    "answers": [
+      "Shkakton vazokonstriksion dhe pakësim të enëve të gjakut në gingiva",
+      "Shkakton vazodilatacion në gingiva",
+      "Lënia e duhanit nuk ndikon në ecurinë e sëmundjeve paaradontale",
+      "Lënia e duhanit nuk ndikon në suksesin e mjekimit të sëmundjeve paradontale"
+    ],
+    "correct": 0,
+    "explanation": "Duhani shkakton vazokonstriksion gingival."
+  },
+  {
+    "id": "stomatologji-paradontologji-110",
+    "question": "Cila është koha më optimale për pllakën dentare që të kthehet në gurëza:",
+    "answers": [
+      "12-16 ditë",
+      "20-24 ditë",
+      "8-12 ditë",
+      "12-20 ditë"
+    ],
+    "correct": 0,
+    "explanation": "Pllaka mineralizohet rreth 12–16 ditë."
+  },
+  {
+    "id": "stomatologji-paradontologji-111",
+    "question": "Xhepi paradontal i rremë është pasojë e:",
+    "answers": [
+      "Atrofisë gingivare",
+      "Rezorbimit kockor",
+      "Recesionit gingivar",
+      "Hipertrofisë gingivare"
+    ],
+    "correct": 3,
+    "explanation": "Xhepi i rremë vjen nga hipertrofia gingivale."
+  },
+  {
+    "id": "stomatologji-paradontologji-112",
+    "question": "Muaji me i hershëm që fillon gingiviti gravidar është:",
+    "answers": [
+      "Muaji i tretë i shtatzanisë",
+      "Muaji i dytë i shtatzanisë",
+      "Muaji i katërt i shtatzanisë",
+      "Muaji i pestë i shtatzanisë"
+    ],
+    "correct": 1,
+    "explanation": "Gingiviti gravidar fillon që në muajin e dytë."
+  },
+  {
+    "id": "stomatologji-paradontologji-113",
+    "question": "Moshat fëminore preken më shumë nga:",
+    "answers": [
+      "Gingivostomatiti ulçeroz",
+      "Gingivostomatiti herpetik",
+      "Gingiviti i pubertetit",
+      "Gingiviti hipertrofik"
+    ],
+    "correct": 1,
+    "explanation": "Fëmijët preken më shumë nga gingivostomatiti herpetik."
+  },
+  {
+    "id": "stomatologji-paradontologji-114",
+    "question": "Mjekimi me doza të mëdha të vitaminës \"C\" është i rekomanduar më shumë në trajtimin e:",
+    "answers": [
+      "Afteve rekurrentë",
+      "Pemfigusit vegjetant",
+      "Pemfigusit vulgar",
+      "Eritemës polimorfe"
+    ],
+    "correct": 0,
+    "explanation": "Vitamina C në doza të larta përdoret në aftet rekurrente."
+  },
+  {
+    "id": "stomatologji-paradontologji-115",
+    "question": "Manifestimet sezonale kryesisht në pranverë dhe në vjeshtë është karakteristikë e:",
+    "answers": [
+      "Eritemes polimorfe",
+      "Pemfigoidit buloz",
+      "Dermatitit herpetiform",
+      "Pemfigoidit vulgar"
+    ],
+    "correct": 0,
+    "explanation": "Eritema polimorfe shfaqet në pranverë dhe vjeshtë."
+  },
+  {
+    "id": "stomatologji-paradontologji-116",
+    "question": "Levamisoli përdoret më shumë në mjekësinë orale për trajtimin e:",
+    "answers": [
+      "Gingivitit hipertrofik",
+      "Gingivitit herpetik",
+      "Afteve rekurrentë",
+      "Gingivitit ulçeroz"
+    ],
+    "correct": 2,
+    "explanation": "Levamisoli (imunomodulues) përdoret për aftet rekurrente."
+  },
+  {
+    "id": "stomatologji-paradontologji-117",
+    "question": "Medikamentet që dëmptojnë ekologjinë e kavitetit oral dhe ndikojnë në lindjen e kandidozave janë:",
+    "answers": [
+      "Kortizonikët",
+      "Antibiotikët me spektër të gjerë veprimi",
+      "Imunosupresorët",
+      "Anksiolitikët"
+    ],
+    "correct": 1,
+    "explanation": "Antibiotikët me spektër të gjerë prishin florën dhe nxitin kandidozën."
+  },
+  {
+    "id": "stomatologji-paradontologji-118",
+    "question": "Kur themi \"soor stomatitis\" nënkuptojmë:",
+    "answers": [
+      "Kandidozën kronike hiperplazike",
+      "Stomatiti kandidozik protetik",
+      "Kandidoza akute atrofike",
+      "Kandidoza akute pseudomembranore"
+    ],
+    "correct": 3,
+    "explanation": "\"Soor\" është kandidoza akute pseudomembranoze."
+  },
+  {
+    "id": "stomatologji-paradontologji-119",
+    "question": "Një protezë totale rezine e pa polimerizuar sipas kritereve teknologjike ndikon më shumë në lindjen e:",
+    "answers": [
+      "Angulusit kandidozik",
+      "Kandidozës akute pseudomembranore",
+      "Kandidozës kronike",
+      "Kandidozës akute atrofike"
+    ],
+    "correct": 2,
+    "explanation": "Proteza rezine e polimerizuar keq nxit kandidozën kronike."
+  },
+  {
+    "id": "stomatologji-paradontologji-120",
+    "question": "Cili nga faktorët e mëposhtëm hyn tek faktorët jatrogjen të lindjes së një paradontopatie:",
+    "answers": [
+      "Mbushjet e varura",
+      "Anomalitë dentare",
+      "Mbushjet me amalgam",
+      "Traumat dentare"
+    ],
+    "correct": 0,
+    "explanation": "Mbushjet e varura janë faktor jatrogjen."
+  },
+  {
+    "id": "stomatologji-paradontologji-121",
+    "question": "Vlerën më të madhe në largimin e mikroorganizmave shkaktarë të paradontopative nga kaviteti oral e ka:",
+    "answers": [
+      "Furçimi i dhëmbëve dhe përdorimi i fillit dhe furçave interdentare",
+      "Gargarat me klorhexidinë",
+      "Furçimi i thjeshtë i dhëmbëve",
+      "Përdorimi i kunjit intërdentar"
+    ],
+    "correct": 0,
+    "explanation": "Furçimi, filli dhe furçat interdentare janë më efikasë."
+  },
+  {
+    "id": "stomatologji-paradontologji-122",
+    "question": "Cili nga medikamentet e meposhtme ka ndikim më të madh në zhvillimin e gingivitit hipertrofik:",
+    "answers": [
+      "Antibiotikët",
+      "Kortizonikët",
+      "Ciklosporina",
+      "Sulfamidikët"
+    ],
+    "correct": 2,
+    "explanation": "Ciklosporina shkakton hiperplazi gingivale."
+  },
+  {
+    "id": "stomatologji-paradontologji-123",
+    "question": "Paradontometria konstaton në:",
+    "answers": [
+      "Vëzhgimin e lëvizjeve dentare",
+      "Matjen e thellësisë së xhepave paradontalë",
+      "Matjen e gjatësisë së rrënjës",
+      "Matjen e koronës dentare"
+    ],
+    "correct": 1,
+    "explanation": "Paradontometria mat thellësinë e xhepave."
+  },
+  {
+    "id": "stomatologji-paradontologji-124",
+    "question": "Mundësia më e madhe e zbulimit të kockës eksizton në:",
+    "answers": [
+      "Gingivitin herpetik",
+      "Gingivitin hipertrofik",
+      "Gingivitin ulçeroz",
+      "Gingivitin deskuamativ"
+    ],
+    "correct": 2,
+    "explanation": "Gingiviti ulçeroz mund të shkatërrojë indet deri në zbulimin e kockës."
+  },
+  {
+    "id": "stomatologji-paradontologji-125",
+    "question": "Për trajtimin e gingivitit ulçeroz kombinimi më i mirë medikamentoz do të ishte:",
+    "answers": [
+      "Metronidazol + Baktrinë",
+      "Penicilinë + metronidazol",
+      "Nisoral + Metronidazol",
+      "Penicilinë + Baktrinë"
+    ],
+    "correct": 1,
+    "explanation": "Penicilina me metronidazol mbulon florën fuzospiroketale."
+  },
+  {
+    "id": "stomatologji-paradontologji-126",
+    "question": "Recidivimi është më shumë karakteristikë e:",
+    "answers": [
+      "Papilitit difuz",
+      "Gingivitit ulçeroz",
+      "Gingivitit gravidar",
+      "Recesionit gingivar"
+    ],
+    "correct": 1,
+    "explanation": "Gingiviti ulçeroz ka prirje për recidivë."
+  },
+  {
+    "id": "stomatologji-paradontologji-127",
+    "question": "Pemfigusi vulgar hyn në grupin e sëmundjeve me:",
+    "answers": [
+      "Lezione vezikulare",
+      "Lezione buloze",
+      "Lezione ulceroze",
+      "Lezione prekanceroze"
+    ],
+    "correct": 1,
+    "explanation": "Pemfigusi vulgar është sëmundje buloze."
+  },
+  {
+    "id": "stomatologji-paradontologji-128",
+    "question": "Trajtimi me kortizonikë lokalë është i rekomanduar në:",
+    "answers": [
+      "Gingivitin ulçeroz",
+      "Gingivitin hipertrofik",
+      "Gingivitin herpetik",
+      "Aftet rekurrentë"
+    ],
+    "correct": 3,
+    "explanation": "Kortizonikët lokalë rekomandohen në aftet rekurrente."
+  },
+  {
+    "id": "stomatologji-paradontologji-129",
+    "question": "Acikloviri përdoret per trajtimin e:",
+    "answers": [
+      "Herpes simplex",
+      "Kandidozës akute",
+      "Afteve rekurrente",
+      "Gingivitit ulçeroz"
+    ],
+    "correct": 0,
+    "explanation": "Acikloviri trajton herpes simplex."
+  },
+  {
+    "id": "stomatologji-paradontologji-130",
+    "question": "Cili nga faktorët e mëposhtëm mund të luajë rol më të rëndësishëm si faktor shpërthyes për recidivën herpetike:",
+    "answers": [
+      "Mbipesha",
+      "Mungesa e vitaminës C",
+      "Niveli i lartë i kolestërolit",
+      "Qëndrimi i gjatë në diell"
+    ],
+    "correct": 3,
+    "explanation": "Dielli është faktor shpërthyes i recidivës herpetike."
+  },
+  {
+    "id": "stomatologji-paradontologji-131",
+    "question": "Qëllimi përfundimtar i mjekimit kirurgjikal të paradontopative është:",
+    "answers": [
+      "Kyretimi i indit granular",
+      "Krijimi i kushtëve optimale për kontrollin e pllakës bakteriale",
+      "Largimi i cementit të zbutur",
+      "Heqja e gurëzave nëngingivare"
+    ],
+    "correct": 1,
+    "explanation": "Kirurgjia synon kushte optimale për kontrollin e pllakës."
+  },
+  {
+    "id": "stomatologji-paradontologji-132",
+    "question": "Radiografia në paradontologji na ndihmon për përcaktimin e:",
+    "answers": [
+      "Shkallës së rezorbimit kockor",
+      "Shkallës së inflamacionit gingivar",
+      "Shkallës së hipertrofisë gingivare",
+      "Thellësisë së xhepave paradontalë"
+    ],
+    "correct": 0,
+    "explanation": "Radiografia përcakton shkallën e resorbimit kockor."
+  },
+  {
+    "id": "stomatologji-paradontologji-133",
+    "question": "Në cilat nga format e mëposhtme të paradontopative mbas mjekimit rikthehet forma dhe funksioni i plotë:",
+    "answers": [
+      "Paradontiti ulçeroz",
+      "Paradontiti juvenil",
+      "Paradontiti kronik",
+      "Gingiviti kronik"
+    ],
+    "correct": 3,
+    "explanation": "Gingiviti kronik është plotësisht i kthyeshëm."
+  },
+  {
+    "id": "stomatologji-paradontologji-134",
+    "question": "Për të përcaktuar shkallën e avancimit të një paradontopatie na ndihmon më shumë:",
+    "answers": [
+      "Inspeksioni",
+      "Anamneza Vitae",
+      "Palpacioni",
+      "Radiografia"
+    ],
+    "correct": 3,
+    "explanation": "Radiografia përcakton avancimin."
+  },
+  {
+    "id": "stomatologji-paradontologji-135",
+    "question": "Një forcë okluzale traumatike kronike në një dhëmb të vetëm ka mundësi të shkaktojë më shumë:",
+    "answers": [
+      "Rritje të lëvizshmërisë së dhëmbit",
+      "Paradontit",
+      "Recesion gingivar",
+      "Gingivit"
+    ],
+    "correct": 0,
+    "explanation": "Trauma okluzale kronike rrit lëvizshmërinë."
+  },
+  {
+    "id": "stomatologji-paradontologji-136",
+    "question": "Përbërësi kryesor inorganik i pllakës bakteriale është:",
+    "answers": [
+      "Mg",
+      "Ca",
+      "Na",
+      "K"
+    ],
+    "correct": 1,
+    "explanation": "Kalciumi është përbërësi kryesor inorganik."
+  },
+  {
+    "id": "stomatologji-paradontologji-137",
+    "question": "Përqindja e substancave organike në pllakën bakteriale është:",
+    "answers": [
+      "80%",
+      "40%",
+      "60%",
+      "20 %"
+    ],
+    "correct": 0,
+    "explanation": "Pllaka ka rreth 80% lëndë organike në peshë të thatë."
+  },
+  {
+    "id": "stomatologji-paradontologji-138",
+    "question": "Mikonazoli është një medikament antimykotik, i kundraindikuar në pacientët që mjekohen në rrugë sistemike me:",
+    "answers": [
+      "Antikoagolantë",
+      "Antibiotikë",
+      "Anksiolitikë",
+      "Antihipertensivë"
+    ],
+    "correct": 0,
+    "explanation": "Mikonazoli fuqizon antikoagulantët (warfarinën)."
+  },
+  {
+    "id": "stomatologji-paradontologji-139",
+    "question": "Paradontiti agresiv (juvenil):",
+    "answers": [
+      "Prek pacientët që vuajnë nga kolagjenopatitë",
+      "Është një sëmundje e trashëgueshme dominantë",
+      "Prek vetëm pacientët me higjenë shumë të keqe të gojës",
+      "Është një sëmundje që shkaktohet nga baktere veçanërisht patogjenë për paradontin, në pacientë me një predispozitë gjenetike për këtë sëmundje"
+    ],
+    "correct": 3,
+    "explanation": "Paradontiti agresiv: patogjenë specifikë te pacientë me predispozitë gjenetike."
+  },
+  {
+    "id": "stomatologji-paradontologji-140",
+    "question": "Lezionet kutanë të lichen planus janë në trajtën e:",
+    "answers": [
+      "Vezikulave",
+      "Pustulave",
+      "Papulave",
+      "Ulçerave"
+    ],
+    "correct": 2,
+    "explanation": "Lezionet kutane janë papula."
+  },
+  {
+    "id": "stomatologji-paradontologji-141",
+    "question": "Sindroma Sjögren primare karakterizohet nga:",
+    "answers": [
+      "Pllaka të bardha në mukozën orale",
+      "Aftë rekurrentë të mukozës së gojës dhe mukozave genitale",
+      "Ndryshime të gjendrave endokrinë",
+      "Dëmtim të gjendrave ekzokrinë, me pasojë xerostomi dhe xeroftalmi"
+    ],
+    "correct": 3,
+    "explanation": "Sjögren prek gjëndrat ekzokrine: kserostomi dhe kseroftalmi."
+  },
+  {
+    "id": "stomatologji-paradontologji-142",
+    "question": "Stomatiti protetik kandidozik mund të paraqitet në trajtën e:",
+    "answers": [
+      "Bulave në mukozën orale",
+      "Hiperplazisë papilare të palatumit",
+      "Pllaka të bardha në mukozën orale",
+      "Zonave hiperemike difuze të mukozës nën protezë"
+    ],
+    "correct": 3,
+    "explanation": "Stomatiti protetik jep hiperemi difuze nën protezë."
+  },
+  {
+    "id": "stomatologji-paradontologji-143",
+    "question": "Në ndryshim nga aftet, ulçerat që shfaqen në kuadrin e gingivostomatitit herpetik primar:",
+    "answers": [
+      "Paraprihen nga vizikula",
+      "Janë më të thella",
+      "Janë më të pakta në numër",
+      "Nuk rrethohen nga një shirit i kuq"
+    ],
+    "correct": 0,
+    "explanation": "Ulçerat herpetike paraprihen nga vezikula."
+  },
+  {
+    "id": "stomatologji-paradontologji-144",
+    "question": "Pigmentimi fiziologjik i mukozës së gojës:",
+    "answers": [
+      "Nuk është manifestim i një sëmundjeje të përgjithshme",
+      "Vërehet kryesisht në mukozën palatinale",
+      "Haset më shpesh në moshat e vjetra",
+      "Haset vetëm në pacientët me origjinë afrikane"
+    ],
+    "correct": 0,
+    "explanation": "Pigmentimi fiziologjik nuk tregon sëmundje."
+  },
+  {
+    "id": "stomatologji-paradontologji-145",
+    "question": "Gingiviti deskuamativ:",
+    "answers": [
+      "Mund të jetë manifestim i pemfigus vulgaris, pemfigoidit të membranave mukoze ose lichen planus-it",
+      "Është inflamacion i gingivave me origjinë bakteriale",
+      "Është manifestim i HIV",
+      "Është sinonim me gingivitin ulçero-nekrotik"
+    ],
+    "correct": 0,
+    "explanation": "Gingiviti deskuamativ shfaqet në pemfigus, pemfigoid dhe liken planus."
+  },
+  {
+    "id": "stomatologji-paradontologji-146",
+    "question": "Në leukoplaki, displazia është e pranishme:",
+    "answers": [
+      "Në 90% të rasteve",
+      "Vetëm nëse lezioni ka përmasa mbi 1cm",
+      "Vetëm nëse lezioni lokalizohet në sipërfaqen ventrale të gjuhës",
+      "Në 10% të rasteve"
+    ],
+    "correct": 3,
+    "explanation": "Displazia gjendet në një pakicë rastesh (rreth 10–20%)."
+  },
+  {
+    "id": "stomatologji-paradontologji-147",
+    "question": "Sindroma e Behçet mund të diagnostikohet nëse, përveç afteve në gojë, janë të pranishme edhe:",
+    "answers": [
+      "Lezione genitale",
+      "Lezione genitale dhe kolagjenopati",
+      "Lezione genitale dhe okulare",
+      "Kolagjenopati"
+    ],
+    "correct": 2,
+    "explanation": "Behçet kërkon lezione genitale dhe okulare."
+  },
+  {
+    "id": "stomatologji-paradontologji-148",
+    "question": "Një pacient 65 vjeç ka protezë totale në nofullën e sipërme dhe vuan nga xerostomia. Pasoja kryesore e xerostomisë në këtë pacient do të ishte rritja e mundësisë për të zhvilluar:",
+    "answers": [
+      "Lingua nigera villosa",
+      "Abcese paradontale",
+      "Fluorozë të dhëmbëve të nofullës së poshtme",
+      "Stomatit protetik kandidozik"
+    ],
+    "correct": 3,
+    "explanation": "Kserostomia me protezë rrit stomatitin protetik kandidozik."
+  },
+  {
+    "id": "stomatologji-paradontologji-149",
+    "question": "Cilat nga këto analiza mund t'i rekomandonit një pacienti me aftë rekurrente?",
+    "answers": [
+      "Glicemia",
+      "Kreatinemia",
+      "Ferritinemia",
+      "Testi i hepatitit B"
+    ],
+    "correct": 2,
+    "explanation": "Ferritina zbulon mungesën e hekurit, shkak i shpeshtë i afteve."
+  },
+  {
+    "id": "stomatologji-paradontologji-150",
+    "question": "Për trajtimin e lichen planus retikular asimptomatik preferohet të përdoren:",
+    "answers": [
+      "Kortizonikë sistemikë",
+      "Asnjë mjekim medikamentoz",
+      "Retinoidë",
+      "Kortizonikë topikalë"
+    ],
+    "correct": 1,
+    "explanation": "Liken planusi retikular asimptomatik nuk mjekohet."
+  },
+  {
+    "id": "stomatologji-paradontologji-151",
+    "question": "Melanozomet janë:",
+    "answers": [
+      "Lezione të pigmentuara nga melanina",
+      "Fibroplastë që prodhojnë melaninë",
+      "Qeliza epiteliale që prodhojnë melaninë",
+      "Grumbullime të melaninës që transferohen nga melanocitet tek qelizat epiteliale"
+    ],
+    "correct": 3,
+    "explanation": "Melanozomet transferojnë melaninë te keratinocitet."
+  },
+  {
+    "id": "stomatologji-paradontologji-152",
+    "question": "Manifestime në gojë ka:",
+    "answers": [
+      "Morbus Crohn",
+      "Morbus Crohn, sëmundja celiake dhe sëmundja e Addison",
+      "Morbus Crohn dhe sëmundja celiake",
+      "Sëmundja celiake"
+    ],
+    "correct": 1,
+    "explanation": "Crohn, celiakia dhe Addison kanë manifestime orale."
+  },
+  {
+    "id": "stomatologji-paradontologji-153",
+    "question": "Leukoplakia:",
+    "answers": [
+      "Është një lezion i bardhë, që nuk shkolitët nga mukoza orale dhe që mund të shoqërohet me displazi epiteliale",
+      "Është një lezion i bardhë, që shkolitët lehtësisht nga mukoza oraledhe që shoqërohet gjithnjë me displazi epiteliale",
+      "Është një lezion i bardhë, që shkolitët lehtësisht nga mukoza orale dhe që haset më shpesh tek duhanpirësit",
+      "Është një lezion i bardhë, që nuk shkolitët nga mukoza orale dhe që shoqërohet gjithnjë me displazi epiteliale"
+    ],
+    "correct": 0,
+    "explanation": "Leukoplakia nuk shkolitet dhe mund të ketë displazi."
+  },
+  {
+    "id": "stomatologji-paradontologji-154",
+    "question": "Çfarë pyetjeje do t'i drejtonit një pacienti me gjuhë gjeografike?",
+    "answers": [
+      "A ju duket se lezionet \"spostohen \"?",
+      "A ndryshojnë vazhdimisht ngjyrë lezionet?",
+      "A ka rritje të vazhdueshme të shtrirjes së lezioneve?",
+      "A ka rritje të vazhdueshme të vëllimit të lezioneve?"
+    ],
+    "correct": 0,
+    "explanation": "Lezionet e gjuhës gjeografike \"lëvizin\"."
+  },
+  {
+    "id": "stomatologji-paradontologji-155",
+    "question": "Në kavitetin e gojës sëmundjet që paraqitën me vezikula dhe bula janë:",
+    "answers": [
+      "Vetëm sëmundjet autoimune",
+      "Kryesisht inferksionet mykotike dhe virale",
+      "Kryesisht sëmundjet autoimune dhe inferksionet virale",
+      "Vetëm tumoret"
+    ],
+    "correct": 2,
+    "explanation": "Vezikulat/bulat orale vijnë kryesisht nga sëmundjet autoimune dhe infeksionet virale."
+  },
+  {
+    "id": "stomatologji-paradontologji-156",
+    "question": "Kortizonikët topikalë nuk mund të përdoren në trajtimin e:",
+    "answers": [
+      "Herpes labialis",
+      "Lichen planus",
+      "Afteve rekurrentë",
+      "Pemfigoidit të membranave mukoze"
+    ],
+    "correct": 0,
+    "explanation": "Kortizonikët nuk përdoren në herpes."
+  },
+  {
+    "id": "stomatologji-paradontologji-157",
+    "question": "Në diagnozën diferenciale të një zonë të kuqe në mukozën orale përfshihen të gjitha patologjitë e mëposhtme, me përjashtim të:",
+    "answers": [
+      "Eritroplakisë",
+      "Kandidozës akute eritematoze",
+      "Lichen planus eroziv",
+      "Leukoplakisë"
+    ],
+    "correct": 3,
+    "explanation": "Leukoplakia është lezion i bardhë, jo i kuq."
+  },
+  {
+    "id": "stomatologji-paradontologji-158",
+    "question": "Në diagnozën diferenciale të një zonë të bardhë në mukozën orale përfshihen të gjitha patologjitë e mëposhtme, me përjashtim të:",
+    "answers": [
+      "Leukoplakisë",
+      "Pemfigusit vulgar",
+      "Lichen planus",
+      "Kandidozës akute pseudomembranoze"
+    ],
+    "correct": 1,
+    "explanation": "Pemfigusi vulgar jep bula e erozione, jo zona të bardha."
+  },
+  {
+    "id": "stomatologji-paradontologji-159",
+    "question": "Djegia e gjuhës mund të ndodhë:",
+    "answers": [
+      "Edhe në mungesë të shenjave klinike objektive",
+      "Si pasojë e leukoplakisë viloze",
+      "Si pasojë e leukoplakisë homogjenë",
+      "Vetëm në prani të shenjave klinike objektive"
+    ],
+    "correct": 0,
+    "explanation": "Djegia e gjuhës mund të ndodhë pa shenja objektive."
+  },
+  {
+    "id": "stomatologji-paradontologji-160",
+    "question": "Çfarë kanë të përbashkët leukoplakia dhe lichen planus?",
+    "answers": [
+      "Mund të shoqërohen me lezione kutanë",
+      "Janë lezione prekanceroze (me potencial malinjizimi)",
+      "Mund të shfaqen me bula në mukozën orale",
+      "Lezionet janë zakonisht bilaterale"
+    ],
+    "correct": 1,
+    "explanation": "Të dyja kanë potencial malinj."
+  },
+  {
+    "id": "stomatologji-paradontologji-161",
+    "question": "Limfadenopatia cervikale mund të shoqërojë patologjitë e mëposhtme, me përjashtim të:",
+    "answers": [
+      "Gingivitit nga pllaka bakteriale",
+      "Karcinomës orale",
+      "Gingivostomatitit herpetik primar",
+      "Abcesit paradontal"
+    ],
+    "correct": 0,
+    "explanation": "Gingiviti nga pllaka zakonisht nuk jep limfadenopati."
+  },
+  {
+    "id": "stomatologji-paradontologji-162",
+    "question": "Në një pacient me proteza totale, dhimbja mund të vijë si pasojë e:",
+    "answers": [
+      "Kandidozës kronike hiperblazike",
+      "Stomatitit protetik kandidozik",
+      "Anëmisë ferrodeficitare",
+      "Traumës nga proteza"
+    ],
+    "correct": 3,
+    "explanation": "Trauma nga proteza shkakton dhimbje."
+  },
+  {
+    "id": "stomatologji-paradontologji-163",
+    "question": "Cili test do të ishte më me vlerë të kryhej në një pacient me leukoplaki?",
+    "answers": [
+      "Biopsi",
+      "Testi HIV",
+      "Analizë gjak komplet",
+      "Tampon për ekzaminim mikrobiologjik"
+    ],
+    "correct": 0,
+    "explanation": "Leukoplakia kërkon biopsi."
+  },
+  {
+    "id": "stomatologji-paradontologji-164",
+    "question": "Në cilat nga patologjitë e mëposhtme hasen zakonisht lezione bilaterale:",
+    "answers": [
+      "Leukoplakia",
+      "Eritroplakia",
+      "Lichen planus",
+      "Lezionet traumatike"
+    ],
+    "correct": 2,
+    "explanation": "Liken planusi është zakonisht bilateral."
+  },
+  {
+    "id": "stomatologji-paradontologji-165",
+    "question": "Në cilat nga patologjitë e mëposhtme haset zakonisht një lezion i vetëm:",
+    "answers": [
+      "Gingivostomatit herrpetik primar",
+      "Herpangina",
+      "Ulcer traumatike",
+      "Herpes zoster"
+    ],
+    "correct": 2,
+    "explanation": "Ulçera traumatike është zakonisht e vetme."
+  },
+  {
+    "id": "stomatologji-paradontologji-166",
+    "question": "Toluidina blu është:",
+    "answers": [
+      "Medikament që përdoret në trajtimin e leukoplakisë",
+      "Ngjyrues që mund të përdoret gjatë marrjes së biopsisë",
+      "Medikament që përdoret në trajtimin e afteve rekurrentë",
+      "Medikament që përdoret në trajtimin e kandidozës"
+    ],
+    "correct": 1,
+    "explanation": "Toluidina blu ngjyros zonat displazike dhe udhëheq biopsinë."
+  },
+  {
+    "id": "stomatologji-paradontologji-167",
+    "question": "Ngjyrimi PAS mund të shërbejë në diagnostikimin e:",
+    "answers": [
+      "Infeksionëve nga mykobakteret",
+      "Infeksionëve herpetike",
+      "Infeksionëve kandidozike",
+      "Lezioneve displazike"
+    ],
+    "correct": 2,
+    "explanation": "PAS ngjyros hifet e Candidës."
+  },
+  {
+    "id": "stomatologji-paradontologji-168",
+    "question": "Mukoziti:",
+    "answers": [
+      "Zakonisht zgjat 2-3 ditë",
+      "Është komplikacion i radiotërapisë së kokës dhe të qafës ose i kemiotërapisë",
+      "Zakonisht zgjat 2-3 vjet",
+      "Zakonisht është asimptomatik"
+    ],
+    "correct": 1,
+    "explanation": "Mukoziti vjen nga radioterapia ose kimioterapia."
+  },
+  {
+    "id": "stomatologji-paradontologji-169",
+    "question": "Leukoplakia viloze shkaktohet nga:",
+    "answers": [
+      "Virusi Epstein-Barr",
+      "Duhanpirja",
+      "Human Herpes Virus 8 (HHV8) që shkakton edhe sarkomën Kaposi",
+      "Nuk njihet ende shkaktari"
+    ],
+    "correct": 0,
+    "explanation": "Leukoplakia vilozë shkaktohet nga EBV."
+  },
+  {
+    "id": "stomatologji-paradontologji-170",
+    "question": "Hiperplazia papilare e palatumit:",
+    "answers": [
+      "Zakonisht është asimptomatike",
+      "Është lezion prekanceroz",
+      "Haset shpesh në pacientët me ura fikse",
+      "Shkaktohet nga duhapirja"
+    ],
+    "correct": 0,
+    "explanation": "Hiperplazia papilare është zakonisht asimptomatike."
+  },
+  {
+    "id": "stomatologji-paradontologji-171",
+    "question": "Cili nga antibiotikët e mëposhtëm ka përqëndrim 2 herë më të lartë në fluidin gingivar se në serumin e gjakut:",
+    "answers": [
+      "Bipenicilina",
+      "Eritromicina",
+      "Tëtracyclina",
+      "Gentamicina"
+    ],
+    "correct": 2,
+    "explanation": "Tetraciklina përqendrohet 2–10 herë më shumë në fluidin gingival."
+  },
+  {
+    "id": "stomatologji-paradontologji-172",
+    "question": "Largimi i cementit të zbutur realizohet me anë të:",
+    "answers": [
+      "Lëmimit radikular",
+      "Kyretazhit",
+      "Detartrazhit",
+      "Gingivektomisë"
+    ],
+    "correct": 0,
+    "explanation": "Cementi i zbutur hiqet me lëmim radikular."
+  },
+  {
+    "id": "stomatologji-paradontologji-173",
+    "question": "Për të bërë një lëmim sa më të mirë radikular lëvizjet që duhet të bëjmë fillimisht duhet të jenë:",
+    "answers": [
+      "Nga korona në drejtim të rrënjës",
+      "Nga rrënja në drejtim të koronës",
+      "Lëvizje vajtje - ardhje",
+      "Lëvizje rotative"
+    ],
+    "correct": 1,
+    "explanation": "Lëmimi bëhet nga rrënja drejt kurorës."
+  },
+  {
+    "id": "stomatologji-paradontologji-174",
+    "question": "Rezorbimi kockor vertikal është karakteristikë e:",
+    "answers": [
+      "Atrofisë senile",
+      "Paradontitit juvenil",
+      "Paradontitit kronik",
+      "Gingivitit gravidar"
+    ],
+    "correct": 1,
+    "explanation": "Paradontiti juvenil jep resorbim vertikal."
+  },
+  {
+    "id": "stomatologji-paradontologji-175",
+    "question": "Në gingivitin e pubertetit shenja kryesore është:",
+    "answers": [
+      "Hipertrofia gingivare",
+      "Recesioni gingivar",
+      "Ulçerimi i gingivave",
+      "Erozioni i gingivës"
+    ],
+    "correct": 0,
+    "explanation": "Gingiviti i pubertetit jep hipertrofi gingivale."
+  },
+  {
+    "id": "stomatologji-paradontologji-176",
+    "question": "Cili nga mikroorganizmat e mëposhtëm dyshohet si një ndër shkaktarët e gingivitit ulçeroz:",
+    "answers": [
+      "Borrelia vincenti",
+      "Streptokoku mutans",
+      "Stafilokoku aureus",
+      "Treponema pallidum"
+    ],
+    "correct": 0,
+    "explanation": "Borrelia vincenti është shkaktare e gingivitit ulçeroz."
+  },
+  {
+    "id": "stomatologji-paradontologji-177",
+    "question": "Duhani ka ndikim më të madh në:",
+    "answers": [
+      "Gingivitin hipertrofik",
+      "Gingivitin gravidar",
+      "Gingivitin ulceroz",
+      "Gingivitin e pubertetit"
+    ],
+    "correct": 2,
+    "explanation": "Duhani lidhet më shumë me gingivitin ulçeroz."
+  },
+  {
+    "id": "stomatologji-paradontologji-178",
+    "question": "Temperatura e lartë është karakteristikë e:",
+    "answers": [
+      "Gingivostomatitit herpetik",
+      "Paradontitit juvenil",
+      "Paradontitit kronik",
+      "Gingivostomatitit ulceroz"
+    ],
+    "correct": 0,
+    "explanation": "Gingivostomatiti herpetik jep temperaturë të lartë."
+  },
+  {
+    "id": "stomatologji-paradontologji-179",
+    "question": "Glositi migrans është sinonimi i:",
+    "answers": [
+      "Lingua plikata",
+      "Lingua viloze",
+      "Gjuha gjeografike",
+      "Glositi rombik median"
+    ],
+    "correct": 2,
+    "explanation": "Glositi migrans = gjuha gjeografike."
+  },
+  {
+    "id": "stomatologji-paradontologji-180",
+    "question": "Lingua plikata vërehet më shumë në:",
+    "answers": [
+      "Morbus Behçet",
+      "Sindroma Stivens Johnson",
+      "Sindroma Melkenson - Resental",
+      "Sindroma Cushing"
+    ],
+    "correct": 2,
+    "explanation": "Lingua plicata është pjesë e sindromës Melkersson-Rosenthal."
+  },
+  {
+    "id": "stomatologji-paradontologji-181",
+    "question": "Cila nga sëmundjet e mëposhtme shfaqet më shpesh në kavitetin oral:",
+    "answers": [
+      "Herpes simplex",
+      "Herpes zoster",
+      "Sëmundja Këmbë - Dorë - Gojë",
+      "Herpangina"
+    ],
+    "correct": 0,
+    "explanation": "Herpes simplex shfaqet më shpesh në gojë."
+  },
+  {
+    "id": "stomatologji-paradontologji-182",
+    "question": "Dhimbja djegëse dhe e lokalizuar në një regjion të caktuar është karakteristikë për:",
+    "answers": [
+      "Herpes simplex",
+      "Herpes zoster",
+      "Herpes recidivans",
+      "Herpangina"
+    ],
+    "correct": 1,
+    "explanation": "Herpes zoster jep dhimbje djegëse të lokalizuar në një dermatom."
+  },
+  {
+    "id": "stomatologji-paradontologji-183",
+    "question": "Lezionet në shuplakën e dorës në formën e rrathëve bashkëqëndrorë në formën e irisit janë karakteristikë e:",
+    "answers": [
+      "Pemfigusit vulgar",
+      "Pemfigusit beninj të mukozave",
+      "Eritemes polimorfe",
+      "Dermatitit herpetiform"
+    ],
+    "correct": 2,
+    "explanation": "Lezionet në shënjestër (iris) janë tipike për eritemën polimorfe."
+  },
+  {
+    "id": "stomatologji-paradontologji-184",
+    "question": "Krijimi i koreve të holla si luspat e peshkut në buzë është karakteristikë e:",
+    "answers": [
+      "Cheilitit glandular",
+      "Cheilitit abraziv",
+      "Cheilitit aktinik",
+      "Cheilitit exfoliative"
+    ],
+    "correct": 3,
+    "explanation": "Keiliti eksfoliativ jep kore si luspa peshku."
+  },
+  {
+    "id": "stomatologji-paradontologji-185",
+    "question": "Nëse kemi lezione vetëm në anën e kuqe të buzës nga ana e mukozës, ndërsa në gjysmën tjetër të saj nga ana e lëkurës nuk kemi, duhet të mendojmë për:",
+    "answers": [
+      "Cheiliti alergjik",
+      "Cheiliti glandular",
+      "Cheiliti exfoliativ",
+      "Cheiliti abraziv"
+    ],
+    "correct": 3,
+    "explanation": "Keiliti abraziv (Manganotti) kufizohet në pjesën e kuqe të buzës."
+  },
+  {
+    "id": "stomatologji-paradontologji-186",
+    "question": "Periadenitis nëcrotica recurans ose aftet Sutton janë sinonim i:",
+    "answers": [
+      "Afteve gjigande",
+      "Afteve vulgare",
+      "Afteve miliare",
+      "Morbus Behçet"
+    ],
+    "correct": 0,
+    "explanation": "Periadenitis necrotica recurrens = aftet gjigande (major)."
+  },
+  {
+    "id": "stomatologji-paradontologji-187",
+    "question": "Përdorimi i pomadës me përbërje \"SALOLI\" është më i rekomanduar në:",
+    "answers": [
+      "Cheiliti glandular",
+      "Cheiliti exfoliativ",
+      "Cheiliti alergjik",
+      "Cheiliti aktinik"
+    ],
+    "correct": 3,
+    "explanation": "Saloli (filtër UV) përdoret në keilitin aktinik."
+  },
+  {
+    "id": "stomatologji-paradontologji-188",
+    "question": "Sindromi Stivens Johnson është formë e rëndë e:",
+    "answers": [
+      "Pemfigoidit buloz",
+      "Pemfigusit vulgar",
+      "Dermatitit herpetiform",
+      "Eritemes polimorfe"
+    ],
+    "correct": 3,
+    "explanation": "Stevens-Johnson është formë e rëndë e eritemës polimorfe."
+  },
+  {
+    "id": "stomatologji-paradontologji-189",
+    "question": "Ndërhyrja kirurgjikale mund të jetë e nevojshme në:",
+    "answers": [
+      "Cheilitin aktinik",
+      "Cheilitin alergjik",
+      "Cheilitin glandular",
+      "Cheilitin exfoliative"
+    ],
+    "correct": 2,
+    "explanation": "Keiliti glandular mund të kërkojë kirurgji."
+  },
+  {
+    "id": "stomatologji-paradontologji-190",
+    "question": "Cilat nga sëmundjet e mëposhtme është shfaqur dhe në formë epidemie:",
+    "answers": [
+      "Morbus Behçet",
+      "Ethja aftoze nga kafshët",
+      "Aftet rekurrentë",
+      "Aftet miliare"
+    ],
+    "correct": 1,
+    "explanation": "Ethja aftoze e kafshëve ka shfaqje epidemike."
+  },
+  {
+    "id": "stomatologji-paradontologji-191",
+    "question": "Kandidoza akute pseudomembranore duhet të diferencohet me:",
+    "answers": [
+      "Poliomielitin",
+      "Difterinë",
+      "Varicellen",
+      "Stomatitin aftoz"
+    ],
+    "correct": 1,
+    "explanation": "Pseudomembranat e kandidozës diferencohen nga ato të difterisë."
+  },
+  {
+    "id": "stomatologji-paradontologji-192",
+    "question": "Disfagia mund të jetë më shumë pasojë e:",
+    "answers": [
+      "Angulusit Kandidozik",
+      "Kandidozës kronike hiperplazike",
+      "Kandidozës akute atrofike",
+      "Kandidozes akute pseudomembranoze"
+    ],
+    "correct": 3,
+    "explanation": "Kandidoza pseudomembranoze e përhapur në ezofag jep disfagi."
+  },
+  {
+    "id": "stomatologji-paradontologji-193",
+    "question": "Përgatitja e një proteze totale me okluzion të ulët ndikon më shumë në lindjen e:",
+    "answers": [
+      "Kandidozës kronike hiperplazike",
+      "Angulusit kandidozik",
+      "Candidozës akute pseudomembranore",
+      "Kandidozës kronike atrofike"
+    ],
+    "correct": 1,
+    "explanation": "Okluzioni i ulët krijon palë komisurale dhe nxit angulusin kandidozik."
+  },
+  {
+    "id": "stomatologji-paradontologji-194",
+    "question": "Shfaqjen e angulusit kandidozik e favorizon më shumë mungesa e vitaminës:",
+    "answers": [
+      "Vit. B12",
+      "Vit. B6",
+      "Vit. B2",
+      "Vit. C"
+    ],
+    "correct": 2,
+    "explanation": "Mungesa e vitaminës B2 favorizon keilitin angular."
+  },
+  {
+    "id": "stomatologji-paradontologji-195",
+    "question": "Kush ka ndikim më të madh në paradontopati:",
+    "answers": [
+      "Kutikula e fituar",
+      "Pllaka subgingivale joaderentë",
+      "Pllaka subgingivale aderentë",
+      "Gurëzat nëngingivarë"
+    ],
+    "correct": 2,
+    "explanation": "Pllaka subgingivale aderente ndikon më shumë."
+  },
+  {
+    "id": "stomatologji-paradontologji-196",
+    "question": "Mbas heqjes së pseudomembranave të gingivitit ulceroz të sëmurit i rekomandojmë:",
+    "answers": [
+      "Moslarjen e dhëmbëve për disa ditë",
+      "Gargarë + larjen e dhëmbëve",
+      "Berjen vetëm të gargarës",
+      "Vetëm larjen e dhëmbëve"
+    ],
+    "correct": 1,
+    "explanation": "Rekomandohet gargarë dhe furçim i butë."
+  },
+  {
+    "id": "stomatologji-paradontologji-197",
+    "question": "Është më e këshillueshme që gargara me ujë të oksigjenuar të zgjasë deri në:",
+    "answers": [
+      "4 javë",
+      "2 javë",
+      "1 javë",
+      "3 javë"
+    ],
+    "correct": 1,
+    "explanation": "Gargara me ujë të oksigjenuar nuk zgjatet më shumë se rreth 2 javë."
+  },
+  {
+    "id": "stomatologji-paradontologji-198",
+    "question": "Duhani ndikon më shumë në lindjen e paradontopative me anë të:",
+    "answers": [
+      "Rritjes së permeabilitëtit indor",
+      "Shkatërrimit të fibrave të kolagjenit",
+      "Efektit vazodilatator periferik",
+      "Efektit vazokonstriktor periferik"
+    ],
+    "correct": 3,
+    "explanation": "Duhani vepron me vazokonstriksion periferik."
+  },
+  {
+    "id": "stomatologji-paradontologji-199",
+    "question": "Kufizimi i lëvizjeve të gjuhës luan rol më të madh në shfaqjen e:",
+    "answers": [
+      "Gjuha gjeografike",
+      "Lingua vilosa",
+      "Glositi rombik median",
+      "Lingua plikata"
+    ],
+    "correct": 1,
+    "explanation": "Kufizimi i lëvizjeve pakëson deskuamimin natyral të papilave dhe nxit lingua villosa."
+  },
+  {
+    "id": "stomatologji-paradontologji-200",
+    "question": "Cila nga sëmundjet e mëposhtme në përqindjen më të madhe të rasteve mund të shfaqet në gojë shumë kohë më parë se të shfaqet në lëkurë:",
+    "answers": [
+      "Dermatiti herpetiform",
+      "Eritema polimorfe",
+      "Pemfigusi beninj",
+      "Pemfigusi vulgar"
+    ],
+    "correct": 3,
+    "explanation": "Pemfigusi vulgar shfaqet shpesh fillimisht në gojë."
+  },
+  {
+    "id": "stomatologji-paradontologji-201",
+    "question": "Cili nga medikamentet e mëposhtme rekomandohet që pacienti të marrë 1 orë para një ndërhyrje paradontale kur ai vuan nga një valvulopati kardiake:",
+    "answers": [
+      "Nisoral",
+      "Bactrim",
+      "Amoxicillin",
+      "Metronidazol"
+    ],
+    "correct": 2,
+    "explanation": "Profilaksia: amoksicilinë 2 g një orë para ndërhyrjes."
+  },
+  {
+    "id": "stomatologji-paradontologji-202",
+    "question": "Për përpunimin e sipërfaqes periimplantare duhet të perdoren:",
+    "answers": [
+      "Kyretat universale metalike",
+      "Graduarët plastikë",
+      "Graduarët universalë metalike",
+      "Nuk është i rëndësishëm materiali nga i cili përbëhet graduari që do të përdoret rreth implantit"
+    ],
+    "correct": 1,
+    "explanation": "Rreth implantit përdoren instrumente plastike që nuk e gërvishtin sipërfaqen."
+  },
+  {
+    "id": "stomatologji-paradontologji-203",
+    "question": "Disbakteroza intestinale e shkaktuar nga përdorimi i antibiotikëve çon në uljen e sintëzës:",
+    "answers": [
+      "Vitaminës B12",
+      "Vitaminës B2",
+      "Vitaminës E",
+      "Vitaminës C"
+    ],
+    "correct": 1,
+    "explanation": "Disbakterioza ul sintezën e vitaminave B nga flora; mungesa e B2 shfaqet me keilit angular."
+  }
+]

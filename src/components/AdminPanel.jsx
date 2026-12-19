@@ -70,7 +70,7 @@ function AdminPanel({ onClose }) {
           <div><p className="adminEyebrow">MENTORA · ADMIN</p><h2 id="adminTitle">Menaxho aksesin</h2></div>
           <button className="adminClose" type="button" onClick={onClose} aria-label="Mbyll">×</button>
         </header>
-        <p className="adminDescription">Jep ose hiq aksesin e plotë në të katër fushat. Llogaritë falas ruajnë kapitullin falas në secilën fushë.</p>
+        <p className="adminDescription">Jep ose hiq aksesin e plotë në të gjitha fushat. Llogaritë falas ruajnë kapitullin falas në secilën fushë.</p>
         {message && <p className="adminMessage" role="status">{message}</p>}
         {errorMessage && <p className="quizMessage" role="alert">{errorMessage}</p>}
         {isLoading ? <p>Duke ngarkuar llogaritë…</p> : (

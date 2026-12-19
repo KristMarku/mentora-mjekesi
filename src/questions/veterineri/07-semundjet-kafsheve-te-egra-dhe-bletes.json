@@ -1,0 +1,734 @@
+[
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-001",
+    "question": "Cilat janë popullatat e gjitarëve të egër që rrezikojnë zhdukjen nga sëmundjet?",
+    "answers": [
+      "Popullatat e mëdha të gjitarëve të egër",
+      "Popullatat e introduktuara (popullatat e sjella nga një vend tjetër)",
+      "Popullatat e prekura nga sëmundje parazitare",
+      "Popullatat me numër të reduktuar."
+    ],
+    "correct": 3,
+    "explanation": "Popullatat me numër të reduktuar kanë bazë gjenetike të ngushtë dhe pak individë, prandaj një epidemi mund t'i zhdukë plotësisht."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-002",
+    "question": "Në menaxhimin e sëmundjeve të botës së egër, mund të paraqiten edhe situata, që quhen ”Kriza menaxhimi”. Në cilin rast paraqiten ato:",
+    "answers": [
+      "Moskryerja e vaksinimit për gjitarët jo të egër.",
+      "Vaksinimi i gjitarëve të egër natën",
+      "Mospërfshirja e gjithë arealit(sipërfaqes) ku gjenden kafshët e egra",
+      "Mungesa e mbështetjes me medikamente mjekuese"
+    ],
+    "correct": 2,
+    "explanation": "Kriza e menaxhimit lind kur masat nuk mbulojnë të gjithë arealin ku lëvizin kafshët e egra, sepse zonat e pambuluara e rikthejnë infeksionin."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-003",
+    "question": "Në prefekturën X, gjatë vitit 2021 u realizua survejimi për Ethet Hemorragjike në popullatën e lepujve të egër, duke programuar numrin e kampioneve, numrin e lepujve të egër që u kapën dhe kostot. Cili survejim është aplikuar?",
+    "answers": [
+      "Survejimi pasiv",
+      "Survejimi aktiv",
+      "Survejimi aktiv dhe pasiv",
+      "Survejimi skanografik"
+    ],
+    "correct": 1,
+    "explanation": "Programimi paraprak i kampioneve, kapja e qëllimshme e lepujve dhe buxhetimi janë tipare të survejimit aktiv, të iniciuar nga shërbimi veterinar."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-004",
+    "question": "Në prefekturën Y shpërtheu influencë aviare H5N8 në shpendët e egër. Shërbimi veterinar vendosi karantinën dhe mori kampione në disa shpendë të egër. Për çfarë survejimi bëhet fjalë?",
+    "answers": [
+      "Survejim pasiv",
+      "Survejim aktiv",
+      "Survejim aktiv dhe pasiv",
+      "Survejimi i objektivizuar"
+    ],
+    "correct": 0,
+    "explanation": "Marrja e kampioneve pas shfaqjes së një shpërthimi të raportuar është survejim pasiv: ngjarja e zbuluar nxit veprimin, jo plani paraprak."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-005",
+    "question": "“Spill over” është:",
+    "answers": [
+      "Përhapja e sëmundjeve brenda popullatës të një specie",
+      "Përhapja e sëmundjes nga një specie në speciet e tjera të egra",
+      "Përhapja e sëmundjes në një numër të vogël kafshësh të ega",
+      "Përhapja e sëmundjës në një specie të caktuar kafshësh brenda një rezervuari kafshësh të egra"
+    ],
+    "correct": 1,
+    "explanation": "\"Spill over\" është kalimi i infeksionit nga specia rezervuar në specie të tjera pritëse."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-006",
+    "question": "Survejimi i sëmundjeve tek kafshët është me kosto më të lartë në:",
+    "answers": [
+      "Kafshët e domestikuara",
+      "Kafshët e fermave",
+      "Kafshët e egra",
+      "Kafshët e zooparqeve"
+    ],
+    "correct": 2,
+    "explanation": "Kafshët e egra kërkojnë kapje, imobilizim dhe kërkim në terren të gjerë, prandaj kostoja për kampion është shumë më e lartë."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-007",
+    "question": "Deri tani, metoda më e mirë e kontrollit të sëmundjeve në popullatë mbetet?",
+    "answers": [
+      "Mjekimi i popullatave të sëmura",
+      "Vaksinimi i popullatave të infektura",
+      "Depopullimi i rezervateve të kafshëve të prekura",
+      "Mjekimi nëpërmjet ajrit"
+    ],
+    "correct": 1,
+    "explanation": "Vaksinimi mbetet mënyra më efikase dhe më e qëndrueshme e kontrollit, sepse ndërton imunitet grupi dhe ndërpret qarkullimin e agjentit."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-008",
+    "question": "OIE (Organizatës Botërore për Shëndetin e Kafshëve) ka identifikuar disa probleme në planin ndërkombëtar mbi strategjinë e survejimit të sëmundjeve të kafshëve të egra. Indentifiko njërën prej tyre.",
+    "answers": [
+      "Mungesa e mjeteve laboratorike moderne",
+      "Mungesa të skemave mjekuese",
+      "Mungesa të strukturave qeveritare për survejimin e sëmundjeve të kafshëve të egra",
+      "Mungesa e koordinimit të specialistve"
+    ],
+    "correct": 2,
+    "explanation": "OIE/WOAH ka evidentuar mungesën e strukturave shtetërore të dedikuara për survejimin e sëmundjeve të faunës së egër si problem kryesor ndërkombëtar."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-009",
+    "question": "Nëse në një zoopark, është identifikuar Tërbimi në karnivoret e egër, atëhere rekomandohet:",
+    "answers": [
+      "Mjekimi i karnivorëve të mbetur",
+      "Vaksinimi i karnivorëve në zoopark",
+      "Eleminimi i të gjithë karnivorëve",
+      "Mbyllja e përkohshme e zooparkut dhe vaksinimi i kafshëve të zooparkut"
+    ],
+    "correct": 3,
+    "explanation": "Tërbimi është zoonozë vdekjeprurëse: zooparku mbyllet përkohësisht për të ndaluar ekspozimin e publikut dhe vaksinohen kafshët e ndjeshme."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-010",
+    "question": "Amfibët kanë riprodhim:",
+    "answers": [
+      "Të brendshëm",
+      "Të jashtëm",
+      "Të jashtëm dhe të brëndshëm",
+      "Varet nga specia"
+    ],
+    "correct": 1,
+    "explanation": "Te shumica e amfibëve fekondimi është i jashtëm, në ujë, ku femra lëshon vezët dhe mashkulli spermën mbi to."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-011",
+    "question": "Amfibët preken nga shumë patogjenë. Cila është ajo lloj kërpudhe, që është identifikuar kohët e fundit, e cila po zhduk popullatat e amfibëve në gjithë botën?",
+    "answers": [
+      "Saprolenja ferveks",
+      "Chytridiomycetes",
+      "Candidozat",
+      "Aspergiloza"
+    ],
+    "correct": 1,
+    "explanation": "Batrachochytrium dendrobatidis (Chytridiomycetes) shkakton kitridiomikozën, përgjegjëse për rënien globale të popullatave të amfibëve."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-012",
+    "question": "Gjarprinjtë shumohen nëpërmjet pjelljes së:",
+    "answers": [
+      "Pjelljes së vezëve",
+      "Pjelljes së vezëve dhe tek disa të tjerë edhe me anë të gjarpërinjve të vegjël",
+      "Pjelljes së gjarpërinjve të vegjël",
+      "Pjelljes vetëm të larvave të tyre"
+    ],
+    "correct": 1,
+    "explanation": "Shumica e gjarpërinjve janë ovipar, por disa specie janë ovovivipare/vivipare dhe pjellin të vegjël të gjallë."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-013",
+    "question": "Gjarprinjtë mund të dëgjojnë tinguj me më pak se 600 Hz sepse:",
+    "answers": [
+      "Kanë vesh të jashtëm",
+      "Kanë membranë të daulles dhe vesh të mesëm",
+      "Kanë yzengjia (gropa e brendshme e veshit) është në kontakt direkt me kockën katrore, duke transmetuar dridhjet",
+      "Kanë sistem të panjohur dëgjimi"
+    ],
+    "correct": 2,
+    "explanation": "Gjarpërinjtë nuk kanë vesh të jashtëm as daulle; yzengjia lidhet drejtpërdrejt me kockën katrore dhe përcjell dridhjet e tokës në veshin e brendshëm."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-014",
+    "question": "Zvarranikët e zooparqeve preken nga disa sëmundje. Cila është një prej vizozave mjaft mortale për zvarranikët?",
+    "answers": [
+      "Herpesvirusët",
+      "Adenovirusët",
+      "Sëmundja e IBD ose Retrovirozat",
+      "Iridoviruset"
+    ],
+    "correct": 2,
+    "explanation": "Sëmundja e trupave inkluzivë (IBD), e shkaktuar nga arenavirus/retrovirus-like, është një nga virozat më vdekjeprurëse të boave dhe pitonëve."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-015",
+    "question": "Enteriti viral i rosave (murtaja e rosave DVE) shkaktohet nga:",
+    "answers": [
+      "Paramyksovirusët",
+      "Herpesvirusët",
+      "Myksovirusët",
+      "Nuk i njihet shkaktari"
+    ],
+    "correct": 1,
+    "explanation": "Enteriti viral i rosave (murtaja e rosave) shkaktohet nga një herpesvirus (Anatid alphaherpesvirus 1)."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-016",
+    "question": "“Qullosja e këmbëve” tek shpendët e egra në zooparqe, apo ata në robëri, është një sindromë që shkaktohet nga:",
+    "answers": [
+      "Agjent viral",
+      "Agjent parazitar",
+      "Agjent viral, parazitar dhe mikrobik",
+      "Agjent degjenerues"
+    ],
+    "correct": 2,
+    "explanation": "\"Qullosja e këmbëve\" është sindromë shumëfaktoriale: mund të nxitet nga agjentë viralë, bakterialë dhe parazitarë, mbi substrat të papërshtatshëm."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-017",
+    "question": "Cila nga përgjigjet e mëposhtme është e saktë për histoplazmozën:",
+    "answers": [
+      "Sëmundje joinfektive",
+      "Sëmundje virale zoonotike",
+      "Sëmundje mikrobike jozoonotike",
+      "Sëmundje kërpudhore që prek shpendët e egër dhe njeriun"
+    ],
+    "correct": 3,
+    "explanation": "Histoplasma capsulatum është kërpudhë që rritet në feçet e shpendëve dhe lakuriqëve dhe infekton edhe njeriun - zoonozë mykotike."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-018",
+    "question": "Antraksi përgjithësisht nuk i prek shpendët e egër. Cili është një prej shpendëve të zooparqeve që preket nga antraksi?",
+    "answers": [
+      "Shqiponja",
+      "Bufi",
+      "Struci",
+      "Pëllumbi"
+    ],
+    "correct": 2,
+    "explanation": "Struci është shpendi i zooparqeve që preket nga antraksi, sepse kullot në tokë dhe gëlltit spore nga dheu i kontaminuar."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-019",
+    "question": "Cili nga shpendët e mëposhtëm shërben si rezervuar të Virusit të Nilit Perëndimor?",
+    "answers": [
+      "Shqiponja",
+      "Sorra",
+      "Pulbardha",
+      "Kanarina"
+    ],
+    "correct": 1,
+    "explanation": "Korvidët (sorrat) janë rezervuari kryesor amplifikues i virusit të Nilit Perëndimor dhe ngordhja e tyre është sinjali i parë i qarkullimit."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-020",
+    "question": "Quhet Gripi i shpendëve, ai që shkaktohet nga:",
+    "answers": [
+      "H5N1",
+      "H5N8",
+      "H5N2",
+      "Të gjithë nëntipet e mësipërm"
+    ],
+    "correct": 3,
+    "explanation": "Gripi i shpendëve përfshin të gjithë nëntipat e influencës A me origjinë aviare, përfshirë H5N1, H5N8 dhe H5N2."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-021",
+    "question": "Cila nga sëmundjet e mëposhtme shkakton Ethet e papagajve?",
+    "answers": [
+      "Cirkovirozën",
+      "Paramykovirozën",
+      "Klamidiozën",
+      "Salmonelozën"
+    ],
+    "correct": 2,
+    "explanation": "Ethet e papagajve (psitakoza/ornitoza) shkaktohen nga Chlamydia psittaci dhe janë zoonotike."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-022",
+    "question": "Gjatë vitit 2021, nga shpendët shtegëtar u përhap tek shpendët e oborreve influenca:",
+    "answers": [
+      "H5N1",
+      "H5N8",
+      "H5N7",
+      "H1N3"
+    ],
+    "correct": 1,
+    "explanation": "Gjatë vitit 2021 vala epidemike e përhapur nga shpendët shtegtarë në shpendët e oborrit ishte H5N8."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-023",
+    "question": "Pseudopesti në pëllumbat në zooparqe mund të parandalohet nëpërmjet:",
+    "answers": [
+      "Vaksinimit të pëllumbave",
+      "Mjekimit paraprak të pëllumbave",
+      "Izolimit të popullatës së pëllumbave për 3 javë deri në zhdukjen e infeksionit",
+      "Veçimit të pëllumbave të sëmurë"
+    ],
+    "correct": 0,
+    "explanation": "Pseudopesti (sëmundja e Newcastle-it) parandalohet me vaksinim; izolimi vetëm nuk e ndalon përhapjen e virusit."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-024",
+    "question": "Rodentët e egër (brejtësit) preken nga disa sëmundje, një pjesë e të cilave janë zoonotike. Cila prej sëmundjeve të mëposhtme është e transmetueshme edhe tek njerëzit:",
+    "answers": [
+      "Faciloza",
+      "Hantaviroza",
+      "Nekrobaciloza",
+      "Sëmundja e Tyzzer-it"
+    ],
+    "correct": 1,
+    "explanation": "Hantaviruset qarkullojnë te brejtësit dhe infektojnë njeriun me inhalim të aerosolit të urinës dhe feçeve - zoonozë e rëndë."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-025",
+    "question": "Ivermecetina është një preparat që përdoret tek rodentet për trajtimin e sëmundjeve të:",
+    "answers": [
+      "Hantavirozës",
+      "Xhiardiozës",
+      "Tularemisë",
+      "Salmonelozës"
+    ],
+    "correct": 1,
+    "explanation": "Ndër sëmundjet e listuara vetëm xhiardioza ka shkaktar parazitar, pra i përgjigjet trajtimit me ivermektinë dhe antiparazitarë."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-026",
+    "question": "Cili virus mund të infektojë minjtë dhe hamsterat dhe është i transmetueshëm tek njeriu:",
+    "answers": [
+      "Virusi i Sendait",
+      "Virusi i Koriomeningiti Limfocitar (LCMV )",
+      "Virusi i hepatitit të minjve",
+      "Virusi cowpox"
+    ],
+    "correct": 1,
+    "explanation": "Virusi i koriomeningitit limfocitar (LCMV) qarkullon te minjtë dhe hamsterat dhe transmetohet te njeriu, sidomos te gratë shtatzëna."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-027",
+    "question": "Staza gastrike në lepuj shkaktohet nga:",
+    "answers": [
+      "Infeksione bakteriale dhe virale të sfinterit pylorik",
+      "Nga shkaktarë të panjohur",
+      "Nga faktorë gjenetik, që riaktivizohen kur lepujt kapen rob",
+      "Trikobenzuaret (gurët) të shkaktuar nga qimet, gëzof, leshi ose pjesë pambuku"
+    ],
+    "correct": 3,
+    "explanation": "Staza gastrointestinale e lepurit shkaktohet nga trikobezoarët (gurët e qimeve) dhe nga racioni i varfër me fibra."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-028",
+    "question": "Cila nga sëmundjet shkakton në trupin e lepurit absese subkutan:",
+    "answers": [
+      "Kolibaciloza",
+      "Pastereloza",
+      "Tularemia",
+      "Salmoneloza"
+    ],
+    "correct": 1,
+    "explanation": "Pasteurella multocida te lepuri jep rinit, pneumoni dhe abscese subkutane tipike (sëmundja e \"snuffles\")."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-029",
+    "question": "Cila është rruga e infektimit të njeriut me Tularemi, nga lepujt e egër?",
+    "answers": [
+      "Nëpërmjet ujit",
+      "Nëpërmjet ekskrecioneve të jargëve",
+      "Nëpërmjet pickimit të kërpushave në bashkëjetesë me lepujt e sëmurë",
+      "Nga paisjet në kontakt me lepujt e egër"
+    ],
+    "correct": 2,
+    "explanation": "Francisella tularensis transmetohet te njeriu kryesisht nga pickimi i kërpushave dhe mushkonjave që kanë parazituar lepujt e infektuar."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-030",
+    "question": "Cilat nga sëmundjet e mëposhtme të popullatave të lepujve të egër është zoonotike?",
+    "answers": [
+      "Sëmundja hemorragjike ( sëmundja e calcivirusëve )",
+      "Myksomatoza",
+      "Fibroma Virale ( fibroma Shope )",
+      "Tularemia"
+    ],
+    "correct": 3,
+    "explanation": "Tularemia është zoonozë e rëndë; sëmundja hemorragjike, myksomatoza dhe fibroma Shope prekin vetëm lepujt."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-031",
+    "question": "Vaksinimi kundër tërbimit është efektiv kur:",
+    "answers": [
+      "Realizohet në karnivorët e egër",
+      "Realizohet në lakuriqët e natës",
+      "Vaksinohen karnivorët dhe lakuriqët e natës",
+      "Vaksinohen vetëm kafshët e sëmura"
+    ],
+    "correct": 0,
+    "explanation": "Vaksinimi oral me karrem në terren është efektiv te karnivorët e egër (dhelpra, çakalli); te lakuriqët e natës nuk ka skemë të zbatueshme vaksinimi."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-032",
+    "question": "Përqendrimi më i lartë i virusit të tërbimit është në jargët:",
+    "answers": [
+      "Dhelprave të kuqe",
+      "Ujqërve",
+      "Qelbësave (Vjedullave)",
+      "Lakuriqëve të natës"
+    ],
+    "correct": 3,
+    "explanation": "Lakuriqët e natës e mbajnë virusin në gjëndrat e pështymës në titër shumë të lartë dhe mund ta hedhin për periudha të gjata pa shenja klinike."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-033",
+    "question": "Cila nga popullatat e mëposhtme i nënshtrohet vaksinimit kundër tërbimit, sipas skemave të OIE (Organizatës Botërore për Shëndetin e Kafshëve)?",
+    "answers": [
+      "Lakuriqët e natës",
+      "Karnivorët e egër",
+      "Rodentët e egër",
+      "Lagomorfëve"
+    ],
+    "correct": 1,
+    "explanation": "Skemat e OIE/WOAH parashikojnë vaksinimin oral masiv të karnivorëve të egër si masën kryesore të eradikimit të tërbimit silvatik."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-034",
+    "question": "Cila është sëmundja virale që prek lakuriqët e natës:",
+    "answers": [
+      "Tërbimi",
+      "Sindromi i hundës së bardhë",
+      "Histoplazmoza",
+      "Dermatofitoza"
+    ],
+    "correct": 0,
+    "explanation": "Tërbimi është viroza klasike e lakuriqëve të natës; sindroma e hundës së bardhë dhe histoplazmoza janë mykoza."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-035",
+    "question": "Është transmetues i tërbimit:",
+    "answers": [
+      "Lakuriqi i rendit Chiroptera",
+      "Lakuriqi i rendit Mokola",
+      "Lakuriqi i natës i grupit Chiroptera dhe Mokola",
+      "Lakuriqi i natës Vampir dhe jo specie të tjera të lakuriqëve të natës"
+    ],
+    "correct": 2,
+    "explanation": "Tërbimi transmetohet nga lakuriqët e rendit Chiroptera dhe nga lyssaviruset e lidhura me të si virusi Mokola."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-036",
+    "question": "Kanidët e zooparqeve duhet domosdoshmërisht të vaksinohen për:",
+    "answers": [
+      "Tërbimin",
+      "Salomonelozën",
+      "Inflencën A",
+      "Koksidiozën"
+    ],
+    "correct": 0,
+    "explanation": "Kanidët janë specie shumë të ndjeshme dhe transmetuese të tërbimit, prandaj vaksinimi antirabik është i detyrueshëm në zoopark."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-037",
+    "question": "ASF (Murtaja Afrikane e derrave të egër) është një sëmundje që po redukton popullatat e derrave të egër në Evropë. Është ajo një sëmundje:",
+    "answers": [
+      "Infektive zoonotike",
+      "Infektive e panjohur",
+      "Infektive jozoonotike",
+      "Jo infektive, jo zoonotike"
+    ],
+    "correct": 2,
+    "explanation": "Murtaja Afrikane e derrave është shumë ngjitëse dhe pothuajse 100% vdekjeprurëse për suidet, por nuk prek njeriun - pra jozoonotike."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-038",
+    "question": "Është sëmundje zoonotike e primatëve:",
+    "answers": [
+      "Hepatiti A",
+      "Dermatiti",
+      "Nefritis",
+      "Toksoinfeksionet alimentare"
+    ],
+    "correct": 0,
+    "explanation": "Hepatiti A transmetohet feko-oralisht nga primatët te njeriu dhe anasjelltas, prandaj konsiderohet zoonozë tipike e primatëve."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-039",
+    "question": "Gjatë gjuetisë të kafshëve të egra, duhet të:",
+    "answers": [
+      "Mos hapet dhe pastrohet kaviteti abdominal i kafshës së gjuajtur",
+      "Hiqen organet e brendshme me përjashtim te mëlçisë dhe veshkave",
+      "Hiqen organet e brendshme të gjitha dhe të vendoset akull në kavitetin abdominal, nëse temperatura është mbi 18,30C",
+      "Hiqen organet me përjashtim të veshkave"
+    ],
+    "correct": 2,
+    "explanation": "Pas gjuetisë organet e brendshme hiqen menjëherë dhe, në temperatura mbi 18°C, kaviteti mbushet me akull për të ndaluar autolizën dhe shumëzimin bakterial."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-040",
+    "question": "Mushkonjat (kryesisht ato të familjes Corvidae), pasi pickojnë shpendët e egër, të cilët janë rezervuar të VWN (Virusi i Etheve të Nilit Perëndimor), mund ta transmetojnë atë tek njerëzit (gjahtarët janë më të ekspozuar). Cila është periudha e shpërthimit të sëmundjes tek njerëzit (gjahtarët)?",
+    "answers": [
+      "Pas 10-14 ditësh",
+      "Pas 5-6 ditësh",
+      "Pas 7-8 ditësh",
+      "Pas 3-4 ditësh"
+    ],
+    "correct": 3,
+    "explanation": "Periudha e inkubimit e etheve të Nilit Perëndimor te njeriu është e shkurtër, zakonisht 3-4 ditë pas pickimit."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-041",
+    "question": "Në zonën A popullata e kafshëve të egra, rezultoi e infektuar nga një sëmundje infektive. Për të mbrojtur zonën B dhe zonën C, u aplikua metoda e krijimit të një zone buferike. Kjo zonë buferike u krijua midis:",
+    "answers": [
+      "zonës A dhe C",
+      "zonës B dhe C",
+      "zonës A dhe B",
+      "të tre zonave"
+    ],
+    "correct": 2,
+    "explanation": "Zona buferike vendoset midis zonës së infektuar (A) dhe zonës së parë të pastër fqinje (B), si ndërprerje fizike e përhapjes."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-042",
+    "question": "Pesta Amerikane është sëmundje:",
+    "answers": [
+      "Virale",
+      "Bakteriale",
+      "Parazitare",
+      "Alimentare"
+    ],
+    "correct": 1,
+    "explanation": "Pesta Amerikane shkaktohet nga bakteri sporogjen Paenibacillus larvae, prandaj është jashtëzakonisht rezistente në mjedis."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-043",
+    "question": "Akarapitoza është sëmundje:",
+    "answers": [
+      "Bakteriale",
+      "Mykotike",
+      "Parazitare",
+      "Virale"
+    ],
+    "correct": 2,
+    "explanation": "Akarapitoza shkaktohet nga akari Acarapis woodi, që parazit trakeat e bletëve - sëmundje parazitare."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-044",
+    "question": "Me cilën nga sëmundjet mund të ngatërrohet Nozematoza?",
+    "answers": [
+      "Varroatoza",
+      "Akarioza",
+      "Pesta Amerikane",
+      "Aspergilioza"
+    ],
+    "correct": 1,
+    "explanation": "Nozematoza shfaqet me bletë që zvarriten e nuk fluturojnë, pamje që ngatërrohet lehtë me akariozën trakeale."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-045",
+    "question": "Cila nga sëmundjet e mëposhtme shkaktohet nga virusët në bletë?",
+    "answers": [
+      "Pesta Amerikane",
+      "Diarreja pranverore",
+      "Nozematoza",
+      "Qeskat larvore të varura"
+    ],
+    "correct": 3,
+    "explanation": "Sëmundja e qeskave larvore të varura (sacbrood) shkaktohet nga virusi SBV."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-046",
+    "question": "Gjatë muajt Qershor është bërë spërkatja me pesticide në një zonë ku gjendet një park me bletë. Në cilin rast ka ndodhur helmimi i bletëve?",
+    "answers": [
+      "Ishin vendosur 6 km larg vendit të spërkatjes.",
+      "Ishin vendosur 8 km larg vëndit të spërkatjes",
+      "Ishin vendosur 4 km larg vendit të spërkatjes",
+      "Ishin vendosur 9 km larg vendit të spërkatjes"
+    ],
+    "correct": 2,
+    "explanation": "Bletët shkojnë për kullotë deri në disa kilometra, prandaj parku 4 km larg vendit të spërkatjes bie brenda rrezes së foragjimit dhe helmohet."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-047",
+    "question": "Cila është sëmundjet virale tek Krimbat e Mëndafshit?",
+    "answers": [
+      "Nozema",
+      "Septisemia larvore",
+      "Flasheria",
+      "Diarreja"
+    ],
+    "correct": 2,
+    "explanation": "Flasheria është viroza klasike e krimbit të mëndafshit; nozema dhe septicemia kanë shkaktar tjetër."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-048",
+    "question": "Shfaqja e fenomenit të rënjes së qimeve tek bleta lidhet me:",
+    "answers": [
+      "Pestën Amerikane",
+      "Pestën Evropiane",
+      "Pestën Amerikane dhe Pestën Evropiane",
+      "Virozat"
+    ],
+    "correct": 3,
+    "explanation": "Bletët pa qime, të zeza e të shndritshme, janë shenjë e paralizës kronike virale të bletëve."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-049",
+    "question": "Një bletar me përvojë, gjatë kontrollit të parë në pranverë, nëse nuk gjen Mbretëreshën në koshere, dyshon për sëmundjen e:",
+    "answers": [
+      "Varroatozës",
+      "Akarapitozës",
+      "Pestës Amerikane",
+      "Nozematozës"
+    ],
+    "correct": 3,
+    "explanation": "Nozematoza dëmton epitelin e zorrës dhe shkakton humbjen e mbretëreshës; mungesa e saj në kontrollin e parë pranveror e ngre dyshimin."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-050",
+    "question": "Bletët flutojnë larg koshereve në një distancë deri në:",
+    "answers": [
+      "3 km",
+      "5 km",
+      "9 km",
+      "10 km"
+    ],
+    "correct": 1,
+    "explanation": "Rrezja normale e foragjimit të bletës shkon deri rreth 5 km nga koshere."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-051",
+    "question": "Pesta Amerikane dhe Pesta Evropiane janë sëmundje të:",
+    "answers": [
+      "Bletëve të rritura",
+      "Gjeneratës së bletëve",
+      "Edhe të gjeneratës dhe bletëve të rritura",
+      "Nuk ka lidhje me gjeneratën apo bletët e rritura"
+    ],
+    "correct": 1,
+    "explanation": "Pesta Amerikane dhe Evropiane janë sëmundje të gjeneratës (pjellës/larvave), jo të bletëve të rritura."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-052",
+    "question": "Pesta Amerikane prek larvat e:",
+    "answers": [
+      "Vulosura",
+      "Pavulosuara",
+      "Vulosura dhe të pavulosura",
+      "Sapoçelura"
+    ],
+    "correct": 0,
+    "explanation": "Pesta Amerikane prek larvat pas vulosjes së qelizës; kapaku bëhet i zhytur, i shpuar dhe masa larvore tërhiqet në fije."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-053",
+    "question": "Ndryshimi i pozicionit të larvave në qelizë dhe përdredhja e tyre, tregon për prezencën e :",
+    "answers": [
+      "Pestës Amerikane",
+      "Paralizës virale të krahëve",
+      "Akarapitozës",
+      "Pestës Europiane"
+    ],
+    "correct": 3,
+    "explanation": "Te Pesta Evropiane larvat vdesin para vulosjes, duke ndryshuar pozicionin normal në qelizë dhe duke u përdredhur."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-054",
+    "question": "U gjendën disa bletë të vdekura dhe disa me trompe të nxjerra përjashta dhe trup të pudrosur, përpara verandës. Bëhet fjalë për:",
+    "answers": [
+      "Prezencën e Varroatozës",
+      "Prezencën e Akariozës",
+      "Helmimet nga Poleni",
+      "Helmimet nga Klororganikët"
+    ],
+    "correct": 3,
+    "explanation": "Bletët e ngordhura para zgjoit me trompë të nxjerrë janë shenja klasike e helmimit nga insekticidet klororganike dhe fosfororganike."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-055",
+    "question": "Cila nga sëmundjet e mëposhtme është mykotike:",
+    "answers": [
+      "Nozematoza.",
+      "E keqa e zezë",
+      "Askosferoza",
+      "Akarioza"
+    ],
+    "correct": 2,
+    "explanation": "Askosferoza (\"pjella e gurëzuar\") shkaktohet nga kërpudha Ascosphaera apis."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-056",
+    "question": "Në cilën fazë te zhvillimit të Krimbit të Mëndafshit ndodh thurja e mëndafshit:",
+    "answers": [
+      "Faza e daljes së flutrës",
+      "Faza e kristalidës",
+      "Faza e parë larvore",
+      "Faza e dytë larvore"
+    ],
+    "correct": 1,
+    "explanation": "Thurja e bistakut të mëndafshit ndodh në kalimin drejt fazës së kristalidës, kur larva e pjekur mbështjell veten me fijen e mëndafshit."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-057",
+    "question": "Një bletar ka vëzhguar se në kosheret e bletëve, mbretëresha prodhon vezë por ato nuk çelin. Në këtë rast bëhet fjalë për prezencë të:",
+    "answers": [
+      "Sëmundjeve virale në koshere",
+      "Sëmundjeve parazitare",
+      "Helmimeve nga klor dhe fosfororganikët",
+      "Semundjeve mykotike"
+    ],
+    "correct": 2,
+    "explanation": "Vezët e lëshuara por që nuk çelin tregojnë embriotoksicitet nga mbetjet e insekticideve klor- dhe fosfororganike në koshere."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-058",
+    "question": "Cikli biologjik i Nozematozës zgjat deri në:",
+    "answers": [
+      "6-7 ditë",
+      "10-14 ditë",
+      "15-20 ditë",
+      "21-26 ditë"
+    ],
+    "correct": 1,
+    "explanation": "Cikli biologjik i Nosema-s nga gëlltitja e sporit deri te prodhimi i sporeve të rinj në epitelin e zorrës zgjat rreth 10-14 ditë."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-059",
+    "question": "Në kosheren e bletës është identifikuar që ka vetem bletë meshkuj. Përse bëhet fjalë?",
+    "answers": [
+      "Mbretëresha është e sëmurë",
+      "Nuk ka mbretëreshë ose ka vdekur",
+      "Nuk bëhet fjalë për asnjë nga dy të parat",
+      "Është futur mbretëreshë tjetër në koshere"
+    ],
+    "correct": 1,
+    "explanation": "Kur mbretëresha mungon ose ka ngordhur, punëtoret fillojnë të pjellin vezë të pafekonduara, prej të cilave dalin vetëm meshkuj (hurrdha)."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-060",
+    "question": "Varroatoza është një prej sëmundjeve më shkatërruese në bletë. Cila është periudha më e përshtatshme për të kryer mjekimin e nevojshëm për të siguruar mbrotjen e kosheres?",
+    "answers": [
+      "Në pranverën e hershme",
+      "Para futjes në dimërim",
+      "Në fillim të pranverës dhe para dimërimit",
+      "Në vjeshtë"
+    ],
+    "correct": 2,
+    "explanation": "Trajtimi kundër Varroa-s bëhet dy herë: në fillim të pranverës para zhvillimit të pjellës dhe para dimërimit, kur pjella është minimale."
+  },
+  {
+    "id": "veterineri-semundjet-kafsheve-te-egra-dhe-bletes-061",
+    "question": "Pesta Europiane prek larvat e:",
+    "answers": [
+      "Vulosura",
+      "Pavulosuara",
+      "Vulosura dhe të pavulosura",
+      "Sapoçelurat"
+    ],
+    "correct": 1,
+    "explanation": "Pesta Evropiane prek larvat e reja të pavulosura, që ngordhin në ditët e para të zhvillimit."
+  }
+]

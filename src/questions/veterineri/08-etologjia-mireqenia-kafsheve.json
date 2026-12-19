@@ -1,0 +1,938 @@
+[
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-001",
+    "question": "Mirëqenia e kafshëve është koncept që eshtë trajtuar për herë të parë në:",
+    "answers": [
+      "Itali.",
+      "Nigeri.",
+      "Britani të Madhe.",
+      "Amerikë."
+    ],
+    "correct": 2,
+    "explanation": "Lëvizja për mirëqenien e kafshëve lindi në Britaninë e Madhe, me aktin e Richard Martin-it (1822) dhe themelimin e RSPCA-së."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-002",
+    "question": "Prof John Webster (Universiteti i Oxfordit) formulon për mirëqenien e kafshëve :",
+    "answers": [
+      "3 liri.",
+      "4 liri.",
+      "5 liri.",
+      "6 liri."
+    ],
+    "correct": 2,
+    "explanation": "Webster formuloi \"pesë liritë\": nga uria e etja, nga shqetësimi, nga dhimbja e sëmundja, liria për të shfaqur sjellje normale dhe liria nga frika e stresi."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-003",
+    "question": "Mireqënia e kafshëve është e trajtuar në ligjin:",
+    "answers": [
+      "Mbi ushqimin.",
+      "Mbi veterinarinë.",
+      "Mbi identifikim regjistrimin.",
+      "Mbi peshkimin."
+    ],
+    "correct": 1,
+    "explanation": "Mirëqenia e kafshëve trajtohet në ligjin për shërbimin veterinar (ligji 10465), në kreun përkatës të tij."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-004",
+    "question": "Prof John Webster (Universiteti i Oxfordit) formulon për mirëqënien e kafshëve:",
+    "answers": [
+      "3 parime.",
+      "4 parime.",
+      "5 parime.",
+      "6 parime."
+    ],
+    "correct": 1,
+    "explanation": "Krahas pesë lirive, kuadri i vlerësimit mbështetet në katër parime: të ushqyerit e mirë, strehimi i mirë, shëndeti i mirë dhe sjellja e përshtatshme."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-005",
+    "question": "Mirëqënia e kafshëve ka të bëjë me:",
+    "answers": [
+      "Statusin mental.",
+      "Statusin fiziologjik dhe biologjik",
+      "Statusin emotiv.",
+      "Të treja së bashku."
+    ],
+    "correct": 3,
+    "explanation": "Mirëqenia vlerësohet njëkohësisht në planin fiziologjik-biologjik, mendor dhe emocional; vetëm njëri prej tyre nuk mjafton."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-006",
+    "question": "Libri i Bardhë 2000 është përmbledhje e legjislacionit:",
+    "answers": [
+      "Shqipëtar.",
+      "Amerikan.",
+      "Europian.",
+      "Aziatik."
+    ],
+    "correct": 2,
+    "explanation": "Libri i Bardhë i vitit 2000 është dokumenti i Komisionit Europian mbi sigurinë ushqimore dhe legjislacionin europian në fushë."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-007",
+    "question": "Periudha e bronzit (2600-1900 para krishtit) ishte teoria që “ku çdo njeri pas vdekjes, shpirti i kalonte tek kafshët”-është baza e grupimit religioz:",
+    "answers": [
+      "Jein.",
+      "Hindu.",
+      "Musliman.",
+      "Hebraik."
+    ],
+    "correct": 1,
+    "explanation": "Besimi në rimishërim, ku shpirti kalon te kafshët, është bazë e hinduizmit, i lindur në luginën e Indusit në periudhën e bronzit."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-008",
+    "question": "Papirusi i Kahunit dhe elemntët e para mbi mirëqënien janë përgatitur para:",
+    "answers": [
+      "4000 vjetësh.",
+      "2000 vjetësh.",
+      "1900 vjetësh.",
+      "450 vjetësh."
+    ],
+    "correct": 0,
+    "explanation": "Papirusi i Kahunit daton rreth 1900 p.e.s., pra rreth 4000 vjet më parë, dhe përmban të dhënat e para veterinare mbi kujdesin ndaj kafshëve."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-009",
+    "question": "Shërbimi veterinar dhe mirëqenia e kafshëve në nivel botëror ka kaluar në:",
+    "answers": [
+      "3 faza.",
+      "6 faza.",
+      "4 faza.",
+      "5 faza."
+    ],
+    "correct": 2,
+    "explanation": "Në planin botëror shërbimi veterinar dhe mirëqenia e kafshëve ka kaluar në katër faza zhvillimi."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-010",
+    "question": "Shërbimi veterinar dhe së bashku me mirëqënien e kafshëve i Shqipërisë ka kaluar në:",
+    "answers": [
+      "3 faza.",
+      "6 faza.",
+      "4 faza.",
+      "5 faza."
+    ],
+    "correct": 3,
+    "explanation": "Shërbimi veterinar shqiptar bashkë me mirëqenien e kafshëve ka kaluar në pesë faza zhvillimi."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-011",
+    "question": "Ligji ku flitet mbi mirëqënien e kafshëve miratohet nga:",
+    "answers": [
+      "Parlamenti.",
+      "Presidenti.",
+      "Kryeministri.",
+      "Ministri."
+    ],
+    "correct": 0,
+    "explanation": "Ligji, si akt me fuqinë më të lartë pas Kushtetutës, miratohet nga Kuvendi (Parlamenti)."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-012",
+    "question": "Një akt nënligjor mbi mirëqënien e kafshëve miratohet nga:",
+    "answers": [
+      "Parlamenti.",
+      "Presidenti.",
+      "Kryeministri.",
+      "Ministri."
+    ],
+    "correct": 3,
+    "explanation": "Aktet nënligjore në zbatim të ligjit (udhëzime, rregullore) miratohen me urdhër të ministrit përgjegjës."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-013",
+    "question": "Autoriteti veterinar mbi mirëqënien e kafshëve është i vendosur në:",
+    "answers": [
+      "AKU.",
+      "AKVMB.",
+      "Në Ministrinë e Bujqësisë.",
+      "Në Institutin e Sigurisë Ushqimore dhe Veterinarisë."
+    ],
+    "correct": 2,
+    "explanation": "Autoriteti kompetent veterinar, përfshirë fushën e mirëqenies së kafshëve, është pjesë e strukturës së Ministrisë së Bujqësisë."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-014",
+    "question": "Manifesti i parë mbi kujdesin për kafshët është bërë nga:",
+    "answers": [
+      "John Webster.",
+      "Bilal Golemi.",
+      "Richard Martin.",
+      "Claude Borgelot."
+    ],
+    "correct": 2,
+    "explanation": "Richard Martin është autori i aktit të parë ligjor (1822) kundër keqtrajtimit të kafshëve, i njohur si \"Martin's Act\"."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-015",
+    "question": "Në 27 dhjetor 2007, nga 27 vende të BE, u firmos traktati mbi mirëqënien e kafshëve në:",
+    "answers": [
+      "Romë.",
+      "Lisbonë.",
+      "Berlin.",
+      "Gjenevë."
+    ],
+    "correct": 1,
+    "explanation": "Më 13 dhjetor 2007 u nënshkrua Traktati i Lisbonës, që i njeh kafshët si qenie të afta të ndiejnë dhe detyron respektimin e mirëqenies së tyre."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-016",
+    "question": "Cili nen i ligjit 10465 mbi shërbimin veterinar në RSH flet për Mirëqënien e kafshëve:",
+    "answers": [
+      "Neni 19.",
+      "Neni 65.",
+      "Neni 84.",
+      "Neni 87."
+    ],
+    "correct": 0,
+    "explanation": "Neni 65 i ligjit 10465 përcakton dispozitat e përgjithshme mbi mirëqenien e kafshëve."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-017",
+    "question": "Cili nen i ligjit 10465 mbi sherbimin veterinar në RSH flet për përgjegjesitë e pronarëve të kafshëve për mirëqënien e tyre:",
+    "answers": [
+      "Neni 19.",
+      "Neni 65.",
+      "Neni 84.",
+      "Neni 66."
+    ],
+    "correct": 3,
+    "explanation": "Neni 66 përcakton detyrimet e pronarëve dhe mbajtësve për të siguruar mirëqenien e kafshëve që kanë në zotërim."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-018",
+    "question": "Regjistri i mjekimit të kafshëve duhet ligjërisht të ruhet për:",
+    "answers": [
+      "1 vit.",
+      "3 vjet.",
+      "5 vjet.",
+      "10 vjet."
+    ],
+    "correct": 2,
+    "explanation": "Regjistri i mjekimeve, si dokument gjurmueshmërie për mbetjet dhe sigurinë ushqimore, ruhet pesë vjet."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-019",
+    "question": "Cili nen i ligjit 10465 mbi shërbimin veterinar flet për kafshët e eksperimentit:",
+    "answers": [
+      "65.",
+      "66.",
+      "67.",
+      "68."
+    ],
+    "correct": 2,
+    "explanation": "Neni 67 rregullon përdorimin dhe trajtimin e kafshëve të eksperimentit."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-020",
+    "question": "Cili nen i ligjit 10465 mbi shërbimin veterinar flet për trajtimin në therje të kafshëve:",
+    "answers": [
+      "65.",
+      "66.",
+      "67.",
+      "68."
+    ],
+    "correct": 3,
+    "explanation": "Neni 68 përcakton rregullat e trajtimit të kafshëve gjatë therjes."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-021",
+    "question": "Cili nen i ligjit 10465 mbi shërbimin veterinar flet për komisionin shtetëror të PMV-ve :",
+    "answers": [
+      "65.",
+      "66.",
+      "70.",
+      "88."
+    ],
+    "correct": 3,
+    "explanation": "Neni 88 përcakton krijimin dhe funksionimin e komisionit shtetëror të produkteve mjekësore veterinare."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-022",
+    "question": "Cili nen i ligjit 10465 mbi shërbimin veterinar flet për eutonazinë e kafshëve:",
+    "answers": [
+      "65.",
+      "66.",
+      "67.",
+      "70."
+    ],
+    "correct": 3,
+    "explanation": "Neni 70 përcakton kushtet dhe rastet kur kryhet eutanazia e kafshëve."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-023",
+    "question": "Cili nen i ligjit 10465 mbi shërbimin veterinar flet për fazat e eutonazisë:",
+    "answers": [
+      "65.",
+      "66.",
+      "70.",
+      "71."
+    ],
+    "correct": 3,
+    "explanation": "Neni 71 përshkruan fazat teknike nëpër të cilat kalon procedura e eutanazisë."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-024",
+    "question": "Cili nen i ligjit 10465 mbi shërbimin veterinar flet për trasportin e kafshëve:",
+    "answers": [
+      "65.",
+      "66.",
+      "70.",
+      "72."
+    ],
+    "correct": 3,
+    "explanation": "Neni 72 përcakton rregullat për transportin e kafshëve të gjalla."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-025",
+    "question": "Cili nen i ligjit 10465 mbi shërbimin veterinar flet për sigurimin e kushteve të kafshëve:",
+    "answers": [
+      "65.",
+      "66.",
+      "74.",
+      "75"
+    ],
+    "correct": 2,
+    "explanation": "Neni 74 detyron sigurimin e kushteve të strehimit, të ushqyerit dhe të ujit për kafshët."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-026",
+    "question": "Cili nen i ligjit 10465 mbi shërbimin veterinar flet për rregullat për mirëqënien e kafshëve të egra:",
+    "answers": [
+      "65.",
+      "66.",
+      "75.",
+      "80."
+    ],
+    "correct": 2,
+    "explanation": "Neni 75 përcakton rregullat e veçanta për mirëqenien e kafshëve të egra."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-027",
+    "question": "Cili nen i ligjit 10465 mbi shërbimin veterinar citon rregullat për “Veprime që bien ndesh me mirëqenien e kafshëve”:",
+    "answers": [
+      "65.",
+      "66.",
+      "76.",
+      "80."
+    ],
+    "correct": 2,
+    "explanation": "Neni 76 liston veprimet që bien ndesh me mirëqenien e kafshëve, pra keqtrajtimet e ndaluara."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-028",
+    "question": "Cili nen i ligjit 10465 mbi shërbimin veterinar flet për ushtrimin e kontrolleve për mireqenien e kafshëve:",
+    "answers": [
+      "65.",
+      "66.",
+      "77.",
+      "80."
+    ],
+    "correct": 2,
+    "explanation": "Neni 77 përcakton mënyrën e ushtrimit të kontrolleve zyrtare për mirëqenien e kafshëve."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-029",
+    "question": "Vula e mjekut veterinar për mirëqenien e kafshëve miratohet nga:",
+    "answers": [
+      "AKU-ja.",
+      "AKVMB-ja.",
+      "ISUV.",
+      "Komisioni shtetëror i PMV-ve."
+    ],
+    "correct": 1,
+    "explanation": "Vula e mjekut veterinar miratohet dhe regjistrohet nga autoriteti kompetent veterinar, AKVMB."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-030",
+    "question": "Rregullorja mbi transportin e kafshëve ka nr:",
+    "answers": [
+      "365.",
+      "345.",
+      "354.",
+      "380."
+    ],
+    "correct": 0,
+    "explanation": "Transporti i kafshëve të gjalla rregullohet me rregulloren nr. 365."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-031",
+    "question": "Guida ndërkombëtare e mirëqënies së kafsheve nga ana e OIE së është miratuar në vitin:",
+    "answers": [
+      "1965.",
+      "1966.",
+      "2006.",
+      "2020."
+    ],
+    "correct": 2,
+    "explanation": "Standardet e para ndërkombëtare të OIE-së për mirëqenien e kafshëve u përfshinë në Kodin Tokësor në vitin 2006."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-032",
+    "question": "Cili nen i ligjit 10465 mbi shërbimin veterinar flet për rregullat për mirëqenien e kafshëve të egra:",
+    "answers": [
+      "65.",
+      "66.",
+      "75.",
+      "80."
+    ],
+    "correct": 2,
+    "explanation": "Neni 75 është dispozita që rregullon mirëqenien e kafshëve të egra."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-033",
+    "question": "DG-SANCO, si strukturë që mbulon dhe fushën e mirëqënies së kafshëve është:",
+    "answers": [
+      "Europiane.",
+      "Shqipëtare.",
+      "E OIE-së.",
+      "Amerikane."
+    ],
+    "correct": 0,
+    "explanation": "DG-SANCO është Drejtoria e Përgjithshme e Komisionit Europian për shëndetin dhe mbrojtjen e konsumatorit."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-034",
+    "question": "Në BE funksionet e shërbimit veterinar dhe të mirëqënies së kafshëve janë nën Komisionerin e:",
+    "answers": [
+      "Bujqësisë.",
+      "Mjekësisë.",
+      "Arsimit.",
+      "Financave."
+    ],
+    "correct": 1,
+    "explanation": "Në Bashkimin Europian shërbimi veterinar dhe mirëqenia e kafshëve janë nën Komisionerin e shëndetit (DG SANCO/SANTE), jo nën bujqësinë."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-035",
+    "question": "Cili nen i ligjit 10465 mbi shërbimin veterinar në RSH përcakton detyrat e veterinerit zyrtar:",
+    "answers": [
+      "Neni 109.",
+      "Neni 115.",
+      "Neni 120.",
+      "Neni 132."
+    ],
+    "correct": 1,
+    "explanation": "Neni 115 përcakton detyrat dhe kompetencat e veterinerit zyrtar."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-036",
+    "question": "Cili është objekti i studimit të Etologjisë?",
+    "answers": [
+      "Baza fiziologjike e sjelljes së kafshëve",
+      "Baza gjenetike e sjelljes së kafshëve",
+      "Gjithë tipet e sjelljes së kafshëve",
+      "Proçeset fizio-psikologjike të kafshëve"
+    ],
+    "correct": 2,
+    "explanation": "Etologjia studion të gjitha tipet e sjelljes së kafshëve në kushte natyrore dhe të kontrolluara, duke përfshirë shkakun, zhvillimin dhe funksionin e saj."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-037",
+    "question": "Modeli i përcaktuar i veprimit (FAP) i nxitur nga ngacmuesit “çlirues” është një sekuencë sjellje e pandryshueshme, e cila nëse fillon duhet të:",
+    "answers": [
+      "përfundojë patjetër",
+      "ketë një fitues",
+      "eleminojë kundërshtarin",
+      "sigurojë lënien e pasardhësve"
+    ],
+    "correct": 0,
+    "explanation": "Modeli i përcaktuar i veprimit (FAP) është stereotip dhe i pandryshueshëm: pasi nxitet nga ngacmuesi çlirues, kryhet deri në fund edhe nëse ngacmuesi hiqet."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-038",
+    "question": "Model i sjelljes është një segment i organizuar sjelljeje, shpesh specifik për llojin e kafshës dhe që gjithmonë:",
+    "answers": [
+      "është i njëjtë ndër gjithë individët e të njëjtit lloj",
+      "modifikohet nga të mësuarit e kafshës",
+      "ndryshon me avancimin e moshës së kafshës",
+      "përmbush një funksion të caktuar jetësor"
+    ],
+    "correct": 3,
+    "explanation": "Modeli i sjelljes është sekuencë e organizuar dhe specifike për llojin, që gjithmonë realizon një funksion jetësor të caktuar (ushqyerje, mbrojtje, riprodhim)."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-039",
+    "question": "Sjellja eleminuese lidhet me eleminimin e:",
+    "answers": [
+      "partnerit të padëshiruar riprodhues",
+      "pasardhësit në kushtet e çrregullimeve fiziopsikologjike",
+      "kundërshtarit gjatë konkurencës për partnere riprodhuese",
+      "feçeve dhe të urinës nga trupi i kafshës"
+    ],
+    "correct": 3,
+    "explanation": "Sjellja eleminuese (eliminative behaviour) ka të bëjë me mënyrën dhe vendin e lëshimit të feçeve dhe urinës."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-040",
+    "question": "Sjellja seksuale e kafshëve konsiston:",
+    "answers": [
+      "në sjelljet e kafshëve para dhe pas çiftimit",
+      "në sjelljet estrale prekopulative",
+      "vetëm në sjelljet gjatë momentit të kopulimit",
+      "vetëm në sjelljet që shoqërohen me çiftim fertil"
+    ],
+    "correct": 0,
+    "explanation": "Sjellja seksuale përfshin të gjithë sekuencën: sjelljet prekopulative, kopulimin dhe sjelljet pas çiftimit."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-041",
+    "question": "Sjellja prindërore e kafshëve është sjellje:",
+    "answers": [
+      "e nënës në përkujdesje të voglit para e pas pjelljes, e kontrolluar nga hormonet",
+      "e të dy prindërve të disa lloje kafshësh në përkujdesje të voglit para e pas pjelljes",
+      "që përfshin babain e të gjithë llojeve të kafshëve në ndihmën ndaj të voglit",
+      "vetëm e nënës në gjithë llojet e kafshëve, ndaj quhet sjellje mëmësore"
+    ],
+    "correct": 1,
+    "explanation": "Te disa lloje në përkujdesjen për të voglin marrin pjesë të dy prindërit; nuk është domosdoshmërisht sjellje vetëm e nënës."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-042",
+    "question": "Cila nga sjelljet ka tendencë t’i mbajë kafshët të distancuara nga njëra-tjera?",
+    "answers": [
+      "Sjellja agresive",
+      "Sjellja alelomimetike",
+      "Sjellja eksploruese",
+      "Sjellja ushqyese"
+    ],
+    "correct": 0,
+    "explanation": "Sjellja agresive krijon distancë mes individëve dhe përcakton hapësirën personale e territorin; sjelljet e tjera i mbajnë kafshët bashkë."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-043",
+    "question": "Instikt konsiderohet si element i sjelljes së:",
+    "answers": [
+      "lindur dhe të kontrolluar nga adenohipofiza",
+      "lindur dhe të kontrolluar nga hipotalamusi",
+      "mësuar dhe të kontrolluar nga talamusi",
+      "mësuar dhe të kontrolluar nga neurohipofiza"
+    ],
+    "correct": 1,
+    "explanation": "Instinkti është sjellje e lindur, e trashëguar gjenetikisht, e kontrolluar nga qendrat hipotalamike."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-044",
+    "question": "Forma më e lartë e të mësuarit është:",
+    "answers": [
+      "imprinting-u",
+      "insight-i",
+      "kushtëzimi operativ",
+      "lidhja zinxhir e përgjigjeve"
+    ],
+    "correct": 1,
+    "explanation": "Insight-i (kuptueshmëria) është forma më e lartë: kafsha zgjidh problemin pa provë-gabim, duke lidhur përvojat e mëparshme."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-045",
+    "question": "Kushtëzimi i neverisë së të shijuarit është një formë e të mësuarit gjatë së cilës kafsha mëson të evitojë një ushqim:",
+    "answers": [
+      "me të njëjtën ngjyrë me një ushqim, që i ka shkaktuar një sëmundje të mëhershme gastrointestinale",
+      "të papërshtatshëm për të, me të cilin vendoset për herë të parë në kontakt",
+      "të përshtatshëm për të, pasi e bashkëlidh me një sëmundje të mëhershme gastrointestinale shkaktuar prej tij",
+      "të përshtatshëm për të, pasi e bashkëlidh me një dëmtim të jashtëm fizik të përjetuar më herët gjatë konsumimit të tij"
+    ],
+    "correct": 2,
+    "explanation": "Te neveria e shijes kafsha shmang një ushqim në vetvete të përshtatshëm, sepse e ka bashkëlidhur me një shqetësim gastrointestinal të përjetuar pas konsumimit të tij."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-046",
+    "question": "Kushtëzimi operativ konsiston në dukurinë kur kafsha mëson të kryejë një sjellje të caktuar:",
+    "answers": [
+      "menjëherë pas një tingulli zileje a ndezje drite",
+      "në përgjigje të një ngacmuesi të kushtëzuar",
+      "në përgjigje të një ngacmuesi të pakushtëzuar",
+      "pasi merr shpërblimin apo ndëshkimin pasues"
+    ],
+    "correct": 3,
+    "explanation": "Në kushtëzimin operativ sjellja forcohet ose dobësohet nga pasoja e saj: shpërblimi e rrit frekuencën, ndëshkimi e ul."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-047",
+    "question": "Cila nga rastet është përdorim i mjeteve të punës prej kafshës?",
+    "answers": [
+      "Një ari që fërkon kurrizin pas një peme",
+      "Një mëllenjë që përplas kërminjtë pas shkëmbinjve për t’iu thyer guackën",
+      "Një shpend që mbledh me sqep shkopinj për të ndërtuar folenë",
+      "Një zog që kap gurin dhe e lëshon mbi vezë"
+    ],
+    "correct": 1,
+    "explanation": "Përdorimi i mjetit do të thotë manipulim i një objekti të jashtëm si zgjatim i trupit për të arritur qëllimin - mëllenja që thyen guackën mbi shkëmb."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-048",
+    "question": "Cili nga opsionet e mëposhtme është sjellje instiktive?",
+    "answers": [
+      "Një qen që shkundet pasi është lagur",
+      "Një kalë që i ofron sjellje grooming një tjetër kali të të njëjtit grup shoqëror",
+      "Një lepur që lëshon sinjale alarmi në mbrojtje të kolonisë prej grabitqarëve",
+      "Një mace që reagon me frikë ndaj erës së një klinike veterinare"
+    ],
+    "correct": 0,
+    "explanation": "Shkundja pas lagies është refleks i lindur, i njëjtë te të gjithë individët e llojit, i pavarur nga përvoja."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-049",
+    "question": "Kushtëzimi instrumental është një formë të mësuari që arrihet përmes përforcimit me anë të:",
+    "answers": [
+      "ngacmuesve dëgjimorë",
+      "ngacmuesve vizivë",
+      "trajnimit",
+      "ushqimit"
+    ],
+    "correct": 3,
+    "explanation": "Kushtëzimi instrumental mbështetet në përforcimin me shpërblim, më shpesh ushqimor, pas kryerjes së sjelljes së dëshiruar."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-050",
+    "question": "Një mënyrë e të mësuarit, që vlerësohet përmes përdorimit korrekt prej kafshës të një manovre shmangëse në zgjidhje të një detyre që i caktohet, quhet:",
+    "answers": [
+      "ambjentim",
+      "insight",
+      "kushtëzim klasik",
+      "kushtëzim operativ"
+    ],
+    "correct": 1,
+    "explanation": "Zgjidhja e saktë e një detyre të re me manovër shmangëse, pa provë-gabim, tregon të mësuar me insight."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-051",
+    "question": "Cila nga sjelljet vijuese përshkruan më mirë një sjellje sociale?",
+    "answers": [
+      "një kafshë në ndjekje të presë",
+      "një kafshë që mbron territorin e saj",
+      "një majmun që i ofron përkujdesje një majmuni tjetër",
+      "një qen që markon territorin me jashtëqitje"
+    ],
+    "correct": 2,
+    "explanation": "Sjellja sociale kërkon ndërveprim pozitiv mes individëve të grupit; allogrooming-u mes majmunëve është shembulli tipik."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-052",
+    "question": "Cili nga termat përshkruan dukurinë e njohjes dhe ndjekjes prej të sapolindurit të objektit të parë që sheh në lëvizje?",
+    "answers": [
+      "imprinting (ngulitje)",
+      "kushtëzimi klasik",
+      "të mësuarit konceptual",
+      "të mësuarit latent"
+    ],
+    "correct": 0,
+    "explanation": "Imprintingu është lidhja e shpejtë dhe e qëndrueshme e të sapolindurit me objektin e parë në lëvizje që sheh."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-053",
+    "question": "Sjellja e një qeni që jep përgjigjen e duhur me goditje putre për një veprim matematikor duke u shpërblyer prej trajnuesit me ushqim pas përgjigjeve të sakta, është një ilustrim i të mësuarit përmes:",
+    "answers": [
+      "ambjentimit",
+      "kushtëzimit instrumental",
+      "kushtëzimit klasik",
+      "lidhjes zinxhir të përgjigjeve"
+    ],
+    "correct": 1,
+    "explanation": "Përgjigjja e saktë e shpërblyer me ushqim nga trajnuesi është kushtëzim instrumental (operativ)."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-054",
+    "question": "Periudha kritike gjatë së cilës vendoset imprintingu (ngulitja) zgjat:",
+    "answers": [
+      "nga disa ditë në disa muaj në kafshët altrikale",
+      "nga disa ditë në disa muaj në kafshët prekociale",
+      "nga pak orë në pak ditë në kafshët altrikale",
+      "nga pak muaj në pak vite në kafshët prekociale"
+    ],
+    "correct": 0,
+    "explanation": "Te kafshët altrikale, që lindin të pazhvilluara, periudha kritike e ngulitjes zgjatet nga disa ditë në disa muaj."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-055",
+    "question": "Prania e kafshëve të sapolindura që mund të shkaktojë shfaqje të sjelljes prindërore tek femrat dhe meshkujt e rinj, është një dukuri e njohur si:",
+    "answers": [
+      "imprinting (ngulitje)",
+      "konkavim",
+      "nakrolepsi",
+      "nimfomani"
+    ],
+    "correct": 1,
+    "explanation": "Konkavimi është shfaqja e sjelljes prindërore te individë jo-prindër pas ekspozimit të zgjatur ndaj të sapolindurve."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-056",
+    "question": "Cili shkencëtar etolog njihet për formulimin e dukurisë së imprinting-ut?",
+    "answers": [
+      "K. Lorenz",
+      "N. Tinbergen",
+      "K. von Frisch",
+      "B. F. Skinner"
+    ],
+    "correct": 0,
+    "explanation": "Konrad Lorenz e përshkroi dhe e demonstroi imprintingun te patat, duke marrë për këtë çmimin Nobel."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-057",
+    "question": "Cili nga rastet vijuese konsiderohet si ritëm cirkadian?",
+    "answers": [
+      "Ritmi i të ushqyerit",
+      "Ritmi i gjumë-zgjimit",
+      "Ritmi i disa parazitëve: psh dirofilaria",
+      "Ritmet e riprodhimit"
+    ],
+    "correct": 1,
+    "explanation": "Ritmi cirkadian ka periodicitet rreth 24-orësh; cikli gjumë-zgjim është shembulli klasik."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-058",
+    "question": "Termi Zeitgebers i referohet faktorëve kryesisht mjedisorë përcaktues të ritmeve:",
+    "answers": [
+      "cirkadiane",
+      "cirkatrigenciane",
+      "infradiane",
+      "ultradiane"
+    ],
+    "correct": 0,
+    "explanation": "Zeitgebers (dritë, temperaturë, orari i ushqimit) janë sinjalet mjedisore që sinkronizojnë orën e brendshme cirkadiane."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-059",
+    "question": "Cila lloj kafshe shfaq këtë ritëm stinor të sjelljeve riprodhuese: anestralë në vjeshtë e në dimër dhe fillojnë të shfaqin afshin në fillim të pranverës?",
+    "answers": [
+      "Delet",
+      "Derrat",
+      "Gjedhët",
+      "Kuajt"
+    ],
+    "correct": 3,
+    "explanation": "Kuajt janë riprodhues të ditëve të gjata: anestralë në vjeshtë e dimër dhe hyjnë në afsh me zgjatjen e ditës në pranverë."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-060",
+    "question": "Një kafshë, që shfaq një përgjigje ciklike ndaj temperaturës së ulët ose burimeve të pakëta ushqimore duke ulur ritmin e metabolizmit, temperaturën trupore, ritmin e rrahjes së zemrës dhe frymëmarrjes, njihet si kafshë:",
+    "answers": [
+      "diurne",
+      "hibernante",
+      "letargjike",
+      "nokturne"
+    ],
+    "correct": 1,
+    "explanation": "Ulja ciklike e metabolizmit, temperaturës trupore, rrahjeve të zemrës dhe frymëmarrjes në përgjigje të të ftohtit dhe mungesës së ushqimit është hibernimi."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-061",
+    "question": "Cili nga rastet e sjelljes ushqyese të kafshëve është pohim i saktë:",
+    "answers": [
+      "Kuajt gjatë kullotjes e kafshojnë ushqimin me dhëmbët e sipërm dhe të poshtëm, e përtypin fuqishëm dhe nuk e ripërtypin",
+      "Lepujt e butë e brejnë ushqimin me prerësit e mprehtë frontalë dhe e gëlltitin pa e përtypur",
+      "Lopët gjatë kullotjes e këputin barin me dhëmbët e sipërm e të poshtëm prerës dhe e ripërtypin",
+      "Qentë bëjnë bluarje të plotë dhe të gjatë të ushqimit të fortë përmes dhëmbëve lateralë"
+    ],
+    "correct": 0,
+    "explanation": "Kali ka prerës në të dy nofullat, e këput e përtyp fuqishëm ushqimin dhe, si jo-ripërtypës, nuk e kthen atë në gojë."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-062",
+    "question": "Allogrooming është aktivitet që konsiston në:",
+    "answers": [
+      "krijimin e hapësirave personale mes kafshëve të një grupi shoqëror",
+      "orientimin e aktiviteteve pastruese të një kafshe drejt vetes",
+      "orientimin e altruizmit drejt anëtarëve të të njëjtit grup shoqëror",
+      "transferimin e aktiviteteve pastruese të një kafshe nga vetja tek të tjerët"
+    ],
+    "correct": 3,
+    "explanation": "Allogrooming është drejtimi i veprimeve pastruese nga vetja drejt individëve të tjerë të grupit."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-063",
+    "question": "Sjellja agresive:",
+    "answers": [
+      "ndikohet nga nivelet hormonale",
+      "ndikohet nga ritmet cirkadiane",
+      "është e pavarur nga faktorët gjenetikë",
+      "është e pavarur nga niveli i neurotransmetuesve"
+    ],
+    "correct": 0,
+    "explanation": "Agresiviteti modulohet fuqishëm nga hormonet, sidomos testosteroni dhe kortizoli, si dhe nga gjenetika e neurotransmetuesit."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-064",
+    "question": "Cili nga pohimet vijuese është i saktë nëse i referohemi sjelljes riprodhuese të gjedhëve?",
+    "answers": [
+      "Dukuria e nimfomanisë vërehet tek të gjitha lopët në estrus",
+      "Intensiteti i sjelljes seksuale të demave nuk ndikohet nga faktorët mjedisorë",
+      "Lopët në afsh lejojnë tentativat e kërcimit të kafshëve të tjera",
+      "Rendi hierarkik respektohet gjithnjë gjatë shfaqjes së sjelljeve riprodhuese"
+    ],
+    "correct": 2,
+    "explanation": "Shenja kryesore e afshit te lopa është qëndrimi i palëvizshëm dhe lejimi i kërcimit nga kafshët e tjera."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-065",
+    "question": "Dukuria e sjelljeve estrale të shpeshta dhe me intervale të çrregullta njihet si:",
+    "answers": [
+      "katatoni",
+      "katalepsi",
+      "nakrolepsi",
+      "nimfomani"
+    ],
+    "correct": 3,
+    "explanation": "Nimfomania është shfaqja e afsheve të shpeshta, të zgjatura dhe me intervale të çrregullta, zakonisht nga cistet folikulare."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-066",
+    "question": "Gjendja e palëvizshmërisë që vërehet në kafshën e hipnotizuar njihet si:",
+    "answers": [
+      "katatoni",
+      "koprofagi",
+      "nakrolepsi",
+      "nimfomani"
+    ],
+    "correct": 0,
+    "explanation": "Katatonia është gjendja e palëvizshmërisë tonike që vërehet te kafsha e \"hipnotizuar\"."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-067",
+    "question": "Faktorët e domosdoshëm për të prodhuar një sjellje anormale janë:",
+    "answers": [
+      "motivimi i lartë",
+      "robëria ndaj burimit të ngacmimit",
+      "pamundësia për t’u përshtatur",
+      "të tre faktorët e sipërcituar njëkohësisht"
+    ],
+    "correct": 3,
+    "explanation": "Sjellja anormale kërkon bashkëveprimin e tre faktorëve: motivim të lartë, pamundësi largimi nga burimi i ngacmimit dhe pamundësi përshtatjeje."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-068",
+    "question": "Cili nga pohimet mbi tipet e sjelljes anormale të kafshëve është i saktë?",
+    "answers": [
+      "Sjellja e zhvendosur është orientimi i një modeli sjelljeje të përshtatshëm ndaj një kafshe/objekti të gabuar dhe jo ngacmuesit origjinal",
+      "Sjellja e zhvendosur është zëvendësimi i një modeli sjelljeje me një tjetër të papërshtatshëm për situatën",
+      "Sjellja zhvendosëse është orientimi i një modeli sjelljeje të përshtatshëm ndaj një kafshe/objekti të gabuar",
+      "Sjellja zhvendosëse është orientimi i një modeli të papërshtatshëm sjellje ndaj një kafshe/objekti të gabuar dhe jo ngacmuesit origjinal"
+    ],
+    "correct": 0,
+    "explanation": "Sjellja e zhvendosur (redirected) është drejtimi i një modeli sjelljeje të përshtatshëm drejt një objekti ose kafshe të gabuar, jo drejt ngacmuesit origjinal."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-069",
+    "question": "Eksperimenti i famshëm në lidhje me hipnozën e kafshëve, i publikuar në Romë në 1646 prej priftit jezuit Athanasius Kirscher, si kafshë eksperimentale kishte një:",
+    "answers": [
+      "lepur",
+      "mi",
+      "pulë",
+      "qen"
+    ],
+    "correct": 2,
+    "explanation": "Athanasius Kircher e demonstroi \"hipnozën\" e kafshëve në vitin 1646 duke përdorur një pulë (experimentum mirabile)."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-070",
+    "question": "Sjelljet anormale të kafshëve:",
+    "answers": [
+      "nuk hasen në sjelljet kopulative",
+      "hasen gjatë të mësuarit konceptual",
+      "përfshijnë kanibalizmin",
+      "përfshijnë konkavimin"
+    ],
+    "correct": 2,
+    "explanation": "Kanibalizmi është shembull tipik i sjelljes anormale, i nxitur nga dendësia e lartë, stresi dhe kushtet e papërshtatshme."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-071",
+    "question": "Cili nga shembujt është sjellje anormale e kafshëve?",
+    "answers": [
+      "Një lepur që lëshon tinguj alarmi dhe lajmëron për praninë e grabitqarit që kërcënon grupin e tij",
+      "Një qen shtëpiak që reagon me frikë ndaj klinikës veterinare që frekuenton",
+      "Një qingj dyjavësh që heziton t’i afrohet nënës pasi ajo është qethur",
+      "Një tigër që kryen lëvizje stereotipike përgjatë hekurave të kafazit të kopshtit zoologjik"
+    ],
+    "correct": 3,
+    "explanation": "Lëvizjet stereotipike përgjatë hekurave të kafazit janë shenjë klasike e sjelljes anormale nga mjedisi i varfëruar."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-072",
+    "question": "Sjellja gjatë së cilës kafsha që e kryen humbet mirëqënie dhe kafsha që e pranon përfiton mirëqënie njihet si:",
+    "answers": [
+      "sjellje altruiste",
+      "sjellje grooming",
+      "sjellje mëmësore",
+      "sjellje territoriale"
+    ],
+    "correct": 0,
+    "explanation": "Në sjelljen altruiste kryerësi humbet (kohë, energji, siguri) ndërsa përfituesi fiton mirëqenie."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-073",
+    "question": "Termat: gjumë i trupit, gjumë aktiv, gjumë paradoksal i referohen gjumit:",
+    "answers": [
+      "DSWS",
+      "LSWS",
+      "REM",
+      "SWS"
+    ],
+    "correct": 2,
+    "explanation": "Gjumi REM përshkruhet si gjumë paradoksal ose aktiv, me atoni muskulore (\"gjumë i trupit\") dhe aktivitet të lartë cerebral."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-074",
+    "question": "Sjellja e orientimit të veprimeve pastruese të kafshës ndaj vetes njihet si:",
+    "answers": [
+      "allogrooming",
+      "autolezionizëm",
+      "grooming personal",
+      "koprofagi"
+    ],
+    "correct": 2,
+    "explanation": "Grooming-u personal (autogrooming) është drejtimi i veprimeve pastruese ndaj vetvetes."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-075",
+    "question": "Cili nga pohimet mbi hierarkinë e kafshëve është i saktë?",
+    "answers": [
+      "Rendi hierarkik në derra nuk ndikohet nga niveli hormonal",
+      "Rendi hierarkik në gjedhë është formë lineare",
+      "Rendi i çukitjes është një tip hierarkie në zogjtë e pulës",
+      "Rendi i thithjes së gjirit është një tip hierarkie në lepuj"
+    ],
+    "correct": 2,
+    "explanation": "Rendi i çukitjes (pecking order) është forma klasike e hierarkisë te shpendët, i përshkruar fillimisht te pulat."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-076",
+    "question": "Cila strukturë e shërbimit veterinar në Shqipëri ka të drejtën e vënies së gjobës mbi mirëqënien e kafshëve:",
+    "answers": [
+      "Shërbimi veterinar privat.",
+      "Shërbimi veterinar shtetëror.",
+      "Laboratori i referencës.",
+      "Shërbimi veterinar në AKU."
+    ],
+    "correct": 1,
+    "explanation": "Vendosja e gjobave për shkelje të mirëqenies është kompetencë e inspektorëve të shërbimit veterinar shtetëror, si autoritet publik."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-077",
+    "question": "Cili nen i ligjit 10465 mbi shërbimin veterinar flet për komisionin shtetëror të PMV-ve:",
+    "answers": [
+      "65.",
+      "66.",
+      "70.",
+      "88."
+    ],
+    "correct": 3,
+    "explanation": "Neni 88 i ligjit 10465 përcakton komisionin shtetëror të produkteve mjekësore veterinare."
+  },
+  {
+    "id": "veterineri-etologjia-mireqenia-kafsheve-078",
+    "question": "Cili nen i ligjit 10465 mbi shërbimin veterinar flet për eleminimin e kafshëve:",
+    "answers": [
+      "65.",
+      "66.",
+      "68.",
+      "69."
+    ],
+    "correct": 3,
+    "explanation": "Neni 69 përcakton rregullat për eliminimin (asgjësimin) e kafshëve."
+  }
+]

@@ -1,0 +1,722 @@
+[
+  {
+    "id": "veterineri-iktiopatologji-001",
+    "question": "Cili nga peshqit e listuar përdoret në modelet kërkimore shkencore?",
+    "answers": [
+      "Peshku Tilapia",
+      "Peshku Piranja",
+      "Peshku Zebër",
+      "Peshku Kuq"
+    ],
+    "correct": 2,
+    "explanation": "Peshku zebër (Danio rerio) është modeli kryesor eksperimental për shkak të transparencës së embrionit, cikli i shkurtër riprodhues dhe gjenomit të njohur."
+  },
+  {
+    "id": "veterineri-iktiopatologji-002",
+    "question": "Në opsionet e listuara, kush është degë prodhimit në akuakulturë?",
+    "answers": [
+      "Hidrokultura",
+      "Krustacokultura",
+      "Larvikultura",
+      "Ovikultura"
+    ],
+    "correct": 1,
+    "explanation": "Krustacokultura është degë prodhimi e akuakulturës (kultivimi i krustaceve); të tjerat janë teknika ose faza pune, jo degë prodhimi."
+  },
+  {
+    "id": "veterineri-iktiopatologji-003",
+    "question": "Në cilën fazë të prodhimit në akuakulturë, përdorim karantinën për mos hyrjen e infeksioneve në fermë?",
+    "answers": [
+      "Para fillimit të ciklit të prodhimit",
+      "Gjatë ciklit të prodhimit",
+      "Në fund të ciklit të prodhimit",
+      "Nuk ka rëndësi koha se kur"
+    ],
+    "correct": 0,
+    "explanation": "Karantina vendoset para fillimit të ciklit, kur futet materiali i ri biologjik, për të mos lejuar hyrjen e agjentëve infektivë në fermë."
+  },
+  {
+    "id": "veterineri-iktiopatologji-004",
+    "question": "Cili është funksioni i dekantorit në fermat e kultivimit të peshqve?",
+    "answers": [
+      "Përgatitjen e ushqimeve të ndryshme për peshqit",
+      "Inkubimin dhe çeljen e vezëve të peshkut",
+      "Ruajtjen e ushqimeve, medikamenteve dhe dezinfektantëve",
+      "Precipitimin e elementëve të padëshirueshëm të ujit"
+    ],
+    "correct": 3,
+    "explanation": "Dekantori lejon uljen me gravitet të lëndëve të ngurta dhe elementëve të padëshiruar të ujit përpara se uji të hyjë në vaska."
+  },
+  {
+    "id": "veterineri-iktiopatologji-005",
+    "question": "Cili është funksioni i lëkurës së peshqve?",
+    "answers": [
+      "Reagon si linja e parë e mbrojtjes ndaj agjentëve invadues infektivë",
+      "Reagon si linja e dytë e mbrojtjes ndaj agjentëve invadues infektivë",
+      "Reagon si linja e tretë e mbrojtjes ndaj agjentëve invadues infektivë",
+      "Reagon si linja e katërt e mbrojtjes ndaj agjentëve invadues infektivë"
+    ],
+    "correct": 0,
+    "explanation": "Lëkura me mukusin e saj është barriera e parë fizike, kimike dhe imunologjike ndaj agjentëve invadues."
+  },
+  {
+    "id": "veterineri-iktiopatologji-006",
+    "question": "Cili është funksioni i aeratorit në njësitë e kultivimi të peshqve?",
+    "answers": [
+      "Dhënia e ushqimit në mënyrë të automatizuar",
+      "Numërimi automatik i peshqve në ferma",
+      "Dezinfektimi i ujit para përdorimit",
+      "Pasurimi i ujit me oksigjen"
+    ],
+    "correct": 3,
+    "explanation": "Aeratori fut ajër/oksigjen në masën ujore dhe mban nivelin e oksigjenit të tretur mbi minimumin jetësor për peshqit."
+  },
+  {
+    "id": "veterineri-iktiopatologji-007",
+    "question": "Cili është funksioni i veshkës së përparëme?",
+    "answers": [
+      "ka funksion eskretues",
+      "ka funksion tretës",
+      "ka funksion hematopoetik",
+      "ka funksion kontrollin e gazeve"
+    ],
+    "correct": 2,
+    "explanation": "Veshka e përparme te peshqit nuk ka funksion ekskretues; është organ hematopoetik dhe limfoid, ekuivalenti i palcës së kockave."
+  },
+  {
+    "id": "veterineri-iktiopatologji-008",
+    "question": "Pigmentimi i sipërfaqes lëkurore të peshqve është nën kontrollin e:",
+    "answers": [
+      "Fshikëzës notuese",
+      "Sistemit neuro-endokrin",
+      "Qarkullimit të gjakut",
+      "Traktit tretës"
+    ],
+    "correct": 1,
+    "explanation": "Kromatoforët e lëkurës kontrollohen nga sistemi neuro-endokrin (nervat simpatikë dhe hormonet si MSH e melatonina)."
+  },
+  {
+    "id": "veterineri-iktiopatologji-009",
+    "question": "Si duhet të kryhet transporti i mostrës peshk i ngordhur për analizim laboratorik?",
+    "answers": [
+      "Në kontakt me akull të thatë",
+      "Në qese të mbushur me ujë",
+      "Në qese të mbushur me ajër",
+      "Nuk ka rëndësi si kryhet"
+    ],
+    "correct": 0,
+    "explanation": "Mostra duhet mbajtur e ftohtë me akull të thatë për të ndaluar autolizën dhe mbishumëzimin e florës dytësore gjatë transportit."
+  },
+  {
+    "id": "veterineri-iktiopatologji-010",
+    "question": "Në cilin drejtim e kryejmë kruajtjen e lëkurës për proçedurën e biopsisë së saj?",
+    "answers": [
+      "Kaudo-kranialisht",
+      "Ventro-dorzalisht",
+      "Latero-ventralisht",
+      "Kranio-kaudalisht"
+    ],
+    "correct": 3,
+    "explanation": "Kruajtja bëhet kranio-kaudalisht, në drejtimin e luspave, që të mos dëmtohet lëkura dhe të merret mukusi i paprekur."
+  },
+  {
+    "id": "veterineri-iktiopatologji-011",
+    "question": "Cili është funksion i lëkurës së peshqve?",
+    "answers": [
+      "Redukton rezistencën duke siguruar fërkim të butë",
+      "Rrit rezistencën duke siguruar fërkim të lartë",
+      "Barrierë e përshkrushme për lëngjet dhe kripën",
+      "Nuk reagon në mbrojtje ndaj agjentëve të ndryshëm"
+    ],
+    "correct": 0,
+    "explanation": "Mukusi i lëkurës redukton fërkimin me ujin (hidrodinamika) përveç rolit mbrojtës dhe osmorregullues."
+  },
+  {
+    "id": "veterineri-iktiopatologji-012",
+    "question": "Dëmtimi i lamelave primare çon në shfaqjen e:",
+    "answers": [
+      "Shenjave nervore",
+      "Deformimit të skeletit",
+      "Ulje e shkëmbimit të gazeve",
+      "Errozion të pendëve"
+    ],
+    "correct": 2,
+    "explanation": "Lamelat primare janë sipërfaqja respiratore e velëzave; dëmtimi i tyre ul shkëmbimin e gazeve dhe çon në hipoksi."
+  },
+  {
+    "id": "veterineri-iktiopatologji-013",
+    "question": "Kush është shkak për deformimin e skeletit të peshqve?",
+    "answers": [
+      "Mungesa e acidit folik",
+      "Mungesa e acidit askorbik",
+      "Mungesa e acidit nikotinik",
+      "Mungesa e biotinës"
+    ],
+    "correct": 1,
+    "explanation": "Mungesa e acidit askorbik (vitamina C) pengon sintezën e kolagjenit, duke shkaktuar skoliozë dhe lordozë të kolonës vertebrale."
+  },
+  {
+    "id": "veterineri-iktiopatologji-014",
+    "question": "Cilin nga anestetikët e listuar përdorim në Iktiopatologji?",
+    "answers": [
+      "Zolazepamin",
+      "Propofolin",
+      "Ketaminën",
+      "Trikainën"
+    ],
+    "correct": 3,
+    "explanation": "Trikaina metansulfonat (MS-222) është anestetiku standard i peshqve, i tretur në ujë dhe i absorbuar përmes velëzave."
+  },
+  {
+    "id": "veterineri-iktiopatologji-015",
+    "question": "Testi i floreshencës në iktiopatologji aplikohet për:",
+    "answers": [
+      "Identifikimin e hershëm të ulçërave",
+      "Identifikimin gjenetik bakteriologjik",
+      "Identifikimin gjenetik virologjik",
+      "Identifikimin gjenetik mykotik"
+    ],
+    "correct": 0,
+    "explanation": "Fluoresceina ngjit në zonat ku epiteli mungon, prandaj zbulon herët ulçerat dhe erozionet e lëkurës e të kornesë."
+  },
+  {
+    "id": "veterineri-iktiopatologji-016",
+    "question": "Në cilën fashë temperaturash inkubojmë kulturat bakteriale në iktiopatologji?",
+    "answers": [
+      "10 - 15°C",
+      "17 - 27°C",
+      "27 - 32°C",
+      "32 - 37°C"
+    ],
+    "correct": 1,
+    "explanation": "Bakteret patogjene të peshqve janë psikrofile/mezofile dhe kultivohen në 17-27°C, jo në 37°C si ato të gjitarëve."
+  },
+  {
+    "id": "veterineri-iktiopatologji-017",
+    "question": "Qendrat melanomakrofage i konsiderojmë si:",
+    "answers": [
+      "Indikatorë të riprodhimit",
+      "Indikatorë të maturimit seksual",
+      "Indikatorë të stresit kronik",
+      "Indikatorë të tumoreve"
+    ],
+    "correct": 2,
+    "explanation": "Qendrat melanomakrofage shtohen dhe zmadhohen në kushte stresi kronik, inflamacioni dhe kequshqyerjeje, prandaj përdoren si biomarkues."
+  },
+  {
+    "id": "veterineri-iktiopatologji-018",
+    "question": "Në cilën fashë temperature metabolizmi bazal i peshqve është më i lartë?",
+    "answers": [
+      "05 - 10ºC",
+      "10 - 15ºC",
+      "15 - 20ºC",
+      "20 - 25ºC"
+    ],
+    "correct": 3,
+    "explanation": "Peshqit janë poikiloterm: sa më e lartë temperatura e ujit, aq më i lartë metabolizmi bazal dhe kërkesa për oksigjen."
+  },
+  {
+    "id": "veterineri-iktiopatologji-019",
+    "question": "Cila nga mënyrat e vaksinimit të peshqve prodhon mbrojtjen imunitare më të mirë?",
+    "answers": [
+      "Vaksinimi me banjëzim",
+      "Vaksinimi intra-peritoneal",
+      "Vaksinimi me ushqim",
+      "Vaksinim konjuktival"
+    ],
+    "correct": 1,
+    "explanation": "Vaksinimi intraperitoneal jep titër antitrupash më të lartë dhe mbrojtje më të gjatë se banjëzimi apo vaksinimi oral."
+  },
+  {
+    "id": "veterineri-iktiopatologji-020",
+    "question": "Çfarë nënkupton termi “biosiguri” në iktiopatologji?",
+    "answers": [
+      "Tërësinë e masave që garantojnë mosfutjen e infeksionit në fermë",
+      "Tërësia e masave që garantojnë mosfutjen e njerëzve në fermë",
+      "Tërësia e masave që garantojnë mosfutjen e kafshëve në fermë",
+      "Tërësia e masave që garantojnë mosfutjen e shpendëve në fermë"
+    ],
+    "correct": 0,
+    "explanation": "Biosiguria është tërësia e masave organizative dhe teknike që pengojnë futjen dhe përhapjen e agjentëve infektivë në fermë."
+  },
+  {
+    "id": "veterineri-iktiopatologji-021",
+    "question": "Cilin nga elementet kimikë të listuar përdorim si dezinfektant në akuakulturë?",
+    "answers": [
+      "Oksid nitrik",
+      "Sulfur carbonil",
+      "Acid sulfurik",
+      "Formaldehida"
+    ],
+    "correct": 3,
+    "explanation": "Formaldehida (formalina) është dezinfektant dhe antiparazitar i përdorur gjerësisht në akuakulturë për vaskat, pajisjet dhe vezët."
+  },
+  {
+    "id": "veterineri-iktiopatologji-022",
+    "question": "Kundra kujt i përdorim probiotikët në iktiopatologji?",
+    "answers": [
+      "Infeksioneve virale",
+      "Infeksioneve parazitare",
+      "Infeksioneve bakteriale",
+      "Nuk përdoren në iktiopatologji"
+    ],
+    "correct": 2,
+    "explanation": "Probiotikët zënë vendin e baktereve patogjene në zorrë me përjashtim konkurrues dhe prodhim bakteriocinash, pra veprojnë ndaj infeksioneve bakteriale."
+  },
+  {
+    "id": "veterineri-iktiopatologji-023",
+    "question": "Cili nga elementët e poshtëshënuar i përket mbrojtjes specifike?",
+    "answers": [
+      "Limfocitet",
+      "Makrofaget",
+      "Komplementi",
+      "Lizocima"
+    ],
+    "correct": 0,
+    "explanation": "Limfocitet (T dhe B) janë bartësit e imunitetit specifik; makrofaget, komplementi dhe lizocima i përkasin mbrojtjes jospecifike."
+  },
+  {
+    "id": "veterineri-iktiopatologji-024",
+    "question": "Çfarë nënkupton sistemi HACCP për fermat e akuakulturës?",
+    "answers": [
+      "Analiza Rezikut dhe Kontolli i Pikave Kufitare",
+      "Analiza Rezikut dhe Praktikat e Mira të Punës",
+      "Analiza Rezikut dhe Kontrolli i Praktikave të Punës",
+      "Analiza Rezikut dhe Kontolli i Pikave Kritike"
+    ],
+    "correct": 3,
+    "explanation": "HACCP = Analiza e Rrezikut dhe Kontrolli i Pikave Kritike, sistem parandalues për sigurinë ushqimore."
+  },
+  {
+    "id": "veterineri-iktiopatologji-025",
+    "question": "Cili metal i rëndë prodhon keqformime mbas çeljes së vezëve?",
+    "answers": [
+      "Cadmiumi",
+      "Kromi",
+      "Plumbi",
+      "Seleni"
+    ],
+    "correct": 0,
+    "explanation": "Kadmiumi është teratogjen dhe shkakton keqformime të embrionit dhe larvave pas çeljes së vezëve."
+  },
+  {
+    "id": "veterineri-iktiopatologji-026",
+    "question": "Cili nga elementët e listuar shkakton patologjinë e Nefrolithiasis?",
+    "answers": [
+      "Cd",
+      "Cu",
+      "Ca",
+      "Fe"
+    ],
+    "correct": 2,
+    "explanation": "Teprica e kalciumit (bashkë me pH e CO2 të larta) precipiton kripëra kalciumi në tubujt renalë, duke shkaktuar nefrokalcinozë/nefrolitiazë."
+  },
+  {
+    "id": "veterineri-iktiopatologji-027",
+    "question": "Cilin nga elementët e listuar përdorim për neutralizimin e viruseve?",
+    "answers": [
+      "Trikainë",
+      "Formalinë",
+      "Metronidazol",
+      "Eugeol"
+    ],
+    "correct": 1,
+    "explanation": "Formalina denatyron proteinat dhe acidet nukleike, prandaj përdoret për inaktivizimin e viruseve dhe përgatitjen e vaksinave të vrara."
+  },
+  {
+    "id": "veterineri-iktiopatologji-028",
+    "question": "Si e klasifikojmë sëmundjen e Strawberry bazuar shkaktarit të saj?",
+    "answers": [
+      "Idiopatike",
+      "Virale",
+      "Bakteiale",
+      "Parazitare"
+    ],
+    "correct": 0,
+    "explanation": "Sëmundja Strawberry (dermatiti i kuq i troftës) nuk ka një shkaktar të provuar; klasifikohet si idiopatike."
+  },
+  {
+    "id": "veterineri-iktiopatologji-029",
+    "question": "Cila nga sëmundjet e mëposhtëme është e detyrushme të raportohet në OIE?",
+    "answers": [
+      "Sëmundja e Pikave të bardha",
+      "Sëmundja e Saprolenjës",
+      "Sëmundja Strawberry",
+      "Nekroza Hemopoetike Infektive"
+    ],
+    "correct": 3,
+    "explanation": "Nekroza hemopoetike infektive është sëmundje e listuar dhe e detyrueshme për raportim në OIE/WOAH."
+  },
+  {
+    "id": "veterineri-iktiopatologji-030",
+    "question": "Me çfarë shenjash paraqitet sëmundja e Gojës së Kuqe?",
+    "answers": [
+      "Forunkula në sipërfaqjen lëkurore",
+      "Hemorragji në kokë, pendë dhe vrimën anale",
+      "Ulçera në siperfaqjen lëkurore",
+      "Shenja nervore dhe deformim të skeletit"
+    ],
+    "correct": 1,
+    "explanation": "Enteriku i gojës së kuqe (Yersinia ruckeri) jep hemorragji në kokë, në bazën e pendëve, në gojë dhe rreth vrimës anale."
+  },
+  {
+    "id": "veterineri-iktiopatologji-031",
+    "question": "Cili është organi që dëmtohet në sëmundjen e Sestenozës?",
+    "answers": [
+      "Trakti tretës",
+      "Fshikëza notuese",
+      "Velëzat",
+      "Veshkat"
+    ],
+    "correct": 1,
+    "explanation": "Dëmtimi prek fshikëzën notuese, prandaj peshku humbet kontrollin e qëndrimit dhe të notimit."
+  },
+  {
+    "id": "veterineri-iktiopatologji-032",
+    "question": "Cili është shkaku i shfaqjes së sëmundjes së Bulave të gazit?",
+    "answers": [
+      "Mbingopje e ujit me gaze",
+      "Pamjaftushmëri gazesh në ujë",
+      "Shkaktar bakterial",
+      "Shkaktar viral"
+    ],
+    "correct": 0,
+    "explanation": "Mbingopja e ujit me gaze (supersaturimi) shkakton çlirimin e flluskave të gazit në inde dhe enë gjaku - sëmundja e bulave të gazit."
+  },
+  {
+    "id": "veterineri-iktiopatologji-033",
+    "question": "Çfarë shkakton te peshqit pamjaftushmëria e aminoacideve në rracionet ushqimore?",
+    "answers": [
+      "Verbime",
+      "Vonesa në rritje",
+      "Diare",
+      "Shenja nervore"
+    ],
+    "correct": 1,
+    "explanation": "Aminoacidet esenciale janë lëndë ndërtuese e proteinave; mungesa e tyre shfaqet para së gjithash me vonesë të rritjes dhe konversion të dobët ushqimor."
+  },
+  {
+    "id": "veterineri-iktiopatologji-034",
+    "question": "Çfarë shkakton te peshqit mungesa e Triptofanit në rracionet ushqimore?",
+    "answers": [
+      "Skoliozë të kolonës vertebrale",
+      "Verbime",
+      "Kostipacione",
+      "Shenja nervore"
+    ],
+    "correct": 0,
+    "explanation": "Mungesa e triptofanit te salmonidet shkakton skoliozë dhe lordozë të kolonës vertebrale."
+  },
+  {
+    "id": "veterineri-iktiopatologji-035",
+    "question": "Cilat janë shenjat që paraqesin peshqit nga Degjenerimi yndyror i mëlçisë?",
+    "answers": [
+      "Shenja nervore dhe notim spiralor",
+      "Veshka të rrumbullakosura",
+      "Stomak dhe zorrë të tejmbushura me ushqim",
+      "Anemi dhe zemër të rrumbullakosur ngjyrë bronxi"
+    ],
+    "correct": 3,
+    "explanation": "Degjenerimi yndyror i mëlçisë shfaqet me anemi, mëlçi të zbehtë-të verdhë dhe zemër të rrumbullakosur me ngjyrë bronzi."
+  },
+  {
+    "id": "veterineri-iktiopatologji-036",
+    "question": "Cila është pasojë e semundjes së Gushës endemike?",
+    "answers": [
+      "Defiçensa të acideve yndyrore në organizëm",
+      "Sufiçensa të vitaminave në organizëm",
+      "Defiçensa të mineraleve në organizëm",
+      "Sufiçensa të mineraleve në organizëm"
+    ],
+    "correct": 2,
+    "explanation": "Gusha endemike shkaktohet nga mungesa e jodit, pra nga deficiti i mineraleve në ujë dhe në racion."
+  },
+  {
+    "id": "veterineri-iktiopatologji-037",
+    "question": "Cili është myku i listuar me poshtë që prodhon aflatoksinën?",
+    "answers": [
+      "Saprolegnia eccentrica",
+      "Aspergilus flavus",
+      "Ichthyophonus hoferi",
+      "Flavobacterium columnare"
+    ],
+    "correct": 1,
+    "explanation": "Aspergillus flavus prodhon aflatoksinat, hepatotoksike dhe kancerogjene, që kontaminojnë ushqimin e peshqve."
+  },
+  {
+    "id": "veterineri-iktiopatologji-038",
+    "question": "Cila është baza e të ushqyerit që nxit shfaqjen e sëmundjes Sekoke?",
+    "answers": [
+      "Tuli i kristalinës së krimbave të mëndafshit",
+      "Tuli i kristalinës së kërmijve të tokës",
+      "Tuli i kristalinës së krimbave të tokës",
+      "Tuli i molusqeve bivalvë"
+    ],
+    "correct": 0,
+    "explanation": "Sëmundja Sekoke e krapit lidhet me të ushqyerit me pupa (krizalide) të krimbave të mëndafshit, të pasura me yndyrna të oksiduara."
+  },
+  {
+    "id": "veterineri-iktiopatologji-039",
+    "question": "Myxobolus cerebralis në peshq ka tropizëm për:",
+    "answers": [
+      "Velëzat",
+      "Traktin tretës",
+      "Sistemin nervor",
+      "Kavitetin celomik"
+    ],
+    "correct": 2,
+    "explanation": "Myxobolus cerebralis prek kërcin kraniovertebral dhe strukturat nervore përreth, prandaj shfaqet notim spiralor."
+  },
+  {
+    "id": "veterineri-iktiopatologji-040",
+    "question": "Biotoksina që shkakton Helmimin diarretik nga midhjet prodhohet nga:",
+    "answers": [
+      "Bakter",
+      "Virus",
+      "Myqe",
+      "Alga"
+    ],
+    "correct": 3,
+    "explanation": "Toksina diarretike e midhjeve (DSP, acidi okadaik) prodhohet nga dinoflagjelatët, pra nga algat që midhjet filtrojnë."
+  },
+  {
+    "id": "veterineri-iktiopatologji-041",
+    "question": "Cila nga sëmundjet e mëposhme është zoonotike?",
+    "answers": [
+      "Forunkuloza",
+      "Vibriozat",
+      "Goja e kuqe",
+      "Streptokokozat"
+    ],
+    "correct": 3,
+    "explanation": "Streptococcus iniae mund të infektojë njeriun (celulit, endokardit, meningit), sidomos gjatë manipulimit të peshqve - sëmundje zoonotike."
+  },
+  {
+    "id": "veterineri-iktiopatologji-042",
+    "question": "Cili është shkaktari i sëmundjes së Gojës së kuqe?",
+    "answers": [
+      "Vibrio parahaemolyticus",
+      "Yersinia ruckeri",
+      "Haemophilus influenzae",
+      "Staphylococcus epidermidis"
+    ],
+    "correct": 1,
+    "explanation": "Yersinia ruckeri është shkaktari i enterikut të gojës së kuqe te salmonidet."
+  },
+  {
+    "id": "veterineri-iktiopatologji-043",
+    "question": "Cili është shkaktari i sëmundjes së forunkulozës në peshq?",
+    "answers": [
+      "Vibrio anguillarum",
+      "Yersinia ruckeri",
+      "Streptococcus inieae",
+      "Aeromonas salmonicida"
+    ],
+    "correct": 3,
+    "explanation": "Aeromonas salmonicida subsp. salmonicida shkakton forunkulozën e salmonideve."
+  },
+  {
+    "id": "veterineri-iktiopatologji-044",
+    "question": "Paraziti Diphyllobothrium latum në peshq ka tropizëm për:",
+    "answers": [
+      "Velëza",
+      "Sistemin nervor",
+      "Traktin tretës",
+      "Sipërfaqjen lëkurore"
+    ],
+    "correct": 2,
+    "explanation": "Në peshkun bujtës i ndërmjetëm, plerocerkoidi i Diphyllobothrium latum vendoset në organet e brendshme dhe traktin tretës."
+  },
+  {
+    "id": "veterineri-iktiopatologji-045",
+    "question": "Shkaktari i Nekrozës hemopoetike infektive i përket familjes:",
+    "answers": [
+      "Rhabdoviridae",
+      "Hepadnaviridae",
+      "Spiraviridae",
+      "Ascoviridae"
+    ],
+    "correct": 0,
+    "explanation": "Virusi i nekrozës hemopoetike infektive është rabdovirus (gjinia Novirhabdovirus, familja Rhabdoviridae)."
+  },
+  {
+    "id": "veterineri-iktiopatologji-046",
+    "question": "Renibacterium salmoninarum ka tropizëm në peshq për:",
+    "answers": [
+      "Veshkën e përparme",
+      "Veshkën e pasme",
+      "Fshikëzën notuese",
+      "Mëlçinë"
+    ],
+    "correct": 0,
+    "explanation": "Renibacterium salmoninarum shkakton sëmundjen bakteriale të veshkës, me tropizëm të theksuar për veshkën e përparme hematopoetike."
+  },
+  {
+    "id": "veterineri-iktiopatologji-047",
+    "question": "Sëmundja e Forunkulozës paraqitet me:",
+    "answers": [
+      "Dëmtime të lëkurës",
+      "Hemorragji në velëza",
+      "Shenja nervore",
+      "Deformim të skeletit"
+    ],
+    "correct": 0,
+    "explanation": "Forunkuloza shfaqet me nyje të buta, abscese dhe ulçera në muskulaturë dhe lëkurë, që çahen e rrjedhin."
+  },
+  {
+    "id": "veterineri-iktiopatologji-048",
+    "question": "Cili nga speciet e gjinisë Anisakis, përbën rëndësi për shëndetin publik?",
+    "answers": [
+      "A. pegreffii",
+      "A. Schupakovi",
+      "A. typical",
+      "A. Simplex"
+    ],
+    "correct": 3,
+    "explanation": "Anisakis simplex është shkaktari kryesor i anisakiazës te njeriu pas konsumit të peshkut të papjekur mirë."
+  },
+  {
+    "id": "veterineri-iktiopatologji-049",
+    "question": "Për trajtimin kundra Dactylogyrus përdorim:",
+    "answers": [
+      "Deksametazon",
+      "Solucion Jodi",
+      "Oksitetraciklinë",
+      "Metronidazol"
+    ],
+    "correct": 1,
+    "explanation": "Solucionet e jodit përdoren si banjë dezinfektuese kundër monogjenëve të velëzave si Dactylogyrus."
+  },
+  {
+    "id": "veterineri-iktiopatologji-050",
+    "question": "Diphyllobothrium latum shkakton në organizmin e peshkut mungesë të:",
+    "answers": [
+      "Vitaminës C",
+      "Vitaminës B 12",
+      "Vitaminës E",
+      "Vitaminës K"
+    ],
+    "correct": 1,
+    "explanation": "Diphyllobothrium latum thith vitaminën B12 nga zorra e bujtësit, duke shkaktuar deficit të saj dhe anemi megaloblastike."
+  },
+  {
+    "id": "veterineri-iktiopatologji-051",
+    "question": "Anisakis simplex në peshq ka tropizëm për:",
+    "answers": [
+      "Velëzat",
+      "Sistemin nervor",
+      "Traktin tretës",
+      "Sipërfaqjen lëkurore"
+    ],
+    "correct": 2,
+    "explanation": "Larvat L3 të Anisakis simplex vendosen në kavitetin visceral dhe traktin tretës të peshkut, prej ku migrojnë në muskulaturë pas ngordhjes."
+  },
+  {
+    "id": "veterineri-iktiopatologji-052",
+    "question": "Cili është shkaktari i Sëmundjes së pikave të bardha",
+    "answers": [
+      "Ichthyophthirius multifiliis",
+      "Aeromonas salmonicida",
+      "Ergasilus sieboldi",
+      "Flavobacterium columnare"
+    ],
+    "correct": 0,
+    "explanation": "Ichthyophthirius multifiliis është ciliati që shkakton sëmundjen e pikave të bardha (Ich)."
+  },
+  {
+    "id": "veterineri-iktiopatologji-053",
+    "question": "Gyrodactylus sp. janë parazitë që vendosen në:",
+    "answers": [
+      "Aparatin tretës",
+      "Intesticium",
+      "Lëkurë",
+      "Fshikëza notuese"
+    ],
+    "correct": 2,
+    "explanation": "Gyrodactylus sp. është monogjen i lëkurës dhe pendëve, vivipar, ndryshe nga Dactylogyrus që parazit velëzat."
+  },
+  {
+    "id": "veterineri-iktiopatologji-054",
+    "question": "Dactylogyridët janë parazitë që vendosen në:",
+    "answers": [
+      "Aparatin tretës",
+      "Intesticium",
+      "Lëkurë",
+      "Velëza"
+    ],
+    "correct": 3,
+    "explanation": "Dactylogyrus sp. është monogjen i velëzave, me katër njolla sysh dhe vezë që lëshohen në ujë."
+  },
+  {
+    "id": "veterineri-iktiopatologji-055",
+    "question": "Cili është faktori që ndikon në shfaqjen e Ichthyophthirius multifiliis?",
+    "answers": [
+      "Mbingopja e ujit me gaze",
+      "Temperatura e lartë e ujit",
+      "Temperatura e ulët e ujit",
+      "Ulja imunitare e peshqve"
+    ],
+    "correct": 3,
+    "explanation": "Shpërthimi i Ich-ut ndodh kur mbrojtja imunitare e peshqve bie nga stresi, dendësia e lartë dhe cilësia e dobët e ujit."
+  },
+  {
+    "id": "veterineri-iktiopatologji-056",
+    "question": "Sa është numri i gremçave në diskun fiksues të Gyrodactylus sp.?",
+    "answers": [
+      "8 gremça",
+      "14 gremça",
+      "16 gremça",
+      "18 gremça"
+    ],
+    "correct": 2,
+    "explanation": "Disku fiksues (opisthaptori) i Gyrodactylus ka 16 gremça margjinale, përveç dy ankerave qendrorë."
+  },
+  {
+    "id": "veterineri-iktiopatologji-057",
+    "question": "Cili nga parazitët e listuar shkakton sëmundje zoonotike?",
+    "answers": [
+      "Ergasilus sieboldi",
+      "Diphyllobothrium latum",
+      "Ichthyophthirius multifiliis",
+      "Myxobolus cerebralis"
+    ],
+    "correct": 1,
+    "explanation": "Diphyllobothrium latum transmetohet te njeriu me peshkun e papërpunuar dhe shkakton difilobotriazën - sëmundje zoonotike."
+  },
+  {
+    "id": "veterineri-iktiopatologji-058",
+    "question": "Sa është numri përgjithshëm i gremçave fiksues të Trichodina sp.?",
+    "answers": [
+      "6 deri në 12",
+      "14 deri në 22",
+      "24 deri në 27",
+      "28 deri në 32"
+    ],
+    "correct": 2,
+    "explanation": "Trichodina ka unazën e dhëmbëzuar (denticles) me rreth 24-27 elemente fiksues, që përdoret për identifikimin e specieve."
+  },
+  {
+    "id": "veterineri-iktiopatologji-059",
+    "question": "Myxobolus cerebralis është përgjegjës për:",
+    "answers": [
+      "Hemoragji petekiale në fshikëzën notuese",
+      "Notim spiralor dhe deformim të kolonës vertebrale",
+      "Hemoragji petekiale në pendën kaudale",
+      "Plagë në velëza dhe vrimën anale"
+    ],
+    "correct": 1,
+    "explanation": "Myxobolus cerebralis shkakton sëmundjen e rrotullimit: notim spiralor, deformim të kolonës vertebrale dhe nxirje të bishtit."
+  },
+  {
+    "id": "veterineri-iktiopatologji-060",
+    "question": "Shkaktari i Viremisë pranverore të krapit i përket familjes:",
+    "answers": [
+      "Rhabdoviridae",
+      "Ascoviridae",
+      "Spiraviridae",
+      "Coronaviridae"
+    ],
+    "correct": 0,
+    "explanation": "Virusi i viremisë pranverore të krapit (SVCV) i përket familjes Rhabdoviridae, gjinia Sprivivirus."
+  }
+]

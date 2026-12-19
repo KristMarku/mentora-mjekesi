@@ -1,0 +1,902 @@
+[
+  {
+    "id": "veterineri-semundjet-e-shpendeve-001",
+    "question": "Vezët luajnë një rol shumë të rëndësishem në transmetimin e sëmundjes së:",
+    "answers": [
+      "Rakitit",
+      "Gutës",
+      "Koksidiozës",
+      "Salmonelozës"
+    ],
+    "correct": 3,
+    "explanation": "Salmonelat kalojnë transovarialisht në vezë dhe infektojnë embrionin, prandaj veza është rruga kryesore e transmetimit vertikal."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-002",
+    "question": "Salmoneloza është sëmundje që prek në shpendë:",
+    "answers": [
+      "Aparatin tretës",
+      "Aparatin respirator",
+      "Veshkat",
+      "Lëkurën"
+    ],
+    "correct": 0,
+    "explanation": "Salmoneloza e shpendëve shfaqet si enterit, me diarre të bardhë dhe lezione në traktin tretës."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-003",
+    "question": "Gripi i shpendëve është një sëmundje virusale e cila ka përhapje:",
+    "answers": [
+      "Ballkanike",
+      "Europiane",
+      "Pandemike",
+      "Aziatike"
+    ],
+    "correct": 2,
+    "explanation": "Gripi i shpendëve ka përhapje pandemike: shpendët migratorë e bartin virusin mes kontinenteve."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-004",
+    "question": "Tuberkulozi në shpendë është një sëmundje bakteriale e karakterizuar nga formimi i tuberkulave në:",
+    "answers": [
+      "Mushkëri",
+      "Aparatin tretës",
+      "Sistemin nervor",
+      "Enët e gjakut"
+    ],
+    "correct": 1,
+    "explanation": "Tuberkulozi aviar jep tuberkula kryesisht në zorrë, mëlçi dhe shpretkë, sepse infeksioni merret me rrugë oro-fekale."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-005",
+    "question": "Rakiti në shpendë shkaktohet nga:",
+    "answers": [
+      "Mungesa e vitaminës D3",
+      "Mungesa e karbohidrateve",
+      "Mungesa e proteinave",
+      "Mungesa e vitaminës B6"
+    ],
+    "correct": 0,
+    "explanation": "Mungesa e vitaminës D3 pengon thithjen e kalciumit dhe fosforit, duke shkaktuar mosmineralizim të kockave - rakitin."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-006",
+    "question": "Salmoneloza në shpendë konsiderohen si sëmundje:",
+    "answers": [
+      "Më e shpeshtë në shpendë",
+      "Të shfaqura rrallë në tufat e shpendëve",
+      "Që prekin vetëm shpendët e egër",
+      "Që prekin vetëm pëllumbat"
+    ],
+    "correct": 0,
+    "explanation": "Salmoneloza është infeksioni bakterial më i shpeshtë në tufat e shpendëve dhe shkaku kryesor i humbjeve ekonomike e i zoonozave alimentare."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-007",
+    "question": "Kolera e shpendëve është një sëmundje e shpendëve e cila shkaktohet nga:",
+    "answers": [
+      "Escherichia coli",
+      "Pasteurella multocida",
+      "Mykotoksinat",
+      "Coronavirusët"
+    ],
+    "correct": 1,
+    "explanation": "Kolera e shpendëve shkaktohet nga Pasteurella multocida."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-008",
+    "question": "Faktorët predispozues të shfaqjes së sindromit të të gutës janë:",
+    "answers": [
+      "Ushqimet me vlera të larta proteinike që rrisin sasinë e acidit urik në organizëm",
+      "Kontakti me shpendët e egër dhe migratorë",
+      "Mbajtja e shpendeve në fermat miks së bashku me të imta e derra",
+      "Ndricimi i shtuar artificial i mjediseve të kapanoneve"
+    ],
+    "correct": 0,
+    "explanation": "Racionet me përmbajtje shumë të lartë proteinike rrisin prodhimin e acidit urik, i cili precipiton si urate - sindroma e gutës."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-009",
+    "question": "Cila është rruga kryesore e përhapjes së Mykotoksikozave:",
+    "answers": [
+      "Nëpërmjet ushqimeve të kontaminuara",
+      "Nëpërmjet rrugës vertikale nga tufat prinderore",
+      "Nëpërmjet rrugëve inhalatore",
+      "Nëpërmjet insektëve dhe hematofagëve"
+    ],
+    "correct": 0,
+    "explanation": "Mykotoksinat formohen në drithërat e magazinuara keq dhe hyjnë te shpendët me ushqimin e kontaminuar."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-010",
+    "question": "Sëmundja e Marekut në shpendë parandalohet nëpërmjet administrimit të:",
+    "answers": [
+      "Antibiotikëve",
+      "Antiparazitarëve",
+      "Vaksinës",
+      "Antimykotikëve"
+    ],
+    "correct": 2,
+    "explanation": "Sëmundja e Marekut parandalohet vetëm me vaksinim, të kryer në çerdhe ose in ovo."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-011",
+    "question": "Mykotoksikonat në ushqimin e shpendëve prodhohen nga prania në të e:",
+    "answers": [
+      "Bakterieve",
+      "Parazitëve",
+      "Myqeve",
+      "Viruseve"
+    ],
+    "correct": 2,
+    "explanation": "Mykotoksinat janë metabolitë toksikë të myqeve (Aspergillus, Fusarium, Penicillium) që zhvillohen në ushqim."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-012",
+    "question": "Eritemat lëkurore në rajonin e gjoksit dhe kofsheve të shpendëve për prodhimtari mishi, janë karakteristikë klinike e:",
+    "answers": [
+      "Koksidiozave në shpendë",
+      "Erisipelozës në shpendë",
+      "Kandidozës në shpendë",
+      "Salomonelozës në shpendë"
+    ],
+    "correct": 1,
+    "explanation": "Eritemat romboidale në gjoks e kofshë te shpendët e mishit janë shenjë e erizipelozës nga Erysipelothrix rhusiopathiae."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-013",
+    "question": "Ornitoza e shpendëve është një sëmundje bakteriale e cila prek rrugët:",
+    "answers": [
+      "Respiratore",
+      "Tretëse",
+      "Nervore",
+      "Renale"
+    ],
+    "correct": 0,
+    "explanation": "Ornitoza (klamidioza) shfaqet me konjuktivit, sinuzit dhe aerosakulit, pra me prekje të rrugëve respiratore."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-014",
+    "question": "Parandalimi i lisë së shpendëve kryhet me anë të administrimit të:",
+    "answers": [
+      "Antibiotikëve",
+      "Vitaminave",
+      "Antiparazitarëve",
+      "Vaksinimit me gërvishtje alare"
+    ],
+    "correct": 3,
+    "explanation": "Vaksina e lisë së shpendëve aplikohet me gërvishtje në membranën alare, ku shfaqja e papulës dëshmon kapjen e vaksinës."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-015",
+    "question": "Influenca aviare është sëmundje pandemike në shpendë e cila shkaktohet nga:",
+    "answers": [
+      "Virus",
+      "Bakter",
+      "Parazit",
+      "Myk"
+    ],
+    "correct": 0,
+    "explanation": "Influenca aviare shkaktohet nga virusi i influencës A, i familjes Orthomyxoviridae."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-016",
+    "question": "Leukoza e shpendëve është një sëmundje virusale e shpendit e cila shkakton:",
+    "answers": [
+      "Dëmtime të lehta në shikim",
+      "Tumore në shumë inde dhe organe",
+      "Rënie të puplave",
+      "Moskockëzim të sistemit kockor"
+    ],
+    "correct": 1,
+    "explanation": "Leukoza limfoide aviare shkakton tumore limfoide në mëlçi, shpretkë, bursë dhe organe të tjera."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-017",
+    "question": "Sëmundja e Marekut, është sëmundje virusale e cila shkakton:",
+    "answers": [
+      "Formimin e ulcerave në lëkurë",
+      "Formimin e krusteve në lëkurë",
+      "Depozitimin e acidit urik në arikulacione",
+      "Demielinizim të nervave periferikë"
+    ],
+    "correct": 3,
+    "explanation": "Virusi i Marekut infiltron nervat periferikë me limfocite dhe shkakton demielinizim, prandaj shfaqen paraliza asimetrike."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-018",
+    "question": "Gripi i shpendëve është një sëmundje virusale pandemike e cila:",
+    "answers": [
+      "Shkakton ngordhje të shpejta në shpendë",
+      "Ka dekurs kronik në shpendë",
+      "Ka ndjeshmëri dhe sëmundshmëri të ulët në shpendë",
+      "Ka rezistencë dhe nuk ka klinikë në shpendë"
+    ],
+    "correct": 0,
+    "explanation": "Format shumë patogjene të gripit japin ngordhje masive dhe të papritura, shpesh pa shenja paraprake klinike."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-019",
+    "question": "Bronkiti infektiv në shpendë shkaktohet nga:",
+    "answers": [
+      "Herpesvirusët",
+      "Salmonellat",
+      "Eimeriet",
+      "Coronavirusët"
+    ],
+    "correct": 3,
+    "explanation": "Bronkiti infektiv i shpendëve shkaktohet nga një koronavirus aviar."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-020",
+    "question": "Nga cila gjini bakteriale shkaktohet sëmundja e Tifos në shpendë:",
+    "answers": [
+      "Salmonella",
+      "Eimeria",
+      "Mycoplasma",
+      "Erisipela"
+    ],
+    "correct": 0,
+    "explanation": "Tifoja e shpendëve shkaktohet nga Salmonella gallinarum."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-021",
+    "question": "Mykoplazkoza është një sëmundje bakteriale e shpendëve, klinika e së cilës karakterizohet nga shenja të:",
+    "answers": [
+      "Aparatit respirator",
+      "Aparatit tretës",
+      "Mbulesës lëkurore",
+      "Sistemit nervor"
+    ],
+    "correct": 0,
+    "explanation": "Mykoplazmoza aviare (Mycoplasma gallisepticum) jep sinuzit, aerosakulit dhe rale respiratore."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-022",
+    "question": "Lija e shpendëve është një sëmundje virusale e shpendëve, e cila karakterizohet nga dy forma:",
+    "answers": [
+      "Lëkurore dhe respiratore",
+      "Lëkurore dhe difterike",
+      "Respiratore dhe difterike",
+      "Respiratore dhe nervore"
+    ],
+    "correct": 1,
+    "explanation": "Lija e shpendëve shfaqet në formën lëkurore (nodula në kreshtë e lafshë) dhe në formën difterike (pseudomembrana në gojë e laring)."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-023",
+    "question": "Guta në shpendë është një sindrom, i cili shfaqet në dy forma:",
+    "answers": [
+      "Lëkurore dhe nervore",
+      "Nervore dhe viscerale",
+      "Artikulare dhe viscerale",
+      "Lëkurore dhe viscerale"
+    ],
+    "correct": 2,
+    "explanation": "Guta shfaqet në formën artikulare (urate në artikulacione) dhe viscerale (urate mbi serozat e organeve)."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-024",
+    "question": "Kampilobakterioza në shpendë është sëmundje e aparatit:",
+    "answers": [
+      "Respirator",
+      "Nervor",
+      "Lëkuror",
+      "Tretës"
+    ],
+    "correct": 3,
+    "explanation": "Campylobacter jejuni koloniz on cekumin dhe zorrët e shpendëve, pa shenja të rënda klinike, por me rëndësi zoonotike."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-025",
+    "question": "Klamidioza në shpendë quhet ndryshe edhe si:",
+    "answers": [
+      "Ethja e papagallit",
+      "Diareja e bardhë bacilare",
+      "Kolera e shpendëve",
+      "Tifo e shpendëve"
+    ],
+    "correct": 0,
+    "explanation": "Klamidioza e shpendëve njihet si psitakozë ose \"ethja e papagallit\"."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-026",
+    "question": "Gripi i shpendëve, është një sëmundje virusale e cila:",
+    "answers": [
+      "Prek të gjitha speciet e shpendëve",
+      "Prek vetëm shpendët migratorë",
+      "Prek vetëm shpendët shtëpiakë",
+      "Prek vetëm pëllumbat"
+    ],
+    "correct": 0,
+    "explanation": "Virusi i influencës aviare prek të gjitha speciet e shpendëve, shtëpiake dhe të egra, me ndjeshmëri të ndryshme."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-027",
+    "question": "Guta artikulare në shpendë shfaqet klinikisht:",
+    "answers": [
+      "Në artikulacionet e gjymtyrëve të poshtme",
+      "Artikulacionet e gjymtyrëve të sipërme",
+      "Sinuset dhe septumet nazale",
+      "Në qeskat ajrore torakale"
+    ],
+    "correct": 0,
+    "explanation": "Guta artikulare shfaqet me fryrje dhe çalim në artikulacionet e gjymtyrëve të poshtme, ku depozitohen uratet."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-028",
+    "question": "Guta artikulare në shpendë është një sindromë e shkaktuar nga:",
+    "answers": [
+      "Prodhimi i mukusit në sinuse",
+      "Depozitimi i urateve në artikulacione",
+      "Tharja e lëngut sinovial të artikulacioneve",
+      "Formimi i abseseve në gjymtyrët e poshtëme"
+    ],
+    "correct": 1,
+    "explanation": "Guta artikulare lind nga depozitimi i kristaleve të urateve të natriumit në kavitetin artikular dhe në tendinet përreth."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-029",
+    "question": "Kandidoza në shpendë është një sëmundje mykotike, kontrolli medikamentoz i së cilës bëhet me administrimin per os të:",
+    "answers": [
+      "Nystatinës",
+      "Tylosinës",
+      "Streptomicinës",
+      "Eritromicinës"
+    ],
+    "correct": 0,
+    "explanation": "Nistatina është antifungali polienik që nuk thithet nga zorra, prandaj jepet per os dhe vepron lokalisht ndaj Candida albicans."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-030",
+    "question": "Rakiti në shpendë karakterizohet nga një mungesë mineralizimi e kockave dhe klinikisht prek:",
+    "answers": [
+      "Artikulacionet e sipërme",
+      "Artikulacionet e poshtëme",
+      "Sinuset nazale dhe frontale",
+      "Septumin dhe turbinat nazale"
+    ],
+    "correct": 1,
+    "explanation": "Rakiti prek artikulacionet e gjymtyrëve të poshtme, me fryrje të kondroepifizave dhe deformim të kockave të gjata."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-031",
+    "question": "Tuberkulozi në shpendë parandalohet nëpërmjet:",
+    "answers": [
+      "Trajtimit me antibiotikë",
+      "Vaksinimit të shpendëve",
+      "Trajtimit me antiparazitare",
+      "Eleminimit të shpendëve"
+    ],
+    "correct": 3,
+    "explanation": "Për tuberkulozin aviar nuk ka vaksinë as trajtim; masa e vetme efektive është eliminimi i tufës së prekur dhe dezinfektimi."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-032",
+    "question": "Tuberkulozi është sëmundje e shpendëve e:",
+    "answers": [
+      "Ditëve të para të jetës",
+      "Moshave të avancuara",
+      "Javëve të para të jetës",
+      "Moshave të reja"
+    ],
+    "correct": 1,
+    "explanation": "Tuberkulozi aviar zhvillohet ngadalë dhe shfaqet klinikisht te shpendët e moshuar, të mbajtur për vite në të njëjtin mjedis."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-033",
+    "question": "Koriza infektive e shpendëve është një sëmundje me klinikë të shfaqur në:",
+    "answers": [
+      "Rrugët e sipërme të frymëmarrjes",
+      "Rrugët e poshtëme të frymëmarrjes",
+      "Në artikulacionet e gjymtyrëve të poshtme",
+      "Në lëkurën e e zonave të papupëlzuara (të zhveshura )"
+    ],
+    "correct": 0,
+    "explanation": "Koriza infektive (Avibacterium paragallinarum) jep rrjedhje nga hunda, fryrje të sinuseve dhe të fytyrës - rrugët e sipërme respiratore."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-034",
+    "question": "Parandalimi i shfaqjes së Mykotoksikozave në shpendë kryhet nëpermjet magazinimit të kokrrave të drithrave të:",
+    "answers": [
+      "Pabluara dhe të ruajtura në mjedise të thata",
+      "Ruajtura në mjedise të lagështa",
+      "Bluara",
+      "Përziera me antibiotikë"
+    ],
+    "correct": 0,
+    "explanation": "Drithërat ruhen të pabluara dhe në mjedise të thata e të ajrosura, sepse lagështia dhe bluarja nxisin zhvillimin e myqeve."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-035",
+    "question": "Sëmundja e Pseudopestit në shpendë parandalohet nëpermjet administrimit të:",
+    "answers": [
+      "Antibiotikëve",
+      "Vaksinës",
+      "Antiparazitarëve",
+      "Antimykotikëve"
+    ],
+    "correct": 1,
+    "explanation": "Pseudopesti (sëmundja e Newcastle-it) parandalohet vetëm me vaksinim sistematik të tufave."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-036",
+    "question": "Parandalimi i sëmundjes së Marekut, në shpendë, bëhet nëpermjet administrimit të:",
+    "answers": [
+      "Antibiotikëve",
+      "Antiparazitarëve",
+      "Vaksninës",
+      "Antiparazitarëve"
+    ],
+    "correct": 2,
+    "explanation": "Mbrojtja ndaj Marekut arrihet me vaksinim; antibiotikët dhe antiparazitarët nuk kanë efekt ndaj herpesvirusit."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-037",
+    "question": "Diarrjea e bardhë bacilare në shpendë, është pjesë e klinikës së:",
+    "answers": [
+      "Bronkitit infektiv",
+      "Kolibacilozës",
+      "Salmonelozës",
+      "Gutës"
+    ],
+    "correct": 2,
+    "explanation": "Diarreja e bardhë bacilare (pulloroza) është shfaqja klinike e Salmonella pullorum te zogjtë e vegjël."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-038",
+    "question": "Përvec aparatit respirator Mykoplazmozat në shpendë prekin edhe:",
+    "answers": [
+      "Lëkurën",
+      "Sinusët",
+      "Zemrën",
+      "Trurin"
+    ],
+    "correct": 1,
+    "explanation": "Mycoplasma gallisepticum prek edhe sinuset infraorbitale, duke dhënë sinuzit me fryrje të fytyrës, sidomos te gjeli i detit."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-039",
+    "question": "Omfalitet në zogjtë e moshave të reja janë klinikë e:",
+    "answers": [
+      "Kolibacilozës në shpendë",
+      "Koksidiozës në shpendë",
+      "Kandidozës në shpendë",
+      "Mykotoksikozës në shpendë"
+    ],
+    "correct": 0,
+    "explanation": "Omfaliti (\"barku i butë\") te zogjtë e sapoçelur shkaktohet nga infeksioni i mbetjeve të kërthizës me E. coli."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-040",
+    "question": "Kolibacilozat në shpendë janë sëmundje septicemike të cilat prekin:",
+    "answers": [
+      "Vetëm aparatin tretës të shpendëve",
+      "Inde dhe organe ekstrainstinale të shpendëve",
+      "Vetëm aparatin respirator të shpendëve",
+      "Vetëm aparatin nervor të shpendëve"
+    ],
+    "correct": 1,
+    "explanation": "Kolibaciloza aviare është septicemi: prek perikardin, mëlçinë, qeskat ajrore dhe artikulacionet, pra inde ekstraintestinale."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-041",
+    "question": "Laringotrakeiti ndryshe nga Bronkiti infektiv, në shpendë prek më shumë:",
+    "answers": [
+      "Pulat për prodhim vezësh",
+      "Gjelin e detit",
+      "Papagajtë",
+      "Rosat e patat"
+    ],
+    "correct": 0,
+    "explanation": "Laringotrakeiti infektiv prek kryesisht pulat e prodhimit të vezëve në moshë të rritur, me dispne dhe pështymë me gjak."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-042",
+    "question": "Mykoplazmozat në shpendë transmetohen me anë të:",
+    "answers": [
+      "Rrugës oro-fekalore",
+      "Artropodëve",
+      "Kanibalizmit",
+      "Rrugëve inhalatore"
+    ],
+    "correct": 3,
+    "explanation": "Përveç transmetimit vertikal, mykoplazmat përhapen horizontalisht me aerosol dhe pika pështyme në rrugë inhalatore."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-043",
+    "question": "Klamidioza është një sëmundje bakteriale e cila përhapet me anë të:",
+    "answers": [
+      "Krusteve lëkurore",
+      "Rrugëve inhalatore",
+      "Rrugëve oro-fekalore",
+      "Rrugës vertikale"
+    ],
+    "correct": 1,
+    "explanation": "Chlamydia psittaci hyn me inhalimin e pluhurit të kontaminuar nga feçet dhe sekrecionet e thara."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-044",
+    "question": "Sindromi i rënies së prodhimtarisë së vezëve është një sëmundje virusale e cila shkakton:",
+    "answers": [
+      "Ndërprerjen e prodhimtarisë së vezëve",
+      "Absese në aparatin riprodhues",
+      "Pjellje të brendëshme",
+      "Pjelljen e hershme të vezëve"
+    ],
+    "correct": 0,
+    "explanation": "Sindromi i rënies së prodhimit (EDS-76) shkakton rënie të papritur të prodhimtarisë dhe vezë me lëvozhgë të hollë ose pa të."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-045",
+    "question": "Kandidoza është një sëmundje mykotike e cila në shpendë shkakton:",
+    "answers": [
+      "Formimin e pseudomembranave në aparatin tretës",
+      "Formimin e abseseve në aparatin respirator",
+      "Trashje të qeskave ajrore torakale",
+      "Lezione lëkurore në formën e krusteve"
+    ],
+    "correct": 0,
+    "explanation": "Candida albicans formon pseudomembrana të bardha me pamje peshqiri në goje dhe sidomos në lavjerrës (ingluvies)."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-046",
+    "question": "Histomonoza në shpendë, është një sëmundje:",
+    "answers": [
+      "Virusale, që prek aparatin respirator",
+      "Virusale, që prek shikimin",
+      "Parazitare, që prek aparatin tretës",
+      "Parazitare, që prek sistemin nervor"
+    ],
+    "correct": 2,
+    "explanation": "Histomonoza (\"koka e zezë\") shkaktohet nga protozoari Histomonas meleagridis, që prek cekumin dhe mëlçinë."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-047",
+    "question": "Zbutja e lëvozhgës së vezëve, vezët asimetrike si dhe përmbajtje e ujshme e albuminës vërehet gjatë sëmundjes së shpendëve me:",
+    "answers": [
+      "Koksidiozë",
+      "Tuberkuloz",
+      "Bronkit infektiv",
+      "Linë e shpendëve"
+    ],
+    "correct": 2,
+    "explanation": "Bronkiti infektiv dëmton oviduktin dhe jep vezë me lëvozhgë të butë, asimetrike dhe albuminë të ujshme."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-048",
+    "question": "Erisipeloza shfaqet në tufat e shpendëve të cilat mbahen:",
+    "answers": [
+      "Së bashku me të imtat e derrat",
+      "Në kafaze bashkë me pëllumbat",
+      "Në mjedise me lageshtirë",
+      "Në mjedise të ftohta dhe me korrente ajri"
+    ],
+    "correct": 0,
+    "explanation": "Erysipelothrix rhusiopathiae ruhet në tokë dhe te derrat e të imtat; shpendët preken kur mbahen së bashku me to."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-049",
+    "question": "Sindromi i malabsorbimit është një patologji e shpendëve e cila shoqëron rritjen dhe ciklet e mbarështimit të:",
+    "answers": [
+      "Pulave për prodhimtari vezësh",
+      "Pulave për prodhimtari mishi",
+      "Pëllumbave dhe fazanëve",
+      "Rosave dhe patave"
+    ],
+    "correct": 1,
+    "explanation": "Sindromi i malabsorbimit (\"runting-stunting\") është patologji e broilerëve, pra e pulave për prodhim mishi."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-050",
+    "question": "Klamidioza ose ethja e papagallit është një sëmundje e shpendëve të zbukurimit, e cila:",
+    "answers": [
+      "Prek vetëm shpendët",
+      "Prek shpendët dhe njeriun",
+      "Prek vetëm papagallin",
+      "Prek vetëm pëllumbat dhe papagallin"
+    ],
+    "correct": 1,
+    "explanation": "Klamidioza është zoonozë: te njeriu jep pneumoni atipike, prandaj kërkon kujdes gjatë manipulimit të shpendëve dekorativë."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-051",
+    "question": "Salmoneloza në shpendë prekin:",
+    "answers": [
+      "Traktin tretës dhe urinar",
+      "Traktin tretës dhe riprodhues femëror",
+      "Vetëm traktin tretës",
+      "Vetëm traktin riprodhues femëror"
+    ],
+    "correct": 1,
+    "explanation": "Salmonelat kolonizojnë zorrën dhe ovarin e oviduktin, prandaj infektojnë edhe vezët (transmetim transovarian)."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-052",
+    "question": "Cila nga sëmundjet e mëposhtëme të shpendëve shkakton lezione në aparatin riprodhues femëror:",
+    "answers": [
+      "Koksidioza",
+      "Rakiti",
+      "Tuberkulozi",
+      "Salmoneloza"
+    ],
+    "correct": 3,
+    "explanation": "Salmoneloza jep ooforit dhe salpingit me folikula të deformuar e të zbehtë, duke dëmtuar aparatin riprodhues femëror."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-053",
+    "question": "Cila nga sëmundjet e mëposhtme të shpendëve, shkaktojnë ngordhje embrionale dhe ulje të përqindjes së çeljes së vezëve në inikubatorë:",
+    "answers": [
+      "Koriza infektive",
+      "Salmoneloza",
+      "Erisipeloza",
+      "Ornitoza"
+    ],
+    "correct": 1,
+    "explanation": "Infeksioni transovarian me salmonela shkakton ngordhje embrionale dhe ulje të përqindjes së çeljes në inkubator."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-054",
+    "question": "Përhapja e koksidiozave kryhet me anë të rrugës:",
+    "answers": [
+      "Respiratore",
+      "Lëkurore",
+      "Oro-fekalore",
+      "Vertikale (nëpërmjet vezëve)"
+    ],
+    "correct": 2,
+    "explanation": "Ooçistet e Eimeria-s hidhen me feçe, sporulojnë në shtrat dhe merren me gojë - pra rruga oro-fekale."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-055",
+    "question": "Tuberkulozi në shpendë karakterizohet nga:",
+    "answers": [
+      "Shtim i pakontrolluar në peshë",
+      "Kasheksi progresive e shpendëve",
+      "Zgjatje e kreshtës dhe lafshës",
+      "Humbje e shikimit"
+    ],
+    "correct": 1,
+    "explanation": "Tuberkulozi aviar ka ecuri kronike me humbje progresive peshe, kasheksi, kreshtë të zbehtë dhe çalim."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-056",
+    "question": "Sëmundja e salmonelozës tek shpendët e moshës së re (1 ditëshe deri 3 javëshe):",
+    "answers": [
+      "Ka ecuri kronike",
+      "Nuk i prek ato",
+      "I prek klinikisht lehtë ato",
+      "I preket klinikisht rëndë ato"
+    ],
+    "correct": 3,
+    "explanation": "Zogjtë nën 3 javë nuk kanë imunitet të zhvilluar, prandaj salmoneloza te ta ka formë septicemike me vdekshmëri të lartë."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-057",
+    "question": "Mareku është një sëmundje virusale, e cila shkakton në shpendë:",
+    "answers": [
+      "Paraliza dhe tumore",
+      "Ovarit dhe salpingit",
+      "Celulit dhe osteomielit",
+      "Kruste dhe eritema lëkurore"
+    ],
+    "correct": 0,
+    "explanation": "Mareku shfaqet me paraliza asimetrike të krahëve e këmbëve (forma nervore) dhe me tumore limfoide në organe (forma viscerale)."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-058",
+    "question": "Mjekimi i Erisipelozës në shpendë kryhet me anë të:",
+    "answers": [
+      "Penicilinës",
+      "Nystatinës",
+      "Amproliumit",
+      "Nizoralit"
+    ],
+    "correct": 0,
+    "explanation": "Erysipelothrix rhusiopathiae është shumë i ndjeshëm ndaj penicilinës, e cila mbetet trajtimi i zgjedhur."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-059",
+    "question": "Mjekimi i Koksidiozave në shpendë kryhet me anë të:",
+    "answers": [
+      "Enrofloksacinës",
+      "Amproliumit",
+      "Nistatinës",
+      "Penicilinës"
+    ],
+    "correct": 1,
+    "explanation": "Amproliumi, analog i tiaminës, është koksidiostatiku klasik për trajtimin e koksidiozës aviare."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-060",
+    "question": "Kolibacilozat në shpendë trajtohen me anë të administrimit të medikamentit të:",
+    "answers": [
+      "Amproliumit",
+      "Nistatinës",
+      "Enrofloksacinës",
+      "Dimetritazolit"
+    ],
+    "correct": 2,
+    "explanation": "Enrofloksacina ka spektër të gjerë gram-negativ dhe përqendrim të mirë indor, prandaj përdoret ndaj E. coli te shpendët."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-061",
+    "question": "Cila nga këto sëmundje të shpendëve është zoonozë dhe shkakton dizanteri tek njerëzit:",
+    "answers": [
+      "Salmoneloza",
+      "Mykoplazmoza",
+      "Rakiti",
+      "Guta"
+    ],
+    "correct": 0,
+    "explanation": "Salmonelat e shpendëve transmetohen te njeriu me mish e vezë të kontaminuara dhe shkaktojnë gastroenterit e dizanteri."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-062",
+    "question": "Koksidioza e shpendëve është sëmundje parazitare, e cila shkakton:",
+    "answers": [
+      "Lezione në lëkurën e shpendëve",
+      "Lezione në konjuktivat e shpendëve",
+      "Inflamacion të mukozave intestinale",
+      "Inflamacion të mukozave oro-nazale"
+    ],
+    "correct": 2,
+    "explanation": "Eimeriet shumëzohen në qelizat epiteliale të zorrës, duke shkaktuar enterit, hemorragji dhe diarre."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-063",
+    "question": "Diagnoza diferenciale e sëmundjes së Erisipelozës në shpendë bëhet me:",
+    "answers": [
+      "Rakitin e shpendëve",
+      "Kolerën e shpendëve",
+      "Salmonelozën e shpendëve",
+      "Gutën e shpendëve"
+    ],
+    "correct": 1,
+    "explanation": "Erizipeloza dhe kolera e shpendëve kanë të dyja ecuri septicemike me ngordhje të papritura, prandaj dallohen vetëm me ekzaminim bakteriologjik."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-064",
+    "question": "Bronkiti infektiv në shpendë shkakton prekjen e traktit:",
+    "answers": [
+      "Respirator dhe tretës",
+      "Respirator dhe nervor",
+      "Respirator, riprodhues dhe renal",
+      "Nervor, renal dhe atë tretës"
+    ],
+    "correct": 2,
+    "explanation": "Koronavirusi i bronkitit infektiv ka tropizëm për epitelin respirator, për oviduktin dhe për veshkat (forma nefropatogjene)."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-065",
+    "question": "Sindromi Hjarre’s ose koligranulomatoza është një ndër shfaqjet klinike të shkaktuara nga infeksionet e shpendëve me:",
+    "answers": [
+      "Salmonelozë",
+      "Pasterelozë",
+      "Kolibacilozë",
+      "Mykotoksikozë"
+    ],
+    "correct": 2,
+    "explanation": "Sindromi Hjarre's (koligranulomatoza) është formë granulomatoze kronike e infeksionit me E. coli."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-066",
+    "question": "Salmoneloza dhe Tuberkulozi në shpendë kanë të përbashkët në klinikë prekjen e:",
+    "answers": [
+      "Traktit tretës",
+      "Sistemit nervor",
+      "Sistemit respirator",
+      "Mbulesës lëkurore"
+    ],
+    "correct": 0,
+    "explanation": "Të dyja sëmundjet japin lezione në traktin tretës: salmoneloza enterit, ndërsa tuberkulozi nodula në mukozën e zorrës."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-067",
+    "question": "Mykoplazmoza është sëmundje bakteriale të shpendëve, e cila kontrollohet nëpërmjet terapisë medikamentoze me:",
+    "answers": [
+      "Sulfonamide",
+      "Tilmikozinë",
+      "Penicillinë",
+      "Amoksicilinë"
+    ],
+    "correct": 1,
+    "explanation": "Tilmikozina, si makrolid, vepron në mungesë të murit qelizor të mykoplazmave dhe përqendrohet mirë në indin pulmonar."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-068",
+    "question": "Trashja uni ose bilaterale e nervit sciatik, në shpendë, është një lezion i vërejtur gjatë:",
+    "answers": [
+      "Sëmundjes së Marekut",
+      "Sëmundjes së Pseudopestit",
+      "Kolerës në shpendë",
+      "Leukozës në shpendë"
+    ],
+    "correct": 0,
+    "explanation": "Trashja e nervit sciatik, shpesh e njëanshme, është lezioni patognomonik i formës nervore të Marekut."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-069",
+    "question": "Hemorragjitë në nivel të stomakut gjëndror në shpendë, janë një lesion patognomik i sëmundjes së:",
+    "answers": [
+      "Kolibacilozës",
+      "Koksidiozës",
+      "Marekut",
+      "Pseudopestit"
+    ],
+    "correct": 3,
+    "explanation": "Hemorragjitë në majat e gjëndrave të proventrikulit janë lezioni klasik i pseudopestit (sëmundja e Newcastle-it)."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-070",
+    "question": "Cili nga testet e mëposhtëme përdoret për diagnozën e salmonelozës së shpendëve në fushë:",
+    "answers": [
+      "Elisa",
+      "Seroaglutinimit të shpejtë",
+      "Imunofluoreshencës",
+      "PCR – Polimerase Chain Reaction"
+    ],
+    "correct": 1,
+    "explanation": "Testi i seroaglutinimit të shpejtë në pllakë me antigjen të ngjyrosur kryhet në fermë me një pikë gjaku dhe jep rezultat në pak sekonda."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-071",
+    "question": "Mykopazmozat dhe Salmonelozat ngjajnë klinikisht për shkak se sëmundjet:",
+    "answers": [
+      "Prekin sistemin tretës të shpendëve",
+      "Transmetohen vertikalisht (Transovarian)",
+      "Transmetohen në rrugë oro-fekalore",
+      "Shkaktojnë çrregullime nervore"
+    ],
+    "correct": 1,
+    "explanation": "Të dyja transmetohen transovarialisht nga tufat prindërore te pasardhësit, prandaj kërkojnë kontroll të njëjtë të tufave riprodhuese."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-072",
+    "question": "Sëmundja e Pseudopestit dhe Marekut në shpendë janë të ngjashme për shkak se të dyja këto sëmundje në shpendë:",
+    "answers": [
+      "Shfaqin klinikë në aparatin respirator",
+      "Shkaktojnë çrregullime dhe fenomene nervore",
+      "Shfaqin klinikë në aparatin tretës",
+      "Shkaktojnë lezione dhe kruste në lëkurë"
+    ],
+    "correct": 1,
+    "explanation": "Si pseudopesti ashtu edhe Mareku japin shenja nervore (torticollis, paraliza), prandaj kërkohet diagnozë diferenciale."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-073",
+    "question": "Koprofagia ose konsumimi i feçeve në shpendë, vihet re gjatë sindromit të:",
+    "answers": [
+      "Malabsorbimit",
+      "Kanibalizmit",
+      "Hjarre’s (Koligranulomatozës)",
+      "Gutës viscerale"
+    ],
+    "correct": 0,
+    "explanation": "Në sindromin e malabsorbimit zogjtë hanë feçe dhe shtrat në përpjekje për të kompensuar lëndët ushqyese që nuk thithen."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-074",
+    "question": "Vaksnimi i shpendëve kundër sëmundjes së Marekut, kryhet në shpendët e moshës:",
+    "answers": [
+      "1 ditësh",
+      "1 muajsh",
+      "3 ditësh",
+      "3 muajsh"
+    ],
+    "correct": 0,
+    "explanation": "Vaksinimi kundër Marekut bëhet në ditën e parë të jetës (ose in ovo), para ekspozimit ndaj virusit fushor."
+  },
+  {
+    "id": "veterineri-semundjet-e-shpendeve-075",
+    "question": "Diagnoza diferenciale e sëmundjes virusale të Marekut bëhet me:",
+    "answers": [
+      "Laringotrakeitin",
+      "Gripin e shpendëve",
+      "Bronkitin infektiv",
+      "Leukozën"
+    ],
+    "correct": 3,
+    "explanation": "Mareku dhe leukoza limfoide japin të dyja tumore limfoide; dallohen nga mosha e prekjes, prekja e nervave dhe e bursës së Fabricius-it."
+  }
+]

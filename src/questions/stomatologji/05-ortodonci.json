@@ -1,0 +1,2967 @@
+[
+  {
+    "id": "stomatologji-ortodonci-001",
+    "question": "Cili është funksioni i harkut vestibular në aparatin e levizshëm ortodontik:",
+    "answers": [
+      "Retrudon dhëmbët frontalë",
+      "Intrudon dhe lingualizon dhëmbët frontalë",
+      "Intrudon dhëmbët frontalë",
+      "Ekstrudon dhëmbët frontalë"
+    ],
+    "correct": 0,
+    "explanation": "Harku vestibular aktivizohet për të retruduar (tërhequr) dhëmbët frontalë."
+  },
+  {
+    "id": "stomatologji-ortodonci-002",
+    "question": "Kush ështe forca optimale për lëvizjen intruduese dentare:",
+    "answers": [
+      "0,05-0,1 N",
+      "5-10 N",
+      "0,5-1.0 N",
+      "0,2-0,4 N"
+    ],
+    "correct": 0,
+    "explanation": "Intruzioni kërkon forca shumë të lehta (rreth 10–20 g), sepse forca përqendrohet në apeks."
+  },
+  {
+    "id": "stomatologji-ortodonci-003",
+    "question": "Sindromi Treacher-Collins është rezultat i:",
+    "answers": [
+      "Traumës postnatale",
+      "Defekt i migrimit të qelizave të kreshtës neurale",
+      "Të dyja së bashku",
+      "Traumës gjatë lindjes"
+    ],
+    "correct": 1,
+    "explanation": "Sindroma Treacher-Collins vjen nga defekti i migrimit të qelizave të kreshtës neurale."
+  },
+  {
+    "id": "stomatologji-ortodonci-004",
+    "question": "Egocentrizmi është veti psikologjike e fëmijëve të moshës:",
+    "answers": [
+      "2-5 vjeç",
+      "0-2 vjeç",
+      "5-7vjeç",
+      "Të gjitha të vërteta"
+    ],
+    "correct": 0,
+    "explanation": "Egocentrizmi është tipik i fazës paraoperacionale, rreth 2–5 vjeç."
+  },
+  {
+    "id": "stomatologji-ortodonci-005",
+    "question": "Si një dentist i përgjithshëm, cili pacient kërkon trajtim të menjëhershëm:",
+    "answers": [
+      "8 vjeçar me devijim të vijës mediane vetëm në pozicionin e okluzionit qëndror",
+      "8 vjeçar me kafshim të thellë",
+      "8 vjeçar me malokluzion te klasës II/2",
+      "8 vjeçar me malokluzion te klasës I-re me grumbullime serioze"
+    ],
+    "correct": 0,
+    "explanation": "Devijimi i vijës mediane vetëm në okluzion qendror tregon zhvendosje funksionale, që duhet korrigjuar herët."
+  },
+  {
+    "id": "stomatologji-ortodonci-006",
+    "question": "Në një kafshim të kryqëzuar: molari i parë i sipërm është i zhvendosur palatinal, molari i parë mandibular është lingual. Si do ta korrigjoni këtë gjendje:",
+    "answers": [
+      "Përdoret një plan i inklinuar",
+      "Përdoret një aparat me vidë sagitale",
+      "Përdoret një headgear",
+      "Përdoret një elastik i kafshimit të kryqëzuar mes dy molarëve"
+    ],
+    "correct": 3,
+    "explanation": "Kur të dy molarët janë të zhvendosur, përdoret elastik i kryqëzuar mes tyre."
+  },
+  {
+    "id": "stomatologji-ortodonci-007",
+    "question": "Në humbjen e hershme spontane të kaninëve të qumështit:",
+    "answers": [
+      "Rezultat i kariesit të pa mjekuar",
+      "Ndodh në sensivitetit e mungesës kongjenitale të 33,43",
+      "Një simptomë e grumbullimit të dhëmbëve permanentë",
+      "Një indikacion për vendosjen e ruajtësit të vendit"
+    ],
+    "correct": 2,
+    "explanation": "Humbja spontane e kaninëve të qumështit është shenjë e grumbullimit të dhëmbëve permanentë."
+  },
+  {
+    "id": "stomatologji-ortodonci-008",
+    "question": "Cefalometria jep të dhëna:",
+    "answers": [
+      "Funksionale",
+      "Vertikale dhe transversale",
+      "Sagitale dhe vertikale",
+      "Sagitale dhe transversale"
+    ],
+    "correct": 2,
+    "explanation": "Cefalometria laterale jep të dhëna sagitale dhe vertikale."
+  },
+  {
+    "id": "stomatologji-ortodonci-009",
+    "question": "Cili model heqjeje është më i përshtatshëm për një pacient me klasë të II/1:",
+    "answers": [
+      "14,24 dhe 34,44",
+      "15,25 dhe 34,44",
+      "14,24 dhe 35,45",
+      "14,24"
+    ],
+    "correct": 2,
+    "explanation": "Në klasën II/1 hiqen zakonisht 14, 24 dhe 35, 45."
+  },
+  {
+    "id": "stomatologji-ortodonci-010",
+    "question": "Trajtimi ortodontik në moshat e rritura mund të përfshijë korrigjimin:",
+    "answers": [
+      "E klasës së II-të skeletale",
+      "E klasës së III-të skeletale",
+      "E klasës së II-të dentare",
+      "Devijimin lateral skeletal"
+    ],
+    "correct": 2,
+    "explanation": "Te të rriturit korrigjohen kryesisht problemet dentare, sepse rritja skeletale ka përfunduar."
+  },
+  {
+    "id": "stomatologji-ortodonci-011",
+    "question": "Headgear cervikal përdoret për:",
+    "answers": [
+      "Korrigjimin e klasës së III-të dentare",
+      "Korrigjimin e klasës së III-të skeletale",
+      "Korrigjimin e komprimimit skeletal transversal",
+      "Perforcues ankorimi"
+    ],
+    "correct": 3,
+    "explanation": "Headgear-i cervikal përdoret si përforcues i ankorimit (dhe për distalizim molar)."
+  },
+  {
+    "id": "stomatologji-ortodonci-012",
+    "question": "Në pamjen cefalometrike, një simfizë e gjatë dhe e shkurter është karakteristikë e subjektit me tipologji:",
+    "answers": [
+      "Dolikofaciale",
+      "Brakofaciale",
+      "Normofaciale",
+      "Mikse"
+    ],
+    "correct": 0,
+    "explanation": "Subjekti dolikofacial ka simfizë të gjatë e të ngushtë."
+  },
+  {
+    "id": "stomatologji-ortodonci-013",
+    "question": "Një kënd i vogel i inklinimit maksilar çon në:",
+    "answers": [
+      "Tendencë për kafshim normal",
+      "Rrit over-jet",
+      "Të dyja të vërteta",
+      "Buzëqeshje gingivare"
+    ],
+    "correct": 3,
+    "explanation": "Inklinimi i vogël maksilar lidhet me buzëqeshjen gingivare."
+  },
+  {
+    "id": "stomatologji-ortodonci-014",
+    "question": "Prezenca në ekzaminimin klinik e diastemës është shpesh rezultat i:",
+    "answers": [
+      "Thithjes së gishtit",
+      "Frenulumit hipertrofik superior",
+      "Respiracionit oral",
+      "Makroglosisë"
+    ],
+    "correct": 1,
+    "explanation": "Diastema e centralëve shkaktohet shpesh nga frenulumi hipertrofik i sipërm."
+  },
+  {
+    "id": "stomatologji-ortodonci-015",
+    "question": "Në sindromën e obstruksionit respirator, cila nga simptomat e mëposhtme është prezente:",
+    "answers": [
+      "Rritja e tipit horizontal",
+      "Buzët kompetente",
+      "Mbulimi i rritur vertikal",
+      "Rotacioni mandibular posterior"
+    ],
+    "correct": 3,
+    "explanation": "Obstruksioni respirator jep frymëmarrje me gojë dhe rotacion posterior të mandibulës."
+  },
+  {
+    "id": "stomatologji-ortodonci-016",
+    "question": "Humbja parakohe e dhëmbit 75 mund të shkaktojë:",
+    "answers": [
+      "Grumbullime posteriore",
+      "Klasë të III-të molare bilaterale",
+      "Pseudo klasë të III-të molare majtas",
+      "Kafshim të kryqëzuar bilateral"
+    ],
+    "correct": 2,
+    "explanation": "Humbja e 75 lejon mezializimin e 36 dhe krijon pseudo klasë III molare majtas."
+  },
+  {
+    "id": "stomatologji-ortodonci-017",
+    "question": "Cila nga këndet cefalometrike parashikon rritjen e dimensioneve vertikale:",
+    "answers": [
+      "ANB",
+      "NSGn",
+      "SNA",
+      "NSAr"
+    ],
+    "correct": 1,
+    "explanation": "Këndi NSGn (boshti Y) parashikon rritjen vertikale."
+  },
+  {
+    "id": "stomatologji-ortodonci-018",
+    "question": "Cila është një arsye për të përfshirë heqjen si pjesë e planit trajtues ortodontik:",
+    "answers": [
+      "Asimetria e harkut",
+      "Kafshimi i kryqëzuar",
+      "Hapësirat dentare",
+      "Incizivët e retruduar"
+    ],
+    "correct": 0,
+    "explanation": "Asimetria e harkut mund të justifikojë ekstraksione asimetrike."
+  },
+  {
+    "id": "stomatologji-ortodonci-019",
+    "question": "Cila është e vërtetë për sa i përket aparateve të lëvizshme:",
+    "answers": [
+      "Mund të tërheqin dhëmbet në mënyrë trupore",
+      "Nuk përdoren në subjektet e rritura",
+      "Mund të korrigjojnë dhëmbet me rotacion",
+      "Zhvillojnë një forcë të rendë të vazhdueshme"
+    ],
+    "correct": 2,
+    "explanation": "Aparatet e lëvizshme pjerrësojnë dhe mund të korrigjojnë rrotullime të lehta; nuk lëvizin trupërisht."
+  },
+  {
+    "id": "stomatologji-ortodonci-020",
+    "question": "Çfarë tregon këndi ANB në cefalometri?",
+    "answers": [
+      "Prognati maksilare",
+      "Prognati mandibulare",
+      "Klasat sagitale vertikale",
+      "Klasat sagitale skeletale"
+    ],
+    "correct": 3,
+    "explanation": "Këndi ANB tregon klasën sagitale skeletale."
+  },
+  {
+    "id": "stomatologji-ortodonci-021",
+    "question": "Zhvillimi i inisiativës sipas psikologëve është karakteristike për moshën:",
+    "answers": [
+      "0-2 vjeç",
+      "14-17 vjeç",
+      "9-12 vjeç",
+      "3-6 vjeç"
+    ],
+    "correct": 3,
+    "explanation": "Iniciativa zhvillohet në moshën 3–6 vjeç (sipas Erikson)."
+  },
+  {
+    "id": "stomatologji-ortodonci-022",
+    "question": "Modifikimi morfologjik i këndit mandibular i atribohet:",
+    "answers": [
+      "Teorisë piezoelektrike",
+      "Teorisë së Moss-it",
+      "Teorisë kartilagjinoze",
+      "Teorisë së rrjedhjes së gjakut"
+    ],
+    "correct": 1,
+    "explanation": "Modifikimi i këndit mandibular shpjegohet me teorinë e matriksit funksional të Moss-it."
+  },
+  {
+    "id": "stomatologji-ortodonci-023",
+    "question": "Mikrosomia hemifaciale shoqërohet me:",
+    "answers": [
+      "Vështirësi në frymëmarrje",
+      "Asimetri mandibulare",
+      "Humbje të dëgjimit",
+      "Dhëmbë supernumeratum"
+    ],
+    "correct": 1,
+    "explanation": "Mikrosomia hemifaciale shoqërohet me asimetri mandibulare."
+  },
+  {
+    "id": "stomatologji-ortodonci-024",
+    "question": "Proceset mediane nazale kontribojnë në formimin e:",
+    "answers": [
+      "Maksilës",
+      "Palatumit terciar",
+      "Palatumit sekondar",
+      "Palatumit primar"
+    ],
+    "correct": 3,
+    "explanation": "Proceset nazale mediane formojnë palatumin primar."
+  },
+  {
+    "id": "stomatologji-ortodonci-025",
+    "question": "Fytyra embrionale perbehet nga:",
+    "answers": [
+      "5 procese primitive",
+      "3 procese primitive",
+      "4 procese primitive",
+      "2 procese primitive"
+    ],
+    "correct": 0,
+    "explanation": "Fytyra embrionale përbëhet nga 5 procese primitive."
+  },
+  {
+    "id": "stomatologji-ortodonci-026",
+    "question": "Mandibula merr origjinën nga:",
+    "answers": [
+      "Harku i 4-tërt brankial",
+      "Harku i 2-të brankial",
+      "Harku i 3-të brankial",
+      "Harku i 1-rë brankial"
+    ],
+    "correct": 3,
+    "explanation": "Mandibula e ka origjinën nga harku i parë brankial."
+  },
+  {
+    "id": "stomatologji-ortodonci-027",
+    "question": "Ku është e lokalizuar qëndra e rrotullimit të dhëmbit:",
+    "answers": [
+      "Në 1/3 gingivare të koronës",
+      "Ndryshon në raport me sistemin e forcave të aplikuara mbi elementet dentare",
+      "Në 1/3 gingivare të rrënjës",
+      "Në 1/3 apikale të rrënjës"
+    ],
+    "correct": 1,
+    "explanation": "Qendra e rrotullimit ndryshon sipas sistemit të forcave të aplikuara."
+  },
+  {
+    "id": "stomatologji-ortodonci-028",
+    "question": "Harku palatinal Nance:",
+    "answers": [
+      "Favorizon humbjen e ankorimit posterior",
+      "Favorizon retraksionin e bllokut inciziv",
+      "Rrit ankorimin e molarëve",
+      "Asnjë përgjigje e saktë"
+    ],
+    "correct": 2,
+    "explanation": "Harku Nance rrit ankorimin e molarëve."
+  },
+  {
+    "id": "stomatologji-ortodonci-029",
+    "question": "Përdorimi i retainer fiks këshillohet në:",
+    "answers": [
+      "Mbas mbylljes së hapësirave interdentare",
+      "Mbas korrigjimit të kafshimit të kryqëzuar lateral",
+      "Prezencë të deviacionit të vijës mediane",
+      "Mbas ndërhyrjes së germektomisë"
+    ],
+    "correct": 0,
+    "explanation": "Retaineri fiks këshillohet pas mbylljes së hapësirave interdentare."
+  },
+  {
+    "id": "stomatologji-ortodonci-030",
+    "question": "Kafshimi konstruktiv me dyll per pergatitjen e aparatit Frankel 2, merret:",
+    "answers": [
+      "Duke centruar linjat mediane",
+      "Pa ndryshuar okluzionin",
+      "Duke centruar linjat mediane dhe tërhequr mandibulën para",
+      "Duke centruar linjat mediane dhe tërhequr mandibulën mbrapa"
+    ],
+    "correct": 2,
+    "explanation": "Te Frankel II kafshimi merret me vijat mediane të qendërzuara dhe mandibulën përpara."
+  },
+  {
+    "id": "stomatologji-ortodonci-031",
+    "question": "Rimodelimi i koronave të kaninëve kryhet në prani të:",
+    "answers": [
+      "Agenezisë së incizivëve lateralë",
+      "Incizivëve lateralë me diametër mesio-distal të rritur",
+      "Agenezisë së premolarëve të parë",
+      "Grumbullimeve në sektorin anterior"
+    ],
+    "correct": 0,
+    "explanation": "Kaninët rimodelohen kur mungojnë incizivët lateralë."
+  },
+  {
+    "id": "stomatologji-ortodonci-032",
+    "question": "Pllaka labiale superiore është prezent në:",
+    "answers": [
+      "Aparatin Frankel 3",
+      "Aparatin Frankel 2",
+      "Aparatin fiks",
+      "Bionator"
+    ],
+    "correct": 0,
+    "explanation": "Pllakat labiale të sipërme gjenden te Frankel III."
+  },
+  {
+    "id": "stomatologji-ortodonci-033",
+    "question": "Për çfarë shërbejnë elastikët e klasës së II-të:",
+    "answers": [
+      "Për të spostuar distalisht kaninët superiorë dhe mezialisht molarët inferiorë",
+      "Për të spostuar distalisht kaninët superiorë",
+      "Për të ricentruar linjat mediane asimetrike",
+      "Për të spostuar distalisht kaninët inferior"
+    ],
+    "correct": 0,
+    "explanation": "Elastikët e klasës II distalizojnë kaninët sipër dhe mezializojnë molarët poshtë."
+  },
+  {
+    "id": "stomatologji-ortodonci-034",
+    "question": "Pllaka labiale inferiore është prezent në:",
+    "answers": [
+      "Aparatin fiks",
+      "Bionator",
+      "Aparatin Frankel 3",
+      "Aparatin Frankel 2"
+    ],
+    "correct": 3,
+    "explanation": "Pllakat labiale të poshtme gjenden te Frankel II."
+  },
+  {
+    "id": "stomatologji-ortodonci-035",
+    "question": "Kafshimi konstruktiv me dyll per pergatitjen e aparatit Frankel 3, merret:",
+    "answers": [
+      "Duke centruar linjat mediane dhe tërhequr mandibulën mbrapa",
+      "Pa ndryshuar okluzionin",
+      "Duke centruar linjat mediane",
+      "Duke centruar linjat mediane dhe tërhequr mandibulën para"
+    ],
+    "correct": 0,
+    "explanation": "Te Frankel III kafshimi merret me mandibulën të tërhequr mbrapa."
+  },
+  {
+    "id": "stomatologji-ortodonci-036",
+    "question": "Përdorimi i retainer fiks nuk këshillohet:",
+    "answers": [
+      "Mbas korrigjimit të rotacioneve të dhëmbëve frontalë",
+      "Mbas mbylljes së hapësirave interdentare",
+      "Mbas korrigjimit të kafshimit të kryqëzuar lateral",
+      "Mbas korrigjimit të rotacioneve të dhëmbëve distalë"
+    ],
+    "correct": 2,
+    "explanation": "Pas korrigjimit të kafshimit të kryqëzuar lateral okluzioni vetë mban rezultatin."
+  },
+  {
+    "id": "stomatologji-ortodonci-037",
+    "question": "Për çfarë shërbejnë elastikët e klasës së III-të:",
+    "answers": [
+      "Për të spostuar distalisht kaninët superiorë dhe mezialisht molarët inferiorë",
+      "Për të spostuar distalisht kaninët superiorë",
+      "Për të ricentruar linjat mediane asimetrike",
+      "Për të spostuar distalisht kaninët inferiorë"
+    ],
+    "correct": 3,
+    "explanation": "Elastikët e klasës III distalizojnë kaninët poshtë."
+  },
+  {
+    "id": "stomatologji-ortodonci-038",
+    "question": "Indikacioni për lip-bumper:",
+    "answers": [
+      "Buzë inferiore hipotonike",
+      "Linguo-version i incizivëve inferiorë nga hipertonia labiale",
+      "Thithje e gishtit",
+      "Gëlltitje atipike"
+    ],
+    "correct": 1,
+    "explanation": "Lip-bumper-i indikohet kur incizivët poshtë janë linguoversion nga hipertonia e buzës."
+  },
+  {
+    "id": "stomatologji-ortodonci-039",
+    "question": "Në çfarë manovre terapeutike duhen ekstraktuar kaninët e qumështit:",
+    "answers": [
+      "Në ekstraksionet seriale",
+      "Kur kërkohet hapësirë për të kaluar kroshetë e aparatit",
+      "Në klasën e III-të me hipozhvillim maksilar",
+      "Në terapinë e klasës II/1"
+    ],
+    "correct": 0,
+    "explanation": "Kaninët e qumështit hiqen në programin e ekstraksioneve seriale."
+  },
+  {
+    "id": "stomatologji-ortodonci-040",
+    "question": "Programi i ekstraksioneve seriale fillon:",
+    "answers": [
+      "Në moshën 4-5 vjeç",
+      "Në moshën 6-7 vjeç",
+      "Në moshën 10-11 vjeç",
+      "Në moshën 8-9 vjeç"
+    ],
+    "correct": 3,
+    "explanation": "Ekstraksionet seriale fillojnë rreth 8–9 vjeç."
+  },
+  {
+    "id": "stomatologji-ortodonci-041",
+    "question": "Kur indikohet ekstraksioni i dhëmbëve permanentë në harkadën superiore:",
+    "answers": [
+      "Në klasën e II/2 hiperdivergente me grumbullime anteriore",
+      "Në klasën e III-të skeletale hipodivergente",
+      "Në klasën e II/2 hipodivergente",
+      "Në klasën e II/1 me kafshim të thellë skeletal"
+    ],
+    "correct": 3,
+    "explanation": "Ekstraksionet në harkun e sipërm indikohen në klasën II/1 me kafshim të thellë skeletal."
+  },
+  {
+    "id": "stomatologji-ortodonci-042",
+    "question": "Në çfarë tipi të malokluzionit përdoret grila fikse ose e lëvizshme:",
+    "answers": [
+      "Gëlltitje atipike",
+      "Respiracion oral",
+      "Malokluzion shkaktuar nga ankiloglosia",
+      "Në klasën e II/1 me kafshim të hapur"
+    ],
+    "correct": 0,
+    "explanation": "Grila përdoret për gëlltitjen atipike me interpozim të gjuhës."
+  },
+  {
+    "id": "stomatologji-ortodonci-043",
+    "question": "Lamina pasardhëse shfaqet në:",
+    "answers": [
+      "Në fazën e bulëzës së dhëmbëve të qumështit",
+      "Në fazën e kembanës së dhëmbëve të qumështit",
+      "Në fazën e kupës së dhëmbëve të qumështit",
+      "Në procesin e mineralizimit"
+    ],
+    "correct": 1,
+    "explanation": "Lamina pasardhëse shfaqet në fazën e kambanës së dhëmbëve të qumështit."
+  },
+  {
+    "id": "stomatologji-ortodonci-044",
+    "question": "Dhëmbët që preken më shpesh nga variacionet e numrit dhe formës janë:",
+    "answers": [
+      "Premolarët maksilarë",
+      "Lateralët mandibularë",
+      "Lateralët maksilarë",
+      "Premolarët mandibularë"
+    ],
+    "correct": 2,
+    "explanation": "Lateralët maksilarë preken më shpesh nga variacionet e numrit e formës."
+  },
+  {
+    "id": "stomatologji-ortodonci-045",
+    "question": "Dhëmbët që preken më shpesh nga pozicioni ektopik janë:",
+    "answers": [
+      "Premolarët mandibularë",
+      "Molarët mandibularë",
+      "Kaninët maksilarë",
+      "Lateralët maksilarë"
+    ],
+    "correct": 2,
+    "explanation": "Kaninët maksilarë preken më shpesh nga pozicioni ektopik."
+  },
+  {
+    "id": "stomatologji-ortodonci-046",
+    "question": "Ndryshimi i pozicionit të kockës maksilare gjatë zgjerimit të shpejtë:",
+    "answers": [
+      "Përcakton një rotacion anterior të mandibulës",
+      "Përcakton një ulje të dimensioneve vertikale anteriore",
+      "Nuk influencon rotacionin mandibular",
+      "Përcakton një rotacion posterior të mandibulës"
+    ],
+    "correct": 3,
+    "explanation": "Zgjerimi i shpejtë e ul maksilën dhe shkakton rotacion posterior të mandibulës."
+  },
+  {
+    "id": "stomatologji-ortodonci-047",
+    "question": "Është e mundur të kombinohet aparati i lëvizshëm me një ekstraoral:",
+    "answers": [
+      "Po",
+      "Po, por vetëm nëse aparati i lëvizshëm ka të inseruara elementet për ekstraoralin",
+      "Po, por vetëm në pacientë që kanë mbaruar rritjen",
+      "Jo"
+    ],
+    "correct": 1,
+    "explanation": "Kombinimi është i mundur nëse aparati ka elementet për tërheqjen ekstraorale."
+  },
+  {
+    "id": "stomatologji-ortodonci-048",
+    "question": "Ekzistojnë aparate funksionale të tipit fiks:",
+    "answers": [
+      "Jo",
+      "Herbst",
+      "Bionator",
+      "Frankel"
+    ],
+    "correct": 1,
+    "explanation": "Herbst është aparat funksional fiks."
+  },
+  {
+    "id": "stomatologji-ortodonci-049",
+    "question": "Kur indikohet fibrotomia e fibrave suprakreshtale:",
+    "answers": [
+      "Xhepa paradontalë më shumë se 4 mm",
+      "Ankiloza e dhëmbëve të qumështit",
+      "Për të parandaluar recidivën në sensivitetit e derotacioneve",
+      "Ankiloza e dhëmbëve permanentë"
+    ],
+    "correct": 2,
+    "explanation": "Fibrotomia parandalon recidivën pas derotacioneve."
+  },
+  {
+    "id": "stomatologji-ortodonci-050",
+    "question": "Çfarë është harku W:",
+    "answers": [
+      "Është hark ekspansioni",
+      "Është harku i nivelimit",
+      "Është harku ideal",
+      "Është hark ekstraoral"
+    ],
+    "correct": 0,
+    "explanation": "Harku W është hark zgjerimi."
+  },
+  {
+    "id": "stomatologji-ortodonci-051",
+    "question": "Si matet forca në tërheqjen ekstraorale:",
+    "answers": [
+      "Me dinamometër vetëm në një anë të tërheqjes",
+      "Me dinamometër në të dyja anët e tërheqjes",
+      "Me goniometër",
+      "Me sy"
+    ],
+    "correct": 1,
+    "explanation": "Forca matet me dinamometër në të dyja anët."
+  },
+  {
+    "id": "stomatologji-ortodonci-052",
+    "question": "Prevencioni në ortodonci përfshin:",
+    "answers": [
+      "Heqjen e veseve",
+      "Ekstraksionet",
+      "Higjenën orale dhe fluorizimin",
+      "Trajtimet endodontike"
+    ],
+    "correct": 0,
+    "explanation": "Parandalimi në ortodonci përfshin heqjen e veseve."
+  },
+  {
+    "id": "stomatologji-ortodonci-053",
+    "question": "Çfarë drejtimi duhet të ketë mentoniera në rastin e tendencës të rritjes orare:",
+    "answers": [
+      "Poshtë",
+      "Lart",
+      "Cervikal",
+      "Anterior"
+    ],
+    "correct": 1,
+    "explanation": "Mentoniera me tërheqje lart frenon rritjen orare (vertikale)."
+  },
+  {
+    "id": "stomatologji-ortodonci-054",
+    "question": "Cili është funksioni i planit (trashjes) anterior në aparatin e lëvizshëm:",
+    "answers": [
+      "Lingualizim i incizivëve superiorë",
+      "Intruzioni i kaninëve superiorë",
+      "Vestibularizim i incizivëve superiorë",
+      "Favorizimi i ekstruzionit të dhëmbëve posteriorë"
+    ],
+    "correct": 3,
+    "explanation": "Plani anterior lejon ekstruzionin e dhëmbëve posteriorë."
+  },
+  {
+    "id": "stomatologji-ortodonci-055",
+    "question": "Është e mundur të përdoret elastik intramaksilar për të distalizuar kaninin në një hapësirë ekstraksioni:",
+    "answers": [
+      "Po, gjithmonë",
+      "Po, duke marrë në konsideratë edhe situatën ankoruese",
+      "Jo, kurrë",
+      "Po, nëse kanini ndodhet në vestibuloversion"
+    ],
+    "correct": 1,
+    "explanation": "Elastiku intramaksilar mund të përdoret, por duhet vlerësuar ankorimi."
+  },
+  {
+    "id": "stomatologji-ortodonci-056",
+    "question": "Çfarë kuptohet me ankorimin në biomekanikën ortodontike:",
+    "answers": [
+      "Rezistenca e ofruar nga dhëmbët posteriorë ndaj spostimeve",
+      "Rezistenca e ofruar nga grupet e dhëmbëve ndaj distalizimeve",
+      "Të treja janë të vërteta",
+      "Rezistenca e një dhëmbi ose grup dhëmbësh ndaj spostimeve"
+    ],
+    "correct": 3,
+    "explanation": "Ankorimi është rezistenca e një dhëmbi ose grupi dhëmbësh ndaj zhvendosjes."
+  },
+  {
+    "id": "stomatologji-ortodonci-057",
+    "question": "Cili sistem force duhet të përdoret për levizjen intruduese:",
+    "answers": [
+      "Një kopie forcash",
+      "Një forcë në drejtim lingual",
+      "Një sistem i përbërë nga forcë e vetme dhe kopie forcash",
+      "Një forcë e vetme drejtuar gjatë aksit të elementit dentar"
+    ],
+    "correct": 3,
+    "explanation": "Intruzioni kërkon një forcë të vetme përgjatë boshtit të dhëmbit."
+  },
+  {
+    "id": "stomatologji-ortodonci-058",
+    "question": "Për sa orë këshillohet të mbahet aparati ekstraoral për të marrë efekt ortopedik:",
+    "answers": [
+      "14 orë",
+      "20 orë",
+      "18 orë",
+      "24 orë"
+    ],
+    "correct": 0,
+    "explanation": "Për efekt ortopedik aparati ekstraoral mbahet rreth 14 orë në ditë."
+  },
+  {
+    "id": "stomatologji-ortodonci-059",
+    "question": "Cilat janë elementet retentive në një aparat të lëvizshëm:",
+    "answers": [
+      "Kroshetë, harku vestibular, pllaka e rezines",
+      "Kroshetë",
+      "Kroshetë, sustat, vida",
+      "Kroshetë, sustat, harku vestibular"
+    ],
+    "correct": 1,
+    "explanation": "Elementet retentive të aparatit të lëvizshëm janë kroshetë."
+  },
+  {
+    "id": "stomatologji-ortodonci-060",
+    "question": "Cilat janë elementet aktive në një aparat të lëvizshëm:",
+    "answers": [
+      "Kroshetë, sustat, harku vestibular",
+      "Harku vestibular, sustat, vida zgjeruese",
+      "Kroshetë",
+      "Sustat, harku vestibular, pllaka e rezines"
+    ],
+    "correct": 1,
+    "explanation": "Elementet aktive janë harku vestibular, sustat dhe vida."
+  },
+  {
+    "id": "stomatologji-ortodonci-061",
+    "question": "Cili është funksioni biomekanik i pllakave laterale dhe labiale të aparatit Frankel:",
+    "answers": [
+      "Eleminimi i presionit të indeve të buta",
+      "Aplikimi i forcës ortodontike mbi elementet dentare të harkadës inferiore",
+      "Aplikimi i presionit mbi indet e buta",
+      "Retensioni"
+    ],
+    "correct": 0,
+    "explanation": "Pllakat Frankel eliminojnë presionin e indeve të buta."
+  },
+  {
+    "id": "stomatologji-ortodonci-062",
+    "question": "Cili është funksioni biomekanik i harkut transpalatinal:",
+    "answers": [
+      "Ankorues, ekspandues palatinal dhe derotullues për molarët",
+      "Ekspandues palatinal",
+      "Eviton interinferencat në lëvizjet laterale",
+      "Ankorues"
+    ],
+    "correct": 0,
+    "explanation": "Harku transpalatinal shërben për ankorim, zgjerim palatinal dhe derotacion molar."
+  },
+  {
+    "id": "stomatologji-ortodonci-063",
+    "question": "Cili sistem force aplikohet nga një aparat të lëvizshëm:",
+    "answers": [
+      "Asnjë përgjigje e saktë",
+      "Një forcë e vetme",
+      "Një kopje forcash",
+      "Një forcë e vetme ose një kopje forcash"
+    ],
+    "correct": 1,
+    "explanation": "Aparati i lëvizshëm aplikon një forcë të vetme (pjerrësim)."
+  },
+  {
+    "id": "stomatologji-ortodonci-064",
+    "question": "Cili është funksioni biomekanik i kthesave vertikale në harkun vestibular në një aparat të lëvizshëm:",
+    "answers": [
+      "Ul reziliencën e telit",
+      "Rrit gjatësine e telit dhe elasticitetin",
+      "Rrit mundësinë e rezistencës ndaj deformimeve të telit",
+      "Asnjë përgjigje e saktë"
+    ],
+    "correct": 1,
+    "explanation": "Kthesat vertikale rrisin gjatësinë dhe elasticitetin e telit."
+  },
+  {
+    "id": "stomatologji-ortodonci-065",
+    "question": "Aktivizimi i kthesave vertikale në harkun vestibular në një aparat të lëvizshëm çon në:",
+    "answers": [
+      "Lëvizje dentare në planin vertikal",
+      "Lëvizje dentare në planin horizontal për dhëmbët anteriorë",
+      "Lëvizje dentare në planin horizontal për anteriorët dhe vertikal për posteriorët",
+      "Lëvizje dentare në planin horizontal për posteriorët dhe vertikal për anteriorët"
+    ],
+    "correct": 1,
+    "explanation": "Aktivizimi i kthesave sjell lëvizje horizontale të anteriorëve (retraksion)."
+  },
+  {
+    "id": "stomatologji-ortodonci-066",
+    "question": "Cilat janë pikat e aplikimit të elastikëve të klasës së III-të:",
+    "answers": [
+      "Një pikë aplikimi në harkadën inferiore dhe superiore",
+      "Një pikë aplikimi në harkadën inferiore distalisht në lidhje me atë superiore",
+      "Nuk kanë rëndësi ku janë pikat e aplikimit",
+      "Një pikë aplikimi në harkadën inferiore mezialisht në lidhje me atë superiore"
+    ],
+    "correct": 3,
+    "explanation": "Elastikët e klasës III kanë pikën poshtë mezialisht në raport me atë sipër."
+  },
+  {
+    "id": "stomatologji-ortodonci-067",
+    "question": "Cilat janë pikat e aplikimit të elastikëve të klasës së II-të:",
+    "answers": [
+      "Një pikë aplikimi në harkadën inferiore dhe superiore",
+      "Nuk kanë rëndësi ku janë pikat e aplikimit",
+      "Një pikë aplikimi në harkadën inferiore mezialisht në lidhje me atë superiore",
+      "Një pikë aplikimi në harkadën inferiore distalisht në lidhje me atë superiore"
+    ],
+    "correct": 3,
+    "explanation": "Elastikët e klasës II kanë pikën poshtë distalisht në raport me atë sipër."
+  },
+  {
+    "id": "stomatologji-ortodonci-068",
+    "question": "Proceset e apozicionit dhe rezorbimit në nofulla:",
+    "answers": [
+      "Janë të lidhura me faktorët e fituar dhe hereditarë",
+      "Varen nga influencat gjenetike",
+      "Varen nga faktorët e fituar",
+      "Asnjë përgjigje e saktë"
+    ],
+    "correct": 0,
+    "explanation": "Apozicioni dhe rezorbimi lidhen me faktorë të trashëguar dhe të fituar."
+  },
+  {
+    "id": "stomatologji-ortodonci-069",
+    "question": "Në një subjekt ortognatik drejtimi i rritjes së maksilës është:",
+    "answers": [
+      "Poshtë dhe përpara",
+      "Mbrapa dhe poshtë",
+      "Lart dhe përpara",
+      "Mbrapa dhe lart"
+    ],
+    "correct": 0,
+    "explanation": "Maksila rritet poshtë dhe përpara."
+  },
+  {
+    "id": "stomatologji-ortodonci-070",
+    "question": "Në një subjekt ortognatik drejtimi i rritjes së mandibulës është:",
+    "answers": [
+      "Lart dhe përpara",
+      "Poshtë dhe përpara",
+      "Mbrapa dhe lart",
+      "Mbrapa dhe poshtë"
+    ],
+    "correct": 1,
+    "explanation": "Mandibula rritet poshtë dhe përpara."
+  },
+  {
+    "id": "stomatologji-ortodonci-071",
+    "question": "Cilët nga faktorët influencojnë rritjen e voltës kraniale:",
+    "answers": [
+      "Aktiviteti i suturave dhe i sinkondrozës sfeno-oksipitale",
+      "Zhvillimi i kompleksit maksilo-facial",
+      "Aktiviteti i sinkondrozës sfeno-oksipitale",
+      "Aktiviteti i suturave dhe zhvillimi i trurit"
+    ],
+    "correct": 3,
+    "explanation": "Kalvaria rritet nga aktiviteti i suturave dhe rritja e trurit."
+  },
+  {
+    "id": "stomatologji-ortodonci-072",
+    "question": "Tipologjia normofaciale është karakteristikë e një fytyre:",
+    "answers": [
+      "Të gjërë e të shkurtër",
+      "Të ngushtë e të shkurtër",
+      "Asnjë përgjigje e saktë",
+      "Të ngushtë e të gjatë"
+    ],
+    "correct": 2,
+    "explanation": "Normofaciali nuk është as i gjerë-i shkurtër, as i ngushtë-i gjatë."
+  },
+  {
+    "id": "stomatologji-ortodonci-073",
+    "question": "Tipologjia brakofaciale është karakteristikë e një fytyre:",
+    "answers": [
+      "Të ngushtë e të gjatë",
+      "Të ngushtë e të shkurtër",
+      "Të gjërë e të shkurtër",
+      "Asnjë përgjigje e saktë"
+    ],
+    "correct": 2,
+    "explanation": "Brakifaciali ka fytyrë të gjerë e të shkurtër."
+  },
+  {
+    "id": "stomatologji-ortodonci-074",
+    "question": "Në sindromën e klasës së II-të skeletale mund të vihet re:",
+    "answers": [
+      "Mandibula normale dhe maksila protuze",
+      "Maksila protuze dhe mandibula protuze",
+      "Maksila normale dhe mandibula protuze",
+      "Maksila retruze dhe mandibula protuze"
+    ],
+    "correct": 0,
+    "explanation": "Klasa II skeletale mund të ketë maksilë protruzive me mandibulë normale."
+  },
+  {
+    "id": "stomatologji-ortodonci-075",
+    "question": "Në sindromën e klasës së III-të skeletale mund të vihet re:",
+    "answers": [
+      "Maksila protuze dhe mandibula protuze",
+      "Maksila retruze dhe mandibula protuze",
+      "Mandibula normale dhe maksila protuze",
+      "Maksila retruze dhe mandibula retruze"
+    ],
+    "correct": 1,
+    "explanation": "Klasa III skeletale mund të ketë maksilë retruzive dhe mandibulë protruzive."
+  },
+  {
+    "id": "stomatologji-ortodonci-076",
+    "question": "Cili nga malokluzionet është më shpesh e tipit gjenetik:",
+    "answers": [
+      "Klasa e III-të skeletale",
+      "Klasa II/1",
+      "Laterodevijimi skeletal",
+      "Asimetria skeletale"
+    ],
+    "correct": 0,
+    "explanation": "Klasa III skeletale ka komponent gjenetik më të fortë."
+  },
+  {
+    "id": "stomatologji-ortodonci-077",
+    "question": "Çfarë është AMP ciklike:",
+    "answers": [
+      "Asnjë përgjigje e saktë",
+      "Medikament",
+      "Kompozit për aplikimin e bracket",
+      "Mediator qelizor prezent në qeliza"
+    ],
+    "correct": 3,
+    "explanation": "AMP ciklike është mesazher qelizor i dytë."
+  },
+  {
+    "id": "stomatologji-ortodonci-078",
+    "question": "Në raportin kanin të klasës I-rë:",
+    "answers": [
+      "Kanini inferior gjendet më mbrapa në krahasim me atë superior",
+      "Kanini inferior gjendet i avancuar në krahasim me atë superior",
+      "Kuspidi i kaninit inferior prek atë superior",
+      "Kanini superior gjendet lingualisht në krahasim me atë inferior"
+    ],
+    "correct": 1,
+    "explanation": "Në klasën I kanini poshtë është mezial ndaj atij sipër."
+  },
+  {
+    "id": "stomatologji-ortodonci-079",
+    "question": "Në raportin kanin të klasës II-të:",
+    "answers": [
+      "Kanini inferior gjendet më mbrapa në krahasim me atë superior",
+      "Kanini inferior gjendet i avancuar në krahasim me atë superior",
+      "Kuspidi i kaninit inferior prek kuspidin e lateralit superior",
+      "Kanini superior gjendet lingualisht në krahasim me atë inferior"
+    ],
+    "correct": 0,
+    "explanation": "Në klasën II kanini poshtë është distal ndaj atij sipër."
+  },
+  {
+    "id": "stomatologji-ortodonci-080",
+    "question": "Në gëlltitjen atipike infantile:",
+    "answers": [
+      "Është prezent interpozicioni i gjuhës midis dhëmbëve",
+      "Ka ulje të levizshmërisë së gjuhës",
+      "Mungon peristaltika orofaringeale",
+      "Është prezent alergjia ndaj qumështit maternal"
+    ],
+    "correct": 0,
+    "explanation": "Në gëlltitjen atipike gjuha futet mes dhëmbëve."
+  },
+  {
+    "id": "stomatologji-ortodonci-081",
+    "question": "Metodat e hapjes së kafshimit përfshijnë:",
+    "answers": [
+      "Intruzionin e dhëmbëve posteriorë dhe ekstruzionin e atyre anteriorë",
+      "Mezializimin e dhëmbëve posteriorë",
+      "Intruzionin e dhëmbëve anteriorë dhe ekstruzionin e atyre posteriorë",
+      "Retroinklinimin e incizivëve"
+    ],
+    "correct": 2,
+    "explanation": "Kafshimi hapet me intruzion të anteriorëve dhe ekstruzion të posteriorëve."
+  },
+  {
+    "id": "stomatologji-ortodonci-082",
+    "question": "Metodat e mbylljes së kafshimit përfshijnë:",
+    "answers": [
+      "Mezializimin e dhëmbëve posteriorë",
+      "Intruzionin e dhëmbëve anteriorë dhe ekstruzionin e atyre posteriorë",
+      "Intruzionin e dhëmbëve posteriorë dhe ekstruzionin e atyre anteriorë",
+      "Retroinklinimin e incizivëve"
+    ],
+    "correct": 2,
+    "explanation": "Kafshimi mbyllet me intruzion të posteriorëve dhe ekstruzion të anteriorëve."
+  },
+  {
+    "id": "stomatologji-ortodonci-083",
+    "question": "Pjerrësimi kortikal është proces rritjeje që përshin:",
+    "answers": [
+      "Depozitimin e kockës",
+      "Rezorbimin e kockës",
+      "Depozitimin dhe rezorbimin e kockës",
+      "Përkuljen e kockës"
+    ],
+    "correct": 2,
+    "explanation": "Shtegtimi kortikal përfshin depozitim dhe rezorbim kockor."
+  },
+  {
+    "id": "stomatologji-ortodonci-084",
+    "question": "Momenti përcaktohet si:",
+    "answers": [
+      "Forcë x Veprim suste",
+      "Forcë x Distancë nga qëndra e rezistencës",
+      "Forcë x Modul elasticiteti",
+      "Forcë x Distancë nga qëndra e rrotullimit"
+    ],
+    "correct": 1,
+    "explanation": "Momenti = forcë × distancë nga qendra e rezistencës."
+  },
+  {
+    "id": "stomatologji-ortodonci-085",
+    "question": "Ankorimi minimal përcaktohet si:",
+    "answers": [
+      "Absolutisht asnjë lëvizje e dhëmbëve anteriorë",
+      "1/2e hapësirës ekstraktuese përdoret nga uniti ankorues",
+      "1/3 e hapësirës ekstraktuese përdoret nga uniti ankorues",
+      "2/3 e hapësirës ekstraktuese përdoret nga uniti ankorues"
+    ],
+    "correct": 3,
+    "explanation": "Ankorimi minimal: njësia ankoruese përdor rreth 2/3 e hapësirës."
+  },
+  {
+    "id": "stomatologji-ortodonci-086",
+    "question": "Ankorimi reciprok përcaktohet si:",
+    "answers": [
+      "2/3 e hapësirës ekstraktuese përdoret nga uniti ankorues",
+      "Absolutisht asnjë lëvizje e dhëmbëve anteriorë",
+      "1/3 e hapësirës ekstraktuese përdoret nga uniti ankorues",
+      "1/2 e hapësirës ekstraktuese përdoret nga uniti ankorues"
+    ],
+    "correct": 3,
+    "explanation": "Ankorimi reciprok: hapësira ndahet përgjysmë."
+  },
+  {
+    "id": "stomatologji-ortodonci-087",
+    "question": "Ankorimi maksimal përcaktohet si:",
+    "answers": [
+      "1/3 e hapësirës ekstraktuese përdoret nga uniti ankorues",
+      "1/2 e hapësirës ekstraktuese përdoret nga uniti ankorues",
+      "2/3 e hapësirës ekstraktuese përdoret nga uniti ankorues",
+      "Absolutisht asnjë lëvizje e dhëmbëve anteriorë"
+    ],
+    "correct": 0,
+    "explanation": "Ankorimi maksimal: njësia ankoruese përdor jo më shumë se 1/3 e hapësirës."
+  },
+  {
+    "id": "stomatologji-ortodonci-088",
+    "question": "Lloji klasik i ekstraksionit në kamuflimin e klasës II-të është:",
+    "answers": [
+      "Ekstraksioni i premolarëve 1 sipër dhe kaninëve poshtë",
+      "Ekstraksioni i premolarëve 2 sipër dhe premolarëve 1 poshtë",
+      "Ekstraksioni i të katër premolarëve 1",
+      "Ekstraksioni i premolarëve 1 sipër dhe premolarëve 2 poshtë"
+    ],
+    "correct": 3,
+    "explanation": "Kamuflimi klasik i klasës II: premolarët e parë sipër dhe të dytët poshtë."
+  },
+  {
+    "id": "stomatologji-ortodonci-089",
+    "question": "Cefalograma frontale përdoret për:",
+    "answers": [
+      "Overjet",
+      "Të vlerësuar simetrinë faciale",
+      "Kompensimin dentar në planin sagital",
+      "Kafshimin vertikal"
+    ],
+    "correct": 1,
+    "explanation": "Cefalograma frontale vlerëson simetrinë faciale."
+  },
+  {
+    "id": "stomatologji-ortodonci-090",
+    "question": "Dhëmbët natalë definohen:",
+    "answers": [
+      "Dhëmbë që eruptojnë në muajin e 2-3-të",
+      "Dhëmbë që janë prezentë në kohën e lindjes",
+      "Dhëmbë që eruptojnë mbas vitit të 3-të",
+      "Dhëmbë që eruptojnë midis muajit të 6-të dhe vitit të 2-të"
+    ],
+    "correct": 1,
+    "explanation": "Dhëmbët natalë janë të pranishëm që në lindje."
+  },
+  {
+    "id": "stomatologji-ortodonci-091",
+    "question": "Face mask përdoret për të prodhuar efekt:",
+    "answers": [
+      "Anterioposterior",
+      "Transversal",
+      "Vertikal",
+      "Dorsal"
+    ],
+    "correct": 0,
+    "explanation": "Face mask jep efekt anteroposterior (protraksion maksilar)."
+  },
+  {
+    "id": "stomatologji-ortodonci-092",
+    "question": "Relapsi në dhëmbë të rotulluar mund të eleminohet:",
+    "answers": [
+      "Me fibrektomi cirkulare",
+      "Duke ruajtur integritetin e harkut",
+      "Me ekstraksion të dhëmbëve të përmbajtur",
+      "Me frenektomi"
+    ],
+    "correct": 0,
+    "explanation": "Recidiva e rrotullimeve parandalohet me fibrotomi cirkulare."
+  },
+  {
+    "id": "stomatologji-ortodonci-093",
+    "question": "Ekstraksioni është i detyruar në trajtimin e grumbullimeve, nëse dëndësimi është:",
+    "answers": [
+      "Më pak se 4 mm",
+      "4 mm - 6 mm",
+      "Më shumë se 10 mm dhe overjet negativ",
+      "Më shumë se 10 mm"
+    ],
+    "correct": 3,
+    "explanation": "Mbi 10 mm grumbullim ekstraksioni është i domosdoshëm."
+  },
+  {
+    "id": "stomatologji-ortodonci-094",
+    "question": "Në klasën II/1 me kënd të madh intermaksilar tendenca në mjekim është që Pogonion ta çojë:",
+    "answers": [
+      "Përpara dhe lart",
+      "Mbrapa dhe lart",
+      "Përpara dhe poshtë",
+      "Mbrapa dhe poshtë"
+    ],
+    "correct": 0,
+    "explanation": "Synohet që pogonioni të shkojë përpara dhe lart."
+  },
+  {
+    "id": "stomatologji-ortodonci-095",
+    "question": "Cilat nga vlerat nuk janë cefalometrike:",
+    "answers": [
+      "SNB",
+      "SNA",
+      "Këndi NSD",
+      "Aksi Y i"
+    ],
+    "correct": 2,
+    "explanation": "Këndi NSD nuk përdoret si vlerë standarde krahasuar me SNA, SNB dhe boshtin Y."
+  },
+  {
+    "id": "stomatologji-ortodonci-096",
+    "question": "Cila thënie është e vërtetë:",
+    "answers": [
+      "Lëvizja e tepruar labiale e incizivëve mund të shkaktojë tërheqje gingivare",
+      "Aparati ortodontik shkakton probleme paradontale",
+      "Trajtimi ortodontik për pacientet e rritur me probleme paradontale është i kundërindikuar",
+      "Trajtimi i dhëmbi që i është prekur pulpa duhet vonuar deri pas trajtimit ortodontik"
+    ],
+    "correct": 0,
+    "explanation": "Lëvizja e tepërt labiale e incizivëve mund të shkaktojë tërheqje gingivale."
+  },
+  {
+    "id": "stomatologji-ortodonci-097",
+    "question": "Epiteli i brendshëm dentar:",
+    "answers": [
+      "Do të formojë ameloblastet",
+      "Është e vetmja shtresë e organit të smaltit, që është më pranë enëve të gjakut",
+      "Bëhet pulpë dentare",
+      "Do të kombinohet me qelizat e papilës dentare për të formuar membranën e rrenjës"
+    ],
+    "correct": 0,
+    "explanation": "Epiteli i brendshëm i smaltit formon ameloblastet."
+  },
+  {
+    "id": "stomatologji-ortodonci-098",
+    "question": "Nga formohet ligamenti periodontal:",
+    "answers": [
+      "Membrana epiteliale e rrenjës",
+      "Organi i smaltit",
+      "Papila dentare",
+      "Folikula dentare"
+    ],
+    "correct": 3,
+    "explanation": "Ligamenti periodontal formohet nga folikuli dentar."
+  },
+  {
+    "id": "stomatologji-ortodonci-099",
+    "question": "Germi i premolarit 2 do të zhvillohet:",
+    "answers": [
+      "Anterior me molarin 2 të qumështit mandibular",
+      "Si një bulëz e ndarë, bukal me molarin 2 të qumështit mandibular",
+      "Posterior me molarin 2 të qumështit mandibular",
+      "Lingual me molarin 2 të qumështit mandibular"
+    ],
+    "correct": 3,
+    "explanation": "Premolari i dytë zhvillohet lingualisht ndaj molarit të dytë të qumështit."
+  },
+  {
+    "id": "stomatologji-ortodonci-100",
+    "question": "Zgjeruesi i shpejtë përbëhet nga:",
+    "answers": [
+      "2 unaza të cementuara tek molarët 1 permanentë",
+      "2 unaza të cementuara tek molarët 1 permanentë dhe 2 unaza tek premolarët 1",
+      "2 unaza të cementuara tek molarët 1 permanentë dhe 2 unaza tek premolarët 2",
+      "2 unaza të cementuara tek molarët 1 permanentë dhe 2 tek molarët 2 permanentë"
+    ],
+    "correct": 1,
+    "explanation": "Zgjeruesi i shpejtë ka unaza te molarët e parë dhe premolarët e parë."
+  },
+  {
+    "id": "stomatologji-ortodonci-101",
+    "question": "Cili është funksioni i spiraleve (kthesave) në sustën protuduese?",
+    "answers": [
+      "Janë pjesë ndihmesë për të lidhur ligaturën ose fijet elastike",
+      "Diapazoni i veprimit rritet",
+      "Bëjnë që susta të qëndroj më mirë në gojë",
+      "Forca e veprimit rritet",
+      "Moduli i elasticitetit ulet"
+    ],
+    "correct": 1,
+    "explanation": "Spiralet rrisin diapazonin e veprimit të sustës."
+  },
+  {
+    "id": "stomatologji-ortodonci-102",
+    "question": "Forca e kundërt e përdorur për të neutralizuar momentet ne rastin e lëvizjeve trupore vestibulo- linguale kërkon:",
+    "answers": [
+      "Një forcë të barabartë me krahun",
+      "Një forcë më të madhe me një krah më të shkurtër",
+      "Një forcë më të vogël me një krah më të gjatë",
+      "Një forcë më të vogël me një krah të shkurtër",
+      "Një forcë të vetme"
+    ],
+    "correct": 1,
+    "explanation": "Neutralizimi kërkon forcë më të madhe me krah më të shkurtër."
+  },
+  {
+    "id": "stomatologji-ortodonci-103",
+    "question": "Cili është një veprim që nuk i atribohet headgear cervikal?",
+    "answers": [
+      "Distalizim i rregjionit maksilar",
+      "Ndalon rritjen përpara të maksilës",
+      "Ndalon ekstrudimin e molarëve maksilarë",
+      "Ndihmon korrigjimin e kafshimit të thellë",
+      "Asnjë e vërtetë"
+    ],
+    "correct": 2,
+    "explanation": "Headgear-i cervikal ekstrudon molarët, nuk e ndalon ekstruzionin."
+  },
+  {
+    "id": "stomatologji-ortodonci-104",
+    "question": "Ankorimi aplikohet në çdo ndërhyrje ortodontike. Ankorimi nuk mund të aplikohet në subjektet e rritur.",
+    "answers": [
+      "Të dyja të gabuara",
+      "E para e gabuar, e dyta e vërtetë",
+      "Të dyja të vërteta",
+      "E para e vërtetë, e dyta gabim"
+    ],
+    "correct": 3,
+    "explanation": "Ankorimi aplikohet në çdo ndërhyrje, edhe te të rriturit."
+  },
+  {
+    "id": "stomatologji-ortodonci-105",
+    "question": "Kush ështe forca optimale për lëvizjen pjerrësuese dentare?",
+    "answers": [
+      "0,05 - 0,1 N",
+      "0,5 - 1.0 N",
+      "02 - 0,4 N",
+      "5 - 10 N",
+      "50 - 100 N"
+    ],
+    "correct": 2,
+    "explanation": "Për pjerrësim forca optimale është rreth 0.35–0.6 N (35–60 g)."
+  },
+  {
+    "id": "stomatologji-ortodonci-106",
+    "question": "Çfarë karakteristike të përbashkët kanë elastikët e klasës II dhe III-të?",
+    "answers": [
+      "Tipi i forcës së ushtruar që është i lehtë",
+      "Përcillen jashtë kavitetit oral",
+      "Të dyja së bashku",
+      "Magnituda e forcës vjen duke u rritur",
+      "Pikat e aplikimit të forcës që janë intra-orale"
+    ],
+    "correct": 4,
+    "explanation": "Pikat e aplikimit të forcës janë intraorale te të dy llojet."
+  },
+  {
+    "id": "stomatologji-ortodonci-107",
+    "question": "Ekstrudimi i molarëve:",
+    "answers": [
+      "Shkaktohet nga headgear tërheqës i sipërm",
+      "Shkaktohet nga headgear tërheqës i poshtëm",
+      "Rrit gjatësine e harkut",
+      "Do të ndihmojë në korrigjimin e problemeve transversale"
+    ],
+    "correct": 1,
+    "explanation": "Headgear-i cervikal (tërheqje poshtë) ekstrudon molarët."
+  },
+  {
+    "id": "stomatologji-ortodonci-108",
+    "question": "Mezioinklinimi simetrik i dhëmbëve 11,21, ka më shpesh si shkak:",
+    "answers": [
+      "Meziodens të impaktuar",
+      "Agenezi të 12,22",
+      "Frenulum hipertrofik",
+      "Të gjitha së bashku",
+      "Traumën okluzale nga dhëmbët poshtë"
+    ],
+    "correct": 3,
+    "explanation": "Mezioinklinimi simetrik i 11/21 mund të vijë nga meziodensi, ageneza e lateralëve ose frenulumi."
+  },
+  {
+    "id": "stomatologji-ortodonci-109",
+    "question": "Kundërindikacionet e lip-pumber në nofullën e poshtme:",
+    "answers": [
+      "Të dyja së bashku",
+      "Kur incizivët poshtë janë të labializuar",
+      "Kur ka tendencë të klasës së III-të",
+      "Në buzë hipotonike",
+      "Asnjë e vërtetë"
+    ],
+    "correct": 0,
+    "explanation": "Lip-bumper kundërindikohet me incizivë të labializuar dhe tendencë klase III."
+  },
+  {
+    "id": "stomatologji-ortodonci-110",
+    "question": "Si një dentist i përgjithshëm, cili pacient nuk kërkon trajtim të menjëhershëm?",
+    "answers": [
+      "8 vjeçar me kafshim të kryqëzuar posterior bilateral",
+      "8 vjeçar me malokluzion te klasës II/2",
+      "8 vjeçar me devijim të vijës mediane vetëm në poziciponin e okluzionit qëndror",
+      "15 vjeçar me malokluzion te klasës I-re me grumbullime serioze"
+    ],
+    "correct": 1,
+    "explanation": "Klasa II/2 te 8-vjeçari mund të ndiqet pa trajtim të menjëhershëm."
+  },
+  {
+    "id": "stomatologji-ortodonci-111",
+    "question": "Cili shoqëron zakonisht korrigjimin e malokluzionit të klasës II-të funksionale?",
+    "answers": [
+      "Zgjerimi i harkut mandibular",
+      "Distalizimi i molarëve të poshtëm",
+      "Zgjerimi i harkut maksilar",
+      "Heqja e premolarëve të poshtëm",
+      "Ekstraksioni i dhëmbëve 53,63"
+    ],
+    "correct": 2,
+    "explanation": "Korrigjimi i klasës II funksionale shoqërohet me zgjerim të harkut maksilar."
+  },
+  {
+    "id": "stomatologji-ortodonci-112",
+    "question": "Në një kafshim të kryqëzuar: molari i parë i sipërm është i zhvendosur palatinal, molari i parë mandibular është korrekt. Si do ta korrigjoni këtë gjendje?",
+    "answers": [
+      "Përdoret një plan i inklinuar",
+      "Asnjë e vërtetë",
+      "Përdoret një elastik i kafshimit të kryqëzuar mes dy molarëve",
+      "Përdoret një headgear",
+      "Përdoret një aparat me vidë sagitale"
+    ],
+    "correct": 1,
+    "explanation": "Kur vetëm molari i sipërm është palatinal nevojitet zgjerim maksilar, jo opsionet e listuara."
+  },
+  {
+    "id": "stomatologji-ortodonci-113",
+    "question": "Pse inkorporohen spiralet (kthesat) në susta?",
+    "answers": [
+      "Për të ndryshuar pikën e aplikimit të forcës",
+      "Për të ulur papërkuelshmërinë e sustës",
+      "Për të zhvilluar një forcë më të fuqishme",
+      "Për ta bërë sustën më të adaptueshme me relievin e gojës",
+      "Për ti rezistuar forcave kundërvepruese"
+    ],
+    "correct": 1,
+    "explanation": "Spiralet ulin ngurtësinë e sustës, duke dhënë forca më të buta."
+  },
+  {
+    "id": "stomatologji-ortodonci-114",
+    "question": "Eruptimi ektopik i 26-tes në një pacient 8-vjeçar ka shkaktuar rënie të 65. Çfarë duhet bërë?",
+    "answers": [
+      "Vendosja e një ruajtësi vendi",
+      "Bërja e një cefalometrie për të gjykuar mbi modelin skeletal",
+      "Vendosja e një aparati për të lëvizur 26 distalisht",
+      "Bërja e një RO periapikale për të parë nëse 25 është prezente",
+      "Vendosja e fituesit të vendit"
+    ],
+    "correct": 3,
+    "explanation": "Para çdo vendimi duhet radiografi që 25 të jetë e pranishme."
+  },
+  {
+    "id": "stomatologji-ortodonci-115",
+    "question": "Humbja e hershme spontane e dhëmbeve 73,83, është:",
+    "answers": [
+      "Rezultat i kariesit të pa mjekuar",
+      "Një simptomë e grumbullimit të dhëmbëve permanentë",
+      "Një indikacion për vendosjen e ruajtësit të vendit",
+      "Ndodh në sensivitetit e mungesës kongjenitale të 33,43",
+      "Prania e një kafshimi të thellë"
+    ],
+    "correct": 1,
+    "explanation": "Humbja spontane e 73/83 është simptomë e grumbullimit."
+  },
+  {
+    "id": "stomatologji-ortodonci-116",
+    "question": "Cili është shkaku i zakonshëm i kafshimit të kryqëzuar posterior Unilateral (majtas) të shoqëruar me zhvendosje funksionale të mandibulës?",
+    "answers": [
+      "Ngushtimi unilateral i maksilës",
+      "Prania e karieseve në anën e kundërt",
+      "Humbja e parakohshme e molarëve të qumështit",
+      "Ngushtimi bilateral i maksilës",
+      "Të gjitha të vërteta"
+    ],
+    "correct": 3,
+    "explanation": "Ngushtimi bilateral me zhvendosje funksionale shfaqet si kafshim i kryqëzuar unilateral."
+  },
+  {
+    "id": "stomatologji-ortodonci-117",
+    "question": "Diagnoza definitive e zhvendosjes funksionale laterale bazohet:",
+    "answers": [
+      "Ekzaminimin klinik",
+      "Në Ro panoramike",
+      "Matjet e gjërësisë maksilare intermolare",
+      "Studimi i modeleve të derdhura të allçisë",
+      "Cefalometri"
+    ],
+    "correct": 0,
+    "explanation": "Zhvendosja funksionale diagnostikohet me ekzaminim klinik."
+  },
+  {
+    "id": "stomatologji-ortodonci-118",
+    "question": "Cili model heqjeje është më pak i përshtatshëm për një pacient me klasë të II/1?",
+    "answers": [
+      "14,24 dhe 35,45",
+      "14,24",
+      "14,24 dhe 34,44",
+      "15,25 dhe 34,44"
+    ],
+    "correct": 3,
+    "explanation": "Heqja e 15, 25 dhe 34, 44 është më pak e përshtatshme për klasën II/1."
+  },
+  {
+    "id": "stomatologji-ortodonci-119",
+    "question": "Trajtimi ortodontik mund të përfshijë edhe ekstraksionin e dhëmbëve permanentë. Cila nga situatat nuk është e vlefshme për ekstraksion?",
+    "answers": [
+      "Korrigjimi i klasëes.II-të ose të III-të",
+      "Mosbalancimi i sasisë së materialit dhembor në harkun e sipërm ose të poshtëm",
+      "Asnjë e vërtetë",
+      "Ulja e protuzionit dentar dhe sforcimit të buzës",
+      "Evitimi për të përdorur aparate fikse"
+    ],
+    "correct": 4,
+    "explanation": "Shmangia e aparateve fikse nuk është arsye për ekstraksion."
+  },
+  {
+    "id": "stomatologji-ortodonci-120",
+    "question": "Headgear mund të aplikohet tek molarët e dytë permanentë, sepse frenimi i rritjes maksilare është më i madh.",
+    "answers": [
+      "Thënia dhe arsyeja janë të vërteta",
+      "Thënia e vërtetë, aryeja e gabuar",
+      "Thënia dhe arsyeja janë të gabuara",
+      "Thënia e gabuar, arsyeja e vërtetë"
+    ],
+    "correct": 2,
+    "explanation": "Headgear-i aplikohet te molarët e parë; as thënia as arsyeja nuk qëndrojnë."
+  },
+  {
+    "id": "stomatologji-ortodonci-121",
+    "question": "Në pamjen cefalometrike, një simfizë e shkurtër dhe e gjërë është karakteristikë e subjektit me tipologji:",
+    "answers": [
+      "Asnjë e saktë",
+      "Dolikofacial",
+      "Normofacial",
+      "Brakofacial",
+      "Mikse"
+    ],
+    "correct": 3,
+    "explanation": "Brakifaciali ka simfizë të shkurtër e të gjerë."
+  },
+  {
+    "id": "stomatologji-ortodonci-122",
+    "question": "Një kënd i madh i inklinimit maksilar çon në:",
+    "answers": [
+      "Buzëqeshje gingivare",
+      "Asnjë e vërtetë",
+      "Të dyja të vërteta",
+      "Tendencë për kafshim normal",
+      "Rrit over-jet"
+    ],
+    "correct": 0,
+    "explanation": "Inklinimi i madh maksilar çon në buzëqeshje gingivale."
+  },
+  {
+    "id": "stomatologji-ortodonci-123",
+    "question": "Prezenca e deviacionit të vijës mediane në denticionin e qumështit varet nga:",
+    "answers": [
+      "Grumbullimet e incizivëve",
+      "Malformacioni kongjenital",
+      "Kontraksioni monolateral i harkadës",
+      "Veset",
+      "Parakontakti i kaninëve"
+    ],
+    "correct": 2,
+    "explanation": "Devijimi i vijës mediane në dentacionin e qumështit vjen nga kontraksioni monolateral."
+  },
+  {
+    "id": "stomatologji-ortodonci-124",
+    "question": "Prezenca në ekzaminimin klinik e diastemës dhe vestibularizimi i incizivëve inferiorë është rezultat i:",
+    "answers": [
+      "Thithjes së gishtit",
+      "Problemeve paradontale",
+      "Respiracionit oral",
+      "Makroglosisë",
+      "Prezencës së adenoideve"
+    ],
+    "correct": 3,
+    "explanation": "Diastemat me incizivë të poshtëm vestibularë janë tipike për makroglosinë."
+  },
+  {
+    "id": "stomatologji-ortodonci-125",
+    "question": "Në sindromën e obstruksionit respirator, cila nga simptomat e mëposhtme nuk është prezente:",
+    "answers": [
+      "Mikrorinia",
+      "Buzët inkompetente",
+      "Rritja e tipit horizontal",
+      "Rotacioni mandibular posterior",
+      "Respiracioni oral"
+    ],
+    "correct": 2,
+    "explanation": "Obstruksioni respirator lidhet me rritje vertikale, jo horizontale."
+  },
+  {
+    "id": "stomatologji-ortodonci-126",
+    "question": "Humbja parakohe e dhëmbit 55 mund të shkaktojë:",
+    "answers": [
+      "Pseudo klasë të II-të molare djathtas",
+      "Klasë të III-të molare",
+      "Kafshim të kryqëzuar bilateral",
+      "Grumbullime anteriore",
+      "Asnjë përgjigje e saktë"
+    ],
+    "correct": 0,
+    "explanation": "Humbja e 55 jep pseudo klasë II molare djathtas."
+  },
+  {
+    "id": "stomatologji-ortodonci-127",
+    "question": "Në kursin e trajtimit ortodontik tek një subjekt dolikofacial duhet evituar:",
+    "answers": [
+      "Ekstruzioni dhe distalizimi molar",
+      "Ekstruzioni dhe distalizimi incizival",
+      "Ekstruzioni incizival",
+      "Intruzioni dhe distalizimi incizival",
+      "Distorotacioni i kaninëve"
+    ],
+    "correct": 0,
+    "explanation": "Te dolikofaciali shmanget ekstruzioni dhe distalizimi molar, që e hapin kafshimin."
+  },
+  {
+    "id": "stomatologji-ortodonci-128",
+    "question": "Në prezencë të disharmonisë dento-bazale, ekstraksioni i premolarëve të dytë indikohet:",
+    "answers": [
+      "Kur diskrepanca është anteriore",
+      "Kur kërkohet ankorim minimal posterior dhe maksimal anterior",
+      "Kur kërkohet ankorim maksimal posterior dhe minimal anterior",
+      "Në sensivitetit me vestibulo-version të theksuar të incizivëve",
+      "Në prezencë edhe të një kafshimi të thellë anterior"
+    ],
+    "correct": 1,
+    "explanation": "Ekstraksioni i premolarëve të dytë indikohet kur kërkohet ankorim minimal posterior dhe maksimal anterior."
+  },
+  {
+    "id": "stomatologji-ortodonci-129",
+    "question": "Cila nga planet cefalometrike me rritjen e femijës ndryshojnë më pak dimensionet:",
+    "answers": [
+      "SN",
+      "Sgo",
+      "SGn",
+      "NPog"
+    ],
+    "correct": 0,
+    "explanation": "Plani SN ndryshon më pak me rritjen."
+  },
+  {
+    "id": "stomatologji-ortodonci-130",
+    "question": "Humbja parakohe e dhëmbit 65 mund të shkaktojë:",
+    "answers": [
+      "Grumbullime anteriore",
+      "Asnje përgjigje e saktë",
+      "Kafshim të kryqëzuar bilateral",
+      "Klasë së II-të molare djathtas",
+      "Klasë së III-të molare"
+    ],
+    "correct": 1,
+    "explanation": "Humbja e 65 do të jepte pseudo klasë II majtas, jo djathtas; asnjë opsion nuk qëndron."
+  },
+  {
+    "id": "stomatologji-ortodonci-131",
+    "question": "Cila është një arsye për të mos përfshirë heqjen si pjesë e një plani trajtimi ortodontik?",
+    "answers": [
+      "Incizivët e protuduar",
+      "Asimetria e harkut",
+      "Grumbullimet dentare",
+      "Kafshimi i kryqëzuar"
+    ],
+    "correct": 3,
+    "explanation": "Kafshimi i kryqëzuar zakonisht korrigjohet pa ekstraksion."
+  },
+  {
+    "id": "stomatologji-ortodonci-132",
+    "question": "Një zonë pa qeliza mund të shfaqet në ligamentin periodontal pas aplikimit të forcës:",
+    "answers": [
+      "Dhe të shkaktoj vonesë të lëvizjes së dhëmbit",
+      "Dhe të zëvëndësohet nga qelizat e gingivës së lirë",
+      "Dhe është më e zakonshme kur përdoren aparate të lëvizshme",
+      "Por mund të mënjanohet duke rritur forcën"
+    ],
+    "correct": 0,
+    "explanation": "Zona hialinizuese (aqelizore) vonon lëvizjen e dhëmbit."
+  },
+  {
+    "id": "stomatologji-ortodonci-133",
+    "question": "Cila është e vërtetë përsa i përket aparateve të lëvizshme?",
+    "answers": [
+      "Mund të tërheqin dhëmbet në mënyrë trupore",
+      "Rezultatet e trajtimit varen nga pacientët",
+      "Nuk mund të korrigjojnë dhëmbet e rrotulluar",
+      "Zhvillojnë një forcë të rendë të vazhdueshme"
+    ],
+    "correct": 1,
+    "explanation": "Rezultatet e aparateve të lëvizshme varen nga bashkëpunimi i pacientit."
+  },
+  {
+    "id": "stomatologji-ortodonci-134",
+    "question": "Çfarë tregon pika N në cefalometri?",
+    "answers": [
+      "Pikën e hundës",
+      "Nasion të indeve të buta",
+      "Pika më anteriore e suturës naso-frontale",
+      "Spina nasale anteriore"
+    ],
+    "correct": 2,
+    "explanation": "Pika N është pika më anteriore e suturës fronto-nazale."
+  },
+  {
+    "id": "stomatologji-ortodonci-135",
+    "question": "Vetia e animizmit sipas psikologëve është karakteristike për moshën:",
+    "answers": [
+      "4-7 vjeç",
+      "2-5 vjeç",
+      "0-2 vjeç",
+      "7-11 vjeç"
+    ],
+    "correct": 1,
+    "explanation": "Animizmi është tipik për moshën 2–5 vjeç."
+  },
+  {
+    "id": "stomatologji-ortodonci-136",
+    "question": "Modifikimi morfologjik i këndit mandibular i atribohet:",
+    "answers": [
+      "Muskulit maseter e buçinator",
+      "Muskulit temporal",
+      "Muskulit buçinator e pterigoid ektern",
+      "Muskulit maseter e pterigoid intern"
+    ],
+    "correct": 3,
+    "explanation": "Këndi mandibular modifikohet nga maseteri dhe pterigoidi i brendshëm."
+  },
+  {
+    "id": "stomatologji-ortodonci-137",
+    "question": "Tipologjia dolikocefalike është karakteristikë e një fytyre:",
+    "answers": [
+      "Të ngushtë e të gjatë",
+      "Të ngushtë e të shkurtër",
+      "Të gjërë e të shkurtër",
+      "Asnjë përgjigje e saktë"
+    ],
+    "correct": 0,
+    "explanation": "Dolikofaciali ka fytyrë të ngushtë e të gjatë."
+  },
+  {
+    "id": "stomatologji-ortodonci-138",
+    "question": "Rritja e kompleksit facial:",
+    "answers": [
+      "Procedon në mënyrë konstante e uniforme deri në pubertet",
+      "Asnjë përgjigje e saktë",
+      "Është aktive gjatë gjithë jetës",
+      "Nuk procedon në mënyrë uniforme, por me faza aktive e qetësie"
+    ],
+    "correct": 3,
+    "explanation": "Rritja faciale ecën me faza aktive dhe qetësie."
+  },
+  {
+    "id": "stomatologji-ortodonci-139",
+    "question": "Mandibula bëhet një kockë e vetme:",
+    "answers": [
+      "Gjatë lindjes",
+      "Me daljen e molarëve të parë",
+      "Në pubertet",
+      "Në vitin e parë të jetës",
+      "Në muajin e 8-të të jetës intrauterine"
+    ],
+    "correct": 3,
+    "explanation": "Mandibula bëhet kockë e vetme rreth vitit të parë të jetës."
+  },
+  {
+    "id": "stomatologji-ortodonci-140",
+    "question": "Ekstraksioni serial është një program:",
+    "answers": [
+      "Preventiv",
+      "Të gjitha së bashku",
+      "Korrigjues",
+      "Interceptiv"
+    ],
+    "correct": 3,
+    "explanation": "Ekstraksioni serial është program interceptiv."
+  },
+  {
+    "id": "stomatologji-ortodonci-141",
+    "question": "Ekuacioni KOCH ka këtë formulë:",
+    "answers": [
+      "Shkak-konseguencë-kohë",
+      "Konseguencë-shkak",
+      "Kohë-inde-shkak-konseguencë",
+      "Shkak-kohë-inde-pasojë"
+    ],
+    "correct": 3,
+    "explanation": "Ekuacioni Keyes/Koch: shkak–kohë–inde–pasojë."
+  },
+  {
+    "id": "stomatologji-ortodonci-142",
+    "question": "Dysostosis cleidocranial shoqërohet me:",
+    "answers": [
+      "Dhëmbë supernumeratum",
+      "Humbje të dëgjimit",
+      "Kafshim i hapur",
+      "Veshtirësi në frymëmarrje"
+    ],
+    "correct": 0,
+    "explanation": "Disostoza kleidokraniale shoqërohet me dhëmbë supernumerarë."
+  },
+  {
+    "id": "stomatologji-ortodonci-143",
+    "question": "Cili është shkaku më i zakonshëm i humbjes së hapësirës brenda harqeve dentare?",
+    "answers": [
+      "Migrimi mesial i molarëve të parë permanentë pas humbjes së hershme të molarëve të parë të qumështit",
+      "Migrimi mesial i molarëve të parë permanentë pas humbjes së hershme të molarëve të dytë të qumështit",
+      "Kariesi interproksimal tek dhëmbet frontalë",
+      "Migrimi mesial i molarëve të parë permanentë në saj të eruptimit ektopik të kaninëve permanentë"
+    ],
+    "correct": 1,
+    "explanation": "Humbja e hershme e molarit të dytë të qumështit lejon mezializimin e molarit të parë."
+  },
+  {
+    "id": "stomatologji-ortodonci-144",
+    "question": "Çfarë është OVER-jeti?",
+    "answers": [
+      "Perimetri i harkadës superiore",
+      "Distanca midis sipërfaqes orale të frontalëve sipër dhe vestibulare të frontalëve poshtë",
+      "Një matje cefalometrike",
+      "Mosperputhja vertikale midis nofullës së sipërme e të poshtme"
+    ],
+    "correct": 1,
+    "explanation": "Overjet-i është distanca horizontale mes frontalëve sipër dhe poshtë."
+  },
+  {
+    "id": "stomatologji-ortodonci-145",
+    "question": "Diastema është:",
+    "answers": [
+      "Hapësira që krijon dhëmbi mbas ekstraksionit",
+      "Hapësira midis harkadave të sipërme dhe të poshtme",
+      "Hapësira mbrapa 8-tave",
+      "Hapësira midis 2 centralëve jo në kontakt"
+    ],
+    "correct": 3,
+    "explanation": "Diastema është hapësira mes dy centralëve."
+  },
+  {
+    "id": "stomatologji-ortodonci-146",
+    "question": "Cilën nga forcat do të zgjidhni për lëvizjen e dhëmbëve?",
+    "answers": [
+      "Të ndërprerë të lehtë",
+      "Të ndërprerë të rëndë",
+      "Të vazhdueshme të lehtë",
+      "Secilën prej tyre"
+    ],
+    "correct": 2,
+    "explanation": "Për lëvizje dhëmbore preferohen forca të lehta të vazhdueshme."
+  },
+  {
+    "id": "stomatologji-ortodonci-147",
+    "question": "Cila procedurë ndihmon për ndalimin grumbullimeve pas trajtimit të incizivëve poshtë?",
+    "answers": [
+      "Plani i trajtimit me dy stade",
+      "Heqja e premolarëve",
+      "Retensioni i zgjatur",
+      "Të gjitha të vërteta"
+    ],
+    "correct": 2,
+    "explanation": "Retensioni i zgjatur parandalon grumbullimin e incizivëve poshtë."
+  },
+  {
+    "id": "stomatologji-ortodonci-148",
+    "question": "Cila është sekuenca sipas të cilës plotësohet rritja e nofullës?",
+    "answers": [
+      "Gjatësi-lartësi-gjerësi",
+      "Gjerësi-lartësi-gjatësi",
+      "Gjerësi-gjatësi-lartësi",
+      "Lartësi-gjerësi-gjatësi"
+    ],
+    "correct": 1,
+    "explanation": "Rritja e nofullës përfundon me radhë: gjerësi, gjatësi, lartësi."
+  },
+  {
+    "id": "stomatologji-ortodonci-149",
+    "question": "Diastema interincizive mbas zgjerimit të shpejtë shoqërohet me:",
+    "answers": [
+      "Intruzion i incizivëve",
+      "Lëvizje radikulare konvergente të incizivëve",
+      "Asnjë lëvizje as radikulare, as koronare e incizivëve",
+      "Lëvizje radikulare divergente të incizivëve"
+    ],
+    "correct": 3,
+    "explanation": "Diastema pas zgjerimit të shpejtë shoqërohet me divergjencë radikulare."
+  },
+  {
+    "id": "stomatologji-ortodonci-150",
+    "question": "Në prezencë të një dhëmbi qumështi të ankilozuar, terapia e rekomanduar është :",
+    "answers": [
+      "Rikonstruksioni i koronës së dhëmbit",
+      "Heqja e dhëmbit kur është gati eruptimi i pasardhësit",
+      "Heqja e dhëmbit dhe vendosja e ruajtësit të hapësirës",
+      "Lënia në mënyrë permanente"
+    ],
+    "correct": 1,
+    "explanation": "Dhëmbi i ankilozuar hiqet kur pasardhësi është gati të dalë."
+  },
+  {
+    "id": "stomatologji-ortodonci-151",
+    "question": "Kush nuk është pasojë e dhëmbit të qumështit të ankilozuar:",
+    "answers": [
+      "Korona nën nivelin okluzal",
+      "Të gjitha të vërteta",
+      "Vështirësi rënie spontane",
+      "Mosinklinimi i dhëmbëve fqinjë"
+    ],
+    "correct": 3,
+    "explanation": "Dhëmbi i ankilozuar shkakton pjerrësim të fqinjëve, ndaj \"mospjerrësimi\" nuk është pasojë."
+  },
+  {
+    "id": "stomatologji-ortodonci-152",
+    "question": "Në prezencë të kafshimit të hapur anterior dento-alveolar është e nevojshme:",
+    "answers": [
+      "Të intrudohen incizivët superiorë dhe inferiorë",
+      "Riedukim funksional i gjuhës",
+      "Ekstraksioni i premolarëve",
+      "Interventi kirurgjikal"
+    ],
+    "correct": 1,
+    "explanation": "Kafshimi i hapur dento-alveolar kërkon riedukim funksional të gjuhës."
+  },
+  {
+    "id": "stomatologji-ortodonci-153",
+    "question": "Elastikët e klasës së II-të:",
+    "answers": [
+      "Mezializojnë maksilën",
+      "Distalizojnë mandibulën",
+      "Asnjë përgjigje e saktë",
+      "Përcaktojnë ekstruzion dentar"
+    ],
+    "correct": 3,
+    "explanation": "Elastikët intermaksilarë shkaktojnë ekstruzion dentar."
+  },
+  {
+    "id": "stomatologji-ortodonci-154",
+    "question": "Germektomia e molarëve 3 inferiorë indikohet:",
+    "answers": [
+      "Kur trajtimi ortodontik kërkon spostimin distal të molarëve 2 ose 1",
+      "Në prezencë të kafshimit të thellë anterior",
+      "Në prezencë të agenezisë së premolarëve",
+      "Në trajtimin ortodontik që parashikon ekstraksionin e molarëve 2 ose 3"
+    ],
+    "correct": 0,
+    "explanation": "Germektomia indikohet kur kërkohet distalizimi i molarëve."
+  },
+  {
+    "id": "stomatologji-ortodonci-155",
+    "question": "Elastikët e klasës së III-të:",
+    "answers": [
+      "Përcaktojnë inklinim korono-distal të molarëve superiorë",
+      "Përcaktojnë intruzion të incizivëve superiorë",
+      "Përcaktojnë inklinim radikulo-distal të molarëve inferiorë",
+      "Përcaktojnë ekstruzion të molarëve superiorë"
+    ],
+    "correct": 3,
+    "explanation": "Elastikët e klasës III ekstrudojnë molarët e sipërm."
+  },
+  {
+    "id": "stomatologji-ortodonci-156",
+    "question": "Në cilin rast nuk kërkohet retension pas terapisë:",
+    "answers": [
+      "Kafshimi i kryqëzuar anterior me overbite normal",
+      "Mbyllje e hapësirave interdentare",
+      "Kafshim i hapur skeletal",
+      "Rotacion dentar"
+    ],
+    "correct": 0,
+    "explanation": "Kafshimi i kryqëzuar anterior me overbite normal stabilizohet vetë nga okluzioni."
+  },
+  {
+    "id": "stomatologji-ortodonci-157",
+    "question": "Dhëmbët që preken më shpesh nga rezorbimi radikular mbas trajtimit ortodontik janë:",
+    "answers": [
+      "Kaninët inferiorë",
+      "Kaninët superiorë",
+      "Incizivët centralë",
+      "Molaret 1 superiorë"
+    ],
+    "correct": 2,
+    "explanation": "Incizivët centralë preken më shpesh nga rezorbimi radikular."
+  },
+  {
+    "id": "stomatologji-ortodonci-158",
+    "question": "Striptimi përdoret:",
+    "answers": [
+      "Në prezencë të dëndësimeve në sektorin anterior",
+      "Për të eleminuar kontaktet deflektive",
+      "Në prezencë të sasisë së pakët të kockës midis radikseve",
+      "Për të përmirësuar estetikën në sektorin frontal"
+    ],
+    "correct": 0,
+    "explanation": "Strippingu përdoret në grumbullimet anteriore."
+  },
+  {
+    "id": "stomatologji-ortodonci-159",
+    "question": "Fibrotomia përdoret për:",
+    "answers": [
+      "Në grumbullimet dentare",
+      "Në terapinë e dhëmbëve të ankilozuar",
+      "Të liruar kaninët ektopikë",
+      "Për të evituar rirotullimin e dhëmbëve pas derotacionit"
+    ],
+    "correct": 3,
+    "explanation": "Fibrotomia parandalon rirotullimin pas derotacionit."
+  },
+  {
+    "id": "stomatologji-ortodonci-160",
+    "question": "Pllaka palatinale me vidë sagitale:",
+    "answers": [
+      "Është aparat kontensioni",
+      "Përcakton ulje të dimensioneve vertikale inferiore",
+      "Përcakton linguo-inklinim të incizivëve inferiorë",
+      "Përcakton vestibulo-inklinim të incizivëve superiorë"
+    ],
+    "correct": 3,
+    "explanation": "Vida sagitale vestibularizon incizivët e sipërm."
+  },
+  {
+    "id": "stomatologji-ortodonci-161",
+    "question": "Retraksioni gingivar është komplikacion i:",
+    "answers": [
+      "Distalizimit",
+      "Përdorimit të zgjatur të elastikëve intermaksilarë",
+      "Kryqëzimit të incizivëve",
+      "Intruzionit dentar"
+    ],
+    "correct": 2,
+    "explanation": "Recesioni gingival lidhet me kryqëzimin e incizivëve (trauma okluzale)."
+  },
+  {
+    "id": "stomatologji-ortodonci-162",
+    "question": "Diametri i telit në harkun vestibular është:",
+    "answers": [
+      "0.7-0,8mm",
+      "0.5-0,6mm",
+      "0.2-0,4mm",
+      "0.10-0,11mm"
+    ],
+    "correct": 0,
+    "explanation": "Harku vestibular bëhet me tel 0.7–0.8 mm."
+  },
+  {
+    "id": "stomatologji-ortodonci-163",
+    "question": "Cilat sutura janë përgjegjëse për rritjen e premaksilës:",
+    "answers": [
+      "Incizivo-kanine e palatinale transversale",
+      "Interincizive e palatinale mediane",
+      "Incizivo-kanine e interincizive",
+      "Nazo-fronto-maksilare"
+    ],
+    "correct": 2,
+    "explanation": "Premaksila rritet nga suturat incizivo-kanine dhe interincizive."
+  },
+  {
+    "id": "stomatologji-ortodonci-164",
+    "question": "Cila struktura merr në konsideratë linja estetike e Ricketts:",
+    "answers": [
+      "Buza, mentumi",
+      "Hunda, buza, mentumi,",
+      "Buza, hunda",
+      "Faqet, mentumi"
+    ],
+    "correct": 1,
+    "explanation": "Linja E (Ricketts) bashkon majën e hundës dhe mentumin, duke vlerësuar buzët."
+  },
+  {
+    "id": "stomatologji-ortodonci-165",
+    "question": "Kush nga dhëmbët ka formë konoide:",
+    "answers": [
+      "Premolarët maksilarë",
+      "Incizivët lateralë maksilarë",
+      "Kaninët maksilarë",
+      "Incizivët centralë maksilarë"
+    ],
+    "correct": 1,
+    "explanation": "Lateralët maksilarë mund të kenë formë konoide."
+  },
+  {
+    "id": "stomatologji-ortodonci-166",
+    "question": "Gjatë erupsionit të dhëmbëve frontalë permanentë, prania e hapjes anteriore varet nga:",
+    "answers": [
+      "Gëlltitja anormale",
+      "Erupsioni dentar jo i konkluduar",
+      "Ankiloza dentare",
+      "Ekstruzioni i molarëve"
+    ],
+    "correct": 1,
+    "explanation": "Hapja anteriore në këtë fazë vjen nga erupsioni jo i përfunduar."
+  },
+  {
+    "id": "stomatologji-ortodonci-167",
+    "question": "Cila është karakeristika kryesore e klasës II/2:",
+    "answers": [
+      "Kënd interincizival të vogël",
+      "Vestibuloversion i centralëve e linguoversion i lateralëve superiorë",
+      "Vestibuloversion i lateralëve e linguoversion i centralëve superiorë",
+      "Potencë mastikatore të rritur"
+    ],
+    "correct": 2,
+    "explanation": "Klasa II/2 ka centralë të retroinkinuar dhe lateralë vestibularë."
+  },
+  {
+    "id": "stomatologji-ortodonci-168",
+    "question": "Cila nga vlerat duhet të vlerësohet në cefalometri për të diagnostikuar një klasë III skeletale:",
+    "answers": [
+      "Gjatësia e trupit mandibular",
+      "Këndi i divergjencës",
+      "Këndi interciziv",
+      "Konveksiteti facial"
+    ],
+    "correct": 0,
+    "explanation": "Gjatësia e trupit mandibular vlerësohet për klasën III skeletale."
+  },
+  {
+    "id": "stomatologji-ortodonci-169",
+    "question": "Cila nga anomalitë vërehet në displazinë ektodermale:",
+    "answers": [
+      "Oligodonti",
+      "Amelogeneza imperfeta",
+      "Agenezi e kaninëve",
+      "Kontraksioni bilateral i maksilës"
+    ],
+    "correct": 0,
+    "explanation": "Displazia ektodermale shoqërohet me oligodonti."
+  },
+  {
+    "id": "stomatologji-ortodonci-170",
+    "question": "Në subjektet brakofaciale ekstraksionet:",
+    "answers": [
+      "Çojnë në përmirësim të profilit",
+      "Duhen evituar",
+      "Duhen bërë në çdo rast",
+      "Pranohen vetëm ekstraksionet monolaterale"
+    ],
+    "correct": 1,
+    "explanation": "Te brakifacialët ekstraksionet shmangen, sepse thellojnë kafshimin."
+  },
+  {
+    "id": "stomatologji-ortodonci-171",
+    "question": "Cili është tipi dentar që provokon më me vështirësi rezorbim radikular :",
+    "answers": [
+      "Intruzioni",
+      "Ekstruzioni",
+      "Angulacioni",
+      "Derotacioni"
+    ],
+    "correct": 1,
+    "explanation": "Ekstruzioni shkakton më rrallë rezorbim radikular."
+  },
+  {
+    "id": "stomatologji-ortodonci-172",
+    "question": "Sa faza biologjike identifikohen në lëvizjen dentare iniciale:",
+    "answers": [
+      "Tre",
+      "Dy",
+      "Një",
+      "Katër"
+    ],
+    "correct": 0,
+    "explanation": "Lëvizja fillestare ka tri faza biologjike."
+  },
+  {
+    "id": "stomatologji-ortodonci-173",
+    "question": "Në çfarë niveli vepron zgjeruesi i shpejtë:",
+    "answers": [
+      "Dento-alveolar vetëm në moshë pubertale",
+      "Alveolar",
+      "Dentar",
+      "Skeletal"
+    ],
+    "correct": 3,
+    "explanation": "Zgjeruesi i shpejtë vepron në nivel skeletal."
+  },
+  {
+    "id": "stomatologji-ortodonci-174",
+    "question": "Interkuspidimi i harkadës inferiore në monobllokun Andresen paraqet një orientim:",
+    "answers": [
+      "Në drejtim distal",
+      "Asnjë orientim",
+      "Në drejtim vestibular",
+      "Në drejtim mezial"
+    ],
+    "correct": 3,
+    "explanation": "Te Andresen-i harku poshtë orientohet mezialisht (mandibula përpara)."
+  },
+  {
+    "id": "stomatologji-ortodonci-175",
+    "question": "Çfarë është hapësira Nance:",
+    "answers": [
+      "Hapësira midis 2 centralëve",
+      "Hapësira e ekstraksionit",
+      "Diferenca e shumës së diametrit mezio-distal të dhëmbëve të qumështit e permanentë",
+      "Hapësira fiziologjike e gjuhës"
+    ],
+    "correct": 2,
+    "explanation": "Hapësira Nance është diferenca e diametrave mezio-distalë qumështi–permanentë."
+  },
+  {
+    "id": "stomatologji-ortodonci-176",
+    "question": "Në çfarë niveli vepron zgjeruesi i aparatit palatinal të levizshëm:",
+    "answers": [
+      "Dentar",
+      "Alveolar",
+      "Skeletal",
+      "Skeletal vetëm në moshë pubertale"
+    ],
+    "correct": 0,
+    "explanation": "Zgjeruesi i aparatit të lëvizshëm vepron kryesisht në nivel dentar."
+  },
+  {
+    "id": "stomatologji-ortodonci-177",
+    "question": "Distanca interkanine mandibulare përfundon në moshën:",
+    "answers": [
+      "8 vjeç",
+      "10 vjeç",
+      "9 vjeç",
+      "11 vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Distanca interkanine mandibulare përfundon rreth 9 vjeç."
+  },
+  {
+    "id": "stomatologji-ortodonci-178",
+    "question": "Kur është koha e përshtatshme për trajtim ortodontik:",
+    "answers": [
+      "Në denticion qumështi",
+      "Sipas llojit të anomalisë",
+      "Në denticion permanent",
+      "Në denticion të përzjerë"
+    ],
+    "correct": 1,
+    "explanation": "Koha e trajtimit varet nga lloji i anomalisë."
+  },
+  {
+    "id": "stomatologji-ortodonci-179",
+    "question": "Si reflekton në okluzion një defiçiencë maksilare transversale:",
+    "answers": [
+      "Kafshim i thellë",
+      "Kafshim i hapur",
+      "Kafshim i kryqëzuar",
+      "Overjet"
+    ],
+    "correct": 2,
+    "explanation": "Deficienca transversale maksilare jep kafshim të kryqëzuar."
+  },
+  {
+    "id": "stomatologji-ortodonci-180",
+    "question": "Cila përshkruan marrëdhënie normale meziodistale të dhëmbëve bukalë:",
+    "answers": [
+      "Neutroukluzion",
+      "Meziookluzion",
+      "Distookluzion",
+      "Asnjë e vërtetë"
+    ],
+    "correct": 0,
+    "explanation": "Raporti normal mezio-distal quhet neutrookluzion."
+  },
+  {
+    "id": "stomatologji-ortodonci-181",
+    "question": "Cila përshkruan më mirë klasën II/2:",
+    "answers": [
+      "Agenezia e prerësve lateralë",
+      "Retroinklinim i centralëve të sipërm",
+      "Hapesirat interdentare",
+      "Kaninët e retinuar"
+    ],
+    "correct": 1,
+    "explanation": "Klasa II/2 karakterizohet nga retroinklinimi i centralëve të sipërm."
+  },
+  {
+    "id": "stomatologji-ortodonci-182",
+    "question": "Cila pikë cefalometrike lokalizohet në një suturë midis 2 kockave:",
+    "answers": [
+      "Gonion",
+      "Sela",
+      "Porion",
+      "Nazion"
+    ],
+    "correct": 3,
+    "explanation": "Nazioni ndodhet në suturën fronto-nazale."
+  },
+  {
+    "id": "stomatologji-ortodonci-183",
+    "question": "Çfarë përdoret për të përcaktuar statusin e rritjes së pacientit:",
+    "answers": [
+      "Historia dentare",
+      "Radiografi e kyçit të dorës",
+      "Fotografia faciale",
+      "Studimi i modeleve"
+    ],
+    "correct": 1,
+    "explanation": "Rritja vlerësohet me radiografi të kyçit të dorës."
+  },
+  {
+    "id": "stomatologji-ortodonci-184",
+    "question": "Këndi facial përcakton pozicionin e:",
+    "answers": [
+      "Mandibulës",
+      "Ballit",
+      "Maksilës",
+      "Hundës"
+    ],
+    "correct": 0,
+    "explanation": "Këndi facial përcakton pozicionin e mandibulës."
+  },
+  {
+    "id": "stomatologji-ortodonci-185",
+    "question": "Superpozimi cefalometrik mbas disa viteve tregon se molari sipër ka lëvizur distalisht. Shpjegimi është:",
+    "answers": [
+      "Korrigjimi i një kafshimi të kryqëzuar posterior",
+      "Trajtimi i malokluzionit të klasës së dytë",
+      "Rritje normale",
+      "Trajtimi i malokluzionit të klasës së tretë"
+    ],
+    "correct": 1,
+    "explanation": "Distalizimi i molarit sipër tregon trajtim të klasës II."
+  },
+  {
+    "id": "stomatologji-ortodonci-186",
+    "question": "Ku duhet të aplikohet një forcë e vetme që dhëmbi të translatohet:",
+    "answers": [
+      "Në apeks",
+      "Në margon incizivale",
+      "Nëper qëndrën e rezistencës",
+      "Nëper qëndrën e rrotullimit"
+    ],
+    "correct": 2,
+    "explanation": "Translatimi kërkon forcë nëpër qendrën e rezistencës."
+  },
+  {
+    "id": "stomatologji-ortodonci-187",
+    "question": "Për çfarë lloj lëvizjeje dhëmbësh nuk përdoret aparati i lëvizshëm:",
+    "answers": [
+      "Lëvizje labiale e incizivëve",
+      "Translatimi i kaninit",
+      "Ekstrudimi pasiv i dhëmbëve posteriorë",
+      "Lëvizje linguale e incizivëve"
+    ],
+    "correct": 1,
+    "explanation": "Aparatet e lëvizshme nuk translatojnë kaninin."
+  },
+  {
+    "id": "stomatologji-ortodonci-188",
+    "question": "Kroshetë duhen në aparatin e lëvizshëm sepse sustat e aktivizuara zhvendosin aparatin:",
+    "answers": [
+      "Thënia dhe arsyeja janë korrekte dhe jo të lidhura",
+      "Thënia dhe arsyeja janë korrekte dhe të lidhura",
+      "Thënia është korrekte dhe arsyeja jo",
+      "Thënia nuk është korrekte dhe arsyeja po"
+    ],
+    "correct": 1,
+    "explanation": "Kroshetë mbajnë aparatin sepse sustat e aktivizuara e zhvendosin."
+  },
+  {
+    "id": "stomatologji-ortodonci-189",
+    "question": "Cili është një avantazh i aparateve funksionale:",
+    "answers": [
+      "Sigurojnë rezultate të shpejta",
+      "Nuk kërkohet kooperimi i pacientit",
+      "Të lehta të mbahen pastër",
+      "Dhëmbët mund të pozicionohen me saktësi të madhe"
+    ],
+    "correct": 2,
+    "explanation": "Aparatet funksionale të lëvizshme mbahen lehtë pastër."
+  },
+  {
+    "id": "stomatologji-ortodonci-190",
+    "question": "Cili është efekti i sustës Coffin në aparatin e lëvizshëm:",
+    "answers": [
+      "Të pengojë zgjerimin e incizivëve",
+      "Të zgjeroje harkun dentar",
+      "Të prodhojë levizje distale të dhëmbëve posteriorë",
+      "Asnjë e saktë"
+    ],
+    "correct": 1,
+    "explanation": "Susta Coffin zgjeron harkun."
+  },
+  {
+    "id": "stomatologji-ortodonci-191",
+    "question": "Në cilin prej malokluzioneve përdoret më shpesh ekstraksioni serial:",
+    "answers": [
+      "Klasa II/2",
+      "Klasa e parë pa dëndësime",
+      "Klasa II/1",
+      "Klasa e parë me dëndësime të dukshme"
+    ],
+    "correct": 3,
+    "explanation": "Ekstraksioni serial përdoret në klasën I me dëndësime të dukshme."
+  },
+  {
+    "id": "stomatologji-ortodonci-192",
+    "question": "Cili aparat përdoret për të trajtuar malokluzionin skeletal të klasës III, me defiçiencë maksilare:",
+    "answers": [
+      "Chin cup",
+      "Rregullatori i funksionit",
+      "Face mask",
+      "Headgear me tërheqje sipër"
+    ],
+    "correct": 2,
+    "explanation": "Face mask përdoret për klasën III me deficiencë maksilare."
+  },
+  {
+    "id": "stomatologji-ortodonci-193",
+    "question": "Çfarë duhet korrigjuar para retroinklinimit të incizivëve maksilarë:",
+    "answers": [
+      "Kafshimi i kryqëzuar",
+      "Overjet-i",
+      "Kafshimi i thellë",
+      "Hapësirat interdentare"
+    ],
+    "correct": 2,
+    "explanation": "Para retroinklinimit duhet korrigjuar kafshimi i thellë."
+  },
+  {
+    "id": "stomatologji-ortodonci-194",
+    "question": "Kush nga anomalitë nuk duhet të korrigjohet në denticionin e hershëm miks:",
+    "answers": [
+      "Kafshimi i kryqëzuar anterior",
+      "Kafshimi i kryqëzuar posterior",
+      "Humbja e gjatësisë së harkut",
+      "Diastema qëndrore"
+    ],
+    "correct": 3,
+    "explanation": "Diastema qendrore në dentacionin e hershëm të përzier është fiziologjike."
+  },
+  {
+    "id": "stomatologji-ortodonci-195",
+    "question": "Kush nuk është konseguencë e erupsionit ektopik mezial të molarit 1 maksilar:",
+    "answers": [
+      "Kafshimi i kryqëzuar posterior",
+      "Retinimi i premolarit 2",
+      "Humbja e gjatësisë së harkut",
+      "Humbja para kohe e molarit 2 të qumështit"
+    ],
+    "correct": 0,
+    "explanation": "Erupsioni ektopik i molarit nuk shkakton kafshim të kryqëzuar posterior."
+  },
+  {
+    "id": "stomatologji-ortodonci-196",
+    "question": "Çfarë është një çift forcash:",
+    "answers": [
+      "2 forca jo të barabarta në të njëjtin drejtim",
+      "2 forca të barabarta në të njëjtin drejtim",
+      "2 forca të barabarta në drejtime të kundërta",
+      "2 forca jo të barabarta në drejtime të kundërta"
+    ],
+    "correct": 2,
+    "explanation": "Çifti i forcave: dy forca të barabarta në drejtime të kundërta."
+  },
+  {
+    "id": "stomatologji-ortodonci-197",
+    "question": "Cili përshkruan relacionin horizontal të incizivëve të sipërm dhe të poshtëm:",
+    "answers": [
+      "Kafshimi i kryqëzuar",
+      "Infraokluzion",
+      "Kafshimi i thellë",
+      "Overjet"
+    ],
+    "correct": 3,
+    "explanation": "Overjet-i përshkruan raportin horizontal të incizivëve."
+  },
+  {
+    "id": "stomatologji-ortodonci-198",
+    "question": "Një nga termat nuk i përket ankorimit në ortodonci është:",
+    "answers": [
+      "Spinal",
+      "Cervikal",
+      "Reciprok",
+      "Stacionar"
+    ],
+    "correct": 0,
+    "explanation": "Ankorimi \"spinal\" nuk ekziston në ortodonci."
+  },
+  {
+    "id": "stomatologji-ortodonci-199",
+    "question": "Çfarë profili ka një pacient me klasë III skeletale:",
+    "answers": [
+      "Konveks",
+      "Të drejtë",
+      "Konkav",
+      "Asnjë e saktë"
+    ],
+    "correct": 2,
+    "explanation": "Klasa III skeletale ka profil konkav."
+  },
+  {
+    "id": "stomatologji-ortodonci-200",
+    "question": "Të gjitha pikat cefalometrike janë bilaterale përveç:",
+    "answers": [
+      "Kufirit të poshtëm të mandibulës",
+      "Orbital",
+      "Porion",
+      "Sela"
+    ],
+    "correct": 3,
+    "explanation": "Sella është pikë e mesme (jo bilaterale)."
+  },
+  {
+    "id": "stomatologji-ortodonci-201",
+    "question": "Çfarë është zona aqelizore:",
+    "answers": [
+      "Një gjendje normale që ndodh në denticion të shëndetshëm",
+      "Një zonë presioni pas aplikimit të forcës ortodontike",
+      "Një sipërfaqe e rezorbimit të brëndshëm të rrënjës",
+      "Mungesa e fibrave gingivare pas fibrotomisë"
+    ],
+    "correct": 1,
+    "explanation": "Zona aqelizore krijohet në zonën e presionit pas aplikimit të forcës."
+  },
+  {
+    "id": "stomatologji-ortodonci-202",
+    "question": "Gjatë zgjerimit të shpejtë çfarë tregon diastema qëndrore:",
+    "answers": [
+      "Zgjerimi është shumë i shpejtë dhe duhet ngadalësuar",
+      "Sutura mes-palatinale është hapur",
+      "Po ndodh vetëm zgjerim dentar",
+      "Zgjerimi është shumë i ngadaltë dhe duhet shpejtuar"
+    ],
+    "correct": 1,
+    "explanation": "Diastema tregon hapjen e suturës mes-palatinale."
+  },
+  {
+    "id": "stomatologji-ortodonci-203",
+    "question": "Cili është hapi i parë në vendosjen e aparateve fikse:",
+    "answers": [
+      "Zgjedhja e tipit të cementit",
+      "Ndarja e dhëmbëve ku do të vendosen unazat",
+      "Zgjedhja e masës së saktë të unazave",
+      "Shtytja e unazës me anë të kafshimit"
+    ],
+    "correct": 1,
+    "explanation": "Hapi i parë është ndarja e dhëmbëve ku vendosen unazat."
+  },
+  {
+    "id": "stomatologji-ortodonci-204",
+    "question": "Humbja e hapësirës së lirë mund ta kthejë një rast të lehtë në të vështirë. Molarët e parë permanentë mandibularë translatohen më lehtë distalisht nga lip-bumper:",
+    "answers": [
+      "Të dyja të vërteta",
+      "E para e gabuar, e dyta e vërtetë",
+      "E para e vërtetë, e dyta e gabuar",
+      "Të dyja të gabuara"
+    ],
+    "correct": 0,
+    "explanation": "Humbja e hapësirës e rëndon rastin; lip-bumper-i distalizon molarët e poshtëm."
+  },
+  {
+    "id": "stomatologji-ortodonci-205",
+    "question": "Kush ka qënë malokluzioni i korrigjuar nga përdorimi i headgear cervikal tek molarët maksilarë:",
+    "answers": [
+      "Një 11 vjeçar me klasa II/1",
+      "Një 10 vjeçar me kafshim të kryqëzuar anterior funksional",
+      "Një 10 vjeçar me klasa I dhe me mungesë kongjenitale të premolarëve 1 mandibularë",
+      "Një 35 vjeçar me klasa II/2"
+    ],
+    "correct": 0,
+    "explanation": "Headgear-i cervikal korrigjon klasën II/1 te fëmija në rritje."
+  },
+  {
+    "id": "stomatologji-ortodonci-206",
+    "question": "Cili term do të përshkruante ankorimin, kur pas ekstraksionit të premolarit1, posteriorët nuk duhen lejuar të vijnë përpara:",
+    "answers": [
+      "Minimal",
+      "Maksimal",
+      "I moderuar",
+      "Reciprok"
+    ],
+    "correct": 1,
+    "explanation": "Kur posteriorët nuk duhen lënë të vijnë përpara, ankorimi është maksimal."
+  },
+  {
+    "id": "stomatologji-ortodonci-207",
+    "question": "Cili tip i lëvizjes së dhëmbit është i aftë të shkaktojë komprimim të ligamentit periodontal gjatë gjithë një ane të dhëmbit:",
+    "answers": [
+      "Ekstrudimi",
+      "Translatimi",
+      "Rrotullimi",
+      "Intruzioni"
+    ],
+    "correct": 1,
+    "explanation": "Translatimi shtyp ligamentin në gjithë njërën anë."
+  },
+  {
+    "id": "stomatologji-ortodonci-208",
+    "question": "Nazioni në cefalometri gjendet në bashkimin e:",
+    "answers": [
+      "Kockave maksilare dhe nazale",
+      "Kockave maksilare dhe temporale",
+      "Kockave nazale dhe frontale",
+      "Kockave nazale dhe temporale"
+    ],
+    "correct": 2,
+    "explanation": "Nazioni është bashkimi i kockave nazale e frontale."
+  },
+  {
+    "id": "stomatologji-ortodonci-209",
+    "question": "Cila nuk duket qartë në cefalometri:",
+    "answers": [
+      "Kufiri i bazës kraniale",
+      "Profili i indeve të forta",
+      "Profili i indeve të buta",
+      "Kariesi dentar"
+    ],
+    "correct": 3,
+    "explanation": "Kariesi nuk vlerësohet në cefalometri."
+  },
+  {
+    "id": "stomatologji-ortodonci-210",
+    "question": "Cila është dukja e zakonshme e incizivëve të sipërm në gjendje qetësie:",
+    "answers": [
+      "2-3 mm",
+      "Nuk duken",
+      "4-5 mm",
+      "E gjithë korona e dhëmbit"
+    ],
+    "correct": 0,
+    "explanation": "Në qetësi duken rreth 2–3 mm të incizivëve të sipërm."
+  },
+  {
+    "id": "stomatologji-ortodonci-211",
+    "question": "Një individ me mandibul të vogël do të ketë:",
+    "answers": [
+      "Profil konkav",
+      "Profil katërkëndësh",
+      "Profil të drejtë",
+      "Profil konveks"
+    ],
+    "correct": 3,
+    "explanation": "Mandibula e vogël jep profil konveks."
+  },
+  {
+    "id": "stomatologji-ortodonci-212",
+    "question": "Cila linjë përdoret për të përfaqësuar bazën kraniale anteriore:",
+    "answers": [
+      "S-N",
+      "N-Pog",
+      "Go-Pog",
+      "Horizontalja e Frankfurtit"
+    ],
+    "correct": 0,
+    "explanation": "S-N përfaqëson bazën kraniale anteriore."
+  },
+  {
+    "id": "stomatologji-ortodonci-213",
+    "question": "Ku është lokalizuar qëndra e rezistencës e dhëmbit me një rrënjë:",
+    "answers": [
+      "Në një pikë në rrënjë, midis kreshtës alveolare dhe apeksit",
+      "Në një pikë në kurorë, midis bashkimit smalt-cement dhe margos incizivale",
+      "Në apeksin e rrënjës",
+      "Në margon incizivale"
+    ],
+    "correct": 0,
+    "explanation": "Qendra e rezistencës ndodhet në rrënjë, mes kreshtës alveolare dhe apeksit."
+  },
+  {
+    "id": "stomatologji-ortodonci-214",
+    "question": "Një forcë e drejtuar në qëndrën e rezistencës së dhëmbit do të rezultojë në:",
+    "answers": [
+      "Rrotullim",
+      "Intruzion",
+      "Lëvizje trupore",
+      "Pjerrësim"
+    ],
+    "correct": 2,
+    "explanation": "Forca nëpër qendrën e rezistencës jep lëvizje trupore."
+  },
+  {
+    "id": "stomatologji-ortodonci-215",
+    "question": "Zgjerimi skeletal i harkut të sipërm kryhet më mirë me:",
+    "answers": [
+      "Zgjerues të shpejtë palatinal",
+      "Elastikët e kafshimit të kryqëzuar, mbajtur 24 orë/ditë",
+      "Tel zgjerues",
+      "Zgjerimi palatinal nuk mund të kryhet"
+    ],
+    "correct": 0,
+    "explanation": "Zgjerimi skeletal kryhet me zgjerues të shpejtë palatinal."
+  },
+  {
+    "id": "stomatologji-ortodonci-216",
+    "question": "Një pseudookluzion i klasës III-të ekziston kur:",
+    "answers": [
+      "Është prezente një zhvendosje funksionale anteriore e mandibulës",
+      "Mandibula dhe maksila janë prognatike",
+      "Mandibula normale dhe maksila prognatike",
+      "Mandibula është asimetrike"
+    ],
+    "correct": 0,
+    "explanation": "Pseudo klasa III ka zhvendosje funksionale anteriore të mandibulës."
+  },
+  {
+    "id": "stomatologji-ortodonci-217",
+    "question": "Një pacient me SNA të rritur dhe SNB normal, Çfarë malokluzioni ka:",
+    "answers": [
+      "Klasa II-të",
+      "Klasa I-rë",
+      "Klasa III-të",
+      "Klasa IV-tërt"
+    ],
+    "correct": 0,
+    "explanation": "SNA i rritur me SNB normal jep klasë II."
+  },
+  {
+    "id": "stomatologji-ortodonci-218",
+    "question": "Dhëmbët kanë tendencë të dalin më shpejt në maksilë sesa në mandibul. Dhëmbët kanë tendencë të dalin më shpejt në djem se sa në vajza:",
+    "answers": [
+      "E para e vërtetë, e dyta e gabuar",
+      "E para e gabuar, e dyta e vërtetë",
+      "Të dyja të gabuara",
+      "Të dyja të sakta"
+    ],
+    "correct": 2,
+    "explanation": "Dhëmbët mandibularë dalin zakonisht më herët dhe vajzat më herët se djemtë; të dyja pohimet nuk qëndrojnë."
+  },
+  {
+    "id": "stomatologji-ortodonci-219",
+    "question": "Pse duhet të vendoset retainer në fund të trajtimit ortodontik:",
+    "answers": [
+      "Për ndalimin e kthimit të dhëmbëve në pozicionin e tyre origjinal",
+      "Për ndalimin e grumbullimeve shkaktuar nga molarët 3",
+      "Për zgjerimin e zonës kanin-kanin",
+      "Për lëvizjen e dhëmbëve kur nuk arrihet me aparate fikse"
+    ],
+    "correct": 0,
+    "explanation": "Retaineri parandalon kthimin e dhëmbëve në pozicionin fillestar."
+  },
+  {
+    "id": "stomatologji-ortodonci-220",
+    "question": "Çfarë ndodh kur dhëmbët lëvizin si rezultat i forcave ortodontike:",
+    "answers": [
+      "Dhëmbi do të lëvizë vetëm 1mm, sepse gjaku i enëve apikale nuk toleron të tillë distancë",
+      "Kocka alveolare zgjerohet për akomodimin e dhëmbëve që lëvizin",
+      "Koronat e dhëmbëve lëvizin, por rrënjët qëndrojnë në pozicionin e tyre origjinal",
+      "Qelizat rimodelojnë ligamentin periodontal dhe kockën alveolare"
+    ],
+    "correct": 3,
+    "explanation": "Qelizat rimodelojnë ligamentin dhe kockën."
+  },
+  {
+    "id": "stomatologji-ortodonci-221",
+    "question": "Çfarë termi ju është dhënë molarëve 1 permanentë:",
+    "answers": [
+      "Krenaria e vjetër",
+      "Shtylla e harkut",
+      "Determinuesi gjenetik",
+      "Çelësi i okluzionit"
+    ],
+    "correct": 3,
+    "explanation": "Molarët e parë quhen \"çelësi i okluzionit\"."
+  },
+  {
+    "id": "stomatologji-ortodonci-222",
+    "question": "Cila prej termave nuk duhet përshkruar në lëvizjen ortodontike të dhëmbit:",
+    "answers": [
+      "Pjerrësuese",
+      "Avulsive",
+      "Intruduese",
+      "Translatuese"
+    ],
+    "correct": 1,
+    "explanation": "\"Avulsive\" nuk është lëvizje ortodontike."
+  },
+  {
+    "id": "stomatologji-ortodonci-223",
+    "question": "Në lëvizjen ortodontike të dhëmbit:",
+    "answers": [
+      "Kocka hiqet nga zona e tensionit dhe depozitohet në zonën e",
+      "Kocka hiqet si nga zona e tensionit dhe zona e presionit",
+      "Kocka hiqet nga zona e presionit dhe depozitohet në zonën e",
+      "Asnjë e saktë"
+    ],
+    "correct": 2,
+    "explanation": "Kocka rezorbohet në zonën e presionit dhe depozitohet në atë të tensionit."
+  },
+  {
+    "id": "stomatologji-ortodonci-224",
+    "question": "Teoritë për lëvizjen e dhëmbit i përfshijnë të gjitha përveç teorisë:",
+    "answers": [
+      "Izokinetike",
+      "Të defleksionit të kockes alveolare",
+      "Piezoelektrike",
+      "Presion-tensioni"
+    ],
+    "correct": 0,
+    "explanation": "Teoria \"izokinetike\" nuk shpjegon lëvizjen dentare."
+  },
+  {
+    "id": "stomatologji-ortodonci-225",
+    "question": "Në cilën kockë skeletale shtrihet pika bazion në cefalometri:",
+    "answers": [
+      "Zigomatike",
+      "Sfenoidale",
+      "Temporale",
+      "Oksipitale"
+    ],
+    "correct": 3,
+    "explanation": "Bazioni ndodhet në kockën oksipitale."
+  },
+  {
+    "id": "stomatologji-ortodonci-226",
+    "question": "Aksi Y njihet është:",
+    "answers": [
+      "Indikativ për sasinë e modelit të rritjes faciale",
+      "Indikativ për drejtimin e modelit të rritjes faciale",
+      "Është e palidhur me rritjen",
+      "Aksi i tij është paralel me rritjen e pacientit në gjatësi"
+    ],
+    "correct": 1,
+    "explanation": "Boshti Y tregon drejtimin e rritjes faciale."
+  },
+  {
+    "id": "stomatologji-ortodonci-227",
+    "question": "Një pacient me zgjerues të shpejtë ju thotë në telefon se midis 2 dhëmbëve të parë ka një hapësirë. Cila do të jetë përgjigjja juaj:",
+    "answers": [
+      "Mos vazhdoni zgjerimin me këtë aparat",
+      "Duhet tju shoh menjëherë",
+      "Vazhdoni zgjerimin me këtë aparat",
+      "Ktheni vidën në drejtim të kundërt"
+    ],
+    "correct": 2,
+    "explanation": "Diastema është shenjë e pritshme e hapjes së suturës; zgjerimi vazhdon."
+  },
+  {
+    "id": "stomatologji-ortodonci-228",
+    "question": "Çfarë informacioni nuk mund të merret nga cefalometria:",
+    "answers": [
+      "Relacioni vertikal",
+      "Relacioni transversal",
+      "Relacioni anterioposterior",
+      "Relacioni i indeve të buta"
+    ],
+    "correct": 1,
+    "explanation": "Cefalograma laterale nuk jep relacionin transversal."
+  },
+  {
+    "id": "stomatologji-ortodonci-229",
+    "question": "Nëse shohim një vajzë 12 vjeç me headgear të sipërm, cili është malokluzioni i saj:",
+    "answers": [
+      "Klasa II me kafshim të hapur",
+      "Klasa III me kafshim të thellë",
+      "Klasa II me kafshim të thellë",
+      "Klasa III me kafshim të hapur"
+    ],
+    "correct": 0,
+    "explanation": "Headgear-i me tërheqje lart përdoret në klasën II me kafshim të hapur."
+  },
+  {
+    "id": "stomatologji-ortodonci-230",
+    "question": "Cili pozicion është më i rëndësishëm në diagnozën e kafshimit të kryqëzuar anterior:",
+    "answers": [
+      "Interkuspidimi maksimal",
+      "Pozicioni i zakonshëm",
+      "Zhvendosja laterale",
+      "Pika e kontaktit të parë në relacion qëndror"
+    ],
+    "correct": 3,
+    "explanation": "Kontakti i parë në relacion qendror dallon kafshimin e kryqëzuar funksional."
+  },
+  {
+    "id": "stomatologji-ortodonci-231",
+    "question": "Një klasa II/1 ku nuk pritet rritje e mëtejshme, ortodonti vendos ta trajtojë duke hequr dy premolarët 1 sipër. Rezultati do të jetë:",
+    "answers": [
+      "Molarët klasa I, kaninët klasa II",
+      "Molarët klasa II, kaninët klasa II",
+      "Molarët klasa I, kaninët klasa I",
+      "Molarët klasa II, kaninët klasa I"
+    ],
+    "correct": 3,
+    "explanation": "Pa ekstraksione poshtë molarët mbeten klasë II, kaninët bëhen klasë I."
+  },
+  {
+    "id": "stomatologji-ortodonci-232",
+    "question": "Cila nuk mund të vlerësohet nga modelet e studimit:",
+    "answers": [
+      "Sasia e overjet-it",
+      "Grumbullimet e harkut",
+      "Lokalizimi i kafshimit të kryqëzuar",
+      "Lokalizimi i dhëmbëve të paeruptuar"
+    ],
+    "correct": 3,
+    "explanation": "Dhëmbët e paeruptuar nuk lokalizohen në modelet e studimit."
+  },
+  {
+    "id": "stomatologji-ortodonci-233",
+    "question": "Kur një dhëmb i nënshtrohet pjerrësimit, sa zona presioni ka në ligamentin periodontal:",
+    "answers": [
+      "Asnjë",
+      "Dy",
+      "Një",
+      "Tre"
+    ],
+    "correct": 1,
+    "explanation": "Gjatë pjerrësimit krijohen dy zona presioni."
+  },
+  {
+    "id": "stomatologji-ortodonci-234",
+    "question": "Cila nuk është patjetër e pranishme në klasa II/1 skeletale:",
+    "answers": [
+      "Marrëdhëniet e molarëve klasa II",
+      "Overjet i rritur",
+      "Kafshimi i thellë",
+      "SNB i madh"
+    ],
+    "correct": 3,
+    "explanation": "SNB i madh nuk është tipik i klasës II/1."
+  },
+  {
+    "id": "stomatologji-ortodonci-235",
+    "question": "Bazion është pikë mesore në kufirin anterior të foramen magnum. Snp është pjesë e kockës palatinale:",
+    "answers": [
+      "Të dyja të vërteta",
+      "E para e gabuar, e dyta e vërtetë",
+      "E para e vërtetë, e dyta e gabuar",
+      "Të dyja të gabuara"
+    ],
+    "correct": 0,
+    "explanation": "Të dyja pohimet anatomike qëndrojnë."
+  },
+  {
+    "id": "stomatologji-ortodonci-236",
+    "question": "Një fëmijë ka mandibul prognatike kur dhëmbët janë në okluzion, por një profil të drejtë kur dhëmbët janë lehtësisht të ndara. Cila është diagnoza e mundshme:",
+    "answers": [
+      "Zhvendosje anteriore funksionale",
+      "Klasa III skeletale",
+      "Dhimbje faciale",
+      "Kafshimi i kryqëzuar anterior"
+    ],
+    "correct": 0,
+    "explanation": "Prognatia që zhduket kur dhëmbët ndahen tregon zhvendosje funksionale anteriore."
+  },
+  {
+    "id": "stomatologji-ortodonci-237",
+    "question": "Cili malokluzion shoqërohet më shpesh me trauma të incizivëve maksilarë:",
+    "answers": [
+      "Klasa I",
+      "Klasa II/1",
+      "Klasa II/2",
+      "Klasa III/1"
+    ],
+    "correct": 1,
+    "explanation": "Klasa II/1, me overjet të madh, shoqërohet më shpesh me trauma të incizivëve."
+  },
+  {
+    "id": "stomatologji-ortodonci-238",
+    "question": "Cili shkakton ndryshim në qëndrën e rezistencës së dhëmbit:",
+    "answers": [
+      "Ndryshimi nga tel i rrumbullakët në kënddrejtë",
+      "Shtimi i momentit dhe forces së aplikuar",
+      "Ndryshimi në gjatësinë e rrënjës së dhëmbit",
+      "Qëndra e rezistencës së dhëmbit nuk ndryshon kurrë"
+    ],
+    "correct": 2,
+    "explanation": "Qendra e rezistencës ndryshon me gjatësinë e rrënjës (dhe nivelin kockor)."
+  },
+  {
+    "id": "stomatologji-ortodonci-239",
+    "question": "Qëndra e rezistencës së dhëmbit varion sipas mënyrës së aplikimit të forcave. Qëndra e rrotullimit të dhëmbit nuk ndryshon pavarësisht se si aplikohet forca:",
+    "answers": [
+      "Të dyja të gabuara",
+      "E para e gabuar, e dyta e vërtetë",
+      "E para e vërtetë, e dyta e gabuar",
+      "Të dyja të vërteta"
+    ],
+    "correct": 2,
+    "explanation": "Qendra e rrotullimit ndryshon sipas forcës; qendra e rezistencës është relativisht e qëndrueshme."
+  },
+  {
+    "id": "stomatologji-ortodonci-240",
+    "question": "Cila është metoda më e mirë për të gjykuar moshën skeletike:",
+    "answers": [
+      "Stadi i zhvillimit dentar",
+      "Radiografia e kyçit të dorës",
+      "Karakteristikat sekondare seksuale",
+      "Tabelat e gjatësisë dhe peshës"
+    ],
+    "correct": 1,
+    "explanation": "Mosha skeletore vlerësohet me radiografi të kyçit të dorës."
+  },
+  {
+    "id": "stomatologji-ortodonci-241",
+    "question": "Cili prej dhëmbëve nuk mund të lëvizë në mënyrë ortodontike:",
+    "answers": [
+      "Dhëmbi permanent",
+      "Dhëmbi i ankilozuar",
+      "Dhëmbi i qumështit",
+      "Dhëmbi i retinuar"
+    ],
+    "correct": 1,
+    "explanation": "Dhëmbi i ankilozuar nuk lëviz ortodontikisht."
+  },
+  {
+    "id": "stomatologji-ortodonci-242",
+    "question": "Çfarë lloj përgjigje të indeve jep lëvizja ortodontike e dhëmbit:",
+    "answers": [
+      "Inflamatore",
+      "Psikologjike",
+      "Patologjike",
+      "Neurologjike"
+    ],
+    "correct": 0,
+    "explanation": "Lëvizja ortodontike shkakton përgjigje inflamatore aseptike."
+  },
+  {
+    "id": "stomatologji-ortodonci-243",
+    "question": "Cila është seguenca për ekstraksion serial:",
+    "answers": [
+      "Laterali i qumështit, kanini i qumështit, premolari 1",
+      "Molari 1 i qumështit, kanini i qumështit, premolari 1",
+      "Kanini i qumështit, molari 1 i qumështit, premolari 1",
+      "Kanini i qumështit, molari 2 i qumështit, premolari 1"
+    ],
+    "correct": 2,
+    "explanation": "Rendi: kanini i qumështit, molari i parë i qumështit, premolari i parë."
+  },
+  {
+    "id": "stomatologji-ortodonci-244",
+    "question": "Cili është kundërindikacion për ekstraksion serial:",
+    "answers": [
+      "Modeli skeletal i klasës I-rë",
+      "Kafshimi i thellë",
+      "Denticioni miks",
+      "Dëndësimet e rënda"
+    ],
+    "correct": 1,
+    "explanation": "Kafshimi i thellë kundërindikon ekstraksionin serial, sepse e thellon."
+  },
+  {
+    "id": "stomatologji-ortodonci-245",
+    "question": "Kujt i referohet ankorimi në ortodonci:",
+    "answers": [
+      "Rezines që përdoret për ngjitjen e briketave",
+      "Lëvizjeve të dhëmbëve nga aparati ortodontik",
+      "Cementit që përdoret për ngjitjen e unazave",
+      "Rezistencës ndaj lëvzjeve të padëshiruara të dhëmbëve"
+    ],
+    "correct": 3,
+    "explanation": "Ankorimi është rezistenca ndaj lëvizjeve të padëshiruara."
+  }
+]

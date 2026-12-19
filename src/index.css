@@ -1,9 +1,9 @@
 :root {
   --text: #58718c;
   --text-h: #16314b;
-  --bg: #eaf6ff;
-  --border: #c6def1;
-  --code-bg: #deefff;
+  --bg: #f1f9ff;
+  --border: #d0e3f2;
+  --code-bg: #e6f3ff;
   --accent: #347db4;
   --accent-bg: rgba(52, 125, 180, 0.1);
   --accent-border: rgba(52, 125, 180, 0.45);
@@ -31,40 +31,48 @@
 }
 
 :root {
-  --page-bg: #e8f5ff;
-  --surface: #f4faff;
+  --page-bg: #eef8ff;
+  --surface: #f8fcff;
   --surface-raised: #ffffff;
   --ink: #16314b;
   --muted: #58718c;
-  --border: #c6def1;
+  --border: #d0e3f2;
   --accent: #347db4;
   --accent-hover: #28638f;
   --accent-soft: #deefff;
   --shadow: 0 12px 28px rgba(28, 82, 125, .12);
+  --page-gradient:
+    radial-gradient(ellipse at 12% 8%, rgba(93, 153, 201, .22), transparent 42%),
+    radial-gradient(ellipse at 90% 86%, rgba(118, 186, 224, .18), transparent 42%),
+    linear-gradient(135deg, var(--page-bg), var(--surface));
   color-scheme: light;
-  background: var(--page-bg);
+  background: var(--page-gradient);
 }
 
 :root:has(.appShell[data-theme="dark"]) {
-  --page-bg: #10243a;
-  --surface: #18314b;
-  --surface-raised: #1e3a57;
-  --ink: #eaf5ff;
-  --muted: #a9c3dc;
-  --border: #3a5877;
-  --accent: #9bcfff;
-  --accent-hover: #79b9ee;
-  --accent-soft: #244461;
+  --page-bg: #162d45;
+  --surface: #203b56;
+  --surface-raised: #294965;
+  --ink: #f0f8ff;
+  --muted: #bbcee0;
+  --border: #4b6883;
+  --accent: #addaff;
+  --accent-hover: #91c9f4;
+  --accent-soft: #31516d;
   --shadow: 0 14px 34px rgba(2, 12, 25, .3);
+  --page-gradient:
+    radial-gradient(ellipse at 12% 8%, rgba(105, 166, 215, .23), transparent 43%),
+    radial-gradient(ellipse at 90% 86%, rgba(83, 151, 202, .2), transparent 43%),
+    linear-gradient(135deg, var(--page-bg), var(--surface));
   color-scheme: dark;
 }
 
-body { background: var(--page-bg); color: var(--ink); }
+body { background: var(--page-gradient); color: var(--ink); }
 
 .appShell {
   position: relative;
   min-height: 100svh;
-  background: var(--page-bg);
+  background: var(--page-gradient);
   color: var(--ink);
   transition: background-color .2s ease, color .2s ease;
 }
@@ -121,15 +129,15 @@ body { background: var(--page-bg); color: var(--ink); }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --text: #a9c3dc;
-    --text-h: #eaf5ff;
-    --bg: #10243a;
-    --border: #3a5877;
-    --code-bg: #1e3a57;
-    --accent: #9bcfff;
-    --accent-bg: rgba(155, 207, 255, 0.15);
-    --accent-border: rgba(155, 207, 255, 0.5);
-    --social-bg: rgba(30, 58, 87, 0.7);
+    --text: #bbcee0;
+    --text-h: #f0f8ff;
+    --bg: #162d45;
+    --border: #4b6883;
+    --code-bg: #294965;
+    --accent: #addaff;
+    --accent-bg: rgba(173, 218, 255, 0.15);
+    --accent-border: rgba(173, 218, 255, 0.5);
+    --social-bg: rgba(41, 73, 101, 0.7);
     --shadow:
       rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
   }

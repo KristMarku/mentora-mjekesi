@@ -13,6 +13,9 @@ function Quiz({ quiz, exitQuiz, user }) {
   const [saveError, setSaveError] = useState("");
 
   const question = quiz.questions[currentQuestion];
+  const imageAnswersAsLetters = Boolean(
+    question.image && question.answers.some((answer) => typeof answer === "string" && !answer.trim()),
+  );
   const selectedAnswer = answers[currentQuestion];
   const isAnswered = selectedAnswer !== undefined;
   const answeredCount = Object.keys(answers).length;
@@ -173,7 +176,7 @@ function Quiz({ quiz, exitQuiz, user }) {
       )}
       {question.answers.map((answer, index) => (
         <button key={index} className={getAnswerClass(index)} onClick={() => selectAnswer(index)} disabled={isAnswered || isSubmittingAnswer}>
-          {answer}
+          {imageAnswersAsLetters ? String.fromCharCode(65 + index) : answer}
         </button>
       ))}
       {isSubmittingAnswer && <p className="answerStatus">Duke kontrolluar p&#235;rgjigjen...</p>}

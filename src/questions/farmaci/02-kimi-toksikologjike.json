@@ -1,0 +1,1094 @@
+[
+  {
+    "id": "farmaci-kimi-toksikologjike-001",
+    "question": "Shkenca e Toksikologjisë, studion:",
+    "answers": [
+      "Lëndët helmuese në aspektin kimik",
+      "Klinikën e helmimit që japin këto lëndë helmuese",
+      "Mënyrën e mjekimit të helmimeve të shkaktuara nga këto lëndë",
+      "Lëndët helmuese në aspektin kimik, klinik, mekanizmin e veprimit dhe trajtimin e helmimeve"
+    ],
+    "correct": 3,
+    "explanation": "Toksikologjia studion helmet në aspektin kimik, klinik, mekanizmin e veprimit dhe trajtimin."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-002",
+    "question": "Kimia Toksikologjike për zbulimin e helmeve, përdor kryesisht metodat e analizës:",
+    "answers": [
+      "Biokimike",
+      "Kimike",
+      "Histologjike",
+      "Imunologjike"
+    ],
+    "correct": 1,
+    "explanation": "Kimia toksikologjike i zbulon helmet kryesisht me metoda kimike analitike."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-003",
+    "question": "Shenjat e helmimit akut shfaqen më shpejt, kur helmi hyn në organizëm nëpërmjet:",
+    "answers": [
+      "Rrugës orale (gojës)",
+      "Rrugës inhalatore (mushkërive)",
+      "Membranave mukoze",
+      "Lëkurës"
+    ],
+    "correct": 1,
+    "explanation": "Sipërfaqja alveolare dhe kalimi i drejtpërdrejtë në gjak e bëjnë inhalimin rrugën më të shpejtë."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-004",
+    "question": "Në helmimet kronike, helmi hyn në organizëm:",
+    "answers": [
+      "Në mënyrë të menjëhershme ose brenda pak minutash",
+      "Brenda disa orësh ose pak ditësh",
+      "Brenda disa javësh ose pak muajsh",
+      "Brenda një periudhe të gjatë kohe (disa vite ose shumë vite)"
+    ],
+    "correct": 3,
+    "explanation": "Helmimi kronik vjen nga ekspozimi i përsëritur gjatë viteve."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-005",
+    "question": "Shenjat gastrointestinale në rast helmimi akut, janë të shfaqura qartë kur helmi merret:",
+    "answers": [
+      "Nga goja",
+      "Me rrugë inhalatore",
+      "Me rrugë parenterale",
+      "Nëpërmjet membranave mukoze dhe lëkurës"
+    ],
+    "correct": 0,
+    "explanation": "Kur helmi merret nga goja, shenjat gastrointestinale janë të theksuara."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-006",
+    "question": "Në rastet e helmimeve akute, kundrahelmet që veprojnë në menyrë mekanike dhe kimike, përdoren kur helmi është marrë me rrugë:",
+    "answers": [
+      "Parenterale",
+      "Inhalatore",
+      "Orale",
+      "Kutane apo mukoza"
+    ],
+    "correct": 2,
+    "explanation": "Antidotet mekanike e kimike (adsorbues, neutralizues) veprojnë mbi helmin në traktin tretës."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-007",
+    "question": "Në helmimet me monoksid karboni, çfare formohet:",
+    "answers": [
+      "Nuk bashkëvepron",
+      "Met'hemoglobinë",
+      "Karboksihemoglobinë",
+      "Sulfmethemoglobinë"
+    ],
+    "correct": 2,
+    "explanation": "CO lidhet me hemoglobinën dhe formon karboksihemoglobinë."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-008",
+    "question": "Në helmimet nga Monoksidi i karbonit (CO), analiza për zbulimin e karboksihemoglobinës, kryhet në:",
+    "answers": [
+      "Ajrin e inhaluar nga i helmuari",
+      "Urinën e të helmuarit",
+      "Serumin e gjakut të helmuarit",
+      "Gjakun e të helmuarit"
+    ],
+    "correct": 3,
+    "explanation": "Karboksihemoglobina matet në gjakun e plotë."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-009",
+    "question": "Qëndrushmëria kimike (stabiliteti) i strukturës së Karboksihemoglobinës krahasuar me hemoglobinën, paraqitet:",
+    "answers": [
+      "Kimikisht njëlloj të qëndrueshme",
+      "Më e qëndrueshme Hemoglobina",
+      "Më e qëndrueshme Karboksihemoglobina",
+      "Nuk është bërë ky studim mbasi nuk paraqet interes shkencor"
+    ],
+    "correct": 2,
+    "explanation": "Afiniteti i CO për hemoglobinën është rreth 200 herë më i madh se i oksigjenit."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-010",
+    "question": "Në helmimet nga monoksidi i karbonit që të vijë vdekja, përqindja e hemoglobinës e shndëruar në karboksihemoglobinë, duhet të jetë:",
+    "answers": [
+      "20 - 30 %",
+      "40 - 50 %",
+      "60 - 80 %",
+      "90 - 100%"
+    ],
+    "correct": 2,
+    "explanation": "Saturimi 60–80% me HbCO është vdekjeprurës."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-011",
+    "question": "Nga substancat e mëposhtme cila kanatyre gjysemsintetike:",
+    "answers": [
+      "Morfina",
+      "Heroina",
+      "Kodeina",
+      "Narceina"
+    ],
+    "correct": 1,
+    "explanation": "Heroina (diacetilmorfina) është gjysmësintetike."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-012",
+    "question": "Nga alkaloidet e mëposhtëm të Opiumit cili ka toksicitet më të lartë:",
+    "answers": [
+      "Morfina",
+      "Kodeina",
+      "Papaverina",
+      "Narkotina"
+    ],
+    "correct": 0,
+    "explanation": "Morfina është alkaloidi më toksik i opiumit."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-013",
+    "question": "Nga alkaloidet e mëposhtëm të Opiumit, përdoret më shumë si substancë droge:",
+    "answers": [
+      "Opiumi vetë",
+      "Morfina",
+      "Heroina",
+      "Kodeina"
+    ],
+    "correct": 2,
+    "explanation": "Heroina përdoret më shumë si drogë."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-014",
+    "question": "Gjatë përdorimit të drogës Heroinë, vdekjet ndodhin më shpesh kur heroina merret:",
+    "answers": [
+      "Nga goja",
+      "Me rrugë inhalatore",
+      "Me rrugë parenterale (intravenoze)",
+      "Nëpërmjet membranave mukoze"
+    ],
+    "correct": 2,
+    "explanation": "Rruga intravenoze jep përqendrime të larta të menjëhershme."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-015",
+    "question": "Shkaku i vdekjeve nga përdorimi i drogës Heroinë, është:",
+    "answers": [
+      "Paraliza e qendrës së frymëmarjes",
+      "Paraliza e qendrës kardiovaskulare",
+      "Hemoragjia cerebrale",
+      "Infarkti i miokardit"
+    ],
+    "correct": 0,
+    "explanation": "Opioidet vrasin duke paralizuar qendrën e frymëmarrjes."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-016",
+    "question": "Toksicitet më të lartë, kanë barbituratet me veprim të:",
+    "answers": [
+      "Zgjatur",
+      "Mesëm",
+      "Shkurtër",
+      "Shumë të shkurtër"
+    ],
+    "correct": 2,
+    "explanation": "Barbituratet me veprim të shkurtër kanë indeks terapeutik më të ngushtë."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-017",
+    "question": "Acidi Mekonik që ndodhet në Opium, paraqet:",
+    "answers": [
+      "Toksicitet të lartë",
+      "Toksicitet mesatar",
+      "Toksicitet të ulët",
+      "Nuk është toksik"
+    ],
+    "correct": 3,
+    "explanation": "Acidi mekonik nuk është toksik; shërben si tregues i opiumit."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-018",
+    "question": "Helmet korrozive (gërryese - djegëse) veprojnë në organizëm duke:",
+    "answers": [
+      "Prishur tërësinë e indit (djegur atë)",
+      "Dëmtuar reaksionet metabolike enzimatike",
+      "Paralizuar sistemin respirator",
+      "Paralizuar sistemin kardiovaskular"
+    ],
+    "correct": 0,
+    "explanation": "Korrozivët shkatërrojnë drejtpërdrejt indin në vendin e kontaktit."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-019",
+    "question": "Në helmimet akute, helmi hyn në organizëm:",
+    "answers": [
+      "Në mënyrë të menjëhershme, brenda disa minutave ose pak orësh",
+      "Brenda pak ditësh",
+      "Brenda pak vitesh",
+      "Brenda shumë vitesh"
+    ],
+    "correct": 0,
+    "explanation": "Helmimi akut zhvillohet brenda minutash ose orësh."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-020",
+    "question": "Në helmimet subakute, helmi hyn në organizëm:",
+    "answers": [
+      "Në mënyrë të menjëhershme",
+      "Brenda disa orëve",
+      "Brenda disa ditëve ose disa javëve",
+      "Brenda disa viteve"
+    ],
+    "correct": 2,
+    "explanation": "Helmimi subakut zhvillohet brenda ditësh ose javësh."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-021",
+    "question": "Helmi ka helmueshmëri të lartë, kur:",
+    "answers": [
+      "Inhibimi është shumë i rikthyeshëm (prapësueshëm)",
+      "Inhibimi është me rikthyeshmëri mesatare",
+      "Inhibimi është i parikthyeshëm (prapsueshëm)",
+      "Rikthyeshmëria e kompleksit të formuar nga helmi me elementët e reaksionit enzimatik, nuk ndikon fare në helmueshmërinë (toksicitetin e helmit)"
+    ],
+    "correct": 2,
+    "explanation": "Lidhja e parikthyeshme me enzimën jep toksicitet të lartë."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-022",
+    "question": "Roli i metabolizmit tek helmet që hyjnë në organizëm, është të:",
+    "answers": [
+      "Ulë toksicitetin dhe të rrisë tretshmerinë e substancës në ujë",
+      "Ulë toksicitetin e helmit pa ndikuar në tretshmërinë tij në ujë",
+      "Rrisë tretshmerinë e helmit në ujë pa ndikuar në vlerat toksike",
+      "Nuk ndikon në toksicitetin e tyre"
+    ],
+    "correct": 0,
+    "explanation": "Metabolizmi zakonisht ul toksicitetin dhe rrit tretshmërinë në ujë."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-023",
+    "question": "Metabolizmi i helmeve konsiderohet i kompletuar (përfunduar), kur helmi i nënshtrohet:",
+    "answers": [
+      "Vetëm reaksioneve oksiduese",
+      "Vetëm reaksioneve reduktuese",
+      "Reaksioneve hidrolitike",
+      "Reaksioneve të konjugimit të shoqëruara ose jo me një nga reaksionet e përmendura"
+    ],
+    "correct": 3,
+    "explanation": "Metabolizmi quhet i plotë kur përfundon me konjugim (fazë II)."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-024",
+    "question": "Nga reaksionet metabolike të konjugimit, më shpesh në organizëm haset:",
+    "answers": [
+      "Sulfatimi",
+      "Glukuronidimi",
+      "Acetilimi",
+      "Konjugimi me Glicine"
+    ],
+    "correct": 1,
+    "explanation": "Glukuronidimi është reaksioni më i shpeshtë i konjugimit."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-025",
+    "question": "onjugati që formohet pas reaksioneve të konjugimit të helmit në organizëm, është më:",
+    "answers": [
+      "Toksik se substanca helmuese bazë",
+      "Toksik se metaboliti i substancës helmuese",
+      "Pak toksik se metaboliti i substancës helmuese",
+      "Pak toksik se substanca helmuese dhe metaboliti"
+    ],
+    "correct": 3,
+    "explanation": "Konjugati është më pak toksik se substanca bazë dhe se metaboliti."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-026",
+    "question": "Metabolitet që formohen, gjatë metabolizmit të helmeve në organizëm janë:",
+    "answers": [
+      "Gjithmonë më pak helmues se helmet prej nga formohen",
+      "Gjithmonë më shumë helmues se helmet prej nga formohen",
+      "Në disa raste më helmues dhe në disa raste më pak helmues se helmet prej nga formohen",
+      "Gjithmonë me toksicitet të barabartë me helmet prej nga formohen"
+    ],
+    "correct": 2,
+    "explanation": "Disa metabolitë janë më toksikë, disa më pak."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-027",
+    "question": "Organi kryesor ku zhvillohet metabolizmi i helmeve që hyjnë në organizëm, është:",
+    "answers": [
+      "Veshka",
+      "Mëlcia",
+      "Shpretka",
+      "Truri"
+    ],
+    "correct": 1,
+    "explanation": "Mëlçia është organi kryesor i metabolizmit."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-028",
+    "question": "Rruga kryesore e ekskretimit të helmit të thithur në organizëm, është nëpërmjet:",
+    "answers": [
+      "Materies fekale",
+      "Urinës",
+      "Të vjellave",
+      "Djersës"
+    ],
+    "correct": 1,
+    "explanation": "Urina është rruga kryesore e ekskretimit."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-029",
+    "question": "Nëse jeni në Tiranë, një të helmuar në mënyrë akute do ta dërgonit për trajtim mjekësor në klinikën e:",
+    "answers": [
+      "Sëmundjeve infektive të QSUT-së",
+      "Kardiologjisë në QSUT",
+      "Neurologjisë në QSUT",
+      "Toksikologjisë në Spitalin Nënë Tereza"
+    ],
+    "correct": 3,
+    "explanation": "Të helmuarit trajtohen në shërbimin e toksikologjisë."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-030",
+    "question": "Nga lëngjet biologjike të poshtëshënuara, cili përdoret më shumë për përcaktimin e alkoolit në organizëm:",
+    "answers": [
+      "Urina",
+      "Gjaku",
+      "Pështyma",
+      "Lëngu truno-shpinor"
+    ],
+    "correct": 1,
+    "explanation": "Alkooli përcaktohet kryesisht në gjak."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-031",
+    "question": "Ndryshimi madhor dhe mjaft i rëndësishëm midis Metanolit dhe Etanolit, është:",
+    "answers": [
+      "Era",
+      "Ngjyra",
+      "Tretshmëria në ujë",
+      "Toksiciteti"
+    ],
+    "correct": 3,
+    "explanation": "Metanoli është shumë më toksik (formaldehid, acid formik)."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-032",
+    "question": "Ndryshimi madhor dhe mjaft i rëndësishëm midis Monoksidit të karbonit dhe Dioksidit të karbonit, është:",
+    "answers": [
+      "Ngjyra",
+      "Era",
+      "Toksiciteti",
+      "Shija"
+    ],
+    "correct": 2,
+    "explanation": "CO lidhet me hemoglobinën dhe është shumë më toksik se CO₂."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-033",
+    "question": "Rruga kryesore e eliminimit të alkoolit etilik nga organizmi, është nëpërmjet:",
+    "answers": [
+      "Urinës",
+      "Ajrit ekspirues",
+      "Metabolizmit të tij në organizëm",
+      "Materies fekale"
+    ],
+    "correct": 2,
+    "explanation": "Rreth 90% e etanolit eliminohet me metabolizëm hepatik."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-034",
+    "question": "Arsyeja që përcaktimi i alkoolit tek personat e gjallë (shoferët), preferohet të bëhet në ajrin ekspirues dhe jo në gjak, është sepse:",
+    "answers": [
+      "Përcaktimi në ajrin ekspirues jep rezultate më të sakta",
+      "Në ajrin ekspirues ka më pak substancë interferuese",
+      "Prova e ajrit ekspirues merret dhe analizohet më lehtë",
+      "Alkooli në ajrin ekspirues haset (qëndron), për një kohë më të gjatë se në gjak"
+    ],
+    "correct": 2,
+    "explanation": "Prova e frymës merret lehtë dhe pa ndërhyrje."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-035",
+    "question": "Në një rast vdekje nga dioksidi i karbonit, analiza toksikologjike për të përcaktuar shkakun e vdekjes, kryhet në:",
+    "answers": [
+      "Ajrin e mjedisit ku gjendet viktima",
+      "Flokët e viktimës",
+      "Urinën e viktimës",
+      "Organet e brendshme të viktimës"
+    ],
+    "correct": 3,
+    "explanation": "Analiza kryhet në organet e brendshme të viktimës."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-036",
+    "question": "Arsyeja që barbituratet preferohen të përdoren si substancë për vetëhelmim, është sepse:",
+    "answers": [
+      "Japin vdekje të shpejtë",
+      "Arrihen të sigurohen me lehtësi nga përdoruesi",
+      "Kanë kosto të lirë monetare",
+      "Shkaktojnë vdekje pa dhimbje, që paraprihet nga gjumi dhe koma barbiturike"
+    ],
+    "correct": 3,
+    "explanation": "Barbituratet japin vdekje pa dhimbje, me gjumë e komë."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-037",
+    "question": "Përpara se të fillohet një vlerësim klinik ne duhet të kemi informacionet e duhura për barin me përjashtim të:",
+    "answers": [
+      "përbërjen kimike dhe burimet",
+      "të dhënat mbi helmueshmërinë akute në kafshë",
+      "të dhëna për efektshmërinë paraprake në pacientë",
+      "emrat dhe kredencialet e mjekëve te cilët janë ngarkuar për të bërë vlerësimin"
+    ],
+    "correct": 3,
+    "explanation": "Emrat e mjekëve vlerësues nuk janë të dhëna për barin."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-038",
+    "question": "Nga mjediset biologjike të mëposhtme cili është më i preferueshëm për analizat e metaboliteve të barnave ?",
+    "answers": [
+      "gjaku",
+      "urina",
+      "djersa",
+      "flokët"
+    ],
+    "correct": 1,
+    "explanation": "Metabolitët përqendrohen në urinë."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-039",
+    "question": "Gjeni cili nga opsionet e dhena eshte i verteti ?",
+    "answers": [
+      "lendet kimike sintetike (te prodhuara nga njeriu) jane me te demshme per shendetin e njeriut se lendet kimke qe gjenden ne natyre",
+      "te dy, si lendet kimike te prodhuara nga njeriu, ashtu edhe ato qe gjenden ne natyre jane helme potenciale per njeriun",
+      "lendet kimike qe gjenden ne natyre jane me helmuese per njeriun se lendet kimke sintetike.",
+      "asnje nga opsionet e dhena"
+    ],
+    "correct": 1,
+    "explanation": "Si lëndët sintetike, ashtu edhe ato natyrore janë helme potenciale."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-040",
+    "question": "Si do të orientoheni ju për vendosjen e diagnozës së helmimit duke u nisur nga vetitë fizike të mostrave të lëngjeve biologjike?",
+    "answers": [
+      "në bazë të ngjyrës",
+      "në bazë të erës",
+      "në bazë të pranisë së kristaleve karakteristike",
+      "të gjitha së bashku"
+    ],
+    "correct": 3,
+    "explanation": "Ngjyra, era dhe kristalet së bashku orientojnë diagnozën."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-041",
+    "question": "Standardet e ekspozimit ose udhezuesit jane",
+    "answers": [
+      "nivele te papranueshme te ekspozimit qe duhen menjanuar",
+      "nivele te pranueshme te ekspozimit qe nuk duhet te tejkalohen",
+      "nivele ekspozimi ku duhen mbajtur mjete mbrojtese individuale",
+      "te gjitha opsionet"
+    ],
+    "correct": 1,
+    "explanation": "Standardet japin nivele të pranueshme që nuk duhen tejkaluar."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-042",
+    "question": "Një lëndë helmuese që merret nëpërmjet frymëmarrjes do të përthithet në organizëm nëse ka njërën nga këto karakteristika",
+    "answers": [
+      "tretëshmëri të lartë në yndyrna dhe jonizim të dobët",
+      "përmasa të mëdha grimcash dhe tretëshmëri të vogël në ujë",
+      "tretëshmëri të lartë në ujë dhe përmasa të vogla grimcash",
+      "tretëshmëri relativisht të lartë në ujë dhe yndyrna"
+    ],
+    "correct": 0,
+    "explanation": "Liposolubiliteti dhe jonizimi i dobët lehtësojnë kalimin alveolar."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-043",
+    "question": "Me cilën rrugë eleminohen ksenobiotikët nëpërmjet ajrit ekspirues",
+    "answers": [
+      "shpërhapjes pasive",
+      "transportit aktiv",
+      "transportit të lehtësuar",
+      "asnjë nga këto rrugë"
+    ],
+    "correct": 0,
+    "explanation": "Në ajrin ekspirues ksenobiotikët kalojnë me shpërhapje pasive."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-044",
+    "question": "Diferenca kryesore në shpërndarjen e një lënde helmuese të përthithur nga trakti gastrointestinal nga lënda helmuese e përthithur nëpërmjet lëkures ose nëpërmjet inhalacionit është:",
+    "answers": [
+      "lënda helmuese shpërndahet në shumë organe",
+      "një sasi më e madhe e lëndës helmuese që është përthithur do të shpërndahet në pjesë të largëta të trupit",
+      "lënda kimike hyn në sistemin qarkullues pasi ka kaluar së pari nëpr mëlçi",
+      "lënda helmuese depozitohet në organet target"
+    ],
+    "correct": 2,
+    "explanation": "Pas përthithjes nga zorra, lënda kalon së pari nëpër mëlçi."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-045",
+    "question": "Cila nga rruget e meposhtme nuk eshte rruge hyrje per helmet ne organizem",
+    "answers": [
+      "gelltitja",
+      "perthithja",
+      "ekspozimi",
+      "inhalacioni"
+    ],
+    "correct": 2,
+    "explanation": "Ekspozimi nuk është rrugë hyrjeje, por kontakt."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-046",
+    "question": "Nga mjediset biologjike të mëposhtme cili është më i preferueshëm për analizat e formave të pazbërthyera të drogave",
+    "answers": [
+      "gjaku",
+      "urina",
+      "djersa",
+      "flokët"
+    ],
+    "correct": 0,
+    "explanation": "Format e pandryshuara të drogave gjenden në gjak."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-047",
+    "question": "Nga mjediset biologjike të mëposhtme cili është më i preferueshëm për analizat e metaboliteve të barnave",
+    "answers": [
+      "gjaku",
+      "urina",
+      "lëngjet e gojës",
+      "flokët"
+    ],
+    "correct": 1,
+    "explanation": "Metabolitët e barnave analizohen në urinë."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-048",
+    "question": "Nga mjediset biologjike të mëposhtme cili është më i preferueshëm për analizat e metaboliteve të drogave",
+    "answers": [
+      "gjaku",
+      "urina",
+      "djersa",
+      "floket"
+    ],
+    "correct": 1,
+    "explanation": "Metabolitët e drogave analizohen në urinë."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-049",
+    "question": "Nga mjediset biologjike te meposhtme cili eshte me i preferueshem per e analizen e alkooleve",
+    "answers": [
+      "gjaku",
+      "urina",
+      "ajri ekspirues",
+      "lengjet e gojes"
+    ],
+    "correct": 0,
+    "explanation": "Alkoolet analizohen në gjak."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-050",
+    "question": "Cili nga proceset e mëposhtme nuk është përgjegjës për lëvizjen e një lënde helmuese nga jashtë organizmit në brendësi të tij?",
+    "answers": [
+      "përthithja",
+      "shpërndarja",
+      "biotranformimi",
+      "depositimi"
+    ],
+    "correct": 2,
+    "explanation": "Biotransformimi ndodh brenda organizmit, nuk e fut lëndën në të."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-051",
+    "question": "Kur DDT hyn ne organizem ajo eshte",
+    "answers": [
+      "e tretshme ne uje dhe largohet lehte me urine",
+      "ruhet ne kocka",
+      "eshte jo helmuese, por perpunohet nga enzimat gjate metabolizmit dhe shnderrohet ne nje komponim tjeter me veti helmuese",
+      "eshte i tretshem ne yndyrna dhe mund te ruhet ne indin yndyror"
+    ],
+    "correct": 3,
+    "explanation": "DDT është liposolubël dhe depozitohet në indin dhjamor."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-052",
+    "question": "Në cilat nga metodat e mëposhtme nuk është e nevojshme përpunimi fillestar i mostrës së urinës (hidroliza)?",
+    "answers": [
+      "metodat imunoanalitike",
+      "metodat gazkromatografike",
+      "metodat me kromatografi në shtresë të hollë",
+      "metodat me kromatografi të lëngët me performancë të lartë"
+    ],
+    "correct": 0,
+    "explanation": "Metodat imunoanalitike nuk kërkojnë hidrolizë paraprake."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-053",
+    "question": "Përse në metodat imunoanalitike nuk është e nevojshme kryerja e hidrolizës së mostrave të urinës?",
+    "answers": [
+      "janë në gjendje të kapin format e lira të drogave",
+      "janë në gjendje të kapin format e lidhura të drogave",
+      "janë në gjendje të kapin format e lira dhe të lidhura të drogave",
+      "asnjë nga këto opsione"
+    ],
+    "correct": 2,
+    "explanation": "Antitrupat njohin si format e lira ashtu edhe ato të lidhura."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-054",
+    "question": "Si do të veproni për kryerjen e një analize toksikologjike në rast helmimi?",
+    "answers": [
+      "Do të analizoni helmet më pak të qëndrueshme",
+      "Do të analizoni helmet mesatarisht të qëndrueshme",
+      "Do të analizoni helmet e qëndrueshme",
+      "Të gjitha së bashku sipas këtij rendi"
+    ],
+    "correct": 3,
+    "explanation": "Analizohen sipas rendit të qëndrueshmërisë, duke filluar nga më pak të qëndrueshmet."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-055",
+    "question": "Ne qofte se kerkohet nje efekt terapeutik i shpejte, me cilen nga keto rruge duhet te merret bari:",
+    "answers": [
+      "intradermale",
+      "injeksion intramuskular",
+      "injeksion intravenoz",
+      "te gjitha se bashku"
+    ],
+    "correct": 2,
+    "explanation": "Injeksioni intravenoz jep efekt të menjëhershëm."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-056",
+    "question": "Substancat që në organizëm shpejtojnë reaksionet kimike njihen si",
+    "answers": [
+      "aminoacide",
+      "substrate",
+      "enzima",
+      "të gjitha"
+    ],
+    "correct": 2,
+    "explanation": "Enzimat shpejtojnë reaksionet."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-057",
+    "question": "Cila nga format e ndërveprimive përbën bazën e antidoteve dhe shfrytëzohet në toksikologji për mjekimin e helmimeve?",
+    "answers": [
+      "ndërveprimi shtues",
+      "ndërveprimi antagonist",
+      "ndërveprimi potencues",
+      "ndërveprimi sinergjist"
+    ],
+    "correct": 1,
+    "explanation": "Antagonizmi është baza e antidoteve."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-058",
+    "question": "Cilat nga metodat e mëposhtme përdoren për eleminimin aktiv të helmeve",
+    "answers": [
+      "përdorimet e përsëritura të karbonit aktiv",
+      "diureza e sforcuar nëpërmjet përndryshimit të pH-it të urinës",
+      "dializa peritoneale, hemodializa dhe hemoperfuzioni",
+      "të gjitha së bashku"
+    ],
+    "correct": 3,
+    "explanation": "Karboni i përsëritur, diureza e sforcuar dhe dializa janë metoda aktive eliminimi."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-059",
+    "question": "DL50 perfaqeson",
+    "answers": [
+      "nivelin e efektit të arritur nga administrimi i një doze prej 50 mg",
+      "pika në të cilën shkatërrohet 50% e mëlçisë",
+      "niveli i dozës në të cilën ndodh vdekja e 50% të kafshëve të eksperimentit që kanë marrë një dozë specifike",
+      "asnjë nga këto opsione"
+    ],
+    "correct": 2,
+    "explanation": "DL50 është doza që vret 50% të kafshëve."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-060",
+    "question": "Kontrolli i performances se instrumenteve laboratorike behet per:",
+    "answers": [
+      "per te rritur saktesine e matjeve",
+      "per te mbajtur performancen e instrumenteve",
+      "per te ulur gabimet e matjeve",
+      "te gjitha se bashku"
+    ],
+    "correct": 3,
+    "explanation": "Kontrolli i performancës rrit saktësinë, ul gabimet dhe mban instrumentin në gjendje pune."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-061",
+    "question": "Nivelet e efektshme te barnave varen nga",
+    "answers": [
+      "gjinia",
+      "etniciteti",
+      "mosha",
+      "te gjitha se bashku"
+    ],
+    "correct": 3,
+    "explanation": "Gjinia, mosha dhe përkatësia etnike ndikojnë në përgjigjen ndaj barit."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-062",
+    "question": "Nje kompani ka marre nga organi pergjegjes te drejten e tregetimit per nje bar te ri. Tani kjo kompani duhet te:",
+    "answers": [
+      "te behet gati te filloje studimet toksikologjike ne kafshet eksperimentale",
+      "te behet gati te filloje fazen e pare te studimeve klinike",
+      "te behet gati te filloje fazen e trete te studimeve klinike",
+      "te behet gati te shese barin ne treg"
+    ],
+    "correct": 3,
+    "explanation": "Pas autorizimit të tregtimit, bari hidhet në treg."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-063",
+    "question": "Një nga metodat që përdoren për menaxhimin e të helmuarve është edhe dhënia nga goja e karbonit aktiv. C'rol ka karboni aktiv në eleminimin e helmeve?",
+    "answers": [
+      "përthith helmet që ndodhen në stomak",
+      "bën neutralizimin e helmeve",
+      "ndikon në largimin e helmeve",
+      "lidhet me helmet duke i bërë të padëmshëm"
+    ],
+    "correct": 0,
+    "explanation": "Karboni aktiv adsorbon helmin në stomak dhe zorrë."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-064",
+    "question": "Në helmimet e ndryshme nga barnat ka raste që ndodh rritja e nivelit të glukozës ne gjak. Cilët nga barnat e mëposhtme shkaktojnë rritje të nivelit të glukozës në gjak?",
+    "answers": [
+      "verapamili",
+      "amitriptilina",
+      "difenhidramina",
+      "prokainamidi"
+    ],
+    "correct": 0,
+    "explanation": "Verapamili bllokon kanalet e kalciumit në qelizat β dhe ul çlirimin e insulinës: hiperglicemi."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-065",
+    "question": "Në helmimet e ndryshme nga barnat ka raste që ndodh ulja e nivelit të glukozës në gjak. Cilët nga barnat e mëposhtme shkaktojnë ulje të nivelit të glukozës në gjak?",
+    "answers": [
+      "atenololi",
+      "propanololi",
+      "lidokaina",
+      "karbamazepina"
+    ],
+    "correct": 1,
+    "explanation": "Propranololi shkakton hipoglicemi duke frenuar glikogjenolizën."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-066",
+    "question": "Cili nga grupet e mëposhtme është më i ndjeshëm ndaj ekspozimeve të lendeve toksike?",
+    "answers": [
+      "Gratë.",
+      "Burrat",
+      "Fëmijët",
+      "Të rinjtë"
+    ],
+    "correct": 2,
+    "explanation": "Fëmijët janë më të ndjeshëm ndaj toksikëve."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-067",
+    "question": "Një person që ka punuar për 10 vjet në një ndërmarrje kimike pa përdorur mjetet e mbrojtjes individuale, dhe që ka shfaqur shënja të dëmtimit të shëndetit çfarë lloj ekspozimi ka pësuar?",
+    "answers": [
+      "Subakut",
+      "Akute",
+      "Subkronik",
+      "Kronik"
+    ],
+    "correct": 3,
+    "explanation": "Ekspozimi 10-vjeçar është kronik."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-068",
+    "question": "Cili nga toksikologët e mëposhtem merret me analizat e gjakut, urinës dhe flokëve?",
+    "answers": [
+      "Deskriptiv",
+      "Analist",
+      "Mekanistik",
+      "Mjekoligjor"
+    ],
+    "correct": 1,
+    "explanation": "Toksikologu analist kryen analizat në gjak, urinë e flokë."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-069",
+    "question": "Ekspozimi kronik ndaj lëndëve toksike klasifikohet si një ekspozim prej një periudhe kohe prej",
+    "answers": [
+      "një vit.",
+      "dy vjet",
+      "pesë vjet",
+      "më shumë se 5 vjet"
+    ],
+    "correct": 3,
+    "explanation": "Ekspozimi kronik zgjat më shumë se 3 muaj deri vite; ndër opsionet, mbi 5 vjet."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-070",
+    "question": "Bariera kryesore në absorbimin dermal është:",
+    "answers": [
+      "stratum corneum",
+      "dermis",
+      "indi subkutan",
+      "indi kutan"
+    ],
+    "correct": 0,
+    "explanation": "Stratum corneum është bariera kryesore e lëkurës."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-071",
+    "question": "Lëndët kimike që ekskretohen në tëmth, në radhë të parë i detyrohen",
+    "answers": [
+      "molekulave me masë molekulare të vogël të tretshme në yndyrna",
+      "molekulave me masë molekulare relativisht të mëdha të jonizuara",
+      "molekulave me masë molekulate të madhe të tretshme në yndyrna",
+      "të gjitha së bashku"
+    ],
+    "correct": 2,
+    "explanation": "Molekulat e mëdha liposolubile ekskretohen me tëmth."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-072",
+    "question": "Cila nga rrugët e mëposhtme përben rrugën më pak të rëndësishme për jashtëqitjen e helmeve",
+    "answers": [
+      "nëpërmjet pështymës dhe djersës",
+      "nëpërmjet traktit urinar",
+      "nëpërmjet ajrit ekspirues",
+      "nëpërmjet feceve"
+    ],
+    "correct": 0,
+    "explanation": "Pështyma dhe djersa janë rrugë dytësore."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-073",
+    "question": "Cila nga rrugët e mëposhtme përbën rrugën më kryesore të jashtëqitjes së helmeve ?",
+    "answers": [
+      "nëpërmjet pështymës dhe djersës",
+      "nëpërmjet traktit urinar",
+      "nëpërmjet ajrit ekspirues",
+      "nepermjet gjendrave të qumështit"
+    ],
+    "correct": 1,
+    "explanation": "Trakti urinar është rruga kryesore."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-074",
+    "question": "Për vendosjen e diagnosës laboratorike të helmimit nga heroina në cilin nga metabolitet e mëposhtem do të bazoheshit:",
+    "answers": [
+      "monoacetilmorfinë (MAM)",
+      "kodeinë",
+      "morfinë",
+      "morfine-3-O-gkukoronid (M-3-G)"
+    ],
+    "correct": 0,
+    "explanation": "6-monoacetilmorfina është treguesi specifik i heroinës."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-075",
+    "question": "Për vendosjen e diagnosës laboratorike të helmimit nga kanabisi në cilin nga metabolitet e mëposhtem do të bazoheshit:",
+    "answers": [
+      "∆9 −𝑡𝑒𝑡𝑟𝑎ℎ𝑖𝑑𝑟𝑜𝑘𝑎𝑛𝑎𝑏𝑖𝑛𝑜𝑙",
+      "11−ℎ𝑖𝑑𝑟𝑜𝑘𝑠𝑖 ∆9 − 𝑡𝑒𝑡𝑟𝑎ℎ𝑖𝑑𝑟𝑜𝑘𝑎𝑛𝑎𝑏𝑖𝑛𝑜𝑙",
+      "9𝑘𝑎𝑟𝑏𝑜𝑘𝑠𝑖𝑡𝑒𝑡𝑟𝑎ℎ𝑖𝑑𝑟𝑜𝑘𝑎𝑛𝑎𝑏𝑖𝑛𝑜𝑙",
+      "9𝑘𝑎𝑟𝑏𝑜𝑘𝑠𝑖𝑡𝑒𝑡𝑟𝑎ℎ𝑖𝑑𝑟𝑜𝑘𝑎𝑛𝑎𝑏𝑖𝑛𝑜𝑙 𝑚𝑜𝑛𝑜/𝑑𝑖𝑔𝑙𝑢𝑘𝑜𝑟𝑜𝑛𝑖𝑑"
+    ],
+    "correct": 2,
+    "explanation": "THC-COOH është metaboliti kryesor urinar i kanabisit."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-076",
+    "question": "Për vendosjen e diagnosës laboratorike të helmimit nga kokaina në cilin nga metabolitet e mëposhtem do të bazoheshit:",
+    "answers": [
+      "norkokainë",
+      "benzoilekgoninë",
+      "ekgoninë",
+      "ester metilik i ekgoninës"
+    ],
+    "correct": 1,
+    "explanation": "Benzoilekgonina është metaboliti kryesor i kokainës."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-077",
+    "question": "Për vendosjen e diagnosës laboratorike të helmimit nga amfetamina në cilin nga metabolitet e mëposhtem ose substancat e mëposhtme do të bazoheshit:",
+    "answers": [
+      "norefedrinë",
+      "4-hidroksi-amfetaminë",
+      "fenil aceton",
+      "amfetaminë të pandryshuar"
+    ],
+    "correct": 3,
+    "explanation": "Amfetamina gjendet kryesisht e pandryshuar."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-078",
+    "question": "Për vendosjen e diagnosës laboratorike të helmimit nga metamfetamina në cilin nga metabolitet e mëposhtem ose substancat e mëposhtme do të bazoheshit:",
+    "answers": [
+      "4-hidroksi-metamfetaminë",
+      "amfetaminë",
+      "metamfetaminë te pandryshuar",
+      "asnje nga keto opsione"
+    ],
+    "correct": 2,
+    "explanation": "Metamfetamina gjendet kryesisht e pandryshuar."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-079",
+    "question": "Cila nga drogat e mëposhtme përdoret në praktikë për mjekimin e helmimeve nga drogat:",
+    "answers": [
+      "heroina",
+      "amfetamina",
+      "metadoni",
+      "morfina"
+    ],
+    "correct": 2,
+    "explanation": "Metadoni përdoret në terapinë zëvendësuese."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-080",
+    "question": "Cila nga lëndët e mëposhtme ka veti të lidhet me hemoglobinën për të formuar karboksihemoglobinën:",
+    "answers": [
+      "oksidet e azotit",
+      "oksidet e squfurit",
+      "hidrogjeni i sulfuruar",
+      "monoksidi i karbonit"
+    ],
+    "correct": 3,
+    "explanation": "Monoksidi i karbonit formon karboksihemoglobinë."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-081",
+    "question": "Nga rrugët e mëposhtme të hyrjes së helmeve në organizëm, cila është rruga kryesore e hyrjes për etanolin:",
+    "answers": [
+      "rruga inhalatore",
+      "rruga dermale",
+      "rruga konjuktivale",
+      "rruga gastrointestinale"
+    ],
+    "correct": 3,
+    "explanation": "Etanoli merret nga goja."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-082",
+    "question": "Cili nga antidotët e mëposhtëm është më i përshtatshem për trajtimin e helmimeve nga substancat opioide:",
+    "answers": [
+      "naloksoni",
+      "metadoni",
+      "acetilcisteina",
+      "metionina"
+    ],
+    "correct": 0,
+    "explanation": "Naloksoni është antidoti i opioideve."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-083",
+    "question": "Në cilin nga sistemet e organizmit ushtron veprimin më të madh metanoli?",
+    "answers": [
+      "gastrointestinal",
+      "nervor",
+      "qarkullimi të gjakut",
+      "endokrin"
+    ],
+    "correct": 1,
+    "explanation": "Metanoli dëmton sistemin nervor, veçanërisht nervin optik."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-084",
+    "question": "Nga reaksionet më të rëndësishme të fazës së dytë të shndërimit biologjik të helmeve që jepen më poshtë, cili është reaksioni më i rëndësishëm?",
+    "answers": [
+      "konjugimi glukuronik",
+      "konjugimi sulfatik",
+      "konjugimi glutationik",
+      "konjugimi aminoacidik"
+    ],
+    "correct": 0,
+    "explanation": "Konjugimi me acid glukuronik është më i rëndësishmi."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-085",
+    "question": "Cilet nga reaksionet e meposhtme marrin pjese ne fazen e pare te shnderrimit biologjik te helmeve:",
+    "answers": [
+      "oksidim",
+      "reduktim",
+      "hidrolize",
+      "te gjitha se bashku"
+    ],
+    "correct": 3,
+    "explanation": "Faza e parë përfshin oksidimin, reduktimin dhe hidrolizën."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-086",
+    "question": "Brezi i sigurisë së në bari njehsohet si raport i:",
+    "answers": [
+      "raporti i DL me dozën efektive ED 01 99",
+      "raporti DL me dozën efektive ED 50 50",
+      "raporti DL me dozën efektive ED 25 100 100",
+      "raporti DL me dozën efektive ED 10 50"
+    ],
+    "correct": 0,
+    "explanation": "Brezi i sigurisë = DL1/ED99."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-087",
+    "question": "Nga drogat e poshtëshënuara cila i ka më të theksuara shfaqien e varësisë fizike:",
+    "answers": [
+      "heroina",
+      "kanabis",
+      "morfina",
+      "amfetamina"
+    ],
+    "correct": 0,
+    "explanation": "Heroina jep varësinë fizike më të theksuar."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-088",
+    "question": "Nga grupet e drogave të poshtëshënuara cila i ka më të theksuara shfaqien e varësise psikologjike ;",
+    "answers": [
+      "narkotiket",
+      "qetesuesit",
+      "stimuluesit",
+      "halucinogjenet"
+    ],
+    "correct": 2,
+    "explanation": "Stimuluesit japin varësi psikologjike të theksuar."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-089",
+    "question": "Cila nga keto nendisiplina te toksikologjise merret me studimin e lendeve kimike qe ndotin ujin, ajrin, token ?",
+    "answers": [
+      "toksikologjia mjedisore",
+      "toksikologjia profesionale",
+      "toksikologjia ushqimore",
+      "toksikologjia klinike"
+    ],
+    "correct": 0,
+    "explanation": "Toksikologjia mjedisore studion ndotësit e ujit, ajrit dhe tokës."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-090",
+    "question": "Cila nga keto nendisiplina te toksikologjise merret me studimin e efekteve ne shendet qe kane lidhje me ekspozimet profesionale te punetoreve ?",
+    "answers": [
+      "toksikologjia mjeko-ligjore",
+      "toksikologjia analitike",
+      "toksikologjia profesionale",
+      "toksikologjia klinike"
+    ],
+    "correct": 2,
+    "explanation": "Toksikologjia profesionale studion ekspozimet në punë."
+  },
+  {
+    "id": "farmaci-kimi-toksikologjike-091",
+    "question": "Cila nga keto nendisiplina te toksikologjise trajton ceshtjet e furnizimit te popullates me produkte ushqimore te sigurta?",
+    "answers": [
+      "toksikologjia mjedisore",
+      "toksikologjia ushqimore",
+      "toksikologjia deskriptive",
+      "toksikologjia analitike"
+    ],
+    "correct": 1,
+    "explanation": "Toksikologjia ushqimore merret me sigurinë e ushqimeve."
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "id": "veterineri-toksikologji-klinike-001",
+    "question": "Çfarë kuptojmë me dukurinë e “Mitridatizmit”?",
+    "answers": [
+      "Është dukuria e helmimit të organizmit me substanca toksike",
+      "Është dukuria e të mësuarit të organizmit me substanca toksike",
+      "Është dukuria e imunizimit të organizmit me substanca toksike",
+      "Është dukuria e vdekjes të organizmit me substanca toksike"
+    ],
+    "correct": 2,
+    "explanation": "Mitridatizmi është fitimi i rezistencës (imunizimi) ndaj një helmi duke marrë doza të vogla e gradualisht në rritje të tij."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-002",
+    "question": "Cili nga shkencëtarët ka thënë shprehjet: “Të gjitha substancat janë helme, nuk ka asnjë që nuk është helm. Doza e duhur e dallon helmin nga ilaçi.” dhe “Vetëm dozimi parandalon helmimin”?",
+    "answers": [
+      "Orfila",
+      "Ipokrati",
+      "Paracelsusi",
+      "Aristoteli"
+    ],
+    "correct": 2,
+    "explanation": "Paracelsusi formuloi parimin themelor të toksikologjisë: vetëm doza e dallon helmin nga ilaçi."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-003",
+    "question": "Të gjitha kafshët janë të ndjeshëm ndaj helmimit me Ethylene glycol, por nga përdorimi i gjerë në banesat tona, qentë dhe macet helmohen shpesh aksidentalisht. Cila nga substancat e mëposhtme është zakonisht origjina e helmimit me ethylen glicol në kafshët e shoqërimit?",
+    "answers": [
+      "Antifriza",
+      "Zbardhuesit shtëpiak",
+      "Heqësit e manikyrit",
+      "Bojrat e ujit"
+    ],
+    "correct": 0,
+    "explanation": "Antifriza e automjeteve përmban etilen glikol, me shije të ëmbël, prandaj qentë dhe macet e lëpijnë lehtë nga rrjedhjet në garazh."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-004",
+    "question": "Konsumimi i frutave, farës, kërcellit ose gjetheve të avokados mund të shkaktojë toksicitet te kafshët. Në cilën nga speciet e mëposhtme, gëlltitja e sasive të mëdha të frutave të avokados ka më shumë gjasa të shkaktojë nekrozë të miokardit?",
+    "answers": [
+      "Mace",
+      "Papagall (Cockatiels)",
+      "Qen",
+      "Pula"
+    ],
+    "correct": 1,
+    "explanation": "Shpendët dekorativë, sidomos papagajtë e vegjël, janë shumë të ndjeshëm ndaj persinës së avokados, e cila u shkakton nekrozë të miokardit dhe edemë."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-005",
+    "question": "Cilat nga kafshët e mëposhtme janë më të ndjeshme ndaj toksinave të tetanozit?",
+    "answers": [
+      "Gjedhët",
+      "Delet",
+      "Dhitë",
+      "Kuajt"
+    ],
+    "correct": 3,
+    "explanation": "Kuajt janë speciet më të ndjeshme ndaj toksinës tetanike, me doza letale dhjetëra herë më të vogla se te ripërtypësit."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-006",
+    "question": "Salivacioni, lotimi, urinimi dhe defekimi janë shenja klinike që lidhen me hiperstimulimin kolinergjik muskarinik dhe shkaktohen nga toksina të caktuara. Ndaj cilës prej klasave të mëposhtme të kimikateve, janë më të qëndrueshme gjatë ekspozimit shenjat klinike të përmendura më sipër?",
+    "answers": [
+      "Karbamateve",
+      "Metaldehidëve",
+      "Hidrokarbureve të klorinuar",
+      "Piretroidëve"
+    ],
+    "correct": 0,
+    "explanation": "Vetëm karbamatet nga lista frenojnë acetilkolinesterazën dhe japin sindromin muskarinik SLUD; lidhja e tyre është e kthyeshme, por shenjat janë tipike për këtë klasë."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-007",
+    "question": "DL është doza e një ksenobiotiku e shprehur në mg/kg të peshës trupore, e cila nëse merret 50 nga kafshët vetëm një herë brenda 24 orëve shkakton vdekjen e tyre në masën:",
+    "answers": [
+      "20%",
+      "50%",
+      "70%",
+      "100%"
+    ],
+    "correct": 1,
+    "explanation": "DL50 është doza që shkakton ngordhjen e 50% të kafshëve të ekspozuara."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-008",
+    "question": "Cila nga degët e toksikologjisë merret kryesisht me përcaktimin e diagnozës klinike dhe terapinë e një helmimi, referuar dozës toksike, kinetikës dhe dinamikës së substancës helmuese?",
+    "answers": [
+      "Toksikologjia mjedisore",
+      "Toksikologjia klinike",
+      "Toksikologjia alimentare",
+      "Toksikologjia ligjore"
+    ],
+    "correct": 1,
+    "explanation": "Toksikologjia klinike merret me diagnozën dhe terapinë e helmimeve në kafshën e gjallë, duke u mbështetur në dozën toksike, kinetikën dhe dinamikën."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-009",
+    "question": "Cila është koha që shpreh përgjigjen e saktë, në një helmim akut kur një kafshë është e ekspozuar për një here të vetme, ndaj një substance toksike?",
+    "answers": [
+      "Katër orë",
+      "Pesë ditë",
+      "Një javë",
+      "Një Muaj"
+    ],
+    "correct": 0,
+    "explanation": "Helmimi akut përkufizohet si ekspozim i vetëm, me shfaqje të shenjave brenda pak orësh (deri 24 orë)."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-010",
+    "question": "Cila është koha që shpreh përgjigjen e saktë, në një helmim kronik kur një kafshë është e ekspozuar dhe ka marrë disa doza të përsëritura të një substance toksike?",
+    "answers": [
+      "Dy orë",
+      "Katër ditë",
+      "Dy javë",
+      "Një Vit"
+    ],
+    "correct": 3,
+    "explanation": "Helmimi kronik vjen nga doza të vogla e të përsëritura gjatë një periudhe të gjatë, deri në një vit e më shumë."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-011",
+    "question": "Substancat që përdoren për të luftuar (vrarë) parazitët e jashtëm si pleshta, riqna, mallofagë në qen dhe mace quhen:",
+    "answers": [
+      "Insekticide",
+      "Rodenticide",
+      "Herbicide",
+      "Repelentë"
+    ],
+    "correct": 0,
+    "explanation": "Substancat që vrasin ektoparazitët insektë dhe akarë quhen insekticide (akaricide); repelentët vetëm i largojnë ata."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-012",
+    "question": "Cila është ajo pjesë apo degë e toksikologjisë, e cila studion ndryshimet që pëson në kohë përqendrimi i një substance toksike në organizëm gjatë procesit të thithjes, shpërndarjes, metabolizmit dhe eliminimit:",
+    "answers": [
+      "Toksikokinetika",
+      "Toksikodinamika",
+      "Toksikologjia kimiko-analitike",
+      "Toksikologjia e aplikuar në farmakologji"
+    ],
+    "correct": 0,
+    "explanation": "Toksikokinetika studion lëvizjen e substancës në organizëm: thithjen, shpërndarjen, metabolizmin dhe eliminimin."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-013",
+    "question": "Cila është ajo pjesë apo degë e toksikologjisë e cila studion mekanizmin e veprimit dhe efektet që shkaktojnë substancat toksike në organizmin e gjallë?",
+    "answers": [
+      "Toksikodinamika",
+      "Toksikokinetika",
+      "Toksikologjia teratogjenike",
+      "Toksikologjia mutagenike dhe kancerogjenike"
+    ],
+    "correct": 0,
+    "explanation": "Toksikodinamika studion mekanizmin e veprimit dhe efektet biologjike që shkakton helmi në organizëm."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-014",
+    "question": "Blu metileni vepron si katalizator i reaksioneve oksidoreduktuese nëpërmjet të cilëve transferohen elektronet në methaemoglobinë (duke konvertuar Fe+++ në Fe++). Ku përdoret blumetileni për mjekim?",
+    "answers": [
+      "Në helmimet me Fosfororganike",
+      "Në helmimet me Nitrate",
+      "Në helmimet me Ure",
+      "Ne helmimet me metalet e rëndë"
+    ],
+    "correct": 1,
+    "explanation": "Nitratet/nitritet e shndërrojnë hemoglobinën në methemoglobinë; blu metileni e kthen hekurin nga Fe3+ në Fe2+ dhe rikthen transportin e oksigjenit."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-015",
+    "question": "Insekticidet fosfororganike përbëjnë një nga shembujt më klasikë të veprimit të substancave helmuese në nivelin enzimatik, duke penguar aktivitetin e tyre sipas tipit konkurrues. Në cilën nga enzimat e më poshtme veprojnë fosfororganikët?",
+    "answers": [
+      "mbi enzimën Ureazë",
+      "mbi enzimën Rodanazë",
+      "mbi enzimën Nitratoreduktazë",
+      "mbi enzimën acetilkolinesterazë"
+    ],
+    "correct": 3,
+    "explanation": "Fosfororganikët fosforilojnë dhe bllokojnë acetilkolinesterazën, duke shkaktuar grumbullim të acetilkolinës në sinapse."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-016",
+    "question": "Cila nga substancat e mëposhtme përdoret në helmimet me fosfororganikë dhe karbamatet si terapi simptomatike?",
+    "answers": [
+      "Atropina",
+      "Blu metileni",
+      "Acidi salicilik",
+      "Diazepami"
+    ],
+    "correct": 0,
+    "explanation": "Atropina bllokon receptorët muskarinikë dhe heq shenjat SLUD, por nuk e riaktivizon enzimën - prandaj quhet terapi simptomatike."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-017",
+    "question": "Në cilat nga substancat e mëposhtme gjysmëjeta mjedisore lëviz nga 2 deri në 10 vjet:",
+    "answers": [
+      "Fosfororganikët",
+      "Karbamatet",
+      "Klororganikët",
+      "Piretroidet"
+    ],
+    "correct": 2,
+    "explanation": "Klororganikët (DDT, lindani) janë shumë të qëndrueshëm dhe lipofilë, me gjysmëjetë mjedisore 2-10 vjet, prandaj u ndaluan."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-018",
+    "question": "Përbërjet fosfororganike tek kafshët ndikojnë kryesisht në sistemin nervor, të cilat zhvillojnë disa stade të helmimit. Cila nga stadet e mëposhtme është e gabuara?",
+    "answers": [
+      "Akut, në tre ditët e para.",
+      "I ndërlikimeve, nga dita e 4-të deri në 14-të.",
+      "I mesëm, deri në 6 muaj.",
+      "Afatëgjatë, që mund të zgjasë deri në tre vjet."
+    ],
+    "correct": 3,
+    "explanation": "Nuk ekziston stad \"afatgjatë deri në tre vjet\"; helmimi fosfororganik ka fazën akute, sindromin e ndërmjetëm dhe neuropatinë e vonuar."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-019",
+    "question": "Në cilin grup të insekticideve bën pjesë Cypermethrina?",
+    "answers": [
+      "Klororganikëve",
+      "Fosfororganikëve",
+      "Piretroidëve",
+      "Karbamatëve"
+    ],
+    "correct": 2,
+    "explanation": "Cipermetrina është piretroid sintetik, analog i piretrinave natyrore të krizantemës."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-020",
+    "question": "Cila nga kafshët e mëposhtme është më e ndjeshme ndaj piretroidëve?",
+    "answers": [
+      "Qeni",
+      "Macja",
+      "Lopa",
+      "Delja"
+    ],
+    "correct": 1,
+    "explanation": "Macja ka mangësi të glukuronil-transferazës, prandaj nuk i metabolizon dot piretroidet dhe helmohet rëndë, sidomos nga permetrina."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-021",
+    "question": "Nga cili prej produkteve të mëposhtme helmohen më shpesh macet?",
+    "answers": [
+      "Spot-on që përdoren në qen me përmbajtje piretroidesh",
+      "Shampo antiparazitare me përmbajtje pirtroidesh",
+      "Sray antiparazitar me përmbajtje pirtroidesh",
+      "Pluhur antiparazitar me përmbajtje pirtroidesh"
+    ],
+    "correct": 0,
+    "explanation": "Helmimi më i shpeshtë i maceve vjen kur zotëruesi aplikon te macja (ose macja lëpin qenin) spot-on-in me permetrinë të destinuar për qen."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-022",
+    "question": "Cili prej produkteve të mëposhtme është në grupin e rodenticidëve antikoagulant:",
+    "answers": [
+      "Striknina",
+      "Varfarina",
+      "Antu",
+      "Fosfuri i zinkut"
+    ],
+    "correct": 1,
+    "explanation": "Varfarina është rodenticidi antikoagulant klasik, antagonist i vitaminës K."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-023",
+    "question": "Cili është mjekimi specific në helmimin e një qeni me rodenticidë antikoagulantë:",
+    "answers": [
+      "Përdorimi i vitaminës K I/V ose P/O 1,",
+      "Përdorimi i glukonatit të kalciumit, I/V",
+      "Përdorimi i hiposulfitit të natriumit, I/V",
+      "Përdorimi i glukozës, I/V"
+    ],
+    "correct": 0,
+    "explanation": "Antidoti specifik është vitamina K1, e cila rikthen sintezën hepatike të faktorëve II, VII, IX dhe X."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-024",
+    "question": "Në një stallë vicash për majmëri në dt. 2 Shkurt 2021 u shtua për herë të parë në racionin ushqimor në orën 8.00 të mëngjesit, 500 gr Ure në briketa, si shtesë burimi proteinik. Pas 2-3 orësh filluan shqetësime në vica me shenja timpanie dhe pas 5 orësh u therën 2 sforcimisht 2 vica. Me cilin nga produktet e mëposhtme do të ishte mjekimi i duhur për rastin konkret?",
+    "answers": [
+      "Ruminator",
+      "Acid acetic (uthull)",
+      "Blu metilen",
+      "Karbonat kalciumi (sodë)"
+    ],
+    "correct": 1,
+    "explanation": "Acidi acetik (uthulla) e ul pH-në e rumenit, duke bllokuar ureazën dhe duke e kthyer amoniakun në jon amoni të pathithshëm."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-025",
+    "question": "Cili është mekanizmi kryesor i veprimit të rodenticidëve antikoagulantë:",
+    "answers": [
+      "Pengimi i enzimës tirozinazë",
+      "Pengimi i faktorëve të koagulimit të gjakut",
+      "Pengimi (bllokimi) i enzimës akonitazë",
+      "Pengimi (bllokimi) i enzimës rodanazë"
+    ],
+    "correct": 1,
+    "explanation": "Rodenticidët antikoagulantë bllokojnë epoksid-reduktazën e vitaminës K, duke penguar sintezën e faktorëve të koagulimit të varur prej saj."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-026",
+    "question": "Me cilin nga helmimet e mëposhtme ngjyra e gjakut është e errët si çokollatë:",
+    "answers": [
+      "cianure",
+      "nitrate",
+      "ure",
+      "zhivë"
+    ],
+    "correct": 1,
+    "explanation": "Nitratet shndërrohen në nitrite, që formojnë methemoglobinë; prandaj gjaku merr ngjyrë kafe-çokollatë dhe nuk ndryshon në kontakt me ajrin."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-027",
+    "question": "Duke u mbështetur në mekanizmin e veprimit të metaleve të rëndë, cila është preferenca e tyre për t’u lidhur me:",
+    "answers": [
+      "enzimën nitratoreduktazë",
+      "enzimën ureazë",
+      "enzimat në grupet “SH” të tyre",
+      "enzimën rodanazë"
+    ],
+    "correct": 2,
+    "explanation": "Metalet e rënda kanë afinitet të lartë për grupet sulfhidrile (-SH) të enzimave, duke i inaktivizuar ato."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-028",
+    "question": "Me cilin nga helmimet me metale të rëndë kemi karakteristikë klinike triadën, xhinxhivit, enterit dhe nefrit:",
+    "answers": [
+      "Pb (plumb )",
+      "As (arsenic )",
+      "Cu (bakër)",
+      "Hg (zhivë)"
+    ],
+    "correct": 3,
+    "explanation": "Triada ksinxhivit, enterit dhe nefrit është klasike për helmimin me zhivë, e cila eliminohet pjesërisht nga pështyma dhe veshkat."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-029",
+    "question": "Me cilin nga helmimet me metale të rëndë kemi karakteristikë grumbullim të lartë të metalit në kocka:",
+    "answers": [
+      "Pb (plumb )",
+      "As (arsenic )",
+      "Cu (bakër)",
+      "Hg (zhivë)"
+    ],
+    "correct": 0,
+    "explanation": "Plumbi zëvendëson kalciumin dhe depozitohet në matricën kockore, ku qëndron për vite si rezervuar i brendshëm."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-030",
+    "question": "Cila nga kafshët e mëposhtme është më e ndjeshme ndaj helmimeve nga bakri (Cu):",
+    "answers": [
+      "Kali",
+      "Dhija",
+      "Delja",
+      "Qeni"
+    ],
+    "correct": 2,
+    "explanation": "Delja ka aftësi shumë të kufizuar ekskretimi biliar të bakrit, prandaj e grumbullon në mëlçi dhe zhvillon krizë hemolitike."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-031",
+    "question": "Cila nga shenjat klinike është më tipike për helmimet nga ureja:",
+    "answers": [
+      "Timpania",
+      "Diarreja",
+      "Salivacioni",
+      "Lotimi"
+    ],
+    "correct": 0,
+    "explanation": "Amoniaku dhe CO2 i çliruar në rumen japin timpani të shpejtë e të fortë, shenja e parë e dukshme e helmimit me ure."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-032",
+    "question": "Përse ngjyra e gjakut është e errët si çokollatë në helmimet me nitrate:",
+    "answers": [
+      "Sepse ka sasi të lartë të hemoglobinës (Hb )",
+      "Sepse ka sasi të lartë të methemoglobinës (metHb )",
+      "Sepse ka sasi të lartë të oksigjenit (O ) 2",
+      "Sepse ka sasi të lartë të dyoksidit të karbonit (CO ) 2"
+    ],
+    "correct": 1,
+    "explanation": "Ngjyra kafe-çokollatë vjen nga methemoglobina, në të cilën hekuri është në formën trivalente dhe nuk lidh dot oksigjenin."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-033",
+    "question": "Helmimet me tuberet e patates mund të ndodhin më shpesh në derra, pastaj në dhen e gjedhë dhe më pak në kuaj e dhi. Cila është lënda helmuese që shkakton intoksikimin në kafshë?",
+    "answers": [
+      "Oksalatet",
+      "Solanina",
+      "Gosipoli",
+      "Cianuret"
+    ],
+    "correct": 1,
+    "explanation": "Solanina, glikoalkaloid i patates së gjelbëruar dhe i filizave, shkakton gastroenterit dhe shenja nervore."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-034",
+    "question": "Për mjekimin e helmimeve nga nitratet dhe nitritet në lopë përdoret Blumetileni në tretësirë ujore 0,5-1 % në doza 4-10 mg / kg peshë të gjallë. Mund të përdoret dhe në tretësirë 1 % në glukozë 25 % që quhet dhe tretësira kromosmon, në këtë rast përdoret në masën 0 ,5 - 1 ml / kg peshë. Cili është roli apo mekanizmi i blumetilenit në trajtimet e përmendura mësipër?",
+    "answers": [
+      "Shton sasinë e hemoglobinës (Hb) në gjak",
+      "Shton sasinë e oksigjenit në gjak",
+      "Pakëson sasinë e methemoglobinës (metHb) në gjak",
+      "Shndërron methemoglobinën (metHb) në hemoglobin (Hb )"
+    ],
+    "correct": 3,
+    "explanation": "Blu metileni vepron si bartës elektronesh dhe e redukton methemoglobinën në hemoglobinë funksionale."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-035",
+    "question": "Mishi i kafshëve të helmuara me nitrate konsumohet pasi të jetë bërë analiza për nivelin e ngarkesës toksike. Mishi i kafshëve të therura sforcimisht nga helmimi me nitrate/nitrite, nuk duhet të rrijë gjatë në frigorifer, sepse mund të:",
+    "answers": [
+      "shtohet sasia e nitrateve",
+      "krijohen nitrozamina",
+      "shtohet sasia e nitriteve",
+      "shtohet sasia e methemoglobinës"
+    ],
+    "correct": 1,
+    "explanation": "Në mish nitritet reagojnë me aminat dytësore duke formuar nitrozamina, të cilat janë kancerogjene."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-036",
+    "question": "Cila nga kafshët e mëposhtme është më e ndjeshme nga helmimi me ure:",
+    "answers": [
+      "Lopa",
+      "Kali",
+      "Qeni.",
+      "Macja"
+    ],
+    "correct": 0,
+    "explanation": "Vetëm ripërtypësit kanë florë ruminale me ureazë shumë aktive, prandaj lopa është specia që helmohet nga ureja."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-037",
+    "question": "Cila nga dozat e mëposhtme është doza letale e uresë e marrë nëpërmjet ushqimit në ripërtypës:",
+    "answers": [
+      "0,2 gr për kg peshë trupore.",
+      "12 gr për kg peshë trupore.",
+      "20 gr për peshë trupore.",
+      "1-1,5 gr për kg peshë trupore."
+    ],
+    "correct": 3,
+    "explanation": "Doza letale e uresë për ripërtypësit është rreth 1-1,5 g/kg peshë të gjallë, kur ajo jepet pa përshtatje graduale."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-038",
+    "question": "Ureja në vetvete nuk është helmuese, ajo bëhet e tillë mbasi zbërthehet në organizmin e ripërtypësve nën efektin e fermentit ureazë, e cila është shumë aktive. Kështu një molekulë e saj është në gjendje të zbërthejë deri 500 milionë molekula ure. Cili është gazi i dëmshëm që çlirohet në rumen nga zbërthimi i uresë dhe që më pas thithet në gjak?",
+    "answers": [
+      "Amoniaku",
+      "Oksigjeni",
+      "Dyoksidi i karbonit",
+      "Azoti."
+    ],
+    "correct": 0,
+    "explanation": "Ureaza mikrobiale e zbërthen urenë në amoniak dhe CO2; amoniaku kalon në gjak dhe jep toksikozë nervore."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-039",
+    "question": "Cili nga gazet që çlirohet në rumen nga zbërthimi i uresë dhe pas thithjes në gjak krijon shenjën klinike karakteristike (patognomike) të quajtur “Opistotonus”?",
+    "answers": [
+      "Sulfuri i hidrogjenit (H S) 2",
+      "Oksigjeni (O ) 2",
+      "Dyoksidi i karbonit (CO ) 2",
+      "Amoniaku (NH ) 3"
+    ],
+    "correct": 3,
+    "explanation": "Amoniaku i thithur në gjak kalon barrierën hematoencefalike dhe shkakton opistotonus, konvulsione dhe komë."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-040",
+    "question": "Cilat janë gazrat kryesore që formohen nga zbërthimi i uresë nga ureaza në rumen dhe që klinikisht na japin timpaninë e rumenit?",
+    "answers": [
+      "Amoniaku (NH3) dhe dyoksidi i karbonit (CO2)",
+      "Oksigjeni (O2) dhe dyoksidi i karbonit (CO2)",
+      "Oksidi i karbonint (CO) dhe Oksigjeni",
+      "Oksidi i karbonint (CO) dhe dyoksidi i karbonit (CO2)"
+    ],
+    "correct": 0,
+    "explanation": "Zbërthimi i uresë çliron amoniak dhe dyoksid karboni, të cilët grumbullohen në rumen dhe japin timpani akute."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-041",
+    "question": "Në mjekimin e kafshëve të helmuara me ure duhet të synojmë të bllokojmë aktivitetin e enzimës ureazë dhe të favorizojmë diurezën. Një nga mënyrat për të ulur aktivitetin e ureazës është të ulim pH ruminal. Cili nga acidet e mëposhtme mund të përdoret për uljen e pH ruminal në helmimet me ure?",
+    "answers": [
+      "Acid acetic",
+      "Acid klorhidrik",
+      "Acid nitrik",
+      "Acid fosforik"
+    ],
+    "correct": 0,
+    "explanation": "Acidi acetik është i sigurt, nuk e dëmton mukozën dhe e ul pH-në ruminale, duke frenuar ureazën dhe thithjen e amoniakut."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-042",
+    "question": "Ureja si shtesë proteinike në ushqimin e kafshëve, ka gjetur e po gjen një përdorim të gjerë edhe në vendin tonë. Si duhet ta përdorim urenë për të mënjanuar rreziqet e helmimit?",
+    "answers": [
+      "Të fillojmë me dozë 50 g/kv p. gj. në racionin ushqimor të kafshëve",
+      "Të fillojmë me doza të vogla, 15-20g/kv p. gj, për dy javë në racionin ushqimor",
+      "Të përdorim dozë 60 g/kv p. gj. në racionin ushqimor të kafshëve",
+      "Të përdorim 70 g/kv p. gj. në racionin ushqimor të kafshëve"
+    ],
+    "correct": 1,
+    "explanation": "Ureja futet gradualisht, duke filluar me 15-20 g/kv peshë të gjallë për rreth dy javë, që flora ruminale të përshtatet."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-043",
+    "question": "Një mace me moshë 5 vjeç ka shenja klinike: anoreksi, sialorre, diarre, dridhje muskulare, depresion, ataksi, hipersalivacion, miozë, dispne, fashikulacione muskulare, reflekset kraniale dhe spinale ishin normale, përgjigjet muskulare të ulura. Analizat e gjakut janë në normë, analizat e urinës në normë. Cila është diagnoza?",
+    "answers": [
+      "Helmim nga Piretroidët",
+      "Helmim nga fosfoorganikët/Karbamatet",
+      "Helmim nga klororganikët",
+      "Helmim nga metaldehidet"
+    ],
+    "correct": 1,
+    "explanation": "Mioza, hipersalivacioni, fashikulacionet dhe dispnea janë sindromi tipik muskarinik-nikotinik i frenimit të acetilkolinesterazës."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-044",
+    "question": "Bërsitë e pambukut përdoren si shtesë ushqimore për kafshët. Cila është lënda helmuese që gjendet në bërsitë e pambukut dhe shkakton helmime gjatë përdorimit të tyre në racionet ushqimore të kafshëve?",
+    "answers": [
+      "Nitrate",
+      "Gosipoli",
+      "Cianide",
+      "Tanina"
+    ],
+    "correct": 1,
+    "explanation": "Gosipoli i bërsive të pambukut është toksik sidomos për monogastrikët, me dëmtime kardiake, hepatike dhe riprodhuese."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-045",
+    "question": "Në ekzaminimin klinik të një qeni 6 vjeç, mashkull kemi simptomat si më poshtë: ënjtje nënmandibulare, hematuri për 3 ditë, prani gjaku të freskët në nivel të prepuciumit, masë fluktuante prej 7,5 cm. Kemi prani gjaku në urinë, kurse analizat e gjakut janë normale. Pas 12 orësh qeni ka depresion, feçe blu në të gjelbër, temperature 37,4°C, frekuenca kardiake 152/min, frekuenca respiratore 40/min, mukoza të zbehta, epistaxis i lehtë, rrjedhje gjaku e lehtë nga xhinxhivat. Test i gjakut: Hct 22 %. Cila është diagnoza bazuar në klinikën e mësipërme?",
+    "answers": [
+      "Helmim nga Piretroidët",
+      "Koagulopati",
+      "Helmim nga rodenticidët antikoagulant",
+      "Helmim nga metaldehidet"
+    ],
+    "correct": 2,
+    "explanation": "Hematuria, hematomat subkutane, epistaksi, mukozat e zbehta dhe Hct i ulët, pa anomali të tjera, tregojnë koagulopati nga rodenticidët antikoagulantë."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-046",
+    "question": "Një qen racë e përzierë, mosha 5 vjeç, mashkull, jeton jashtë në hapësirë në klinikë vjen me këto simptoma: të vjella, depression, prej një dite pi më shumë ujë, ka kaluar një krizë konvulsive, ataksi, dehidratim, takipne e lehtë, takikardi (acidozë metabolike) dhe pas 12 orësh shfaqen shenja të një insufiçence renale akute (oliguri, anoreksi, vjellje ) kurse analiza e gjakut rezulton me hiperazotemi, rritje e Hct, si dhe acidozë. Në analizat e urinës kemi prezencë kristalesh të oksalatit të kalciumit. Cila është diagnoza bazuar në klinikën e mësipërme?",
+    "answers": [
+      "Faza e ketoacidozës në diabetin miellitus",
+      "Pankreatit",
+      "Helmim nga etilen glikoli",
+      "Helmim nga melamina"
+    ],
+    "correct": 2,
+    "explanation": "Konvulsionet, insuficienca renale akute, acidoza metabolike dhe kristalet e oksalatit të kalciumit në urinë janë patognomonike për etilen glikolin."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-047",
+    "question": "Qen pastor 6 vjeç, femër, jeton në oborr dhe ushqehet me ushqimet komerciale. Ka këto shenja klinike: 3 ditë me konvulsione, salivacion, përtypje, dridhje dhe lëvizja e këmbëve si të ishte duke pedaluar, depresion, ataksi, përgjigje e dobët ndaj stimujve, temperatura 39.5 °C, frekuencë kardiake 120/min, frymëmarrje e vështirësuar, dhimbje abdominale, miokloni e muskujve fleksor të gjymtyrëve të pasme. Testi i dirofilariozës pozitiv. Ekzaminimi i gjakut na jep prezencë eritrocitesh me bërthamë dhe eritrocitesh me granula bazofile, nuk ka anemi. Cila është diagnoza bazuar në klinikën e mësipërme?",
+    "answers": [
+      "Distemper",
+      "Helmim ushqimor",
+      "Helmim akut nga plumbi",
+      "Infarkt cerebro-vaskular (dirofilaria )"
+    ],
+    "correct": 2,
+    "explanation": "Konvulsionet, miokloni, kolika dhe sidomos eritrocitet me bërthamë e me granula bazofile pa anemi janë tablo klasike e helmimit akut me plumb."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-048",
+    "question": "Qen labrador retriever, 2 vjeç, femër me simptoma: Letargji prej disa orësh, qeni ka gëlltitur 4 cm të një kollareje antiparazitare, mukoza të thara, temperatura 38°C, midriazë me refleks pupilar të ngadaltë, frekuenca kardiake 57/min. Test i gjakut: hiperglicemi dhe testi i urinës: në normë. Cila është diagnoza bazuar në klinikën e mësipërme?",
+    "answers": [
+      "Helmim me amitrazë",
+      "Helmim me piretroidë",
+      "Helmim ushqimor",
+      "Helmim nga plumbi"
+    ],
+    "correct": 0,
+    "explanation": "Kollaret antiparazitare përmbajnë amitrazë; si agonist alfa2 ai jep letargji, midriazë, bradikardi dhe hiperglicemi."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-049",
+    "question": "Në një tufë delesh të ekspozuara në diell, u shfaqën në mënyrë të papritur: anoreksi, fotofobi, konjuktivite. Pas disa orësh në pjesët e pambuluara (me qime/lesh) e të papigmentuara (vulva, skrotumi, perineumi, gjijtë, turinjtë, veshët), u vërejt nxirje, edema dhe dhimbje në prekje që shkonin deri në formimin e vezikulave, pustulave e plagëve. Cila nga bimët e konsumuara ka sjellë efektin fotodinamik?",
+    "answers": [
+      "Tërfilet e ndryshëm gjatë kullotjes",
+      "Misri degë, i njomë i dhënë në grazhd",
+      "Sillazhi i misrit, i dhënë në grazhd",
+      "Ushqimi i koncentruar, i dhënë në grazhd"
+    ],
+    "correct": 0,
+    "explanation": "Tërfilet (sidomos Trifolium hybridum) përmbajnë substanca fotodinamike që shkaktojnë fotosensibilizim në zonat e papigmentuara."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-050",
+    "question": "Në një tufë derrash që ushqehen në natyrë me jonxhë, tërfil, lupin dhe koncentratë nga ekspozimi i gjatë në diell shfaqen papritur anoreksi, fotofobi, konjuktivite. Pas disa orësh në pjesët e pambuluara (me qime/lesh) e të papigmentuara (vulva, skrotumi, perineumi, gjijtë, turinjtë, veshët), u vërejt nxirje, edema dhe dhimbje në prekje që shkoi deri në formimin e vezikulave, pustulave e plagëve pas kruarjeve të forta. Cili është shkaku i gjendjes së mësipërme?",
+    "answers": [
+      "Helmim nga bimët fotosensibilizuese",
+      "Urtikariet alergjike",
+      "Pruritozë parazitare",
+      "Aujesky"
+    ],
+    "correct": 0,
+    "explanation": "Jonxha, tërfili dhe lupini janë bimë fotosensibilizuese; lezionet vetëm në zonat e zhveshura e të papigmentuara e konfirmojnë diagnozën."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-051",
+    "question": "Në raste kafshimesh nga merimanga e quajtur vejusha e zezë (Latrodectus mactans), çfarë sugjerohet të përdorim që të kemi efektin maksimal të mundshëm:",
+    "answers": [
+      "Morfinë",
+      "Antidod specifik",
+      "Glukonat calciumi",
+      "Antibiotikë"
+    ],
+    "correct": 1,
+    "explanation": "Për kafshimin nga Latrodectus mactans trajtimi me efekt maksimal është antidoti specifik (seroja antivenin)."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-052",
+    "question": "Mykotoksinat janë:",
+    "answers": [
+      "myqe të gjinive të ndryshme",
+      "metabolitë sekondarë të myqeve",
+      "klasë kimike unike dhe e veçantë",
+      "toksina të myqeve të ndryshme"
+    ],
+    "correct": 1,
+    "explanation": "Mykotoksinat janë metabolitë sekondarë të myqeve, pra produkte që nuk u shërbejnë rritjes së tyre."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-053",
+    "question": "Në cilën temperaturë shkatërrohen mykotoksinat?",
+    "answers": [
+      "100oC",
+      "110oC",
+      "120oC",
+      "Janë termostabile"
+    ],
+    "correct": 3,
+    "explanation": "Mykotoksinat janë termostabile: nuk shkatërrohen me zierje, pjekje apo trajtim termik të zakonshëm të ushqimit."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-054",
+    "question": "Ku gjendet përqëndrimi më i lartë i mykotoksinave në shpendë?",
+    "answers": [
+      "Mëlçi",
+      "Veshka",
+      "Vezë",
+      "Muskuj"
+    ],
+    "correct": 0,
+    "explanation": "Mëlçia është organi ku mykotoksinat metabolizohen dhe grumbullohen në përqendrimin më të lartë te shpendët."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-055",
+    "question": "Çfarë përbën problem për shëndetin e konsumatorëve përsa i përket mykotoksinave?",
+    "answers": [
+      "Eleminimi i tyre nëpërmjet urinës",
+      "Eleminimi i tyre nëpërmjet feceve",
+      "Eleminimi i tyre nëpërmjet pështymës",
+      "Eleminimi i tyre nëpërmjet qumështit"
+    ],
+    "correct": 3,
+    "explanation": "Mykotoksinat (sidomos aflatoksina M1) eliminohen me qumësht, prandaj kalojnë drejtpërdrejt te konsumatori."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-056",
+    "question": "Cili nga shkaktarët e mëposhtëm nuk kanë veti antigjenike:",
+    "answers": [
+      "Salmonelat",
+      "Mykotoksinat",
+      "Pasterelat",
+      "Mykobakteriet"
+    ],
+    "correct": 1,
+    "explanation": "Mykotoksinat janë molekula të vogla jo-proteinike, pra nuk kanë veti antigjenike dhe nuk nxisin prodhim antitrupash."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-057",
+    "question": "Për cilën nga patologjitë e mëposhtme deri më sot nuk mund të prodhojmë vaksina:",
+    "answers": [
+      "salmonelozën",
+      "mykotoksikozën",
+      "pasterelozën",
+      "koksidiozën"
+    ],
+    "correct": 1,
+    "explanation": "Pikërisht sepse nuk janë antigjenike, kundër mykotoksikozave nuk mund të prodhohen vaksina."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-058",
+    "question": "Për cilën nga patologjitë e mëposhtme nuk ka protokoll mjekimi të mirfilltë:",
+    "answers": [
+      "salmonelozën",
+      "mykotoksikozën",
+      "mykozën",
+      "pasterelozën"
+    ],
+    "correct": 1,
+    "explanation": "Për mykotoksikozat nuk ka trajtim specifik: ndërpritet ushqimi i kontaminuar dhe jepet terapi mbështetëse me adsorbues e hepatoprotektorë."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-059",
+    "question": "Cila nga akronimet e mëposhtme përfaqëson sasinë maksimale të një substance kimike të lejuar për t’u konsumuar pa efekte dëmtuse në organizëm:",
+    "answers": [
+      "NOEL",
+      "ADI",
+      "MRL",
+      "PPM"
+    ],
+    "correct": 2,
+    "explanation": "MRL (Maximum Residue Limit) është sasia maksimale e lejuar e mbetjes së një substance në ushqim, pa rrezik për konsumatorin."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-060",
+    "question": "Pas spërkatjes së ullinjve me Rogor, delet që kanë kullotur në ullishtë shfaqën shenja jargëzimi, dridhje muskulare, vështirësi në frymëmarrje, etj. Nga se është shkaktuar helmimi i tufës së deleve?",
+    "answers": [
+      "piretroidët",
+      "metalet e rëndë",
+      "fosfororganikët",
+      "rodenticidët"
+    ],
+    "correct": 2,
+    "explanation": "Rogor-i (dimetoati) është insekticid fosfororganik; jargëzimi, dridhjet dhe dispnea janë sindromi kolinergjik tipik."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-061",
+    "question": "Një tufë delesh të qethura u banjëzua me Cypermethrine 10 % dhe pas 4 orësh shfaqën shenja helmimi. Nga se është shkaktuar helmimi i tufës së deleve?",
+    "answers": [
+      "fosfororganikët",
+      "piretroidët",
+      "bimët fotosensibilizuese",
+      "karbamatet"
+    ],
+    "correct": 1,
+    "explanation": "Cipermetrina është piretroid; banjëzimi i deleve të sapoqethura rrit thithjen nëpër lëkurën e dëmtuar dhe jep helmim."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-062",
+    "question": "Çokollata për konsum human nuk duhet t’i jepet qenve pasi ajo ka në përbërje:",
+    "answers": [
+      "Teofilinë",
+      "Teobrominë",
+      "Kafeinë",
+      "Karbohidrate"
+    ],
+    "correct": 1,
+    "explanation": "Çokollata përmban teobrominë, të cilën qeni e metabolizon shumë ngadalë, prandaj grumbullohet dhe jep aritmi e konvulsione."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-063",
+    "question": "Cila nga akronimet e mëposhtme përfaqëson sasinë e një substance kimike të marrë çdo ditë gjatë gjithë jetës pa dhënë “asnjë efekt të vlerësueshëm”:",
+    "answers": [
+      "NOEL",
+      "ADI",
+      "MRL",
+      "PPM"
+    ],
+    "correct": 1,
+    "explanation": "ADI (Acceptable Daily Intake) është sasia që mund të merret çdo ditë gjatë gjithë jetës pa efekt të vlerësueshëm shëndetësor."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-064",
+    "question": "Cila nga substancat e mëposhtme janë hormone seksuale sintetike që stimulojnë shtesën e peshës (anabolizantë) dhe sipas ligjit të shërbimit veterinar nuk duhen përdorur për stimulimin e prodhimit në kafshë:",
+    "answers": [
+      "Trenbolon",
+      "Avilamycine",
+      "Tylosine",
+      "Prostoglandina"
+    ],
+    "correct": 0,
+    "explanation": "Trenboloni është steroid anabolik sintetik, i ndaluar për përdorim si stimulues rritjeje te kafshët që prodhojnë ushqim."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-065",
+    "question": "Në kontrollin e një materniteti në një kompleks derrash në muajin shkurt 2020, dalluam disa nga gicat femra 7 ditëshe më vulva të fryra dhe me shenja të estrusit. Dosat ushqehen me ushqime të koncentruara. Misri i racionit ushqimor vjen nga depot e kompleksit dhe është në përfundim. Çfarë duhet t’i rekomandoni fermerit:",
+    "answers": [
+      "Ushqimi është i invaduar me kimikate",
+      "Ushqimi ka mykotoksina të grupit Zearalenone",
+      "Ushqimi ka substancë hormonale",
+      "Ushqimi ka përzierje me antibiotikë"
+    ],
+    "correct": 1,
+    "explanation": "Fryrja e vulvës dhe shenjat estrale te gicat e papjekura janë efekt estrogjenik i zearalenonit nga misri i mykur."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-066",
+    "question": "Në se nga analizat e ushqimit që kanë konsumuar lopët e qumështit në një kompleks kemi konstatuar Aflatoksina B1. Çfarë mund të konstatojmë gjatë kontrollit laboratorik të qumështit?",
+    "answers": [
+      "Aflatoksinën B1",
+      "Aflatoksinën M1",
+      "Aflatoksinën B2",
+      "Aflatoksinën M2"
+    ],
+    "correct": 1,
+    "explanation": "Aflatoksina B1 metabolizohet në mëlçi dhe ekskretohet në qumësht si aflatoksinë M1."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-067",
+    "question": "Cila është origjina e grupit të sëmundjeve që quhen mykotoksikoza?",
+    "answers": [
+      "myqet",
+      "mykotoksinat",
+      "mykobakteriet",
+      "toksinat e algave"
+    ],
+    "correct": 1,
+    "explanation": "Mykotoksikozat shkaktohen nga mykotoksinat, pra nga toksinat e prodhuara në ushqim, jo nga infeksioni me vetë mykun."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-068",
+    "question": "Aflatoksinat janë metabolitë sekondarë të myqeve:",
+    "answers": [
+      "Aspergillius flavus",
+      "Aspergillius ochraceus",
+      "Aspergillius clavatus",
+      "Aspergillius versicolor"
+    ],
+    "correct": 0,
+    "explanation": "Aflatoksinat prodhohen kryesisht nga Aspergillus flavus dhe Aspergillus parasiticus."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-069",
+    "question": "Cili nga akronimet e mëposhtme përdorim për të shprehur dhe për të përcaktuar një pjesë për një milion pjesë:",
+    "answers": [
+      "PPT",
+      "PPB",
+      "PPM",
+      "Mcg"
+    ],
+    "correct": 2,
+    "explanation": "PPM (parts per million) shpreh një pjesë në një milion pjesë, pra mg/kg ose mg/l."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-070",
+    "question": "Në lumenj, liqene, pellgje, mostrat toksikologjike për analizat e ujit merren në shishe qelqi në disa vende dhe në thellësi të ndryshme deri 10-20 cm nga fundi i tyre. Sa duhet të jetë sasia e mostrës së marrë?",
+    "answers": [
+      "0.5-1 litra",
+      "2-3 litra",
+      "5-6 litra",
+      "8-9 litra"
+    ],
+    "correct": 1,
+    "explanation": "Për analiza toksikologjike të ujit merren 2-3 litra mostër në shishe qelqi, sasi e mjaftueshme për disa përcaktime paralele."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-071",
+    "question": "Në cilin nga helmimet e mëposhtme përdoret si antidod specifik Dimerkaproli(BAL)?",
+    "answers": [
+      "Zhivë (Hg)",
+      "Zink (Zn)",
+      "Karbamate",
+      "Rodenticidë"
+    ],
+    "correct": 0,
+    "explanation": "Dimerkaproli (BAL) ka dy grupe sulfhidrile që lidhin zhivën dhe arsenikun, duke formuar kelate të ekskretueshme."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-072",
+    "question": "EDTA bisodike kalcike (EDTA-Na Ca) përdoret me rezultate të mira në disa helmime pasi ka 2 aftësi të krijojë lidhje me shkaktarin e helmimit, pra shërben si lidhës duke e nxjerrë substancën helmuese nga organizmi i kafshës. Doza e përdorimit është 110 mg/kg në ditë, e ndarë në 3-4 herë në ditë, duke e holluar 1g/ml me dekstrozë 5% për 1-2 javë i/v ose p/o. Në cilin nga helmimet e mëposhtme përdoret EDTA-Na Ca ? 2",
+    "answers": [
+      "Në helmimet me Arsenik (As)",
+      "Në helmimet me Plumb (Pb )",
+      "Në helmimet me kloororganikë",
+      "Në helmimet me nitrate"
+    ],
+    "correct": 1,
+    "explanation": "EDTA-Na2Ca është kelatuesi i zgjedhur për plumbin, me të cilin formon kompleks të qëndrueshëm që eliminohet me urinë."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-073",
+    "question": "Grupi i Oksimave ose Pralidoksimave (2PAM) përdoret si antidot specifik në helmimin me fosfororganikë. Cili është roli i këtij antidodi specifik?",
+    "answers": [
+      "Bllokon kolinoreceptoret",
+      "Riaktivizon acetilkolinesterazen (AchE)",
+      "Shërben si katalizator për zbërthimin e acetilkolinës",
+      "Stimulon metabolizmin mikrozomal të helmit"
+    ],
+    "correct": 1,
+    "explanation": "Pralidoksima (2-PAM) e çliron acetilkolinesterazën nga fosfori, duke e riaktivizuar enzimën përpara se të ndodhë \"plakja\" e lidhjes."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-074",
+    "question": "Në një stallë me lopë qumështi kemi një helmim akut me shënja klinike si më poshtë: Jargëzim, tkurje muskulare, diarre, frymëmarrje të vështirësuar, timpani, opistotonus (kthimi i kokës prapa), pulsi i shpejtë, kolika. Një pjesë e shenjave klinike janë të njëjta për disa helmime. Cili është produkti që ka shkaktuar helmimin akut tek lopët ?",
+    "answers": [
+      "Nitratet",
+      "Fosfororganikët",
+      "Ureja",
+      "Zhiva (Hg)"
+    ],
+    "correct": 2,
+    "explanation": "Timpania e fortë dhe opistotonusi, të shfaqura menjëherë pas ndryshimit të racionit, janë tipare dalluese të helmimit akut me ure."
+  },
+  {
+    "id": "veterineri-toksikologji-klinike-075",
+    "question": "Në një stallë më lopë qumështi kemi një helmim akut me shenja klinike si më poshtë : Jargëzim, tkurje muskulare, diarre, frymëmarrje të vështirësuar, timpani, miozë, pulsi i shpejtë, kolika. Një pjesë e shënjave klinike janë të njëjta për disa helmime. Cili është produkti që ka shkaktuar helmimin kronik tek lopët ?",
+    "answers": [
+      "Nitratet",
+      "Fosfororganikët",
+      "Ureja",
+      "Zhiva (Hg)"
+    ],
+    "correct": 1,
+    "explanation": "Mioza e qëndrueshme me jargëzim, dridhje dhe kolika gjatë ekspozimit të përsëritur tregon helmim kronik me fosfororganikë."
+  }
+]

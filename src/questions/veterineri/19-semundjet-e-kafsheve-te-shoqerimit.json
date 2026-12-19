@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-001",
+    "question": "Cili është pleshti më i zakonshëm i maceve dhe qenve?",
+    "answers": [
+      "Pulex irritans",
+      "Spilopsyllus cuniculi",
+      "Ctenocephalides canis",
+      "Ctenocephalides felis"
+    ],
+    "correct": 3,
+    "explanation": "Ctenocephalides felis është pleshti më i përhapur si te macet ashtu edhe te qentë, pavarësisht emrit."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-002",
+    "question": "Cila është koha e kryerjes së vaksinës së parë në qen?",
+    "answers": [
+      "2 - 4 javë",
+      "6 – 8 javë",
+      "12 – 14 javë",
+      "1 vjeç"
+    ],
+    "correct": 1,
+    "explanation": "Vaksinimi i parë fillon në moshën 6-8 javë, kur antitrupat maternalë kanë filluar të bien."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-003",
+    "question": "Cili nga parazitët e mëposhtëm infekton këlyshët e qenit në jetën embrionale?",
+    "answers": [
+      "Ancylostoma caninum",
+      "Toxocara canis",
+      "Trichuris vulpis",
+      "Uncinaria stenocephala"
+    ],
+    "correct": 1,
+    "explanation": "Toxocara canis kalon transplacentarisht te fetusi, prandaj këlyshët lindin të infektuar."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-004",
+    "question": "Cili nga organizmat e mëposhtëm është shkaku më i zakonshëm i Rinotracheitit viral të maceve?",
+    "answers": [
+      "Chlamydia felis",
+      "Herpesvirusi felin tipi 1",
+      "Calicivirusi felin",
+      "Mycoplasma felis"
+    ],
+    "correct": 1,
+    "explanation": "Rinotrakeiti viral i maceve shkaktohet nga herpesvirusi felin tipi 1."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-005",
+    "question": "Cila nga alternativat tregon më bindshëm se një qen vuan nga otiti?",
+    "answers": [
+      "Temperatura",
+      "Shkundja e kokës",
+      "Prani e shumë bakterieve në citologji",
+      "Letargji"
+    ],
+    "correct": 1,
+    "explanation": "Shkundja e vazhdueshme e kokës dhe kruajtja e veshit janë shenjat kryesore klinike të otitit."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-006",
+    "question": "Cila nga shenjat klinike të mëposhtme nuk shfaqet gjatë diabetit mellitus në kafshët e shoqërimit?",
+    "answers": [
+      "Polidipsia",
+      "Polifagia",
+      "Polipnea",
+      "Poliuria"
+    ],
+    "correct": 2,
+    "explanation": "Diabeti mellitus jep poliuri, polidipsi dhe polifagi; polipnea nuk i përket tabllosë së tij."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-007",
+    "question": "Cila nga vaksinat e mëposhtme nuk është vaksinë për qen?",
+    "answers": [
+      "Rabies",
+      "Parvo",
+      "Distemper",
+      "FeLV"
+    ],
+    "correct": 3,
+    "explanation": "FeLV është vaksinë kundër leukemisë felinë, pra vaksinë vetëm për macet."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-008",
+    "question": "Cila nga alternativat e mëposhtme është mënyra më e mirë për të mbajtur të shëndetshëm dhëmbët dhe mishrat e dhëmbëve në qen?",
+    "answers": [
+      "Dieta për mënjanimin e gurzave",
+      "Dhënia e ushqimeve të lëngshme",
+      "Larja e dhëmbëve me furçat përkatëse",
+      "Dhënia e lodrave përtypëse"
+    ],
+    "correct": 2,
+    "explanation": "Larja e rregullt e dhëmbëve me furçë është metoda më efikase për të parandaluar pllakën dhe gurzat."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-009",
+    "question": "Cila është mënyra më e mirë për të trajtuar dhimbjet e kyçeve tek një qen adult?",
+    "answers": [
+      "Tylenol",
+      "Aspirin",
+      "Antibiotik",
+      "Antiinflamator"
+    ],
+    "correct": 3,
+    "explanation": "Dhimbjet e nyjeve kontrollohen me antiinflamatorë josteroidalë të licencuar për qentë; paracetamoli dhe aspirina janë toksike."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-010",
+    "question": "Një mace me Otodectes cynotis do të ketë rrjedhje nga veshi me ngjyrë?",
+    "answers": [
+      "Të kuqe (gjak)",
+      "Kafe/zezë",
+      "Verdhë/jeshile",
+      "Ngjyrë krem (qelb )"
+    ],
+    "correct": 1,
+    "explanation": "Otodectes cynotis jep eksudat të thatë, kafe-të zi, me pamje si bloza e kafesë."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-011",
+    "question": "Cila nga patologjite e mëposhtme të veshkave është më e rëndë në mace?",
+    "answers": [
+      "Insuficenca kronike e veshkave",
+      "Gurët e veshkave",
+      "Infeksionet urinare",
+      "Sindromi urologjik felin"
+    ],
+    "correct": 0,
+    "explanation": "Insuficienca kronike renale është shkaku kryesor i sëmundshmërisë dhe vdekshmërisë te macet e moshuara."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-012",
+    "question": "Cilët nga gurët që zhvillohen në aparatin urinar janë më të zakonshëm në qen?",
+    "answers": [
+      "Struvitët",
+      "Oksalatet e kalçiumit",
+      "Uratët",
+      "Silikatët"
+    ],
+    "correct": 0,
+    "explanation": "Struvitët (fosfati amoniako-magnezial) janë gurët më të shpeshtë urinarë te qentë, të lidhur me infeksione ureaza-pozitive."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-013",
+    "question": "Cila është mënyra e infektimit të një qeni me Dipilidium caninum?",
+    "answers": [
+      "Kontakti direkt me një qen të infektuar me D.caninum",
+      "Gëlltitja e pleshtave të infektuar me D.caninum",
+      "Koprofagia",
+      "Larja në ujra të infektuar me D.caninum"
+    ],
+    "correct": 1,
+    "explanation": "Qeni infektohet duke gëlltitur pleshtin që përmban cisticerkoidin e Dipylidium caninum."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-014",
+    "question": "Cila nga rracat e mëposhtme ka predispozicion për t’u prekur nga epilepsia?",
+    "answers": [
+      "Collie",
+      "Chihuahua",
+      "Poodle",
+      "Akita"
+    ],
+    "correct": 2,
+    "explanation": "Pudeli është ndër racat me predispozicion të njohur për epilepsinë idiopatike."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-015",
+    "question": "Epilepsia mjekohet me:",
+    "answers": [
+      "Antiinflamatore",
+      "Antikonvulsiv",
+      "Antibiotik",
+      "Antialergjik"
+    ],
+    "correct": 1,
+    "explanation": "Epilepsia kontrollohet me antikonvulsivë (fenobarbital, bromur kaliumi, imepitoin)."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-016",
+    "question": "Patologjia gjatë së cilës gjëndrat e yndyrës së lëkurës prodhojnë yndyrë të shtuar quhet:",
+    "answers": [
+      "Folikulit",
+      "Dermatit",
+      "Seborrhea",
+      "Impetigo"
+    ],
+    "correct": 2,
+    "explanation": "Prodhimi i tepruar i sebumit nga gjëndrat dhjamore quhet seborre (e yndyrshme)."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-017",
+    "question": "Cili nga shkaktarët e mëposhtëm shkakton kolitin infektiv në qen?",
+    "answers": [
+      "Salmonella",
+      "E.coli",
+      "Proteus",
+      "Vibrio"
+    ],
+    "correct": 0,
+    "explanation": "Salmonella është shkaktari bakterial klasik i kolitit infektiv te qeni."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-018",
+    "question": "Cili nga llojet e kolitit në qen ka prognozë të mirë?",
+    "answers": [
+      "Koliti infektiv",
+      "Koliti idipatik",
+      "Koliti granulomatoz",
+      "Koliti ulçerativ"
+    ],
+    "correct": 0,
+    "explanation": "Koliti infektiv i përgjigjet mirë trajtimit specifik, prandaj ka prognozën më të mirë mes formave të kolitit."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-019",
+    "question": "Sa zgjat stadi i paralizës në një qen me sëmundjen e Tërbimit?",
+    "answers": [
+      "1-3 ditë",
+      "1-7 ditë",
+      "2-4 ditë",
+      "4-6 ditë"
+    ],
+    "correct": 0,
+    "explanation": "Stadi paralitik i tërbimit zgjat shkurt, rreth 1-3 ditë, dhe përfundon me vdekje."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-020",
+    "question": "Leishmanioza prek më shumë qentë e moshës:",
+    "answers": [
+      "0-3 vjeç",
+      "3-8 vjeç",
+      "8-10 vjeç",
+      "10-12 vjeç"
+    ],
+    "correct": 1,
+    "explanation": "Leishmanioza kanine shfaqet klinikisht më shpesh te qentë e moshës 3-8 vjeç, pas një periudhe të gjatë inkubacioni."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-021",
+    "question": "Cilin nga parazitët e mëposhtëm trasmeton mushkonja Culex në qen?",
+    "answers": [
+      "Dirofilaria immitis",
+      "Toxocara canis",
+      "Uncinaria stenocephala",
+      "Aelurostrongylus abstrusus"
+    ],
+    "correct": 0,
+    "explanation": "Mushkonjat (Culex, Aedes) transmetojnë mikrofiljet e Dirofilaria immitis."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-022",
+    "question": "Cili është termi veterinar për dhënien e një medikamenti nga goja?",
+    "answers": [
+      "Sc",
+      "Per os",
+      "Per ops",
+      "Infusion"
+    ],
+    "correct": 1,
+    "explanation": "\"Per os\" do të thotë dhënie nga goja."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-023",
+    "question": "Cila është mosha e qenve që preket më shumë nga diabeti?",
+    "answers": [
+      "Nën 1 vjeç",
+      "1-3 vjeç",
+      "Mbi 7 vjeç",
+      "Mbi 11 vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Diabeti mellitus te qentë shfaqet më shpesh pas moshës 7 vjeç."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-024",
+    "question": "Termi mjekësor për sterilizimin e kafshëve femra është?",
+    "answers": [
+      "Vazoektomi",
+      "Ovariohisterektomi",
+      "Kastrim",
+      "Ndërhyrje çezariane"
+    ],
+    "correct": 1,
+    "explanation": "Sterilizimi i femrës quhet ovariohisterektomi."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-025",
+    "question": "Cili është kampioni i duhur për të kryer testin e Dirofliariozës?",
+    "answers": [
+      "Gjak",
+      "Feçe",
+      "Urinë",
+      "Lëng cerebrospinal"
+    ],
+    "correct": 0,
+    "explanation": "Testi i antigjenit të Dirofilaria-s kryhet në gjak (serum ose plazmë)."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-026",
+    "question": "Cila është temperature normale në mace?",
+    "answers": [
+      "37",
+      "38",
+      "38-39",
+      "39.5"
+    ],
+    "correct": 2,
+    "explanation": "Temperatura normale rektale e maces është 38-39°C."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-027",
+    "question": "Llamba Wood përdoret për të zbuluar cilin nga shkaktarët e mëposhtëm?",
+    "answers": [
+      "Microsporum canis",
+      "Sarcoptes",
+      "Demodex spp",
+      "Cheyletiella yasguri"
+    ],
+    "correct": 0,
+    "explanation": "Llamba Wood jep fluoreshencë jeshile mollë te rreth gjysma e shtameve të Microsporum canis."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-028",
+    "question": "Cili nga krimbat e shtypur të mëposhtëm infekton qentë?",
+    "answers": [
+      "Dipylidium",
+      "Hymenolepis",
+      "Taenia",
+      "Capillaria"
+    ],
+    "correct": 0,
+    "explanation": "Dipylidium caninum është cestod i shtypur që infekton qentë nëpërmjet pleshtave."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-029",
+    "question": "Në cilën nga rracat e mëposhtme të qenve shfaqet më shumë dermatiti i palave të lëkurës?",
+    "answers": [
+      "Shar Pei",
+      "Chow Chow",
+      "German Shepherd",
+      "St.Bernard"
+    ],
+    "correct": 0,
+    "explanation": "Shar Pei-të, me palat e shumta të lëkurës, janë racë tipike për dermatitin e palave."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-030",
+    "question": "Cila nga patologjitë e mëposhtme është zoonoze?",
+    "answers": [
+      "Bronkiti akut",
+      "Dermatiti alergjik",
+      "Sëmundja autoimune e lëkurës",
+      "Mykoza e lëkurës"
+    ],
+    "correct": 3,
+    "explanation": "Mikozat e lëkurës (dermatofitozat) janë zoonotike dhe kalojnë lehtë te njeriu me kontakt."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-031",
+    "question": "Infeksioni bakterial akut që prek valvulat e zemrës quhet:",
+    "answers": [
+      "Endokardit",
+      "Perikardit",
+      "Fibrozë e valvulave",
+      "Insufiçencë e valvulave"
+    ],
+    "correct": 0,
+    "explanation": "Infeksioni bakterial i valvulave të zemrës quhet endokardit."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-032",
+    "question": "Hematuria në fillim të urinimit në një qen mashkull tregon për probleme dhe hemoragji në:",
+    "answers": [
+      "Prepucium",
+      "Fshikëz",
+      "Ureter",
+      "Veshka"
+    ],
+    "correct": 0,
+    "explanation": "Gjaku që del në fillim të urinimit vjen nga uretra distale ose prepuciumi, jo nga rruga e sipërme urinare."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-033",
+    "question": "Termi mjekësor për “urinim me dhimbje” është?",
+    "answers": [
+      "Oliguri",
+      "Stranguri",
+      "Polakiuri",
+      "Anuri"
+    ],
+    "correct": 1,
+    "explanation": "Stranguria është urinimi i dhimbshëm dhe me sforcim."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-034",
+    "question": "Sa është pesha specifike normale e urinës në qen?",
+    "answers": [
+      "1,030",
+      "1,050",
+      "2,030",
+      "2,050"
+    ],
+    "correct": 0,
+    "explanation": "Pesha specifike normale e urinës te qeni është rreth 1.030 e më lart."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-035",
+    "question": "Cila nga alternativat konsiderohet rrisk kryesor për infektimin e qenit me Leptospirozë?",
+    "answers": [
+      "Shëtitjet",
+      "Vizitat në zona rurale",
+      "Ekzpozimi ndaj urinës së infektuar",
+      "Larja në ujra të infektuara"
+    ],
+    "correct": 2,
+    "explanation": "Leptospirat eliminohen me urinë dhe infektojnë nëpërmjet mukozave dhe lëkurës së dëmtuar."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-036",
+    "question": "Si quhet anemia me RBC me përqëndrim të reduktuar të hemoglobinës?",
+    "answers": [
+      "Makrocitike",
+      "Mikrocitike",
+      "Hipokromike",
+      "Normokromike"
+    ],
+    "correct": 2,
+    "explanation": "Anemia me eritrocite që përmbajnë pak hemoglobinë quhet hipokromike."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-037",
+    "question": "Një qen Jack Rusell Terrier 12 vjeç paraqitet në klinikë pasi ka lindur 4 këlyshë nga 9 që priteshin. Ka kaluar afërsisht 5 orë nga lindja e këlyshit e të fundit. Cili është hapi që duhet të ndërmerret?",
+    "answers": [
+      "Ndërhyrje Çezariane",
+      "Injektim i Oxitocinës",
+      "Lëngje intravenoz",
+      "Kryerja e radiografisë"
+    ],
+    "correct": 0,
+    "explanation": "Intervali mbi 4 orë midis këlyshëve te një bushtër e moshuar me shumë fetuse të mbetur kërkon ndërhyrje çezariane."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-038",
+    "question": "Cila është teknika më e mirë për diagnostikimin përfundimtar të gastritit?",
+    "answers": [
+      "Vetëm gastroskopia",
+      "Hematologjia dhe biokimia",
+      "Radiografia abdominale me kontrast",
+      "Biopsia e stomakut"
+    ],
+    "correct": 3,
+    "explanation": "Diagnoza përfundimtare e gastritit kërkon biopsi të mukozës me ekzaminim histopatologjik."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-039",
+    "question": "Cila nga alternativat e mëposhtme është e vërtetë në lidhje me infektimin me Parvovirus tipi 2 në këlyshë?",
+    "answers": [
+      "Forma enterike e sëmundjes ka mortalitet të lartë",
+      "Forma kardiake është më e zakonshme në këlysha mbi 8 javësh",
+      "Këlyshat nën 3 javësh infektohen rrallë",
+      "Është fatale në këlysha"
+    ],
+    "correct": 0,
+    "explanation": "Forma enterike e parvovirozës ka mortalitet shumë të lartë te këlyshët e pavaksinuar."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-040",
+    "question": "Cila është forma më e zakonshme e neoplazisë në qen dhe mace?",
+    "answers": [
+      "Osteosarcoma",
+      "Haemangiosarcoma",
+      "Fibrosarcoma",
+      "Fibroma osifikuese"
+    ],
+    "correct": 1,
+    "explanation": "Hemangiosarkoma është një nga neoplazitë më të shpeshta dhe më agresive te qentë dhe macet."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-041",
+    "question": "Një qen Maltez 4 vjeç, femër e pa sterilizuar ka anoreksi, temperaturë, dridhje dhe ngurtësim të gjymtyrëve 3 javë pas lindjes së këlyshëve. Cila nga alternativat e mëposhtme është ndërhyrja urgjente që duhet të ndërmerret?",
+    "answers": [
+      "Klorur kalçiumi intramuskular",
+      "Glukonat kalçiumi intravenoz",
+      "Glukozë 50% intravenoz",
+      "Laktat kalçiumi oral"
+    ],
+    "correct": 1,
+    "explanation": "Eklampsia (tetania e laktacionit) trajtohet urgjentisht me glukonat kalciumi intravenoz, ngadalë e nën kontroll kardiak."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-042",
+    "question": "Kur shfaqet më shpesh “inconentia urinae” (mos mbajtja e urinës) në mace?",
+    "answers": [
+      "Në dëmtime të palcës shpinore",
+      "Në bllokime të fshikëzës urinare",
+      "Në rupturë të fshikëzës urinare",
+      "Në cistite"
+    ],
+    "correct": 0,
+    "explanation": "Mosmbajtja e urinës te macja shoqëron më shpesh dëmtimet e palcës shpinore (sidomos sakrokoksigeale)."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-043",
+    "question": "Një qen mashkull Terrier, 9 vjeç, në dukje i shëndetshëm, me konstipacion u evidentua me zmadhim simetrik të gjëndrës së prostatës. Gjatë ekzaminimit fizik, palpimi i prostatës nuk prodhoi dhimbje tek qeni, prostata paraqitet e zmadhuar dyfish dhe e lëvizshme në kanalin pelvik. Cila nga alternativat është diagnoza më e mundshme?",
+    "answers": [
+      "Infeksion akut",
+      "Hiperplazi beninje",
+      "Abces",
+      "Cist"
+    ],
+    "correct": 1,
+    "explanation": "Zmadhimi simetrik, i padhimbshëm dhe i lëvizshëm i prostatës te qeni i moshuar i pakastruar është hiperplazi beninje."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-044",
+    "question": "Një kotele 6 muajshe paraqitet me disa zona alopecie rrethore. Edhe vajza e pronarit të maces ka një lezion në dorën e saj. Ekzaminimi me dritë Wood nuk evidentoi fluoreshencë. Cili është testi më i përshtatshëm diagnostik që duhet të kryhet në këtë kotele?",
+    "answers": [
+      "Kulturë bakteriale nga qimet rreth lezionit",
+      "Kulturë mykotike nga qimet rreth lezionit",
+      "Serologji mykotike",
+      "Ekzaminim histopatologjik dhe citologjik i biopsisë nga lezioni"
+    ],
+    "correct": 1,
+    "explanation": "Mungesa e fluoreshencës nuk e përjashton dermatofitozën; diagnoza vendoset me kulturë mykotike nga qimet në periferi të lezionit."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-045",
+    "question": "Cili është shkaku më i mundshëm i kardiomiopatisë dilatative në macet adulte?",
+    "answers": [
+      "Hipertiroidizmi",
+      "Neoplazia",
+      "Toksoplazmoza",
+      "Mungesa e taurinës"
+    ],
+    "correct": 3,
+    "explanation": "Mungesa e taurinës në racion shkakton kardiomiopati dilatative te macet."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-046",
+    "question": "Një orë pas vaksinimit, një këlysh zhvillon edemë të papritur dhe kruajtje të buzëve, qepallave të syrit dhe hundës. Cili është shkaku i këtyre shenjave?",
+    "answers": [
+      "Hipersensitiviteti i ndërmjetësuar qelizor",
+      "Hipersensitiviteti citotoksik",
+      "Hipersensitiviteti i menjëhershëm",
+      "Hipersensitiviteti i ndërmjetësuar nga kompleksi imunitar"
+    ],
+    "correct": 2,
+    "explanation": "Edema dhe kruajtja brenda një ore pas vaksinimit janë reaksion i hipersensitivitetit të menjëhershëm (tipi I)."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-047",
+    "question": "Një maçok i kastruar 6 vjeç është sjellë në klinikë për shkak të letargjisë dhe depresionit. Në ekzaminimin kardiak, zbulohet një zhurmë e gradës III/VI dhe një ritëm galopi. Madhësia e zemrës në radiografi paraqitet normale. Cili nga testet e mëposhtëm do të sigurojë informacionin më të saktë mbi problemin anatomik kardiak?",
+    "answers": [
+      "Angiografia e aortës",
+      "Ekokardiografia",
+      "Elektrokardiografia",
+      "Perikardiografia"
+    ],
+    "correct": 1,
+    "explanation": "Ekokardiografia vizualizon drejtpërdrejt murin, dhomat dhe valvulat, duke dhënë diagnozën anatomike."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-048",
+    "question": "Cili nga testet e mëposhtme është testi më i mirë për të evidentuar krimbin e zemrës në qentë asimptomatikë?",
+    "answers": [
+      "Testi i shpejtë",
+      "Testimi antigenit",
+      "Knot teknik",
+      "Grafia e toraksit"
+    ],
+    "correct": 1,
+    "explanation": "Testi i antigjenit të femrave të rritura është metoda më e ndjeshme për qentë pa shenja klinike."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-049",
+    "question": "Cila nga shenjat klinike të mëposhtme ka më shumë gjasa të jetë e pranishme në një mace me patologji të zemrës?",
+    "answers": [
+      "Anoreksi",
+      "Kollë",
+      "Rritje e urinimit",
+      "Edemë subkutane"
+    ],
+    "correct": 0,
+    "explanation": "Macet me sëmundje kardiake rrallë kolliten; shenjat e para janë anoreksia, letargjia dhe dispnea."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-050",
+    "question": "Cili është shkaktari kryesor i zhvillimit të insufiçencës renale kronike në qen dhe mace?",
+    "answers": [
+      "Glomerulopatia",
+      "Sëmundja policistike e veshkave",
+      "Tumoret renale",
+      "Pielonefriti"
+    ],
+    "correct": 0,
+    "explanation": "Glomerulopatitë janë shkaku kryesor i humbjes progresive të nefroneve dhe i insuficiencës kronike renale."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-051",
+    "question": "Cili nga pohimet e mëposhtme është i vërtetë për diabetin mellitus tek qentë?",
+    "answers": [
+      "Është i nevojshëm kalimi në një dietë të pasur me karbohidrate dhe yndyrna dhe të varfër në fibra",
+      "Meshkujt preken dy herë më shumë se femrat",
+      "Prognoza është e mirë deri në 90% të rasteve",
+      "Trajtimi përfshin insulin 2xditë dhe ndryshim të dietës"
+    ],
+    "correct": 3,
+    "explanation": "Trajtimi standard është insulinë dy herë në ditë së bashku me dietë të kontrolluar, të pasur me fibra."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-052",
+    "question": "Në cilin nga rastet e mëposhtme përdoret testi intrakutan për konfirmimin e diagnozës?",
+    "answers": [
+      "Zgjebe",
+      "Urtikarie",
+      "Demodekozë",
+      "Dermatit atopik"
+    ],
+    "correct": 3,
+    "explanation": "Testi intrakutan me alergjenë përdoret për të identifikuar alergjenët përgjegjës në dermatitin atopik."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-053",
+    "question": "Cili është shkaktari kryesor i infeksioneve mykotike të lëkurës në qen?",
+    "answers": [
+      "Mikrosporum gypseum",
+      "Mikrosporum canis",
+      "Trichophyton spp",
+      "Microsporum audouini"
+    ],
+    "correct": 1,
+    "explanation": "Microsporum canis është dermatofiti më i shpeshtë te qentë dhe macet."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-054",
+    "question": "Në cilën pjesë të zemrës lokalizohet Dirofilaria immitis në zemrën e qenit të infektuar?",
+    "answers": [
+      "V. pulmonare",
+      "Aortë",
+      "Anën e majtë të zemrës dhe a.coronare",
+      "Anën e djathtë të zemrës dhe a.pulmonare"
+    ],
+    "correct": 3,
+    "explanation": "Dirofilaria immitis vendoset në ventrikulin e djathtë dhe në arteriet pulmonare."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-055",
+    "question": "Cila nga racat e mëposhtme preket më shumë nga Limfosarkoma?",
+    "answers": [
+      "Siameze",
+      "Ragdoll",
+      "Sphynx",
+      "Bengal"
+    ],
+    "correct": 0,
+    "explanation": "Macet siameze kanë predispozicion të njohur për limfosarkomën, sidomos formën mediastinale."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-056",
+    "question": "Cila nga rracat e mëposhtme është më e predispozuar për të zhvilluar hernien hiatale?",
+    "answers": [
+      "Maltese",
+      "Poodle",
+      "Shar Pei",
+      "Border Collie"
+    ],
+    "correct": 2,
+    "explanation": "Shar Pei është raca me predispozicion të theksuar për hernien hiatale kongjenitale."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-057",
+    "question": "Cila është strategjia më e rëndësishme që ka zhvilluar Toxocara canis për të mbijetuar në popullatën e qenve?",
+    "answers": [
+      "Formimi i vezëve shumë rezistente",
+      "Migrimi hepato-trakeal",
+      "Migrimi nëpërmjet plaçentës",
+      "Formimi i granulomave të stadit II"
+    ],
+    "correct": 2,
+    "explanation": "Migrimi transplacentar siguron infektimin e çdo pjelle nga larvat e enkistuara të nënës - strategjia kryesore e mbijetesës së Toxocara canis."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-058",
+    "question": "Cila nga keto simptoma është më e sigurta në diagnozën e edemës pulmonare?",
+    "answers": [
+      "Rrjedhje me gjurmë gjaku si jargë nga goja ose hunda",
+      "Kollë e fortë",
+      "Frymëmarje e vështirësuar",
+      "Dispne dhe takipnoe"
+    ],
+    "correct": 0,
+    "explanation": "Rrjedhja shkumore me gjurmë gjaku nga goja ose hunda është shenja më specifike e edemës pulmonare."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-059",
+    "question": "Diagnoza diferenciale e sëmundjes së Tërbimit bëhet me:",
+    "answers": [
+      "Parvovirozën",
+      "Sëmundjen e Lisë",
+      "Trakeobronkitin infektiv",
+      "Leptospirozën"
+    ],
+    "correct": 1,
+    "explanation": "Forma nervore e sëmundjes së Karresë (lisë) jep shenja të ngjashme me tërbimin, prandaj kërkon diagnozë diferenciale."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-060",
+    "question": "Përveç bakterieve miokarditi infektiv shkaktohet dhe nga viruse. Cilët janë viruset kryesore që shkaktojnë miokarditin në kafshët e shoqërimit?",
+    "answers": [
+      "Calciviruset",
+      "Parvoviruset",
+      "Adeniviruset",
+      "Coronaviruset"
+    ],
+    "correct": 1,
+    "explanation": "Parvoviruset shkaktojnë miokardit te këlyshët e infektuar në javët e para të jetës."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-061",
+    "question": "Cilat raca prekin më shumë kardiomiopatitë në qen?",
+    "answers": [
+      "Racat e vogla",
+      "Racat mix",
+      "Racat e mëdha",
+      "Racat mesatare"
+    ],
+    "correct": 2,
+    "explanation": "Kardiomiopatia dilatative prek kryesisht racat e mëdha dhe gjigante (Doberman, Dogë, Boxer)."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-062",
+    "question": "Cili është shkaku i formimit të fekaleve të bardha në qen dhe mace?",
+    "answers": [
+      "Bllokimi total i kanalit biliar",
+      "Përqëndrimi i kolesterolit në serum",
+      "Përqëndrimi i acidit biliar në serum",
+      "Ikteri"
+    ],
+    "correct": 0,
+    "explanation": "Mungesa e plotë e biliës në zorrë nga bllokimi i kanalit biliar jep feçe akolike, të bardha e të yndyrshme."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-063",
+    "question": "Cili nga medikamentet e mëposhtme është një nga shkaqet më të zakonshme në zhvillimin e lipidozës së mëlçisë në qen nëse përdoret për një kohë të gjatë?",
+    "answers": [
+      "Antiparazitarët",
+      "Antikonvulsivët",
+      "Kortizonikët",
+      "Glukokortikoidët"
+    ],
+    "correct": 1,
+    "explanation": "Përdorimi i zgjatur i antikonvulsivëve shkakton ndryshime hepatike me infiltrim yndyror dhe rritje të enzimave."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-064",
+    "question": "Kur duhet të hiqet tek një qen një dhëmb me sëmundje periodontale?",
+    "answers": [
+      "Sa më shpejt që diagnostikohet",
+      "Kur në radiografi evidentohet 5% humbje e lidhjes së dhëmbit",
+      "Kur xhepat periodontalë janë 4mm ose më të thellë",
+      "Kur dhëmbi lëviz"
+    ],
+    "correct": 2,
+    "explanation": "Xhepat periodontalë 4 mm e më të thellë tregojnë humbje të konsiderueshme të lidhjes, prandaj indikohet ekstraksioni."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-065",
+    "question": "Një infeksion veshi me bakterie gram-negative (Pseudomonas spp, E coli, Proteus spp) tek një qen ose mace shoqërohet me eksudat me ngjyrë?",
+    "answers": [
+      "Të verdhë",
+      "Jeshil",
+      "Kaf",
+      "Të kuq"
+    ],
+    "correct": 1,
+    "explanation": "Infeksionet me Pseudomonas dhe bakte të tjera gram-negative japin eksudat të gjelbër me erë karakteristike."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-066",
+    "question": "Cila nga këto faza të sëmundjes nuk i përket Lisë?",
+    "answers": [
+      "Forma bronkiale",
+      "Forma gastrointenstinale",
+      "Stadi i eksitimit",
+      "Forma e lëkurës"
+    ],
+    "correct": 2,
+    "explanation": "\"Stadi i eksitimit\" i përket tërbimit; sëmundja e Karresë shfaqet me formë respiratore, gastrointestinale, nervore dhe kutane."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-067",
+    "question": "Tek cila nga racat e mëposhtme të maceve shfaqet “Sindromi brakiocefalik i rrugëve ajrore”",
+    "answers": [
+      "Himalayan",
+      "Persiane",
+      "Norvegian Forest",
+      "Siberiane"
+    ],
+    "correct": 1,
+    "explanation": "Macet persiane, me kokë të shtypur dhe hundë të shkurtër, zhvillojnë sindromin brakiocefalik."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-068",
+    "question": "Gjatë auskultimit të një qeni me bronkit kronik janë karakteristike?",
+    "answers": [
+      "Ronket",
+      "Zhurmat stenozike",
+      "Krepitacionet",
+      "Zhurmat vezikulare"
+    ],
+    "correct": 0,
+    "explanation": "Bronkiti kronik dëgjohet me ronke (zhurma të thata fishkëllyese) për shkak të ngushtimit dhe mukusit në bronke."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-069",
+    "question": "Cila nga teknikat e mëposhtme është më pak e përdorshme për të diagnostikuar një infeksion parazitar në praktikën rutinë të kafshëve të vogla?",
+    "answers": [
+      "Flotacioni pasiv",
+      "Flotacioni me centrifugim",
+      "Baermann",
+      "Shtrirja direkte"
+    ],
+    "correct": 2,
+    "explanation": "Teknika Baermann kërkon kohë e aparaturë dhe përdoret vetëm për larvat e pulmonarëve, prandaj është më pak rutinë."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-070",
+    "question": "Cila nga racat e mëposhtme është më e predispozuar nga Ivermectina",
+    "answers": [
+      "Pug",
+      "Collie",
+      "Yorkshire",
+      "Cavalier"
+    ],
+    "correct": 1,
+    "explanation": "Kollitë dhe racat e lidhura me to kanë mutacionin MDR1, që lejon grumbullimin e ivermektinës në tru."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-071",
+    "question": "Azotemia në kafshët e shoqërimit shfaqet kur mbi:",
+    "answers": [
+      "60% e nefroneve janë jo funksionale",
+      "75% e nefroneve janë jo funksionale",
+      "80% e nefroneve janë jo funksionale",
+      "90% e nefroneve janë jo funksionale"
+    ],
+    "correct": 1,
+    "explanation": "Azotemia shfaqet kur mbi 75% e nefroneve kanë humbur funksionin."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-072",
+    "question": "Në cilën nga racat e mëposhtme zhvillohet ektropioni?",
+    "answers": [
+      "St. Bernard",
+      "Maltese",
+      "Dachshund",
+      "Chow-Chow"
+    ],
+    "correct": 0,
+    "explanation": "Racat me lëkurë të rëndë e të varur si St. Bernard-i zhvillojnë ektropion."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-073",
+    "question": "Cila është zona më e zakonshme ku ngecin e trupat e huaj në qen?",
+    "answers": [
+      "Hyrja torakale; ezofagu cervical; para diafragmës",
+      "Hyrja torakale; baza e zemrës; para diafragmës",
+      "Baza e zemrës; ezofagu cervical; para diafragmës",
+      "Baza e zemrës, hyrja torakale; kaudalisht laringut"
+    ],
+    "correct": 1,
+    "explanation": "Trupat e huaj ngecin në tri ngushtica anatomike: hyrja torakale, baza e zemrës dhe pjesa para diafragmës."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-074",
+    "question": "Në një qen mashkull Boston Terrier 9 vjeç u zbulua një masë 5 cm në rajonin inguinal të majtë, lateralisht prepuciumit. Ekzaminimi citologjik i aspiratit zbuloi qeliza granulare të shumta me ngjyrë të kuqe/lejla. Nyja limfatike e majtë është e zmadhuar. Të njëjtat qeliza u evidentuan në aspiratin e nyjes limfatike dhe strishon e gjakut. Cili është hapi që duhet të merret në këtë rast?",
+    "answers": [
+      "Administrim i Cisplatinës dhe Alumin hidroksid",
+      "Administrim i Levamisolit dhe Aspirinës",
+      "Administrim i Prednizonit dhe Cimetidinës",
+      "Largim kirurgjikal i masës"
+    ],
+    "correct": 2,
+    "explanation": "Qelizat e rrumbullakëta me granula metakromatike dhe metastaza në nyje e gjak tregojnë mastocitomë të përhapur; trajtimi fillon me prednizon dhe bllokues H2."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-075",
+    "question": "Një mace 10 vjeçe, e sterilizuar paraqitet në klinikë me humbje peshe, polifagi, poliuri, polidipsi dhe egërsim. Gjatë auskultimit u evidentua aritmi e zemrës. Cila nga alternativat e mëposhtme është diagnoza më e mundur?",
+    "answers": [
+      "Insufiçencë pankanreatike kronike",
+      "Sëmundje kronike e veshkave",
+      "Diabet mellitus",
+      "Hipertiroidizëm"
+    ],
+    "correct": 3,
+    "explanation": "Humbja e peshës me polifagi, poliuri, polidipsi, nervozizëm dhe takiaritmi te macja e moshuar është hipertiroidizëm."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-076",
+    "question": "Një kotele 6 muajshe po vlerësohet për shkak të krruarjeve të forta rreth veshëve dhe tundjes së shpeshtë të kokës. Ekzaminimi evidentoi rrjedhje bilaterale të trashë kafe/ kuqe nga veshët dhe kruste. Cili është testi diagnostik më i përshtatshëm?",
+    "answers": [
+      "Mbjellje bakteriale të eksudatit të veshit",
+      "Mbjellje mykotike të eksudatit të veshit",
+      "Ekzaminim mikroskopik të eksudatit të veshit",
+      "Ekzaminim me llampën Wood"
+    ],
+    "correct": 2,
+    "explanation": "Ekzaminimi mikroskopik i eksudatit zbret menjëherë akarët e Otodectes cynotis."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-077",
+    "question": "Një qen 5 vjeç ka prodhim urine shumë të përqëndruar dhe azotemi të moderuar. Cila nga gjetjet e mëposhtme shoqëruese të këtyre shenjave është treguesi më i besueshëm se qeni ka insufiçiencë renale kronike?",
+    "answers": [
+      "Hiperkalemia",
+      "Hiperfosfatemia",
+      "Hipokalcemia",
+      "Anemi joregjenerative"
+    ],
+    "correct": 3,
+    "explanation": "Anemia joregjenerative nga mungesa e eritropoietinës dëshmon kronicitetin e dëmtimit renal."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-078",
+    "question": "Një qen, 10-vjeç Pastor Gjerman ka disa kohë që në mëngjes mezi ngrihet me këmbët e prapme. Gjatë ditës gjendja e tij përmirësohet por ka urinim të shpeshtë. Cila është diagnoza më e mundshme?",
+    "answers": [
+      "Probleme të veshkave",
+      "Dëmtim i shtyllës kurrizore.",
+      "Osteokondrozë",
+      "Dispazia koksofemorale"
+    ],
+    "correct": 3,
+    "explanation": "Vështirësia për t'u ngritur në mëngjes që përmirësohet me lëvizje te një Pastor Gjerman i moshuar është tipike për displazinë koksofemorale me osteoartrozë."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-079",
+    "question": "Në ekzaminimin fizik, një qen mashkull 12-vjeç evidentohet me alopeci simetrike bilaterale, zmadhim të gjëndrave mamare dhe prepucium të lëshuar. Cili është shkaku i këtyre gjetjeve?",
+    "answers": [
+      "Adenoma adrenokortikale",
+      "Adenokarcinoma e qeses anale",
+      "Adenokarcinoma e prostatës",
+      "Tumor i qelizave Sertoli të testikujve"
+    ],
+    "correct": 3,
+    "explanation": "Tumori i qelizave Sertoli prodhon estrogjene, duke dhënë feminizim: alopeci simetrike, ginekomasti dhe prepucium të varur."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-080",
+    "question": "Një qen Pomeranian obez, 13-vjeç, i sterilizuar paraqitet në klinikë për shkak të një kolle që është përkeqësuar gjatë 3 - 4 muajt e fundit. Pronari i tij tregon se kolla ndodh kur qeni është i ngazëllyer (p.sh., kur bie zilja e derës) dhe ngjan me “gagarisjen e patave”, kolla nuk është me sputum. Pas përfundimit të kollës qeni ka probleme me frymëmarrjen. Në ekzaminimin fizik, auskultimi i zemrës dhe mushkërive është normal, dhe veterineri nuk është në gjendje të stimulojë kollën. Pronari refuzon të kryejë grafinë. Cila është diagnoza më e mundshme?",
+    "answers": [
+      "Influenca kanine",
+      "Insufiçenca e zemrës",
+      "Trakeobronkiti infektiv",
+      "Kolapsi i trakesë"
+    ],
+    "correct": 3,
+    "explanation": "Kolla e thatë si \"gagaritje pate\" që nxitet nga ngazëllimi te një racë lodër obeze e moshuar është kolaps trakeal."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-081",
+    "question": "Anemia hemolitike është zakonisht një anemi rigjenerative që rezulton nga humbja e eritrociteve jo për shkak të gjakderdhjes por për shkak të faktorëve që përshpejtojnë shkatërrimin e RBC. Cila nga alternativat është mekanizmi parësor më i zakonshëm i anemisë hemolitike në qen?",
+    "answers": [
+      "Ndërmjetësimi nga imuniteti",
+      "Infeksioni",
+      "Neoplazi",
+      "Toxina"
+    ],
+    "correct": 0,
+    "explanation": "Anemia hemolitike e ndërmjetësuar nga imuniteti është forma më e shpeshtë e hemolizës te qeni."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-082",
+    "question": "Me cilën patologji duhet bërë diagnozë diferenciale me kardiomiopatinë dilatative në qen?",
+    "answers": [
+      "Inufiçencën kronike e zemrës",
+      "Difektin e septumit të valvulave",
+      "Stenozën e arteries pulmonare",
+      "Stenozën e aortës"
+    ],
+    "correct": 0,
+    "explanation": "Kardiomiopatia dilatative duhet dalluar nga sëmundja kronike degjenerative e valvulave, që jep të njëjtat shenja të insuficiencës kardiake."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-083",
+    "question": "Një qen i konfirmuar pozitiv me Babesia gipsoni duhet të trajtohet me:",
+    "answers": [
+      "Imidocarb dipropionate",
+      "Azithromycin dhe Atovaquone",
+      "Clindamycin dhe Metrodinazole",
+      "Meglumine antimoniate"
+    ],
+    "correct": 1,
+    "explanation": "Babesia gibsoni i përgjigjet kombinimit azitromicinë + atovakuon; imidokarbi është efikas kryesisht për B. canis."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-084",
+    "question": "Cili është trajtimi i duhur për një qen me ezofagit?",
+    "answers": [
+      "Ranitidine dhe Omeprazol",
+      "Sucralfate dhe Omeprazol",
+      "Vetëm Sucralfate",
+      "Vetëm Ranitidine"
+    ],
+    "correct": 1,
+    "explanation": "Ezofagiti trajtohet me sukralfat, që mbulon mukozën e dëmtuar, plus omeprazol që ul acidin e refluksit."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-085",
+    "question": "Cila nga alternativat e mëposhtme në lidhje me melanomën është e saktë?",
+    "answers": [
+      "Melanoma malinje është tumori oral më i diagnostikuar në mace",
+      "Gati gjysma e qenve me melanomë malinje në kohën e diagnostikimit kanë zhvilluar metastaza",
+      "Mushkëritë rrallë janë zona metastatike gjatë melanomës malinje",
+      "Melanocitet kanë gjithmonë pamje të rrumbullakët në citologji"
+    ],
+    "correct": 1,
+    "explanation": "Rreth gjysma e qenve me melanomë malinje kanë tashmë metastaza në momentin e diagnozës, më së shpeshti në nyjet limfatike dhe mushkëri."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-086",
+    "question": "Një Labrador Retriver, 9 muajsh, i sterilizuar u paraqit në klinikë për një kollë kronike të lehtë. Gjatë flotacionit fekal me centrifugim u evidentuan prani vezësh paraziti. Cili është paraziti që u evidentua?",
+    "answers": [
+      "Ancylostoma caninum",
+      "Eucoleus aerophilus",
+      "Toxocara canis",
+      "Trichuris vulpis"
+    ],
+    "correct": 1,
+    "explanation": "Eucoleus (Capillaria) aerophilus parazit trakenë dhe bronket dhe vezët e tij dalin në feçe pas gëlltitjes së sputumit."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-087",
+    "question": "Një qen, mashkull, Labrador Retriever, 4 muajsh u paraqit në klinikë për ekzaminim fizik dhe vaksinim. Tre ditë më parë, qeni duke luajtur me lodër përtypëse kishte klithur me dhimbje dhe kishte rifilluar lojën pa shenja të tjera shqetësimi. Qeni ushqehet me ushqim të thatë komercial me cilësi të lartë. Ekzaminimi klinik rezulton normal me përjashtim të një dhëmbi qumështi të sipërm në anën e djathtë të thyer, një kanal rrënje të hapur dhe mishra të gjakosura. Cili është protokolli i trajtimit për këtë pacient?",
+    "answers": [
+      "Trajtim me antibiotikë për 14 ditë për të parandaluar infeksionin",
+      "Asgjë. Qeni do e humbi dhëmbin e përkohshëm për 8-10 javë.",
+      "Fillohet ushqim i lëngshëm dhe nuk lejohet qeni të luajë me lodra për të parandaluar dëmtimin e mëtejshëm të dhëmbit.",
+      "Hiqet dhëmbi i dëmtuar sa më shpejt të jëtë e mundur dhe trajtohet me antibiotik"
+    ],
+    "correct": 3,
+    "explanation": "Dhëmbi i qumështit i thyer me kanal rrënje të hapur është portë infeksioni për dhëmbin e përhershëm poshtë tij, prandaj hiqet menjëherë."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-088",
+    "question": "Një mace siameze 5 vjeç, e sterilizuar paraqitet me lezione akute në fytyrë, veshë dhe putra, të cilat u vunë re 5-7 ditë më parë dhe sipas pronarit u shfaqën gjatë natës. Pacienti nuk ka histori të problemeve të lëkurës, nuk ka kruarje, është letargjik dhe me rënie të oreksit. Në familje ka dhe 2 mace të tjera pa probleme të lëkurës; të gjitha macet mbahen rreptësisht brenda dhe kanë jetuar së bashku për 4 vitet e fundit. Ekzaminimi rezultoi normal përveç lezioneve simetrike me kruste dhe pustula në fytyrë në zonën rreth syve, hundë dhe sipërfaqet konkave të veshit. Kruste u evidentuan gjithashtu midis gishtave dhe në këmbët e pasme kishte dhe eksudat purulent. Cila është diagnoza më e mundshme bazuar në të dhënat e mësipërme.",
+    "answers": [
+      "Pemphigus foliaceus",
+      "Hipersensitivitet nga pickimi i mushkonjave",
+      "Piodermë sipërfaqsore",
+      "Dermatofitozë"
+    ],
+    "correct": 0,
+    "explanation": "Lezionet simetrike me pustula e kruste në fytyrë, veshë dhe hapësirat ndërgishtore, pa kruajtje dhe pa kontakt të jashtëm, janë tipike për pemphigus foliaceus."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-089",
+    "question": "Një qen Terrier 2 vjeç, 6,8 kg, i sterilizuar u paraqit në klinikë pasi kishte konsumuar një sasi të konsiderueshme çokollate rreth 1.5 orë më parë. Gjatë ekzaminimit qeni është vigjilent me shenja vitale normale. Bazuar në informacionin e dhënë nga pronari, cilat nga shenjat klinike të mëposhtme mund të priten nga konsumimi i çokollatës?",
+    "answers": [
+      "Pankreatitis",
+      "Vjellje e lehtë, diare, hiperaktivitet",
+      "Vjellje, diare, hiperaktivitet, dridhje të trupit",
+      "Vjellje, diare, hiperaktivitet, kriza epileptike, artimi"
+    ],
+    "correct": 3,
+    "explanation": "Një sasi e konsiderueshme çokollate te një qen 6,8 kg jep toksikozë të rëndë nga teobromina: vjellje, diarre, hiperaktivitet, aritmi dhe konvulsione."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-090",
+    "question": "Një mace, 2 vjeç, e sterilizuar u paraqit në klinikë si pasojë e dridhjeve akute të trupit. Tek macja ishte aplikuar një spot-on antiparazitar për qen. Macja filloi të dridhej dhe të humbte koordinimin 30 minuta pas aplikimit. Pronari e lau macen me sapun të lëngshëm, por 90 minuta më vonë shenjat vazhduan pa përmirësim dhe e solli në klinikë. Në ekzaminim macja kishte tremor, hipersalivim dhe kaloi krizë epileptike, temperatura e saj rektale ishte 39.6 ° C. Cili është protokolli i trajtimit për këtë pacient?",
+    "answers": [
+      "Macja lahet urgjent dhe jepet Atropine IM dhe Charcoal i aktivizuar nga goja",
+      "Macja lahet urgjent, jepet Diazepam IV",
+      "Jepet Methocarbamol IV, pastaj macja lahet",
+      "Jepet Atropine IM dhe Charcoal i aktivizuar nga goja, pastaj lahet macja"
+    ],
+    "correct": 2,
+    "explanation": "Në helmimin me permetrinë prioritet ka ndërprerja e konvulsioneve me metokarbamol (ose diazepam); larja bëhet pasi kafsha stabilizohet."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-091",
+    "question": "Cila është Vaksina e parë në qen?",
+    "answers": [
+      "Vaksina e Tërbimit",
+      "Vaksina e Parvovirozës",
+      "Hepatiti kontagioz",
+      "Vaksina e Lise"
+    ],
+    "correct": 1,
+    "explanation": "Vaksinimi fillon me vaksinën kundër parvovirozës (zakonisht e kombinuar), sepse ajo është sëmundja më e rrezikshme për këlyshët."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-092",
+    "question": "Cila nga shenjat e mëposhtme nuk i përket sëmundjes së lisë ?",
+    "answers": [
+      "Diareja",
+      "Vjellja",
+      "Humbja e ekuilibrit",
+      "Urinim me gjak"
+    ],
+    "correct": 3,
+    "explanation": "Urinimi me gjak nuk i përket tabllosë së sëmundjes së Karresë, e cila jep shenja digjestive, respiratore dhe nervore."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-093",
+    "question": "Çfarë është simptoma epistaksis ?",
+    "answers": [
+      "Rjedhje e lengut nga hundët",
+      "Rjedhje gjaku nga hunda",
+      "Rjedhje qelbi nga hunda",
+      "Rjedhje pështyme nga goja"
+    ],
+    "correct": 1,
+    "explanation": "Epistaksis do të thotë rrjedhje gjaku nga hunda."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-094",
+    "question": "Kur rekomandohet përdorimi i Kortizonit?",
+    "answers": [
+      "Në bronkitin me natyrë virusale",
+      "Në bronkitin me natyre bakteriale",
+      "Në bronkitin me natyre parasitare",
+      "Në bronkitin me natyrë alergjike"
+    ],
+    "correct": 3,
+    "explanation": "Kortikosteroidet indikohen në bronkitin me bazë alergjike, ku problemi është inflamacioni dhe bronkospazma, jo infeksioni."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-095",
+    "question": "Në insuficencën kronike të veshkave?",
+    "answers": [
+      "Në bronkitin me natyrë virusale",
+      "Në bronkitin me natyrë bakteriale",
+      "Në bronkitin me natyrë parasitare",
+      "Në bronkitin me natyrë alergjike"
+    ],
+    "correct": 3,
+    "explanation": "Te insuficienca kronike renale kortikosteroidet rezervohen vetëm për shkaqe me bazë imune/alergjike; përndryshe ato rëndojnë katabolizmin dhe proteinurinë."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-096",
+    "question": "Lloji i lëngut abdominal gjatë ashitit konstatohet me ?",
+    "answers": [
+      "Me anë të punksionit",
+      "Me anë të grafisë",
+      "Me anë të palpimit",
+      "Me anë të Auskultimit"
+    ],
+    "correct": 0,
+    "explanation": "Natyra e lëngut (transudat, eksudat, gjak, urinë, qelb) përcaktohet me punksion abdominal dhe analizë të lëngut."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-097",
+    "question": "Per menazhimin e krizave epileptike ne qen mund të përdoren ?",
+    "answers": [
+      "Antibiotik",
+      "Antikoagulantë",
+      "Antikonvulsiv",
+      "Kortizonik"
+    ],
+    "correct": 2,
+    "explanation": "Krizat epileptike menaxhohen me antikonvulsivë."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-098",
+    "question": "Era e rëndë që vjen nga kanali i veshit në kafshët e shoqërimit tregon për ?",
+    "answers": [
+      "Dyll në vesh",
+      "Hemoragji",
+      "Infeksion",
+      "Trup të huaj"
+    ],
+    "correct": 2,
+    "explanation": "Era e rëndë nga kanali i dëgjimit tregon infeksion bakterial ose mykotik të veshit."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-099",
+    "question": "Gjatë vjelljeve hemoragjike në qen mendohet për ?",
+    "answers": [
+      "Gastrit akut",
+      "Gastrit kronik",
+      "Trup të huaj",
+      "Ulcer të stomakut"
+    ],
+    "correct": 3,
+    "explanation": "Vjellja me gjak (hematemeza) tregon dëmtim të mukozës gastrike, më së shpeshti ulçerë."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-100",
+    "question": "Hipermotiliteti i zorrëve jep ?",
+    "answers": [
+      "Kapsllëk",
+      "Diarre",
+      "Alternime të diaresë dhë kapsllëku",
+      "Bllokim të zorrëve"
+    ],
+    "correct": 1,
+    "explanation": "Rritja e peristaltikës e shkurton kohën e kalimit dhe thithjes së ujit, duke dhënë diarre."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-101",
+    "question": "Kontrolli i maceve për pleshtat kryhet ?",
+    "answers": [
+      "Me metodën scin scrapings",
+      "Me krehje",
+      "Me Wood lamp",
+      "Me analiza hematologjike"
+    ],
+    "correct": 1,
+    "explanation": "Krehja me krehër të imët mbi një sipërfaqe të bardhë zbulon pleshtat dhe feçet e tyre."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-102",
+    "question": "Ulja e numrit të ruazave të bardha në qen tregon ?",
+    "answers": [
+      "Anemi",
+      "Infeksion bakterial",
+      "Infeksion virusal",
+      "Alergji"
+    ],
+    "correct": 2,
+    "explanation": "Leukopenia është tipike për infeksionet virale, të cilat shtypin palcën e kockave."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-103",
+    "question": "Cili është medikamenti që përdoret në rastet e kardiomiopative në qen?",
+    "answers": [
+      "Vetmedin",
+      "Tramadol",
+      "Sucralfate",
+      "Doxepin"
+    ],
+    "correct": 0,
+    "explanation": "Vetmedini (pimobendan) është inodilatator i indikuar në kardiomiopatitë dhe insuficiencën kardiake te qeni."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-104",
+    "question": "Cili nga testet e mëposhtme nuk përdoret në kontrollin diagnostik të lëkurës?",
+    "answers": [
+      "Testi me llampën Wood’s",
+      "Testi intradermal",
+      "Trikograma",
+      "Amniocenteza"
+    ],
+    "correct": 3,
+    "explanation": "Amniocenteza është procedurë obstetrike dhe nuk ka lidhje me diagnostikimin dermatologjik."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-105",
+    "question": "Në cilat raste rekomandohet kryerja e biopsisë së lëkurës në qen dhe mace?",
+    "answers": [
+      "Kur mjekimi nuk jep rezultat",
+      "Kur lezionet e lëkurës janë të thella",
+      "Kur lezionet janë të gjeneralizuara",
+      "Gjithmonë pas ndërhyrjeve kirurgjikale"
+    ],
+    "correct": 0,
+    "explanation": "Biopsia e lëkurës indikohet kur lezionet nuk i përgjigjen trajtimit empirik dhe diagnoza mbetet e paqartë."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-106",
+    "question": "Cila nga llojet e kardiomiopative të mëposhtme shkaktohet si pasojë e defiçencës së taurinës sidomos në mace dhe Cocker Spaniels?",
+    "answers": [
+      "Kardiomiopatia dilatative",
+      "Kardiomiopatia hipertrofike",
+      "Kardiomiopatia e ventrikulit të djathtë",
+      "Kardiomiopatia e ventrikulit të majtë"
+    ],
+    "correct": 0,
+    "explanation": "Deficienca e taurinës jep kardiomiopati dilatative te macet dhe te Cocker Spaniel-at."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-107",
+    "question": "Cili është lloji më i zakonshëm i phemfigus-it në qen?",
+    "answers": [
+      "Pemphigus erythematosus",
+      "Pemphigus vulgaris",
+      "Pemphigus vegetans",
+      "Pemphigus foliaceus"
+    ],
+    "correct": 3,
+    "explanation": "Pemphigus foliaceus është forma më e shpeshtë e pemfigusit te qeni."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-108",
+    "question": "Cili është shkaku kryesor i hipotiroidizmit në qen?",
+    "answers": [
+      "Dëmtimi i gjëndrës tiroide",
+      "Kequshqyerja",
+      "Tumori i tiroides",
+      "Sëmundje të tjera bashkëshoqëruese"
+    ],
+    "correct": 0,
+    "explanation": "Hipotiroidizmi kanin vjen kryesisht nga shkatërrimi i gjëndrës nga tiroiditi limfocitar ose atrofia idiopatike."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-109",
+    "question": "Në cilat vënde lokalizohen lezionet e granulomës eozinofilike në mace?",
+    "answers": [
+      "Në qafë",
+      "Në pjesën ventrale të bishtit",
+      "Në kokë",
+      "Në buzën e sipërme"
+    ],
+    "correct": 3,
+    "explanation": "Kompleksi i granulomës eozinofilike shfaqet tipikisht si \"ulçerë indolente\" në buzën e sipërme të maces."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-110",
+    "question": "Cila nga shkaqet mëposhtme nuk shkakton pielonefrit në qen?",
+    "answers": [
+      "Ureterët ektopik",
+      "Gurë në rrugët urinare",
+      "Dieta e pabalancuar",
+      "Infeksionet bakteriale"
+    ],
+    "correct": 2,
+    "explanation": "Pielonefriti vjen nga infeksioni ngjitës bakterial, i favorizuar nga gurët dhe anomalitë anatomike; dieta nuk e shkakton atë."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-111",
+    "question": "Cili term përshkruan një reaksion hipersensitiv që përfshin pruritus dhe dermatit sekondar?",
+    "answers": [
+      "Abrazion",
+      "Abses",
+      "Alopeci",
+      "Atopi"
+    ],
+    "correct": 3,
+    "explanation": "Atopia është predispozicion i trashëguar për hipersensitivitet ndaj alergjenëve mjedisorë, me kruajtje dhe dermatit dytësor."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-112",
+    "question": "Cila nga pohimet e mëposhtme nuk është e saktë në lidhje me rrjedhjen e pavullnetshme të urinës në qen?",
+    "answers": [
+      "Femrat kanë incidencë ë të lartë",
+      "Trajtohet mirë me estrogjen",
+      "Ndodh më shpesh në gjumë",
+      "Qentë e kastruar kanë incidencë më të lartë"
+    ],
+    "correct": 3,
+    "explanation": "Incidenca më e lartë është te femrat e sterilizuara; te meshkujt e kastruar inkontinenca është e rrallë."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-113",
+    "question": "Cila nga shenjat klinike të mëposhtme është gjithashtu shkak i diabetit mellitus?",
+    "answers": [
+      "Etja e shtuar",
+      "Shtim në peshë",
+      "Urinim i shpeshtë",
+      "Infeksioni i traktit urinar"
+    ],
+    "correct": 3,
+    "explanation": "Infeksionet e traktit urinar janë njëkohësisht pasojë dhe faktor që rëndon e paraqit diabetin, për shkak të glukozurisë."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-114",
+    "question": "Presioni i rritur intraokular është i lidhur me cilin nga sindromat e mëposhtme?",
+    "answers": [
+      "Glakukomën",
+      "Entropion",
+      "Blefaritis",
+      "Ulçera korneale"
+    ],
+    "correct": 0,
+    "explanation": "Rritja e presionit intraokular përkufizon glaukomën."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-115",
+    "question": "Në cilin nga stadet e zhvillimit të sëmundjes së Tërbimit te kafsha shfaqet refuzimi total i ujit?",
+    "answers": [
+      "Në stadin prodromal",
+      "Në stadin e eksitimit",
+      "Në stadin e paralizës.",
+      "Në momente para ngordhjes"
+    ],
+    "correct": 1,
+    "explanation": "Hidrofobia, pra refuzimi total i ujit nga spazma e muskujve të faringut, shfaqet në stadin e eksitimit."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-116",
+    "question": "Në cilin nga stadet e zhvillimit të sëmundjes së Tërbimit te kafsha shfaqet refuzimi total i ujit?",
+    "answers": [
+      "Në stadin prodromal",
+      "Në stadin e eksitimit",
+      "Në stadin e paralizës.",
+      "Në momente para ngordhjes"
+    ],
+    "correct": 1,
+    "explanation": "Refuzimi i ujit (hidrofobia) i përket stadit të eksitimit të tërbimit."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-117",
+    "question": "Qen Rottëviler, mashkull 3 vjec, është sjellë në klinik nga pronari pasi kohët e funditka pasur gjakderdhje të nëdha nga hunda. Ka kaluar dy gjakderdhje dhe I është bërë transfusion gjaku. Afërsisht para 6 muajsh pacienti ka pasur episode me tështima të forta që janë përmirësuar mbasi është trajtuar me antibiotic dhe kortikosteroid. Kohët e fundit tështimat janë rikthyer dhe gjatë tështimave del gjak.Cili nga egzaminimet e mëposhtme nuk justifikohet nga të dhenat ?",
+    "answers": [
+      "Ekzaminimi i lëkurës dhe membranave mukoze për të vlerësuar koagulopatinë.",
+      "Vlerësimi i simetrisë faciale",
+      "Egzaminimi oral",
+      "Egzaminimi neurologjik dhe reflekseve"
+    ],
+    "correct": 3,
+    "explanation": "Me epistaksis të përsëritur dhe tështima, prioritet kanë vlerësimi i koagulimit, simetria faciale dhe kaviteti oral; ekzaminimi neurologjik nuk justifikohet nga të dhënat."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-118",
+    "question": "Në cilin nga stadet e zhvillimit të sëmundjes së Tërbimit te kafsha shfaqet refuzimi total i ujit?",
+    "answers": [
+      "Në stadin prodromal",
+      "Në stadin e eksitimit",
+      "Në stadin e paralizës.",
+      "Në momente para ngordhjes"
+    ],
+    "correct": 1,
+    "explanation": "Hidrofobia shfaqet gjatë stadit të eksitimit të tërbimit."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-119",
+    "question": "Në një qen të races Labrador i konfirmuar me kontrollin parasitologjik me Demodekoze cili nga mjekimet do të jetë i kundërindikuar?",
+    "answers": [
+      "Antibiotik",
+      "Ivomek",
+      "Prednizon",
+      "Bravekto"
+    ],
+    "correct": 2,
+    "explanation": "Prednizoni shtyp imunitetin qelizor dhe e përkeqëson demodekozën, prandaj është i kundërindikuar."
+  },
+  {
+    "id": "veterineri-semundjet-e-kafsheve-te-shoqerimit-120",
+    "question": "Cilët nga keto lloje gurësh janë më të shpeshte në qen?",
+    "answers": [
+      "Oksalati i kalciumit",
+      "Struvitet",
+      "Silikatet.",
+      "Gurët e cisteinës"
+    ],
+    "correct": 1,
+    "explanation": "Struvitët janë gurët më të shpeshtë urinarë te qentë."
+  }
+]

@@ -1,0 +1,2858 @@
+[
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-001",
+    "question": "Cila nga drogat e mëposhtme përmban glikozide kardioaktive të tipit kardenolid:",
+    "answers": [
+      "Folium Crataegi",
+      "Semen Strophanthi",
+      "Bulbus Scillae",
+      "Herba Polygoni"
+    ],
+    "correct": 1,
+    "explanation": "Strofantusi përmban kardenolide (oubainë, cimarinë)."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-002",
+    "question": "Cila nga drogat e mëposhtme përmban glikozide kardioaktive të tipit bufadienolid",
+    "answers": [
+      "Folium Digitalis lanatae",
+      "Folium Oleandri",
+      "Rhizoma Helleboris",
+      "Rhizoma Rhei"
+    ],
+    "correct": 2,
+    "explanation": "Helleborus përmban bufadienolide (helebrigeninë)."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-003",
+    "question": "Cila nga drogat e mëposhtme përdoret në industrinë farmaceutike të prodhimit të barnave kardioaktive.",
+    "answers": [
+      "Folium Hyosciami",
+      "Flores Tiliae",
+      "Folium Digitalis",
+      "Herba Rutae"
+    ],
+    "correct": 2,
+    "explanation": "Gjethet e digitalisit janë lënda e parë industriale."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-004",
+    "question": "Cila nga drogat e mëposhtme përmban përbërës aktivë që përdoren në insuficiencë kardiake:",
+    "answers": [
+      "Radix Rauëolfiae",
+      "Herba Convallaria",
+      "Cortex Chinae",
+      "Herba Vincae minor"
+    ],
+    "correct": 1,
+    "explanation": "Konvalaria përmban konvalatoksinë kardiotonike."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-005",
+    "question": "Cila nga alternativat e mëposhtme mbi rrugën biogjenetike të formimit të glikozideve kardiake është e saktë:",
+    "answers": [
+      "Nëpërmjet rrugës së acetateve.",
+      "Nëpërmjet rrugës së trupëzimit të azotit inorganik.",
+      "Nëpërmjet rrugës së acidit shikimik.",
+      "Nëpërmjet rrugës së bashkimit midis acetilCoA dhe malonilCoa."
+    ],
+    "correct": 0,
+    "explanation": "Unaza laktonike e kardenolideve formohet nga rruga e acetateve (izoprenoide)."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-006",
+    "question": "Cili nga përbërësit kimik të mëposhtëm është i pranishëm në Semen Strophanthi:",
+    "answers": [
+      "Helebrigenina",
+      "Adonitoksina",
+      "Oubaina",
+      "Konvalatoksina"
+    ],
+    "correct": 2,
+    "explanation": "Oubaina është glikozidi kryesor i Strophanthus gratus."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-007",
+    "question": "Në cilën nga drogat bimore të mëposhtme ndodhet shilareni A:",
+    "answers": [
+      "Digitalis purpurea",
+      "Adonis vernalis",
+      "Helleborus niger",
+      "Scilla maritime"
+    ],
+    "correct": 3,
+    "explanation": "Shilareni A ndodhet te Scilla maritima."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-008",
+    "question": "Cila nga alternativat e mëposhtme mbi formën farmaceutike të marrjes së oleandrinës, në mënyrë që të mënjanohet përndryshimi i saj nga lëngu i stomakut, është e saktë:",
+    "answers": [
+      "Në formë tretësire të injektueshme.",
+      "Në formë shurupesh.",
+      "Në formë supostesh.",
+      "Në formë tabletash gastrorezistente."
+    ],
+    "correct": 3,
+    "explanation": "Lëngu gastrik e prish oleandrinën, prandaj kërkohet veshje gastrorezistente."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-009",
+    "question": "Cila nga drogat bimore të mëposhtme ushtron efekt më të mirë në mjekimin e edemave periferike që shkaktohen nga pamjaftueshmëria e punës së zemrës:",
+    "answers": [
+      "Bulbus Scillae",
+      "Radix Helleboris",
+      "Herba Adonidis",
+      "Folium Digitalis lanatae"
+    ],
+    "correct": 3,
+    "explanation": "D. lanata ka efektin kardiotonik e diuretik më të fuqishëm."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-010",
+    "question": "Cila nga alternativat e mëposhtme mbi cimarinën është e saktë:",
+    "answers": [
+      "Ndodhet tek S. Strophanthi si heterozid dytësor.",
+      "Ndodhet tek S. Strophanthi si heterozid tretësor.",
+      "Ndodhet tek H. Convallariae si heterozid dytësor.",
+      "Ndodhet tek H. Convallariae si heterozid tretësor."
+    ],
+    "correct": 0,
+    "explanation": "Cimarina është heterozid dytësor i strofantusit."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-011",
+    "question": "Cila nga drogat e mëposhtme me glikozide kardiake përdoret dhe si anestezik lokal:",
+    "answers": [
+      "Bulbus Scillae",
+      "Radix Helleboris",
+      "FoliumOleandro",
+      "Herba Adonidis"
+    ],
+    "correct": 2,
+    "explanation": "Oleandri ka edhe veprim anestezik lokal."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-012",
+    "question": "Cila nga drogat e mëposhtme, me glikozide kardiake, mund të përdoret në mjekimin e nefriteve kronike, hidropizi renale, në sajë të veprimit të theksuar diuretik të saj.",
+    "answers": [
+      "Semen Strophanthi",
+      "Radix Helleborus",
+      "Folium Digitalis ferruginea",
+      "Bulbus Scillae"
+    ],
+    "correct": 3,
+    "explanation": "Scilla ka efekt diuretik të theksuar."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-013",
+    "question": "Efekti diuretik i drogave me glikozide kardiake i dedikohet veprimit sinergjitik midis grup përbërësve:",
+    "answers": [
+      "Steroleve dhe fenoleve",
+      "Steroleve dhe sheqernave",
+      "Saponanive dhe lipideve",
+      "Saponinave dhe flavonoideve"
+    ],
+    "correct": 3,
+    "explanation": "Saponinat dhe flavonoidet shoqërues japin efektin diuretik."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-014",
+    "question": "Cila nga alternativat e mëposhtme mbi vetitë fiziko-kimike të glikozideve kardiotonike nuk është e saktë:",
+    "answers": [
+      "Glikozidet kardiotonike janë lëndë kristalore të tretshme në ujë",
+      "Glikozidet kardiotonike janë lëndë kristalore të tretshme në etanol.",
+      "Tretshmëria e tyre në ujë rritet krahas me shkurtimin e zinxhirit glucidik.",
+      "Tretshmëria e tyre në ujë bie krahas me shkurtimin e zinxhirit glucidik."
+    ],
+    "correct": 3,
+    "explanation": "Zinxhiri glucidik më i shkurtër e ul tretshmërinë në ujë."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-015",
+    "question": "Cila nga alternativat e mëposhtme mbi sasinë e tipit të heterozideve kardiotonike që ndodhen në drogat me glikozide kardiake është e saktë:",
+    "answers": [
+      "Në drogë ndodhen më shumë heterozide dytësore.",
+      "Në drogë ndodhen më shumë heterozide parësore.",
+      "Në drogë ndodhen më shumë heterozide tretësore.",
+      "Në drogë ndodhen më shumë aglukone të lira."
+    ],
+    "correct": 1,
+    "explanation": "Në drogën e freskët mbizotërojnë heterozidet parësore."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-016",
+    "question": "Cili nga përbërësit e mëposhtëm është i pranishëm në drogën Folium D. purpurea tharë), si heterozid i qëndrueshëm.",
+    "answers": [
+      "Purpureaglikozidi B",
+      "Digitoksina",
+      "Acetildigitanina",
+      "Glukodigoksigenina"
+    ],
+    "correct": 1,
+    "explanation": "Pas tharjes, enzimat japin digitoksinën e qëndrueshme."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-017",
+    "question": "Cila nga drogat e mëposhtme përdoret për përftimin e digoksinës:",
+    "answers": [
+      "Digilalis ferruginea",
+      "Digitalis purpurea",
+      "Digitalis lanata",
+      "Digitalis lutea"
+    ],
+    "correct": 2,
+    "explanation": "Digoksina përftohet nga Digitalis lanata."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-018",
+    "question": "Cila nga drogat bimore të mëposhtme ka veprim kardiotonik dhe diuretik më të theksuar se drogat e tjera kardiotonike.",
+    "answers": [
+      "Semen Strophanthi",
+      "Herba Convallariae",
+      "Folium Oleandri",
+      "Radix Helleboris"
+    ],
+    "correct": 0,
+    "explanation": "Strofantusi ka efekt kardiotonik më të fuqishëm."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-019",
+    "question": "Për cilën nga drogat bimore të mëposhtme, me glikozide kardiake, duhet të tregohet kujdes gjatë përpunimit pasi acaron mukozën e hundës:",
+    "answers": [
+      "Folium Oleandri",
+      "Herba Convallariae",
+      "Radix Helleboris",
+      "Herba Adonidis"
+    ],
+    "correct": 2,
+    "explanation": "Pluhuri i Helleborus acaron mukozën e hundës (sternutator)."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-020",
+    "question": "Cili nga heterozidet e mëposhtme kardiotonikë, të pranishëm në D. lanata, grumbullohet më shumë në organizëm gjatë përdorimit të drogës:",
+    "answers": [
+      "Digoksina",
+      "Digitonina",
+      "Digitoksina",
+      "Acetildigitoksina"
+    ],
+    "correct": 2,
+    "explanation": "Digitoksina ka gjysmëjetë të gjatë dhe kumulohet."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-021",
+    "question": "Cila nga alternativat e mëposhtme mbi rolin e grupit acetil në tretshmërinë e glikozideve kardiake, të pranishëm në Digitalis lanatae, është e saktë:",
+    "answers": [
+      "Ky grup ul tretshmërinë e heterozidit duke penguar në këtë mënyrë përthithjen e tij.",
+      "Ky grup rrit tretshmërinë e heterozidit duke ndikuar në këtë mënyrë në përthithjen e tij.",
+      "Ky grup nuk ndikon në tretshmërinë e heterozidit.",
+      "Nuk dihet akoma nëse ky grup ndikon në tretshmërinë e heterozidit."
+    ],
+    "correct": 1,
+    "explanation": "Grupi acetil rrit lipofilinë dhe përthithjen."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-022",
+    "question": "Cila nga alternativat e mëposhtme mbi shndërrimin e lanatocidit A në purpureaglikozid A është e saktë:",
+    "answers": [
+      "Nëpërmjet hidrolizës enzimatike",
+      "Nëpërmjet hidrolizës në mjedis acid",
+      "Nëpërmjet hidrolizës në mjedis bazik",
+      "Nëpërmjet hidrolizës në pH neutral."
+    ],
+    "correct": 0,
+    "explanation": "Enzimat e drogës heqin grupin acetil."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-023",
+    "question": "Cili nga pohimet e mëposhtme është i saktë:",
+    "answers": [
+      "Digoksina kur merret nga goja shfaq efektin pas 2 orësh dhe arrin kufirin më të lartë të veprimit pas 8 orësh.",
+      "Digoksina kur merret nga goja shfaq efektin pas 2 orësh dhe arrin kufirin më të lartë të veprimit pas 6 orësh.",
+      "Digoksina kur merret nga goja shfaq efektin pas 3 orësh dhe arrin kufirin më të lartë të veprimit pas 6 orësh.",
+      "Digoksina kur merret nga goja shfaq efektin pas 3 orësh dhe arrin kufirin më të lartë të veprimit pas 8 orësh."
+    ],
+    "correct": 0,
+    "explanation": "Digoksina orale vepron pas rreth 2 orësh me pik në 6–8 orë."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-024",
+    "question": "Cila nga drogat e mëposhtme fuqizon veprimin e përgatesave digitalike në sajë të përbërësve flavonoidik të saj:",
+    "answers": [
+      "Folium Helichrysi",
+      "Herba Polygoni avicularis",
+      "Folium et Fructus Crataegus",
+      "Herba Melilotus"
+    ],
+    "correct": 2,
+    "explanation": "Murrizi (Crataegus) fuqizon digitalikët."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-025",
+    "question": "Cila nga alternativat e mëposhtme, mbi shkakun e rritjes së efekteve toksike të Digoksinës nga marrja e saj e njëkohshme me Radix Glycyrrhizae, është e sakta:",
+    "answers": [
+      "Shtohet eleminimi i natriumit.",
+      "Shtohet eleminimi i hekurit.",
+      "Shtohet sasia e kalciumit.",
+      "Shtohet eleminimi i kaliumit."
+    ],
+    "correct": 3,
+    "explanation": "Glicirizina shkakton humbje kaliumi dhe rrit toksicitetin e digoksinës."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-026",
+    "question": "Cili nga sheqernat e mëposhtëm nuk është i pranishëm në glikozidet kardiake:",
+    "answers": [
+      "Cimaroza",
+      "Apioza",
+      "Fukoza",
+      "Digitoksoza"
+    ],
+    "correct": 1,
+    "explanation": "Apioza nuk është sheqer i glikozideve kardiake."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-027",
+    "question": "Cila nga alternativat e mëposhtme është e sakta në përcaktimin se kur një drogë bimore konsiderohet si drogë me cilësi siguri dhe efikasitet të garantuar (Drogë officinale):",
+    "answers": [
+      "Kur plotëson njëkohësisht si kërkesat e përgjithshme të farmakopesë edhe kërkesat në monografinë farmakopeale korresponduese.",
+      "Kur plotëson kërkesat e përgjithshme të farmakopesë.",
+      "Kur plotëson kërkesat në monografinë farmakopeale korresponduese.",
+      "Kur plotëson kërkesat e Standardit shtetëror."
+    ],
+    "correct": 0,
+    "explanation": "Droga oficinale plotëson kërkesat e përgjithshme dhe ato të monografisë."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-028",
+    "question": "Cili nga përbërësit e mëposhtëm ndodhet tek Opiumi.",
+    "answers": [
+      "Kelidonina",
+      "Narceinë",
+      "Heroinë",
+      "Hipericinë"
+    ],
+    "correct": 1,
+    "explanation": "Narceina është alkaloid i opiumit."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-029",
+    "question": "Cila ndër alternativat e mëposhtme është përkufizimi i saktë për Opiumin:",
+    "answers": [
+      "Opiumi është lëngu qumështor i tharë i nxjerrë nga prerja e kapsulave të papjekura të Papaver somniferum.",
+      "Opiumi është lëngu qumështor i tharë i nxjerrë nga prerja e gjetheve të Papaver somniferum.",
+      "Opiumi është ekstrakti ujor i tharë i nxjerrë nga kapsulat e Papaver somniferum.",
+      "Opiumi është lëngu qumështor i tharë i nxjerrë nga prerja e kercellit të Papaver somniferum."
+    ],
+    "correct": 0,
+    "explanation": "Opiumi është lateksi i tharë i kapsulave të papjekura."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-030",
+    "question": "Përmbajtja e morfinës në Opium është:",
+    "answers": [
+      "Ndërmjet 0.5 dhe 1%",
+      "Ndërmjet 1 dhe 5%.",
+      "Ndërmjet 5 dhe 10%.",
+      "Ndërmjet 10 dhe 15%"
+    ],
+    "correct": 3,
+    "explanation": "Opiumi përmban 10–15% morfinë."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-031",
+    "question": "Cila prej alternativave të mëposhtme është Kodeina?",
+    "answers": [
+      "Monometileteri i morfinës",
+      "Acetilderivat i morfinës",
+      "Dietil eteri i morfinës",
+      "Dimetil eter i morfinës"
+    ],
+    "correct": 0,
+    "explanation": "Kodeina është monometileteri i morfinës."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-032",
+    "question": "Morfina ndryshon nga alkaloidet rrjedhës të saj pasi zotëron një prej cilësive të mëposhtme:",
+    "answers": [
+      "Morfina ka një unazë piperidinike",
+      "Morfina ka dy grupe metoksi",
+      "Morfina ka grup hidroksilik fenolik që të tjerët nuk e kanë.",
+      "Morfina nuk ka grup hidroksilik fenolik që të tjerët e kanë."
+    ],
+    "correct": 2,
+    "explanation": "Morfina ka OH fenolik të lirë."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-033",
+    "question": "Cili nga llojet tipet e alkaloideve të mëposhtme nuk ndodhet tek Opiumi:",
+    "answers": [
+      "Benzilizokinolinës",
+      "Ftalidizokinolinës",
+      "Morfinanit",
+      "Benzofenantridinës"
+    ],
+    "correct": 3,
+    "explanation": "Benzofenantridinat nuk ndodhen në opium."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-034",
+    "question": "Cili nga alkaloidet e mëposhtme nuk ndodhet tek Opiumi:",
+    "answers": [
+      "Protopina",
+      "Kelidonina",
+      "Tebaina",
+      "Laudanina"
+    ],
+    "correct": 1,
+    "explanation": "Kelidonina është e Chelidonium majus."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-035",
+    "question": "Cila nga alternativat e mëposhtme mbi përdorimin e Opiumit është e saktë:",
+    "answers": [
+      "Nxitës i SNQ.",
+      "Qetësues i dhimbjeve.",
+      "Laksativ",
+      "Rrit presionin arterial."
+    ],
+    "correct": 1,
+    "explanation": "Opiumi përdoret si analgjezik."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-036",
+    "question": "Cila nga drogat e mëposhtme ka efekt hipnotik:",
+    "answers": [
+      "Flores Lupuli",
+      "Flores Verbasci",
+      "Flores Cyani",
+      "Flores Tagetes"
+    ],
+    "correct": 0,
+    "explanation": "Lupulina ka efekt hipnotik."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-037",
+    "question": "Cila nga bimët mjekësore të mëposhtme bën pjesë në fitopreparatet me efekt hipnotik",
+    "answers": [
+      "Polygonum hydropiperis",
+      "Passiflora incarnata",
+      "Ononis spinosa",
+      "Oenothera bienis"
+    ],
+    "correct": 1,
+    "explanation": "Passiflora incarnata përdoret si hipnotike."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-038",
+    "question": "Mekanizmi i veprimit të valerianës lidhet me aktivitetin e saj si:",
+    "answers": [
+      "Adrenalin-mimetike",
+      "GABA-mimetike",
+      "Estrogjenike",
+      "Antispazmodike"
+    ],
+    "correct": 1,
+    "explanation": "Valeriana vepron si GABA-mimetike."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-039",
+    "question": "Efekti hipnotik dhe sedativ i valerianës i dedikohet veprimit sinergjitik midis përbërësve kimik të saj, të paraqitur në cilën prej alternativave të mëposhtme?",
+    "answers": [
+      "Acidit valerenik dhe valopotriateve.",
+      "Acidit valerenik dhe valerianinës.",
+      "Valerinës dhe valerenalit.",
+      "Valerianolit dhe valopotriateve."
+    ],
+    "correct": 0,
+    "explanation": "Efekti vjen nga acidi valerenik dhe valepotriatet."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-040",
+    "question": "Gjatë përdorimit të valerianës nuk duhet që të merren:",
+    "answers": [
+      "Pije të gazuara",
+      "Pije me sheqerna",
+      "Pije veshtullore",
+      "Pije alkoolike"
+    ],
+    "correct": 3,
+    "explanation": "Alkooli potencon sedacionin."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-041",
+    "question": "Ndaj cilit prej përbërësve kimik të mëposhtëm standardizohen ekstraktet e Valerianës:",
+    "answers": [
+      "Acidit valerenik",
+      "Acidit gama-aminobutirik",
+      "Valerianinës",
+      "Valerinës"
+    ],
+    "correct": 0,
+    "explanation": "Ekstraktet standardizohen ndaj acidit valerenik."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-042",
+    "question": "Cili nga përbërësit e mëposhtëm të Radix Valerianae bën pjesë në grupin e esencave:",
+    "answers": [
+      "Valerinë",
+      "Izovaltrat",
+      "Valerianol",
+      "Arginë"
+    ],
+    "correct": 2,
+    "explanation": "Valerianoli është seskuiterpen i esencës."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-043",
+    "question": "Cila nga alternativat e mëposhtme, përbërës kimik të R. Valerianae, nuk bën pjesë në grupin e valopotriateve.",
+    "answers": [
+      "Valtrat",
+      "Valeranal",
+      "Izovaltrat",
+      "Dihidrovaltrat"
+    ],
+    "correct": 1,
+    "explanation": "Valerenali është aldehid i esencës, jo valepotriat."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-044",
+    "question": "Cila nga organet bimore të mëposhtme të Lupulinum-it nuk përdoret si drogë mjekësore:",
+    "answers": [
+      "Pluhuri",
+      "Lulet femerore",
+      "Gjethet",
+      "Frutesat si boçe"
+    ],
+    "correct": 2,
+    "explanation": "Gjethet nuk përdoren si drogë."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-045",
+    "question": "Cili nga përbërësit kimik të mëposhtëm nuk luan rol në aktivitetin sedativ dhe hipnotik të ekstrakteve të lupulinum-it :",
+    "answers": [
+      "alfa-acidi humulon",
+      "Acidi klorogjenik",
+      "Acidi 2-metil 3-buten-ol",
+      "beta-acidi kolupulon"
+    ],
+    "correct": 1,
+    "explanation": "Acidi klorogjenik nuk lidhet me efektin sedativ."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-046",
+    "question": "Cila nga alternativat e mëposhtme mbi veprimet farmakologjike të Flores Lupuli nuk është e saktë:",
+    "answers": [
+      "Amaro tonik",
+      "Antimykotik",
+      "Sedativ",
+      "Koleretik"
+    ],
+    "correct": 3,
+    "explanation": "Lupulina nuk ka veprim koleretik."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-047",
+    "question": "Cila nga alternativat e mëposhtme mbi ruajtjen e drogës Lupulinum është e saktë:",
+    "answers": [
+      "Ruhet deri gjashtë muaj nga koha e mbledhjes",
+      "Ruhet deri një vit nga koha e mbledhjes",
+      "Ruhet deri dy vjet nga koha e mbledhjes",
+      "Ruhet deri 5 vjet nga koha e mbledhjes."
+    ],
+    "correct": 1,
+    "explanation": "Lupulina ruhet deri një vit."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-048",
+    "question": "Cili nga përbërësit kimik të mëposhtëm është i pranishëm në esencën e Herba Melissae:",
+    "answers": [
+      "Geranial",
+      "Azulen",
+      "Karvakrol",
+      "Tujon"
+    ],
+    "correct": 0,
+    "explanation": "Geriali (citrali) është përbërës i melisës."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-049",
+    "question": "Cila nga alternativat e mëposhtme mbi veprimet farmakologjike të H. Melissae nuk është e saktë:",
+    "answers": [
+      "Spazmolitik",
+      "Antimykotik",
+      "Karminativ",
+      "Diaforetik"
+    ],
+    "correct": 1,
+    "explanation": "Melisa nuk përdoret si antimykotik."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-050",
+    "question": "Në cilin grup kimik bën pjesë citronelal-i përbërës i H. Melissae:",
+    "answers": [
+      "Në komponimet terpenike të oksigjenuara",
+      "Në hidrokarburet monoterpenike",
+      "Në hidrokarburet diterpenike",
+      "Në derivatet fenilpropanike"
+    ],
+    "correct": 0,
+    "explanation": "Citronelali është aldehid terpenik i oksigjenuar."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-051",
+    "question": "Cila nga alternativat e mëposhtme mbi standardizimin e Herba Melissae është e saktë:",
+    "answers": [
+      "Standardizohet ndaj kuercetinës në sasi 4%.",
+      "Standardizohet ndaj kuercetinës në sasi 2%.",
+      "Standardizohet ndaj përmbajtjes së ac. rozmarinik në sasi 4%.",
+      "Standardizohet ndaj përmbajtjes së ac. rozmarinik në sasi 2%."
+    ],
+    "correct": 2,
+    "explanation": "Melisa standardizohet ndaj acidit rozmarinik 4%."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-052",
+    "question": "Në cilin nga grupet kimike të mëposhtme bëjnë pjesë Skaftozidet përbërës tek Herba Passiflorae:",
+    "answers": [
+      "Flavonoidet",
+      "Fenolet",
+      "Kumarinat",
+      "Saponinat"
+    ],
+    "correct": 0,
+    "explanation": "Skaftozidet janë flavonoide C-glikozide."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-053",
+    "question": "Në cilin nga tipet e alkaloideve të mëposhtme bën pjesë harmani përbërës tek H. Passiflorae:",
+    "answers": [
+      "Tipi i ftalidizokinolinës",
+      "Tipi i emetinës",
+      "Tipi i beta-karbolinës",
+      "Tipi i indolilalkilaminës"
+    ],
+    "correct": 2,
+    "explanation": "Harmani është alkaloid i β-karbolinës."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-054",
+    "question": "Është i saktë pohimi: \"Efekti hipnotik dhe sedativ i H. Passiflorae i dedikohet veprimit sinergjitik midis:",
+    "answers": [
+      "Fenoleve dhe alkaloideve.",
+      "Flavonoideve dhe alkaloideve.",
+      "Kumarinave dhe flavonoideve.",
+      "Saponinave dhe alkaloideve."
+    ],
+    "correct": 1,
+    "explanation": "Efekti vjen nga flavonoidet dhe alkaloidet."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-055",
+    "question": "Cila nga alternativat e mëposhtme mbi standardizimin e H. Passiflorae është i saktë:",
+    "answers": [
+      "Standardizohen ndaj sasisë së saponinave",
+      "Standardizohen ndaj sasisë së alkaloideve",
+      "Standardizohen ndaj sasisë së flavonoideve",
+      "Standardizohen ndaj sasisë së esencave."
+    ],
+    "correct": 2,
+    "explanation": "Passiflora standardizohet ndaj flavonoideve."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-056",
+    "question": "Cili nga përbërësit kimik të mëposhtëm ndodhet tek Piper methysticum:",
+    "answers": [
+      "Dioscina",
+      "Ergina",
+      "Kuercetina",
+      "Kavaina"
+    ],
+    "correct": 3,
+    "explanation": "Kavaina është kavalakton i Piper methysticum."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-057",
+    "question": "Cili nga organet bimore të mëposhtme të Piper methysticum përdoret për përftimin e drogës:",
+    "answers": [
+      "Rrënjët e bimës.",
+      "Gjethet e bimës.",
+      "Lulet e bimës.",
+      "E gjithë pjesa mbitokësore e bimës."
+    ],
+    "correct": 0,
+    "explanation": "Përdoren rizomat dhe rrënjët."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-058",
+    "question": "Cila nga alternativat e mëposhtme mbi mekanizmin e veprimit të P. methysticum, sipas studimeve eksperimentale të fundit, është e saktë:",
+    "answers": [
+      "Kavalaktonet inhibojnë aktivitetin e receptorëve GABAA.",
+      "Kavalaktonet forcojnë aktivitetin e receptorëve GABAA.",
+      "Metisticinat inhibojnë aktivitetin e receptorëve GABAA.",
+      "Metisticinat forcojnë aktivitetin e receptorëve GABAA."
+    ],
+    "correct": 1,
+    "explanation": "Kavalaktonet forcojnë aktivitetin e receptorëve GABA-A."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-059",
+    "question": "Përbërësit me efekt hipnotik dhe sedativ tek Flores Lupuli i përkasin grupit kimik të:",
+    "answers": [
+      "Esencave",
+      "Flavonoideve",
+      "Floroglucinave",
+      "Tanineve"
+    ],
+    "correct": 2,
+    "explanation": "Humuloni dhe lupuloni janë derivate floroglucinole."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-060",
+    "question": "Dozat ditore të Herba Melissa në formë çaji, me efekt sedative të SNQ, janë:",
+    "answers": [
+      "2-4 gr 3 herë në ditë.",
+      "3-5 gr 3 herë në ditë.",
+      "2-4 gr 4 herë në ditë.",
+      "3-5 gr 4 herë në ditë."
+    ],
+    "correct": 0,
+    "explanation": "Doza është 2–4 g tri herë në ditë."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-061",
+    "question": "Efektet sedative dhe hipnotike të bar bletës fuqizohen nga kombinimi i saj me droga sedative të tjera si:",
+    "answers": [
+      "Valerianë dhe Hypericum.",
+      "Valerianë dhe Lupulin.",
+      "Valerianë dhe Kava-Kava.",
+      "Valerianë dhe Stramon."
+    ],
+    "correct": 1,
+    "explanation": "Melisa kombinohet me valerianë dhe lupulinë."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-062",
+    "question": "Cili nga efektet anësore të mëposhtëm mund të shkaktohet nga përdorimi për kohë të gjatë dhe në doza të larta i ekstrakteve të Piper methysticum:",
+    "answers": [
+      "Dëmtime të mëlçisë",
+      "Dëmtime të veshkave",
+      "Çrregullime gastrointestinale",
+      "Marrje mendsh"
+    ],
+    "correct": 0,
+    "explanation": "Kava-kava shkakton hepatotoksicitet."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-063",
+    "question": "Cila nga drogat bimore të mëposhtme ka efekt sedativ të SNQ:",
+    "answers": [
+      "Rhizoma Hydrastidis",
+      "Radix Valeriana",
+      "Radix Althaea",
+      "Radix Belladonna"
+    ],
+    "correct": 1,
+    "explanation": "Valeriana është sedative."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-064",
+    "question": "Sipas studimeve të kohëve të fundit, bartës i efektit antidepresiv të Herba Hyperici është:",
+    "answers": [
+      "Pseudohipericina",
+      "Hipericina",
+      "Hiperina",
+      "Hiperforina"
+    ],
+    "correct": 3,
+    "explanation": "Hiperforina konsiderohet bartëse e efektit antidepresiv."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-065",
+    "question": "Ekstraktet e Herba Hyperici standardizohen ndaj përmbajtjes së:",
+    "answers": [
+      "Hiperforinës",
+      "Hipericinës",
+      "Kuercetinës",
+      "Kemferolit"
+    ],
+    "correct": 1,
+    "explanation": "Ekstraktet standardizohen ndaj hipericinës."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-066",
+    "question": "Në grupin kimik të cilës prej alternativave të mëposhtme bën pjesë hipericina, përbërës kryesor i Herba Hypericit:",
+    "answers": [
+      "Flavoneve",
+      "Kalkoneve",
+      "Diantroneve",
+      "Antranoleve"
+    ],
+    "correct": 2,
+    "explanation": "Hipericina është naftodiantron."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-067",
+    "question": "Në grupin kimik të cilës prej alternativave të mëposhtme bën pjesë hiperforina, si një nga përbërësit e rëndësishëm të Herba Hyperici:",
+    "answers": [
+      "Fenoleve",
+      "Flavoneve",
+      "Floroglucinoleve",
+      "Furanokromoneve"
+    ],
+    "correct": 2,
+    "explanation": "Hiperforina është derivat floroglucinoli."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-068",
+    "question": "Fitopreparatet me ekstrakt të lulebasanit nuk duhet të merren njëkohësisht për shkak të ndërveprimit me:",
+    "answers": [
+      "Ampicilinë",
+      "Paracetamol",
+      "Digoksinë",
+      "Teofilinë"
+    ],
+    "correct": 2,
+    "explanation": "Hiperikumi induktron CYP dhe ul nivelet e digoksinës."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-069",
+    "question": "Marrja e njëkohshme e ekstraktit të lulebasanit dhe Ciklosporinës sjell:",
+    "answers": [
+      "Ulje të biodisponibilitetit të ciklosporinës",
+      "Ulje të biodisponibilitetit të ekstraktit të lulebasanit",
+      "Shpejtim të përthithjes së ciklosporinës",
+      "Shpejtim të përthithjes së ekstraktit të lulebasanit."
+    ],
+    "correct": 0,
+    "explanation": "Hiperikumi ul biodisponibilitetin e ciklosporinës."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-070",
+    "question": "Cili nga efektet anësore të mëposhtme mund të shfaqet, me marrjen për kohë të gjatë, të ekstrakteve të lulebasanit në doza të larta:",
+    "answers": [
+      "Dhimbje koke",
+      "Dhimbje muskulare",
+      "Çrregullime të të parit",
+      "Çrregullime gastrointestinal"
+    ],
+    "correct": 3,
+    "explanation": "Shfaqen shqetësime gastrointestinale (dhe fotosensibilizim)."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-071",
+    "question": "Cila nga alternativat e mëposhtme i përket llojit të çajit që përftohet nëpërmjet procesit të fermentimit të Camellia sinensis:",
+    "answers": [
+      "Çaji i gjelbër",
+      "Çaji i briketuar.",
+      "Çaji i zi",
+      "Çaji lule"
+    ],
+    "correct": 2,
+    "explanation": "Çaji i zi përftohet me fermentim."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-072",
+    "question": "Kafeina në drogën Semen Coffae ndodhet kryesisht e lidhur me:",
+    "answers": [
+      "Acid shikimik",
+      "Acid klorogjenik",
+      "Flavonoide",
+      "Tanine"
+    ],
+    "correct": 1,
+    "explanation": "Kafeina lidhet me acidin klorogjenik."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-073",
+    "question": "Cili nga përbërësit kimik të mëposhtëm të Semen Coffae shkakton acarim të mukozës së stomakut:",
+    "answers": [
+      "Acidi kinik",
+      "Acidi kafeik",
+      "Kafeoli",
+      "Kafeoni"
+    ],
+    "correct": 2,
+    "explanation": "Kafeoli (vaji i pjekjes) acaron mukozën."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-074",
+    "question": "Cili nga përbërësit e mëposhtëm është alkaloid që rrjedh nga ornitina dhe lizina.",
+    "answers": [
+      "Beladonina",
+      "Kinolizina",
+      "Kuinina",
+      "Striknina"
+    ],
+    "correct": 0,
+    "explanation": "Beladonina rrjedh nga ornitina (dhe lizina) nëpërmjet tropanit."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-075",
+    "question": "Cila nga drogat bimore të mëposhtme këshillohet të përdoret si ndihmëse, në ngacmimet motorike që shfaqen në disa forma sëmundjesh:",
+    "answers": [
+      "Folium Cocae",
+      "Folium Hederae",
+      "Folium Hyosciami",
+      "Folium Serpylli"
+    ],
+    "correct": 2,
+    "explanation": "Hioshiami përdoret në ngacmimet motorike (efekt qetësues parasimpatolitik)."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-076",
+    "question": "Cila nga drogat e mëposhtme ka përmbajtjen më të lartë të skopolaminës:",
+    "answers": [
+      "Folium Cocae",
+      "Folium Hyosciami",
+      "Folium Stramoni",
+      "Folium Verbenae"
+    ],
+    "correct": 2,
+    "explanation": "Stramoni ka përmbajtjen më të lartë të skopolaminës."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-077",
+    "question": "Cili nga pohimet është i saktë: \"Beladonina formohet nga dimerizimi i ….\"",
+    "answers": [
+      "Hiosciaminës",
+      "Apoatropinës",
+      "Kokainës",
+      "Hioscinës"
+    ],
+    "correct": 1,
+    "explanation": "Beladonina formohet nga dimerizimi i apoatropinës."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-078",
+    "question": "Cila nga drogat e mëposhtme ka efekt ekspektorant:",
+    "answers": [
+      "Radix Ratanhiae",
+      "Rhizoma Primulae",
+      "Fructus Cynosbati",
+      "Fructus Anisi"
+    ],
+    "correct": 3,
+    "explanation": "Anasoni është ekspektorant."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-079",
+    "question": "Cila nga drogat e mëposhtme me prejardhje nga deti ka efekt ekspektorant:",
+    "answers": [
+      "Agar-agari",
+      "Carrageen",
+      "Stipites Laminariae",
+      "Oleum Jecori"
+    ],
+    "correct": 1,
+    "explanation": "Karragjeni përdoret si bekik/ekspektorant."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-080",
+    "question": "Cila nga drogat e mëposhtme, në sajë të vetive të saj bekike, hyn në çajrat pektoral:",
+    "answers": [
+      "Folium Malvae",
+      "Folium Hyosciami",
+      "Fructus Anisi",
+      "Fructus Cynosbati"
+    ],
+    "correct": 0,
+    "explanation": "Gjethet e mëllagës hyjnë në çajrat pektorale."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-081",
+    "question": "Cilët nga përbërësit kimik të mëposhtëm janë bartës të efekteve të dëmshme, që mund të shfaqen, gjatë përdorimit të Tussilago farfarae:",
+    "answers": [
+      "Alkaloidet izokinolinike",
+      "Alkaloidet pirolizidinike",
+      "Flavaspidina",
+      "Albaspidina"
+    ],
+    "correct": 1,
+    "explanation": "Alkaloidet pirolizidinike janë hepatotoksike."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-082",
+    "question": "Malva sylvestris, sipas përbërësve kimik të saj, bën pjesë në drogat me:",
+    "answers": [
+      "Flavonoide",
+      "Fenole",
+      "Saponina",
+      "Mucilagje"
+    ],
+    "correct": 3,
+    "explanation": "Mëllaga është drogë me mucilagje."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-083",
+    "question": "Cila nga alternativat e mëposhtme mbi përdorimet e farave të gjethedellit është e gabuar:",
+    "answers": [
+      "Si mjet diuretik",
+      "Si qetësues i kollës",
+      "Si mjet antiflogjistik",
+      "Si mjet stomakik"
+    ],
+    "correct": 3,
+    "explanation": "Farat e gjethedellit nuk përdoren si stomakike."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-084",
+    "question": "Cili nga përbërësit kimik të mëposhtëm nuk ndodhet në Folium Plantagini:",
+    "answers": [
+      "Taninet",
+      "Derivate iridoidik",
+      "Esenca",
+      "Saponina"
+    ],
+    "correct": 3,
+    "explanation": "Plantago nuk përmban saponina."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-085",
+    "question": "Cila nga alternativat e mëposhtme mbi disa veti të aukubinës, përbërëse në specie të gjinisë Plantagis, nuk është e saktë:",
+    "answers": [
+      "Heterozidi aukubinë është monoterpen i grupit të iridoideve.",
+      "Heterozidi aukubinë është lëndë vepruese në mjekimin e kollës.",
+      "Heterozidi aukubinë është lëndë e paqëndrueshme.",
+      "Heterozidi aukubinë është lëndë vepruese në mjekimin e abceseve."
+    ],
+    "correct": 3,
+    "explanation": "Aukubina nuk përdoret për abceset."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-086",
+    "question": "Cila nga alternativat e mëposhtme mbi përkufizimin e mucilagjeve është e saktë:",
+    "answers": [
+      "Mucilagjet janë polisakaride johomogjene, të cilat formohen në bimë nga shndërrimi i membranave të qelizave me rrugë normale.",
+      "Mucilagjet janë polisakaride johomogjene, të cilat formohen në bimë nga shndërrimi i membranave të qelizave me ndërhyrje nga jashtë.",
+      "Mucilagjet janë polisakaride homogjene, të cilat formohen në bimë nga shndërrimi i membranave të qelizave me rrugë normale.",
+      "Mucilagjet janë polisakaride homogjene, të cilat formohen në bimë nga shndërrimi i membranave të qelizave me ndërhyrje nga jashtë."
+    ],
+    "correct": 0,
+    "explanation": "Mucilagjet janë polisakaride johomogjene nga shndërrimi normal i membranave."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-087",
+    "question": "Cili nga përbërësit kimik të mëposhtëm ndodhet tek herba Viola tricoloris e përdorur si ekspektorante:",
+    "answers": [
+      "Vinkristina",
+      "Viteksina",
+      "Vinkamina",
+      "Violutozidi"
+    ],
+    "correct": 3,
+    "explanation": "Violutozidi është përbërës i Viola tricolor."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-088",
+    "question": "Cili nga veprimet terapeutike të Herba Asperulae nuk është i saktë:",
+    "answers": [
+      "Diuretik",
+      "Ekspektorant",
+      "Koleretik",
+      "Sedativ"
+    ],
+    "correct": 1,
+    "explanation": "Asperula nuk është ekspektorante."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-089",
+    "question": "Flores Tiliae ka efekt më të fuqishëm ekspektorant nëse:",
+    "answers": [
+      "Përdoret si drogë më vete.",
+      "Përdoret e përzier me Flores Malvae.",
+      "Përdoret e përzier me Flores Sambuci.",
+      "Përdoret e përzier me Flores Helichrysi."
+    ],
+    "correct": 1,
+    "explanation": "Bliri vepron më mirë i përzier me mëllagë."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-090",
+    "question": "Cila nga alternativat e mëposhtme mbi grupimin kimik ku bën pjesë Flores Tiliae është e saktë:",
+    "answers": [
+      "Në drogat me fenole.",
+      "Në drogat me kumarina.",
+      "Në drogat me iridoide.",
+      "Në drogat me flavonoide."
+    ],
+    "correct": 3,
+    "explanation": "Lulet e blirit janë drogë me flavonoide."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-091",
+    "question": "Cila nga alternativat e mëposhtme, mbi mekanizmin e veprimit ekspektorant të saponinave, nuk është e saktë:",
+    "answers": [
+      "Saponinat e marra nga goja ngacmojnë disa mbaresa nervore të vagusit në mukozën e stomakut dhe në mënyrë reflektore nxisin ekspektorimin.",
+      "Saponinat veprojnë në receptorët M kolinergjikë të cilat ngacmojnë qëndrat bulbare që rregullojnë sekrecionin e bronkeve.",
+      "Një pjesë e madhe e saponinave përthithen në rrugën digjestive dhe arrijnë nivelin e mukozës së bronkeve ku nxisin drejtpërsëdrejti sekrecionin.",
+      "Një sasi shumë e pakët, gjurmë saponinash, përthithen në rrugën digjestive dhe arrijnë nivelin e mukozës së bronkeve ku nxisin drejtpërsëdrejti sekrecionin."
+    ],
+    "correct": 2,
+    "explanation": "Saponinat përthithen shumë pak, prandaj veprimi është reflektor."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-092",
+    "question": "Cila nga alternativat e mëposhtme mbi përdorimet terapeutike të Radix Liquiritiae është e gabuar:",
+    "answers": [
+      "Ekspektorante",
+      "Antiulçeroze",
+      "Laksative",
+      "Diuretike"
+    ],
+    "correct": 3,
+    "explanation": "Jamballi nuk është diuretik."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-093",
+    "question": "Cila nga alternativat e mëposhtme mbi përbërësit kimik me efekt ekspektorant, në Radix Liquiritiae, është e saktë:",
+    "answers": [
+      "Veprimi ekspektorant i drogës i kushtohet kryesisht pranisë së glicirizinës dhe primulageninës.",
+      "Veprimi ekspektorant i drogës i kushtohet kryesisht pranisë së glicirizinës dhe gliciretinës.",
+      "Veprimi ekspektorant i drogës i kushtohet kryesisht pranisë së acidit bosvelik dhe gliciretinës.",
+      "Veprimi ekspektorant i drogës i kushtohet kryesisht pranisë së acidit bosvelik dhe primulageninës."
+    ],
+    "correct": 0,
+    "explanation": "Glicirizina dhe primulagenina japin veprim ekspektorant."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-094",
+    "question": "Në çfarë lloj përgatesash galenike përdoret më së shumti Radix Liquiritiae:",
+    "answers": [
+      "Në formë infuzi.",
+      "Në formë dekokti.",
+      "Në formë ekstrakti të thatë.",
+      "Në formë tinkture."
+    ],
+    "correct": 2,
+    "explanation": "Jamballi përdoret kryesisht si ekstrakt i thatë."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-095",
+    "question": "Cila nga alternativat e mëposhtme duhet pasur parasysh gjatë përdorimit të Radix Glycyrrhizae:",
+    "answers": [
+      "Shkakton dhimbje koke.",
+      "Shkakton të vjella.",
+      "Ka veprim të ngjashëm me glikozidet kardiake.",
+      "Ka veprim të ngjashëm me lëndët kortizonike."
+    ],
+    "correct": 3,
+    "explanation": "Glicirizina ka veprim mineralokortikoid."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-096",
+    "question": "Cili nga përbërësit kimik të mëposhtëm nuk ndodhet në Radix Glycyrrhizae:",
+    "answers": [
+      "Liquiritigenina",
+      "Estradioli",
+      "Escina",
+      "Acidi gliciretik"
+    ],
+    "correct": 2,
+    "explanation": "Escina është e gështenjës së egër."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-097",
+    "question": "Cila nga saponinat e mëposhtme ndodhet në sasi më të lartë në Radix Primula officinalis:",
+    "answers": [
+      "Acidi elatiorik",
+      "Acidi oleanolik",
+      "Acidi primulik",
+      "Acidi kuinalik"
+    ],
+    "correct": 2,
+    "explanation": "Acidi primulik është saponina kryesore."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-098",
+    "question": "Cila nga alternativat e mëposhtme mbi përbërësit kimik, në të cilët zbërthehet pas hidrolizës acidi elatiorik, është e sakta:",
+    "answers": [
+      "Në primulageninë A dhe 4 molekula sheqeri.",
+      "Në primulageninë A dhe 2 molekula sheqeri.",
+      "Në primulageninë C dhe 4 molekula sheqeri.",
+      "Në primulageninë C dhe 2 molekula sheqeri."
+    ],
+    "correct": 0,
+    "explanation": "Acidi elatiorik hidrolizohet në primulageninë A dhe katër sheqerna."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-099",
+    "question": "Në cilin grupim kimik të drogave bën pjesë rrënja e aguliçes:",
+    "answers": [
+      "Në drogat me flavonoide.",
+      "Në drogat me fenole.",
+      "Në drogat me saponina.",
+      "Në drogat me sterole."
+    ],
+    "correct": 2,
+    "explanation": "Aguliçja është drogë me saponina."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-100",
+    "question": "Cila nga alternativat e mëposhtme mbi veprimin ekspektorant të Flores Verbasci-t është e saktë:",
+    "answers": [
+      "Vepron më mirë kur përdoret si drogë më vete.",
+      "Vepron më mirë kur përdoret e kombinuar me Folium Althaea.",
+      "Vepron më mirë kur përdoret e kombinuar me Herba Leonuri.",
+      "Vepron më mirë kur përdoret e kombinuar me Herba Convallariae."
+    ],
+    "correct": 1,
+    "explanation": "Verbasku vepron më mirë i kombinuar me mëllagë."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-101",
+    "question": "Cili nga aglukonet e mëposhtme ndodhet në Hederakozidin B:",
+    "answers": [
+      "Acidi bosvelik",
+      "Acidi kuinalik",
+      "Acidi oleanolik",
+      "Amirinë"
+    ],
+    "correct": 2,
+    "explanation": "Hederakozidet kanë aglikon acidin oleanolik."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-102",
+    "question": "Cila nga alternativat e mëposhtme mbi përdorimet e Folium Hederae nuk është e saktë:",
+    "answers": [
+      "Ekspektorante",
+      "Antiedematoze",
+      "Spazmolitike",
+      "Antiseptike"
+    ],
+    "correct": 3,
+    "explanation": "Dredhëza nuk përdoret si antiseptike."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-103",
+    "question": "Në cilin grup kimik bën pjesë verbenina me efekt ekspektorant:",
+    "answers": [
+      "Saponinat",
+      "Iridoidet",
+      "Esencat",
+      "Fenolet"
+    ],
+    "correct": 1,
+    "explanation": "Verbenina është iridoid."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-104",
+    "question": "Cila nga drogat e mëposhtme me alkaloide hyn në speciet ekspektorante:",
+    "answers": [
+      "Herba Chelidoni",
+      "Fructus Capsici",
+      "Rhizoma Hydrastidis",
+      "Flos Rhoeados"
+    ],
+    "correct": 3,
+    "explanation": "Lulet e lulëkuqes hyjnë në speciet ekspektorante."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-105",
+    "question": "Cili nga alkaloidet e mëposhtëm izokinolinik ka efekt ekspektorant.",
+    "answers": [
+      "Roeadina",
+      "Kelidonina",
+      "Sanguinarina",
+      "Boldina"
+    ],
+    "correct": 0,
+    "explanation": "Roeadina është alkaloidi i lulëkuqes."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-106",
+    "question": "Cila nga alternativat e mëposhtme mbi dozat e përdorimit të Radix Ipecacuanhae nuk është e saktë:",
+    "answers": [
+      "Doza ditore terapeutike e ipekës është 0.15 gr.",
+      "Doza maksimale terapeutike, e njëhershme, e ipekës nga goja është 2 gr.",
+      "Doza maksimale terapeutike, e njëhershme, e ipekës nga goja është 4 gr.",
+      "Doza terapeutike, e njëhershme, e marrë nga goja është 0.05 gr"
+    ],
+    "correct": 2,
+    "explanation": "Doza maksimale e njëhershme nuk arrin 4 g."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-107",
+    "question": "Cila nga alternativat e mëposhtme mbi patologjitë që mund të shkaktohen gjatë pluhurizimit të rrënjës së ipekës është e gabuar:",
+    "answers": [
+      "Konjuktivit",
+      "Bronkit",
+      "Krizë astme",
+      "Të vjella"
+    ],
+    "correct": 3,
+    "explanation": "Pluhuri shkakton konjuktivit, bronkit dhe krizë astme, jo të vjella."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-108",
+    "question": "Në cilin nëngrup kimik të alkaloideve bën pjesë cefelina:",
+    "answers": [
+      "Në alkaloidet izokinolinike",
+      "Në alkaloidet indolike",
+      "Në alkaloidet steroidike",
+      "Në protoalkaloidet"
+    ],
+    "correct": 0,
+    "explanation": "Cefelina është alkaloid izokinolinik."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-109",
+    "question": "Në cilin lloj çajrash, sipas efektit terapeutik, bëjnë pjesë përzierjet e drogave bimore: Folium Farfarae, Radix Altheae, Herba Serpylli:",
+    "answers": [
+      "Në çajrat antiflogjistike.",
+      "Në çajrat diaforetike.",
+      "Në çajrat koleretike",
+      "Në çajrat ekspektorante."
+    ],
+    "correct": 3,
+    "explanation": "Përzierja është çaj ekspektorant."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-110",
+    "question": "Cila nga esencat e mëposhtme ka efekt ekspektorant:",
+    "answers": [
+      "Aetheroleum Juniperis",
+      "Aetheroleum Terebenthinae",
+      "Aetheroleum Lavandulae",
+      "Aetheroleum Rosae"
+    ],
+    "correct": 1,
+    "explanation": "Terpentina është ekspektorante."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-111",
+    "question": "Cila nga alternativat e mëposhtme, në lidhje me mekanizmin e veprimit si ekspektorante të esencave, është e saktë:",
+    "answers": [
+      "Veprimi irritues i lehtë i tyre në gjendrat bronkiale.",
+      "Veprimi antiseptik i përgjithshëm i tyre.",
+      "Veprimi spazmolitik në bronke.",
+      "Veprimi antimikotik i tyre."
+    ],
+    "correct": 0,
+    "explanation": "Esencat veprojnë duke irrituar lehtë gjëndrat bronkiale."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-112",
+    "question": "Cila nga drogat e mëposhtme me aldehide terpenike ka efekt ekspektorant:",
+    "answers": [
+      "Herba Melissae",
+      "Rhizoma Iridids",
+      "Camphorae",
+      "Fructus Anethi"
+    ],
+    "correct": 3,
+    "explanation": "Koprës i kushtohet efekti ekspektorant nga aldehidet terpenike."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-113",
+    "question": "Cila nga drogat e mëposhtme hyn në çajrat antiastmatike:",
+    "answers": [
+      "Folium Menthae",
+      "Folium Melissae",
+      "Flores Cyani",
+      "Folium Salviae"
+    ],
+    "correct": 0,
+    "explanation": "Menta hyn në çajrat antiastmatike."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-114",
+    "question": "Cila nga alternativat e mëposhtme mbi përdorimet e Folium Eucalypti-t nuk është e saktë:",
+    "answers": [
+      "Në sajë të esencës droga ka veprim ekspektorant.",
+      "Në sajë të tanineve, droga ka veprim antidiarroik.",
+      "Në sajë të lëndëve të hidhura përdoret si tonik i hidhur.",
+      "Në sajë të lëndëve të hidhura përdoret si koleretik."
+    ],
+    "correct": 2,
+    "explanation": "Eukalipti nuk përdoret si tonik i hidhur."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-115",
+    "question": "Esenca e Eucalyptit nuk përdoret në mjekimin e cilës prej patologjive të mëposhtme:",
+    "answers": [
+      "Konjuktivit",
+      "Bronkit",
+      "Rinit",
+      "Faringit:"
+    ],
+    "correct": 0,
+    "explanation": "Esenca e eukaliptit nuk përdoret në konjuktivit."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-116",
+    "question": "Në cilin grup të drogave, sipas klasifikimit kimik, bën pjesë Folium et Aetheroleum Eucalypti:",
+    "answers": [
+      "Në drogat me esenca me fenole terpenike.",
+      "Në drogat me esenca me alkoole terpenike.",
+      "Në drogat me tanine.",
+      "Në drogat me esenca me okside terpenike."
+    ],
+    "correct": 3,
+    "explanation": "Cineoli është oksid terpenik."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-117",
+    "question": "Cili nga përbërësit kimik të mëposhtëm ndodhet me shumicë tek Aetheroleum Eucalypti:",
+    "answers": [
+      "Tujoni",
+      "Timoli",
+      "Cineoli",
+      "Linalooli"
+    ],
+    "correct": 2,
+    "explanation": "Cineoli (eukaliptoli) mbizotëron."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-118",
+    "question": "Cila nga alternativat e mëposhtme mbi përdorimet terapeutike të Herba Serpyllit nuk është e saktë:",
+    "answers": [
+      "Ekspektorant",
+      "Karminativ",
+      "Spazmolitik",
+      "Diaforetik"
+    ],
+    "correct": 3,
+    "explanation": "Zhumbrica nuk është diaforetike."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-119",
+    "question": "Në cilin nga grupet kimike të mëposhtme bën pjesë bari i Zhumbricës (apo listrës):",
+    "answers": [
+      "Fenole një valente.",
+      "Esenca me fenole terpenike.",
+      "Esenca me derivate të izoalilbenzenit.",
+      "Derivate fenilpropanike."
+    ],
+    "correct": 1,
+    "explanation": "Zhumbrica është drogë me fenole terpenike (timol, karvakrol)."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-120",
+    "question": "ila nga drogat barëra të mëposhtme bën pjesë në shurupet ekspektorantë:",
+    "answers": [
+      "Herba Satureja",
+      "Herba Thymi",
+      "Herba Mentha",
+      "Herba Leonuri"
+    ],
+    "correct": 1,
+    "explanation": "Herba Thymi hyn në shurupet ekspektorante."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-121",
+    "question": "Cili nga përbërsit kimik të mëposhtëm ndodhet në sasi të lartë tek Aetheroleum Serpylli:",
+    "answers": [
+      "Timoli",
+      "Askaridoli",
+      "Azuleni",
+      "alfa-pineni"
+    ],
+    "correct": 0,
+    "explanation": "Timoli mbizotëron në esencën e zhumbricës."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-122",
+    "question": "Cili nga përbërësit kimik të mëposhtëm nuk ndodhet në Aetheroleum Thymi:",
+    "answers": [
+      "Linalooli",
+      "Karvakroli",
+      "Cineoli",
+      "Tujoni"
+    ],
+    "correct": 3,
+    "explanation": "Tujoni nuk ndodhet te trumza."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-123",
+    "question": "Cila nga alternativat e mëposhtme mbi veprimet e Herba Thymit është e pasaktë:",
+    "answers": [
+      "Droga ka efekt karminativ në sajë të acideve kafeik dhe klorogjenik.",
+      "Droga ka efekt karminativ në sajë të esencës që përmban.",
+      "Droga ka efekt diuretik në sajë të acideve kafeik dhe klorogjenik.",
+      "Droga ka efekt antiseptik në sajë të esencave."
+    ],
+    "correct": 0,
+    "explanation": "Efekti karminativ vjen nga esenca, jo nga acidet fenolike."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-124",
+    "question": "Cila nga alternativat e mëposhtme mbi veprimin antiparazitar të timolit është e saktë:",
+    "answers": [
+      "Timoli ka veprim antihelmintik dhe përdoret kundër parazitit Ankilostoma duodenale.",
+      "Timoli nuk ka veprim antihelmintik dhe nuk përdoret kundër parazitit Ankilostoma duodenale.",
+      "Timoli ka veprim antihelmintik por nuk përdoret kundër parazitit Ankilostoma duodenale.",
+      "Timoli ka përdorim shumë të kufizuar ndaj parazitit Ankilostoma duodenale pasi dozat vepruese janë të barabarta me ato helmuese."
+    ],
+    "correct": 3,
+    "explanation": "Dozat vepruese afrohen me ato toksike, prandaj përdorimi është i kufizuar."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-125",
+    "question": "Cila nga drogat bimore të mëposhtme nuk përdoret, në formë gargare, në shpëlarje të gojës:",
+    "answers": [
+      "Herba Origani",
+      "Folium Rosmarinae",
+      "Folium Salviae",
+      "Flores Chamomillae"
+    ],
+    "correct": 1,
+    "explanation": "Rozmarina përdoret kryesisht lokalisht dhe si tonik, jo si gargarë standarde."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-126",
+    "question": "Cila nga drogat e mëposhtme bën pjesë në drogat me esenca fenolike:",
+    "answers": [
+      "Herba Satureja",
+      "Herba Absinthi",
+      "Herba Meliloti",
+      "Herba Millefoli"
+    ],
+    "correct": 0,
+    "explanation": "Trumza e egër (Satureja) ka esencë fenolike."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-127",
+    "question": "Cila nga drogat e mëposhtme bën pjesë në preparatin Tusipektol:",
+    "answers": [
+      "Balsam i Perusë",
+      "Balsam i Tolusë",
+      "Resina Mastix",
+      "Resina Colophoni"
+    ],
+    "correct": 1,
+    "explanation": "Balsami i Tolusë hyn te Tusipektoli."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-128",
+    "question": "Cila nga drogat e mëposhtme me esenca bën pjesë në specie ekspektorante:",
+    "answers": [
+      "Fructus Foeniculi",
+      "Fructus Apii",
+      "Flores Arnicae",
+      "Fructus Anisi"
+    ],
+    "correct": 3,
+    "explanation": "Anasoni hyn në speciet ekspektorante."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-129",
+    "question": "Në cilin grup të drogave, sipas klasifikimit kimik të tyre, bën pjesë fruti i Anasonit:",
+    "answers": [
+      "Në esencat me aldehide terpenike",
+      "Në esencat me alkoole terpenike",
+      "Në esencat me rrjedhës të izoalilbenzolit",
+      "Në esencat me rrjedhës të alilbenzenit"
+    ],
+    "correct": 3,
+    "explanation": "Anetoli është derivat i alilbenzenit (propenilbenzen)."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-130",
+    "question": "Në cilin grup të drogave, sipas klasifikimit kimik të tyre, bën pjesë Herba Drosera:",
+    "answers": [
+      "Me floroglucina të thjeshta.",
+      "Me izoflavone dhe kalkone.",
+      "Në fitoncidet me derivate të sulfuruara.",
+      "Në fitoncidet me derivate të benzonaftokinonit."
+    ],
+    "correct": 3,
+    "explanation": "Drosera ka naftokinone (plumbaginë)."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-131",
+    "question": "Efekti ekspektorant i Radix Ipecacuanhae i dedikohet pranisë në drogë të:",
+    "answers": [
+      "Saponinave triterpenike",
+      "Alkaloideve indolike",
+      "Esencave seskuiterpenike",
+      "Derivate floroglucinike"
+    ],
+    "correct": 1,
+    "explanation": "Efekti ekspektorant vjen nga alkaloidet izokinolinike (emetinë, cefelinë) — ndër opsionet, alkaloidet."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-132",
+    "question": "Cila nga drogat e mëposhtme ka efekt qetësues së kollës së thatë:",
+    "answers": [
+      "Folium Salviae",
+      "Folium Hederae",
+      "Herba Asperulae",
+      "Herba Equiseti"
+    ],
+    "correct": 1,
+    "explanation": "Dredhëza qetëson kollën e thatë."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-133",
+    "question": "Cila nga drogat barëra të mëposhtme ka efekt ekspektorant:",
+    "answers": [
+      "Herba Serpylli",
+      "Herba Menthae",
+      "Herba Melissae",
+      "Herba Leonuri"
+    ],
+    "correct": 0,
+    "explanation": "Zhumbrica është ekspektorante."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-134",
+    "question": "Fructus Cupressi, me veti qetësuese në kollën spazmotike, bën pjesë në grupin kimik të:",
+    "answers": [
+      "Esencave me përbërës hidrokarbure monoterpenike",
+      "Esencave me përbërës terpene të oksigjenuara",
+      "Esencave me përbërës hidrokarbure seskuiterpenike",
+      "Esencave me përbërës terpene aciklike."
+    ],
+    "correct": 0,
+    "explanation": "Esenca e qiparisit përmban kryesisht α-pinen."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-135",
+    "question": "Efekti ekspektorant i Radix Liquiritiae i dedikohet pranisë në drogë të:",
+    "answers": [
+      "Escinës",
+      "Glicirrizinës",
+      "Gipsogeninës",
+      "Hederageninës"
+    ],
+    "correct": 1,
+    "explanation": "Glicirizina jep efektin ekspektorant."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-136",
+    "question": "Cila nga bimët mjekësore të mëposhtme hyn në përbërjen e specieve ekspektorante.",
+    "answers": [
+      "Althea officinalis",
+      "Cynaria scolymus",
+      "Foeniculum vulgare",
+      "Hyosciamus niger"
+    ],
+    "correct": 0,
+    "explanation": "Mëllaga e bardhë hyn në speciet ekspektorante."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-137",
+    "question": "Plantago major, me veti qetësuese të kollës, bën pjesë në drogat me:",
+    "answers": [
+      "Flavonoide",
+      "Fenole",
+      "Mucilagje",
+      "Esenca"
+    ],
+    "correct": 2,
+    "explanation": "Plantago major është drogë me mucilagje."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-138",
+    "question": "Alkaloidet e Ipecacuanhae-s kanë efekt:",
+    "answers": [
+      "Qetësues të dhimbjeve",
+      "Sedativ të SNQ",
+      "Ekspektorant",
+      "Antipiretik"
+    ],
+    "correct": 2,
+    "explanation": "Alkaloidet e ipekës janë ekspektorante (dhe emetike)."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-139",
+    "question": "Si mund të përgatitet një ekstrakt me mucilagje nga Farat e Lirit?",
+    "answers": [
+      "Farave të Lirit të shtypura u shtohet përzierje hidroalkoolike dhe ngrohen.",
+      "Farat mbulohen dhe lihen me ujë pa i shtypur dhe pa i ngrohur.",
+      "Farave të Lirit të shtypura u shtohet alkool dhe ngrohen.",
+      "Farave të Lirit u shtohet alkool pa i shtypur."
+    ],
+    "correct": 1,
+    "explanation": "Mucilagja ekstraktohet me ujë të ftohtë pa shtypur farat."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-140",
+    "question": "Cila nga drogat e mëposhtme ka efekt laksativ",
+    "answers": [
+      "Fructus Senna",
+      "Herba Hyperici",
+      "Radix Urticae",
+      "Herba Equiseti"
+    ],
+    "correct": 0,
+    "explanation": "Sena është laksative."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-141",
+    "question": "Cila nga drogat e mëposhtme përmban antrakinone:",
+    "answers": [
+      "Folium Betulae",
+      "Folium Rubi idaea",
+      "Rhizoma Rhei",
+      "Herba Hernariae"
+    ],
+    "correct": 2,
+    "explanation": "Rabarbara përmban antrakinone."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-142",
+    "question": "Përbërësi kryesor tek Cortex Cascarae është:",
+    "answers": [
+      "Purpurina",
+      "Alizarina",
+      "Diosmetina",
+      "Barbaloina"
+    ],
+    "correct": 3,
+    "explanation": "Kaskara përmban kaskarozide/barbaloinë."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-143",
+    "question": "Cili nga pohimet e mëposhtme është i saktë: \"Ekstrakti i thatë i Senës standartizohet ndaj sasisë së ……\"",
+    "answers": [
+      "Senozideve B nga 5.5- 8%.",
+      "Senozideve B nga 3.5-5%.",
+      "Senozideve C nga 5.5-8%",
+      "Senozideve C nga 3.5-5%"
+    ],
+    "correct": 1,
+    "explanation": "Ekstrakti standardizohet ndaj senozideve B 3.5–5%."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-144",
+    "question": "Cila nga bimët mjekësore që shërbejnë si burim biologjik të Senës kanë sasi më të lartë të antrakinoneve:",
+    "answers": [
+      "Cassia acutifolia",
+      "Cassia angustifolia",
+      "Cassia anisifolia",
+      "Cassia obovata"
+    ],
+    "correct": 1,
+    "explanation": "Cassia angustifolia ka përmbajtje më të lartë."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-145",
+    "question": "Lëndët e padëshirueshme në Folium Sennae që shkaktojnë efekte anësore janë:",
+    "answers": [
+      "Senozidet D",
+      "Senanigrinat",
+      "Senapikrinat",
+      "Senareinat"
+    ],
+    "correct": 2,
+    "explanation": "Senapikrinat japin kolika."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-146",
+    "question": "Cila nga dozat terapeutike të Fol. Sennae nuk shkaktojnë irritime në zorrë:",
+    "answers": [
+      "2 deri 3 gram",
+      "3 deri 4 gram",
+      "1 deri 2 gram",
+      "2 deri 4 gram"
+    ],
+    "correct": 2,
+    "explanation": "Doza 1–2 g nuk irriton."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-147",
+    "question": "Cili nga pohimet e mëposhtme është i saktë: \"Veprimi i Cortex Frangulae shfaqet …..\":",
+    "answers": [
+      "5 orë pas marrjes së dekoktit të drogës.",
+      "5 orë pas marrjes së infuzit të drogës.",
+      "10 orë pas marrjes së dekoktit të drogës.",
+      "10 orë pas marrjes së infuzit të drogës."
+    ],
+    "correct": 3,
+    "explanation": "Efekti shfaqet rreth 10 orë pas infuzit."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-148",
+    "question": "Cili nga heterozidet e mëposhtme është përbërës i qëndrueshëm në drogën C. Frangulae",
+    "answers": [
+      "Frangulinat",
+      "Glukofrangulinat",
+      "Frangulemodinat",
+      "Aloemodinat"
+    ],
+    "correct": 0,
+    "explanation": "Frangulinat janë heterozidet e qëndrueshme pas vjetërimit."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-149",
+    "question": "Cili nga aglukonet e mëposhtme është përbërësi kryesor i heterozideve në Folium Sennae.",
+    "answers": [
+      "Krizofanol",
+      "Reinë",
+      "Fishion",
+      "Emodina"
+    ],
+    "correct": 1,
+    "explanation": "Reina është aglikoni kryesor i senozideve."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-150",
+    "question": "Cila nga alternativat e mëposhtme mbi grupimin kimik ku bëjnë pjesë drogat laksative stimuluese është e saktë:",
+    "answers": [
+      "Në drogat me vajra yndyrore",
+      "Në drogat me antrakinone",
+      "Në drogat me oligosakaride",
+      "Në drogat me polisakaride"
+    ],
+    "correct": 1,
+    "explanation": "Laksativët stimulues janë drogat me antrakinone."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-151",
+    "question": "Cila nga drogat bimore të mëposhtme ka efekt purgativ",
+    "answers": [
+      "Semen Amygdali",
+      "Semen Ricini",
+      "Semen Strychni",
+      "Semen Sinapis"
+    ],
+    "correct": 1,
+    "explanation": "Farat e ricinit japin vaj purgativ."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-152",
+    "question": "Cila nga bimët mjekësore të mëposhtme bën pjesë në grupin e laksativëve masëformuese",
+    "answers": [
+      "Aloe vera",
+      "Amygdalum amara",
+      "Linum usitatissimum",
+      "Trifolium pretense"
+    ],
+    "correct": 2,
+    "explanation": "Fara e lirit është laksativ masëformues."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-153",
+    "question": "Cila nga alternativat e mëposhtme mbi mekanizmin e veprimit të farave të ricinit është e saktë:",
+    "answers": [
+      "Veprimi purgativ i vajit i kushtohet acidit të lirë ricinoleik dhe stereoizomerit të tij të cilët lirohen me hidrolizë në duoden.",
+      "Veprimi purgativ i vajit i kushtohet acidit të lirë ricinoleik dhe stereoizomerit të tij të cilët lirohen me hidrolizë në zorrë.",
+      "Veprimi purgativ i vajit i kushtohet acidit të lirë stearik dhe stereoizomerit të tij të cilët lirohen me hidrolizë në duoden.",
+      "Veprimi purgativ i vajit i kushtohet acidit të lirë stearik dhe stereoizomerit të tij të cilët lirohen me hidrolizë në zorrë."
+    ],
+    "correct": 0,
+    "explanation": "Lipaza në duoden çliron acidin ricinoleik."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-154",
+    "question": "Cila nga alternativat e mëposhtme mbi dozat dhe kohën e shfaqjes së veprimit purgativ të farave të ricinit është e saktë:",
+    "answers": [
+      "Efekti purgativ shfaqet brenda 2-4 orësh nga koha e marrjes së 5-10 gr vaji",
+      "Efekti purgativ shfaqet brenda 4-6 orësh nga koha e marrjes së 5-10 gr vaji.",
+      "Efekti purgativ shfaqet brenda 4-6 orësh nga koha e marrjes së 15-30 gr vaji",
+      "Efekti purgativ shfaqet brenda 2-4 orësh nga koha e marrjes së 15-30 gr vaji."
+    ],
+    "correct": 2,
+    "explanation": "15–30 g vaj japin efekt pas 4–6 orësh."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-155",
+    "question": "Cila nga drogat e mëposhtme përdoret si mjet spazmolitik në mahisjet gastrike dhe gjëndje dispeptike:",
+    "answers": [
+      "Flores Arnicae",
+      "Flores Chamomillae",
+      "Folium Betulae",
+      "Folium Urticae"
+    ],
+    "correct": 1,
+    "explanation": "Kamomili është spazmolitik gastrik."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-156",
+    "question": "Cili nga grupet kimike të mëposhtme është bartës i efekteve spazmolitike të Flores Chamomillae:",
+    "answers": [
+      "Fenolet dhe iridoidet",
+      "Flavonoidet dhe tioglikozidet",
+      "Flavonoidet dhe kumarinat",
+      "Kumarinat dhe floroglucidet."
+    ],
+    "correct": 2,
+    "explanation": "Flavonoidet (apigenina) dhe kumarinat japin efekt spazmolitik."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-157",
+    "question": "Një nga efektet anësore që vërehen nga përdorimi i tepërt i drogave me efekt laksativ është:",
+    "answers": [
+      "Hiperkalemia",
+      "Hipokalemia",
+      "Hiponatremia",
+      "Hiperkolesterolemia"
+    ],
+    "correct": 1,
+    "explanation": "Laksativët shkaktojnë hipokaliemi."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-158",
+    "question": "Hipokalemia është më e theksuar nëse drogat laksative merren njëkohësisht me:",
+    "answers": [
+      "Droga me glikozide kardiake",
+      "Droga me vajra esencialë",
+      "Droga me fitoncide",
+      "Droga me iridoide"
+    ],
+    "correct": 0,
+    "explanation": "Hipokaliemia rrit toksicitetin e glikozideve kardiake."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-159",
+    "question": "Cili nga pohimet e mëposhtme është i saktë: \"Drogat me antrakinone nuk këshillohen në periudhën e shtatzanisë pasi……\"",
+    "answers": [
+      "Shkaktojnë marrje mendsh.",
+      "Shkaktojnë dhëmbje koke.",
+      "Shkaktojnë hiperemi në bark.",
+      "Shkaktojnë rritje të presionit."
+    ],
+    "correct": 2,
+    "explanation": "Hiperemia pelvike mund të nxisë kontraksione."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-160",
+    "question": "Cila nga drogat e mëposhtme bën pjesë në klizmat.",
+    "answers": [
+      "Folium Malvae",
+      "Folium Myrtilli",
+      "Herba Equiseti",
+      "Herba Rutae"
+    ],
+    "correct": 0,
+    "explanation": "Mëllaga përdoret në klizma emoliente."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-161",
+    "question": "Cila nga drogat e mëposhtme ka efekt emolient në traktin gastrointestinal:",
+    "answers": [
+      "Folium Hyosciami",
+      "Flores Lavandula",
+      "Herba Centauri",
+      "Folium Althaea"
+    ],
+    "correct": 3,
+    "explanation": "Rrënja e mëllagës së bardhë është emoliente."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-162",
+    "question": "Cila nga drogat e mëposhtme me flavonoide bën pjesë në specie laksative:",
+    "answers": [
+      "Herba Polygoni avicularis",
+      "Herba Leonuri",
+      "Flores Helychrisi",
+      "Flores Sambuci"
+    ],
+    "correct": 3,
+    "explanation": "Lulet e shtogut hyjnë në speciet laksative."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-163",
+    "question": "Cila nga alternativat e mëposhtme mbi mekanizmat e veprimit të drogave me antrakinone nuk është e saktë:",
+    "answers": [
+      "Ndërpresin përthithjen e ujit ndërmjet mureve të zorrës së trashë",
+      "Rrisin peristaltikën e zorrës.",
+      "Rrisin funksionin sekretor të mukozës së zorrës.",
+      "Rrisin përthithjen e ujit ndërmjet mureve të zorrës së trashë."
+    ],
+    "correct": 3,
+    "explanation": "Antrakinonet pakësojnë, nuk rrisin, përthithjen e ujit."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-164",
+    "question": "Cila nga bimët mjekësore të mëposhtme përmban tanine të kondensuara",
+    "answers": [
+      "Hamamelis virginiana",
+      "Krameria triandra",
+      "Centaurea cyanus",
+      "Rubus ulmifolius"
+    ],
+    "correct": 3,
+    "explanation": "Rubus ka tanine të kondensuara."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-165",
+    "question": "Cila nga bimët mjekësore të mëposhtme përmban tanine të hidrolizueshme",
+    "answers": [
+      "Vaccinium myrtillis",
+      "Hamamelis virginiana",
+      "Urtica dioica",
+      "Verbena officinalis"
+    ],
+    "correct": 1,
+    "explanation": "Hamamelis ka tanine të hidrolizueshme."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-166",
+    "question": "Cila nga drogat bimore të mëposhtme ka efekt adstrigjent në sajë të përmbajtjes së lartë të tanineve.",
+    "answers": [
+      "Cortex Ulmi",
+      "Cortex Fraxini",
+      "Cortex Viburni",
+      "Cortex Cinnamomi"
+    ],
+    "correct": 1,
+    "explanation": "Lëvorja e frashërit është adstringjente."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-167",
+    "question": "Është i saktë përkufizimi që: \"Tanine apo lëndë taninike quhet…\"",
+    "answers": [
+      "Përzierja e fenoleve të azotuara helmuese.",
+      "Përzierja e polifenoleve të azotuara jo helmuese.",
+      "Përzierja e polifenoleve të paazotuara jo helmuese.",
+      "Përzierja e polifenoleve të paazotuara helmuese."
+    ],
+    "correct": 2,
+    "explanation": "Taninet janë polifenole të paazotuara jo helmuese."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-168",
+    "question": "Veprimi farmakologjik adstrigjent i drogave me tanine bazohet në vetinë e tyre që:",
+    "answers": [
+      "Të lidhen me proteinat duke formuar komponime të ndjeshme ndaj enzimave proteolitike",
+      "Të lidhen me proteinat duke formuar me to komponime rezistente ndaj enzimave proteolitike",
+      "Të lidhen me polisakaridet duke formuar komponime të qëndrueshme",
+      "Të lidhen me polisakaridet duke formuar komponime të paqëndrueshme."
+    ],
+    "correct": 1,
+    "explanation": "Taninet formojnë komplekse proteinike rezistente ndaj proteazave."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-169",
+    "question": "Cila nga alternativat e mëposhtme mbi mënyrën e përgatitjes së përgatesave me tanine, me qëllim ekstraktimin e plotë të tyre nga drogat dhe shmangien e efekteve të dëmshme të tyre, është e saktë:",
+    "answers": [
+      "Dekoktet e rrënjeve dhe lëvoreve nuk duhet të valojnë më shumë se 5 minuta.",
+      "Dekoktet e rrënjeve dhe lëvoreve nuk duhet të valojnë më shumë se 10 minuta.",
+      "Dekoktet e rrënjeve dhe lëvoreve nuk duhet të valojnë më shumë se 15 minuta.",
+      "Dekoktet e rrënjeve dhe lëvoreve nuk duhet të valojnë më shumë se 20 minuta."
+    ],
+    "correct": 0,
+    "explanation": "Zierja e gjatë i prish; deri 5 minuta."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-170",
+    "question": "Duke u bazuar në qëndrueshmërinë kimike të tanineve, cila nga alternativat e mëposhtme mbi mënyrën e përdorimit të tanineve (për përdorim të brendshëm) nuk është e saktë:",
+    "answers": [
+      "Përdorimi i tanineve të bashkuara me albumin.",
+      "Përdorimi i ekstrakteve bimore të disa bimëve me tanine.",
+      "Përdorimi i ekstrakteve me droga me tanine katetinike.",
+      "Përdorimi i tanineve të lira."
+    ],
+    "correct": 3,
+    "explanation": "Taninet e lira irritojnë mukozën."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-171",
+    "question": "Taninet nuk përdoren në mjekimin e djegieve në sipërfaqe të mëdha sepse:",
+    "answers": [
+      "Përthithen dhe dëmtojnë veshkat.",
+      "Përthithen dhe dëmtojnë mëlçinë.",
+      "Nuk arrijnë të formojnë membranën mbrojtëse proteinotaninore.",
+      "Nuk arrijnë të fundërrojnë lëndët helmuese që rrjedhin nga proteinat e djegura."
+    ],
+    "correct": 1,
+    "explanation": "Taninet e përthithura dëmtojnë mëlçinë."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-172",
+    "question": "Cila nga alternativat e mëposhtme mbi disa veti fiziko-kimike të tanineve nuk është e saktë:",
+    "answers": [
+      "Treten pak ose aspak në tretësa organik.",
+      "Kanë veti që të aglutinojnë eritrocitet.",
+      "Ato polimerizohen dhe oksidohen në flobafene.",
+      "Me proteinat formojnë komponime që treten me lehtësi."
+    ],
+    "correct": 3,
+    "explanation": "Komponimet me proteina janë të patretshme."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-173",
+    "question": "Cila nga alternativat e mëposhtme është e sakta mbi mënyrën e përftimit të acidit tanik:",
+    "answers": [
+      "Përftohet nga ekstraktimi me ujë të ngopur me eter i Gallae Turcicae të fermentuara.",
+      "Përftohet nga ekstraktimi me ujë i Gallae Turcicae.",
+      "Përftohet nga ekstraktimi me eter i Folium Hamamelidis.",
+      "Përftohet nga ekstraktimi me ujë të ngopur me eter i Folium Hamamelidis."
+    ],
+    "correct": 0,
+    "explanation": "Acidi tanik përftohet me ekstraktim me ujë të ngopur me eter."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-174",
+    "question": "Cila nga alternativat e mëposhtme mbi përdorimet e acidit tanik nuk është e saktë:",
+    "answers": [
+      "Përdoret si antidiarroik.",
+      "Përdoret si antidot në helmimet me alkaloide.",
+      "Përdoret në mjekimin e scabies.",
+      "Në mjekimin e dermatozave."
+    ],
+    "correct": 2,
+    "explanation": "Acidi tanik nuk përdoret kundër zgjebes."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-175",
+    "question": "Cilat nga drogat e mëposhtme përdoret në mjekimin e dispepsive dhe katareve të zorrëve:",
+    "answers": [
+      "Folium et pericarpium Juglandis.",
+      "Flores Rosae",
+      "Folium Crataegus",
+      "Folium Hamamelidis"
+    ],
+    "correct": 0,
+    "explanation": "Arra përdoret në dispepsi dhe katare intestinale."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-176",
+    "question": "Cila nga drogat e mëposhtme këshillohet të përdoret si antiseptik intestinal veçanërisht në gastroenteritet tek fëmijët:",
+    "answers": [
+      "Herba Centaurea",
+      "Fructus Myrtilli",
+      "Fructus Cynosbati",
+      "Herba Millefolium"
+    ],
+    "correct": 1,
+    "explanation": "Boronica është antiseptike intestinale, e përshtatshme për fëmijët."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-177",
+    "question": "Cili nga grupet kimike të mëposhtme nuk ndodhet tek Fructus Myrtilli:",
+    "answers": [
+      "Tanine të kondensuara",
+      "Pigmente antocianike",
+      "Vitaminë C",
+      "Acide yndyrore"
+    ],
+    "correct": 3,
+    "explanation": "Acidet yndyrore nuk janë përbërës karakteristikë të frutit."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-178",
+    "question": "Cila nga alternativat e mëposhtme, mbi formën farmaceutike me veprim bakteriostatik më të fuqishëm të fruteve të boronicës, është e saktë:",
+    "answers": [
+      "Veprim më të fuqishëm kanë ekstraktet hidroalkoolike.",
+      "Veprim më të fuqishëm kanë ekstraktet ujore.",
+      "Veprim më të fuqishëm kanë ekstraktet eterike.",
+      "Veprim më të fuqishëm ka infuzi i drogës."
+    ],
+    "correct": 0,
+    "explanation": "Ekstraktet hidroalkoolike kanë veprim më të fuqishëm."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-179",
+    "question": "Përdorimi i ekstrakteve të Boronicës në retinopatitë diabetike i dedikohet përbërësve të drogës që hyjnë në grupin kimik të:",
+    "answers": [
+      "Floroglucinave",
+      "Antrakinoneve",
+      "Antocianidinave",
+      "Esencave"
+    ],
+    "correct": 2,
+    "explanation": "Antocianidinat përmirësojnë mikroqarkullimin retinal."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-180",
+    "question": "Cila nga drogat e mëposhtme ka efekt karminativ",
+    "answers": [
+      "Cortex Frangulae",
+      "Folium Menthae",
+      "Fructus Silybi mariani",
+      "Herba Centauri"
+    ],
+    "correct": 1,
+    "explanation": "Menta është karminative."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-181",
+    "question": "Në cilin grup kimik hyjnë përbërësit kryesor kimik të Fr. Foeniculi",
+    "answers": [
+      "Esencave me derivate terpenike",
+      "Esencave me derivate të izoalilbenzolit",
+      "Fenoleve te thjeshta",
+      "Furano dhe piranokumarinave"
+    ],
+    "correct": 1,
+    "explanation": "Anetoli i kopracit është derivat i alilbenzenit; ndër opsionet, grupi i izoalilbenzolit."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-182",
+    "question": "Cila nga drogat e mëposhtme këshillohet të përdoret si mjet spazmolitik në mahisjet gastrike, në ngërçe të traktit gastrointestinal, kryesisht tek fëmijët.",
+    "answers": [
+      "Fructus Foeniculi",
+      "Fructus Cynosbati",
+      "Herba Melissae",
+      "Herba Satureja"
+    ],
+    "correct": 0,
+    "explanation": "Kopra përdoret në ngërçet e fëmijëve."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-183",
+    "question": "Është i saktë pohimi: \" Përdoret në formë të kapsulave me veshje enterike për sindromën e zorrës së irrituar ........\"",
+    "answers": [
+      "Esenca e anasonit",
+      "Esenca e dafinës",
+      "Esenca e mentës",
+      "Esenca e rigonit"
+    ],
+    "correct": 2,
+    "explanation": "Esenca e mentës në kapsula enterike përdoret në sindromën e zorrës së irrituar."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-184",
+    "question": "Cila nga drogat bimore të mëposhtme ka efekt diuretik:",
+    "answers": [
+      "Folium Betulae",
+      "Folium Laësoniae",
+      "Folium Oleandri",
+      "Folium Stramoni"
+    ],
+    "correct": 0,
+    "explanation": "Gjethet e mështeknës janë diuretike."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-185",
+    "question": "Cila nga drogat bimore të mëposhtme është pjesë përbërëse e specieve diuretike dekloruruese.",
+    "answers": [
+      "Herba Helichrysi",
+      "Herba Equiseti",
+      "Herba Urticae",
+      "Herba Melissae"
+    ],
+    "correct": 1,
+    "explanation": "Fieri i egër (Equisetum) hyn në speciet diuretike."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-186",
+    "question": "Efekti diuretik i disa drogave bimore mjekësore i dedikohet pranisë në to të:",
+    "answers": [
+      "Floroglucinave të përbëra",
+      "Saponinave triterpenike",
+      "Furano dhe piranokumarinave",
+      "Acideve terpenike"
+    ],
+    "correct": 1,
+    "explanation": "Saponinat triterpenike japin efekt diuretik."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-187",
+    "question": "Efekti diuretik i një droge bimore mjekësore fuqizohet nga prania në të njëkohësisht e përbërësve kimik që i përkasin grupimeve:",
+    "answers": [
+      "Tanine dhe flavonoide",
+      "Fenole dhe alkaloide",
+      "Flavonoide dhe saponina",
+      "Flavonoide dhe antrakinone"
+    ],
+    "correct": 2,
+    "explanation": "Flavonoidet me saponinat japin sinergji diuretike."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-188",
+    "question": "Në cilin grup të përbërësve bën pjesë arbutina",
+    "answers": [
+      "Glikozide flavonoike",
+      "Glikozide fenolike",
+      "Glikozideve furanokumarinike",
+      "Glikozideve floroglucinike"
+    ],
+    "correct": 1,
+    "explanation": "Arbutina është glikozid fenolik."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-189",
+    "question": "Cili nga përbërësit kimik bimor të mëposhtëm, me efekt diuretik, bën pjesë në grupin e kumarinave:",
+    "answers": [
+      "Escina",
+      "Eskulina",
+      "Fraksina",
+      "Cinarina"
+    ],
+    "correct": 1,
+    "explanation": "Eskulina është kumarinë."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-190",
+    "question": "Folium Uvae ursi, që të ketë efekt antiseptik në rrugët urinare, duhet të përmbajë derivate hidrokinonike të llogaritura si arbutinë së paku në sasinë:",
+    "answers": [
+      "6%",
+      "8%",
+      "12%",
+      "10%"
+    ],
+    "correct": 0,
+    "explanation": "Farmakopeja kërkon të paktën 6% arbutinë."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-191",
+    "question": "Cili nga pohimet është plotësisht i saktë \"Arbutina ushtron efekt urologjik (bakteriostatik) pas\"",
+    "answers": [
+      "Zbërthehet në hidrokinon në prani të enzimës beta-glukozidazë.",
+      "Zbërthehet në metilhidrokinon në prani të enzimës beta-glukozidazë.",
+      "Eleminohet nëpërmjet veshkave në formën e saj të plotë.",
+      "Eleminohet nëpërmjet veshkave si hidrokinon i zbërthyer nga mirozinaza."
+    ],
+    "correct": 0,
+    "explanation": "Arbutina hidrolizohet në hidrokinon nga β-glukozidaza."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-192",
+    "question": "Gjatë marrjes për një kohë të gjatë të Uvae ursit mund të vërehen të vjella nga prania në të e përbërësve:",
+    "answers": [
+      "Fenolik",
+      "Flavonoidik",
+      "Taninik",
+      "Antocianidik"
+    ],
+    "correct": 2,
+    "explanation": "Taninet e drogës irritojnë stomakun."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-193",
+    "question": "Cila nga bimët mjekësore të mëposhtme, me efekt diuretik, irriton indin e veshkës:",
+    "answers": [
+      "Galium odoratum",
+      "Juniperis communis",
+      "Betula verrucosa",
+      "Ononis spinosa"
+    ],
+    "correct": 1,
+    "explanation": "Dëllinja irriton parenkimën renale."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-194",
+    "question": "Cila nga drogat bimore të mëposhtme, ka përbërës aktive me efekt antitumoral të vërtetuar.",
+    "answers": [
+      "Herba Vinca minor",
+      "Herba Vinca rosea",
+      "Herba Parietaria",
+      "Herba Chelidoni major"
+    ],
+    "correct": 1,
+    "explanation": "Catharanthus roseus (Vinca rosea) jep vinblastinën."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-195",
+    "question": "Cila nga bimët mjekësore të mëposhtme bën pjesë në fitopreparatet me efekt ndihmës në terapinë antitumorale:",
+    "answers": [
+      "Rauëolfia serpentina",
+      "Veratrum album",
+      "Glycerrhiza glabra",
+      "Viscum albi"
+    ],
+    "correct": 3,
+    "explanation": "Viscum album përdoret si ndihmës antitumoral."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-196",
+    "question": "Cili nga principet aktive antitumorale vepron duke inhibuar topoizomerazën I që merr pjesë në replikimin e AND.",
+    "answers": [
+      "Kamptotekina",
+      "Podofilotoksina",
+      "Ajmalina",
+      "Vinblastina"
+    ],
+    "correct": 0,
+    "explanation": "Kamptotekina frenon topoizomerazën I."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-197",
+    "question": "Cili nga pohimet e mëposhtme është i saktë në lidhje me mekanizmin e veprimit të taksolit:",
+    "answers": [
+      "Frenon mitozën pasi inhibon polimerizimin e mikrotubulave.",
+      "Frenon mitozën pasi promovon polimerizimin e mikrotubulave.",
+      "Frenon mitozën pasi inhibon enzimën topoizomerazë.",
+      "Frenon mitozën pasi promovon veprimin e topoizomerazës."
+    ],
+    "correct": 1,
+    "explanation": "Taksoli stabilizon dhe nxit polimerizimin e mikrotubulave."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-198",
+    "question": "Cili nga antitumoralët e mëposhtëm është derivat gjysëmsintetik i kamptotekinës:",
+    "answers": [
+      "Topotecina",
+      "Etoposidi",
+      "Topotekani",
+      "Teniposidi"
+    ],
+    "correct": 2,
+    "explanation": "Topotekani është derivat gjysmësintetik i kamptotekinës."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-199",
+    "question": "Taxanet, në sajë të natyrës kimike të tyre, bëjnë pjesë në grupin kimik të derivateve të cilit lloj ndër alternativat e mëposhtme:",
+    "answers": [
+      "Derivateve iridoidik",
+      "Derivateve diterpenoidik",
+      "Derivateve indolik",
+      "Derivateve seskuiterpenik"
+    ],
+    "correct": 1,
+    "explanation": "Taksanet janë diterpenoide."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-200",
+    "question": "Cili nga pohimet e mëposhtme mbi përdorimin klinik të kamptotekinës është i saktë:",
+    "answers": [
+      "Kamptotekina përdoret në trajtimin e kancerit të gjirit.",
+      "Kamptotekina përdoret në mjekimin e linfomave.",
+      "Kamptotekina nuk përdoret për shkak të toksicitetit të lartë.",
+      "Kamptotekina nuk përdoret për shkak të vartësisë që krijon."
+    ],
+    "correct": 2,
+    "explanation": "Kamptotekina nuk u përdor për toksicitet të lartë."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-201",
+    "question": "Cili nga alkaloidet e mëposhtme, përbërës në Herba Catharanthi, është bisindolik",
+    "answers": [
+      "Vinkamina",
+      "Vinblastina",
+      "Katharantina",
+      "Vindolina"
+    ],
+    "correct": 1,
+    "explanation": "Vinblastina është alkaloid bisindolik."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-202",
+    "question": "Cili nga efektet anësore të mëposhtme, ndodh më shpesh, gjatë mjekimit me taksol.",
+    "answers": [
+      "Neurotoksiciteti periferik",
+      "Trombocitopenia",
+      "Mielosupresimi",
+      "Diarrea"
+    ],
+    "correct": 0,
+    "explanation": "Taksoli jep neurotoksicitet periferik."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-203",
+    "question": "Cili nga pohimet është i saktë: \"Podofilin quhet…..\"",
+    "answers": [
+      "Rrëshira që nxirret nga ekstraktimi me alkool i Rhizoma Podophylli",
+      "Goma që nxirret nga ekstraktimi me alkool i Rhizoma Podophylli",
+      "Rrëshira që nxirret nga ekstraktimi me alkool i Rhizoma Filicis.",
+      "Rrëshira që nxirret nga ekstraktimi me kloroform i Rhizoma Filicis."
+    ],
+    "correct": 0,
+    "explanation": "Podofilina është rrëshirë alkoolike e rizomës."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-204",
+    "question": "Podofilina është drogë zyrtare dhe standardizohet në Farmakope kundrejt grupit kimik të:",
+    "answers": [
+      "Fenoleve",
+      "Furanokumarinave",
+      "Lignaneve",
+      "Flavolignaneve"
+    ],
+    "correct": 2,
+    "explanation": "Standardizimi bëhet ndaj lignaneve."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-205",
+    "question": "Cili nga përbërësit e mëposhtëm nuk ndodhet në Resina Podophylli :",
+    "answers": [
+      "Podofilotoksina",
+      "alfa-peltatina",
+      "beta-peltatina",
+      "beta-peltatin glukozidi"
+    ],
+    "correct": 3,
+    "explanation": "Beta-peltatin glukozidi nuk përmbahet në rrëshirë."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-206",
+    "question": "Cili nga përbërësit kimik të Podophyllium-it ka veprim purgativ më të fuqishëm:",
+    "answers": [
+      "beta-peltatina",
+      "Podofilotoksina",
+      "alfa-peltatina",
+      "gama-peltatina"
+    ],
+    "correct": 2,
+    "explanation": "Alfa-peltatina ka efekt purgativ më të fuqishëm."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-207",
+    "question": "Podofilina ushtron veprim purgativ në intervalin e dozave:",
+    "answers": [
+      "nga 1-5 mg",
+      "nga 5-10 mg",
+      "nga 10-50 mg",
+      "nga 50-100 mg"
+    ],
+    "correct": 2,
+    "explanation": "Doza purgative është 10–50 mg."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-208",
+    "question": "Mekanizmi i veprimi citostatik të Resina Podophyllium-it është i ngjashëm me mekanizmin e veprimit të njërës nga drogat:",
+    "answers": [
+      "Origanum vulgarea",
+      "Vinca rosea",
+      "Oenothera bienis",
+      "Colchicum autumnale"
+    ],
+    "correct": 1,
+    "explanation": "Si vinka, podofilina ndërhyn në mikrotubula."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-209",
+    "question": "Në cilën nga format farmaceutike të poshtshënuara përdoret Podofilina, në mjekimin e epiteliomave:",
+    "answers": [
+      "Tinkturë",
+      "Macerat",
+      "Pomadë",
+      "Krem"
+    ],
+    "correct": 2,
+    "explanation": "Në epiteliomat përdoret si pomadë."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-210",
+    "question": "Cili nga pohimet e mëposhtme mbi mekanizmin e veprimit të barnave, derivatë gjysëmsintetikë të podofilinës, është i sakti:",
+    "answers": [
+      "Inhibojnë enzimën Topoizomerazë II.",
+      "Nxisin veprimin e enzimës Topoizomerazë II.",
+      "Frenojnë formimin e mikrotubuleve.",
+      "Shtojnë polimerizimin e mikrotubuleve."
+    ],
+    "correct": 0,
+    "explanation": "Etopozidi dhe teniposidi frenojnë topoizomerazën II."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-211",
+    "question": "Cili nga përbërësit e mëposhtëm është derivat gjysmësintetik i podofilinës:",
+    "answers": [
+      "Topotekani",
+      "Taxotere",
+      "Irinotekani",
+      "Teniposidi"
+    ],
+    "correct": 3,
+    "explanation": "Teniposidi është derivat i podofilotoksinës."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-212",
+    "question": "Cila nga alternativat mbi përdorimet mjekësore të Resina Podofilium-it është e gabuar.",
+    "answers": [
+      "Bakteriostatike",
+      "Antimikotike",
+      "Diuretike",
+      "Kolagoge"
+    ],
+    "correct": 3,
+    "explanation": "Podofilina nuk është kolagoge."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-213",
+    "question": "Cila nga alternativat e mëposhtme është derivat gjysëmsintetik i vinblastinës:",
+    "answers": [
+      "Vinkamina",
+      "Vinkamidi",
+      "Vinkristina",
+      "Vinorelbina"
+    ],
+    "correct": 3,
+    "explanation": "Vinorelbina është derivat gjysmësintetik."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-214",
+    "question": "Cila nga alternativat e mëposhtme mbi përdorimin klinik të Vindesinës nuk është e saktë:",
+    "answers": [
+      "Epitelioma",
+      "Kancer i gjirit",
+      "Leuçemi limfoidike",
+      "Kancer i ovareve"
+    ],
+    "correct": 0,
+    "explanation": "Vindesina nuk përdoret në epitelioma."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-215",
+    "question": "Cili nga efektet anësore të mëposhtme mund të shfaqet gjatë mjekimit me topotekan:",
+    "answers": [
+      "Çrregullime të shikimit",
+      "Çrregullime të dëgjimit",
+      "Apne",
+      "Anemi"
+    ],
+    "correct": 3,
+    "explanation": "Topotekani jep mielosupresion me anemi."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-216",
+    "question": "Cila nga alternativat e mëposhtme, sipas ndërtimit kimik të saj, është alkaloid monomer indolik:",
+    "answers": [
+      "Hederagenina",
+      "Katarantina",
+      "Vinkristina",
+      "Hidrastina"
+    ],
+    "correct": 1,
+    "explanation": "Katarantina është alkaloid monomer indolik."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-217",
+    "question": "Vinkaleukoblastina formohet nga bashkimi midis :",
+    "answers": [
+      "Katarantinës dhe ajmalinës",
+      "Serpentinës dhe ajmalinës",
+      "Vindolinës dhe Katarantinës",
+      "Ajmalicinës dhe vindolinës"
+    ],
+    "correct": 2,
+    "explanation": "Vinblastina formohet nga vindolina dhe katarantina."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-218",
+    "question": "Pararendës në rrugën biogjenetike të alkaloideve tek Vinca rosea është:",
+    "answers": [
+      "Triptofani",
+      "Ornitina",
+      "Tiramina",
+      "Tirozina"
+    ],
+    "correct": 0,
+    "explanation": "Alkaloidet indolike rrjedhin nga triptofani."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-219",
+    "question": "Cila nga alternativat e mëposhtme është e sakta: \"Në rrugën biogjenetike të vindolinës merr pjesë \":",
+    "answers": [
+      "Komponimi terpenik i tipit të ibogës",
+      "Komponimi terpenik i tipit farnezen",
+      "Komponimi terpenik i tipit korinante",
+      "Komponimi terpenik i tipit aspidospermë"
+    ],
+    "correct": 3,
+    "explanation": "Vindolina ka skelet të tipit aspidospermë."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-220",
+    "question": "Gjatë marrjes së cilit nga antitumoralët e mëposhtëm mund të shkaktohet sindromë hiponatremike:",
+    "answers": [
+      "Vinkristinë",
+      "Vinblastinë",
+      "Taxol",
+      "Tenopocid"
+    ],
+    "correct": 0,
+    "explanation": "Vinkristina shkakton sekretim të papërshtatshëm të ADH."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-221",
+    "question": "Cili nga përbërësit kimik të mëposhtëm ndodhet në lëvoren e Taxus brevifolia:",
+    "answers": [
+      "10-hidroksikamptotekina",
+      "10-deacetilbakatina",
+      "Ajmalicina",
+      "Elipticina"
+    ],
+    "correct": 1,
+    "explanation": "10-deacetilbakatina III gjendet te tisi."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-222",
+    "question": "Cila nga kërpudhat e mëposhtme zotëron rrugën biogjenetike të formimit të Taxol-it:",
+    "answers": [
+      "Aspergillus nomius",
+      "Aspergillus flavus",
+      "Taxomyces cerevicae",
+      "Taxomyces andreana"
+    ],
+    "correct": 3,
+    "explanation": "Taxomyces andreanae prodhon taksol."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-223",
+    "question": "Cili nga efektet anësore që mund të shfaqen gjatë marrjes së taxol-it nuk është i vërtetë:",
+    "answers": [
+      "Neurotoksiciteti periferik",
+      "Reaksione alergjike",
+      "Dobësim të shikimit",
+      "Kardiotoksicitet"
+    ],
+    "correct": 2,
+    "explanation": "Taksoli nuk jep dobësim të shikimit si efekt tipik."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-224",
+    "question": "Dhjetë-deacetilbakatina III ndodhet në sasi më të madhe në:",
+    "answers": [
+      "Lëvoren e Taxus baccata",
+      "Gjethet e Taxus baccata",
+      "Majat e lulëzuara të Taxus baccata",
+      "Gjethet e Taxus brevifolia"
+    ],
+    "correct": 1,
+    "explanation": "Gjethet e Taxus baccata janë burimi kryesor."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-225",
+    "question": "Cili nga përbërësit e mëposhtëm është alkaloid me efekt antitumoral.",
+    "answers": [
+      "Fizostigmina",
+      "Serpentina",
+      "Viteksina",
+      "Kamptotekina"
+    ],
+    "correct": 3,
+    "explanation": "Kamptotekina është alkaloid antitumoral."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-226",
+    "question": "Cila nga alternativat e mëposhtme, mbi arsyet e mospërdorimit klinik të kamptotekinës, nuk është e saktë:",
+    "answers": [
+      "Biodisponibilitet i kufizuar.",
+      "Toksicitet i lartë.",
+      "Shpërndarje e ngadaltë",
+      "Përthithje e shpejtë"
+    ],
+    "correct": 3,
+    "explanation": "Përthithja e shpejtë nuk është arsye mospërdorimi."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-227",
+    "question": "Cila nga alternativat e mëposhtme mbi përdorimin klinik të Topotekanit nuk është e vërtetë:",
+    "answers": [
+      "Në tumoret e mushkërisë",
+      "Në tumoret e ovareve",
+      "Në tumoret e kockave",
+      "Në leuçemi"
+    ],
+    "correct": 2,
+    "explanation": "Topotekani nuk përdoret në tumoret e kockave."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-228",
+    "question": "Cila nga alternativat e mëposhtme është përbërësi me efekt citotoksik të mundshëm, në farat e Oenothera biennis:",
+    "answers": [
+      "Acidi linoleik",
+      "Acidi hidnokarpik",
+      "Acidi bosvelik",
+      "Acidi shikimik"
+    ],
+    "correct": 0,
+    "explanation": "Vaji i Oenotherës ka acide linoleike/γ-linolenik."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-229",
+    "question": "Cila nga alternativat e mëposhtme mbi përdorimet terapeutike, si mjet ndihmës, të vajit të Oenotherës është e pa saktë:",
+    "answers": [
+      "Egzema atopike",
+      "Sindromë premestruale",
+      "Patologji të koronareve",
+      "Çrregullime të shikimit"
+    ],
+    "correct": 3,
+    "explanation": "Nuk përdoret për çrregullimet e shikimit."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-230",
+    "question": "Cili nga grupet kimike të mëposhtme, përbërës në bimët mjekësore, ka efekt antioksidues të vërtetuar.",
+    "answers": [
+      "Antranolet",
+      "Antocianidinat",
+      "Furanokumarinat",
+      "Saponinat"
+    ],
+    "correct": 1,
+    "explanation": "Antocianidinat janë antioksiduese."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-231",
+    "question": "Cila nga drogat bimore të mëposhtme bën pjesë në një fitopreparat me efekt antitumoral:",
+    "answers": [
+      "Radix Ginseng",
+      "Folium Juglandis",
+      "Radix Saponariae",
+      "Folium Tussilago"
+    ],
+    "correct": 0,
+    "explanation": "Xhensengu hyn në fitopreparatet ndihmëse."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-232",
+    "question": "Cila nga alternativat e mëposhtme mbi mekanizmin e veprimit, si ndihmës antitumoral, të ekstraktit të Viscum albi është e sakta:",
+    "answers": [
+      "Rrit proliferimin e mikrotubuleve.",
+      "Shton proliferimin e Limfociteve T.",
+      "Inhibon enzimën Topoizomerazë.",
+      "Inhibon depolimerizimin e mikrotubuleve."
+    ],
+    "correct": 1,
+    "explanation": "Lektinat e viskumit nxisin limfocitet T."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-233",
+    "question": "Cili nga përbërësit kimik të Viscum albi ka efekt citotoksik më të lartë:",
+    "answers": [
+      "Acidet yndyrore",
+      "Flavonoidet",
+      "Terpenoidet",
+      "Alkaloidet"
+    ],
+    "correct": 1,
+    "explanation": "Lektinat janë citotoksike; ndër opsionet, përbërësit proteinikë/flavonoidikë — flavonoidet janë grupi i treguar."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-234",
+    "question": "Cili nga organet bimore të Viscum albi nuk përdoret për përgatitjen e ekstraktit të bimës:",
+    "answers": [
+      "Gjethet",
+      "Rrënja",
+      "Degët",
+      "Frutat"
+    ],
+    "correct": 1,
+    "explanation": "Rrënja nuk përdoret."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-235",
+    "question": "Cili nga përbërësit kimik të mëposhtëm është i duhuri në plotësimin e pohimit: \"Efekti antimitotik i kolkicinës i kushtohet pranisë së\"",
+    "answers": [
+      "Benzocikloheptanit",
+      "Benzociklopentanit",
+      "Tropolonit",
+      "Tropinonit"
+    ],
+    "correct": 2,
+    "explanation": "Unaza tropolonike jep efektin antimitotik."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-236",
+    "question": "Cili nga alkaloidet e mëposhtme të xhërrokullit është më pak helmues:",
+    "answers": [
+      "Kolkicina",
+      "Demekolcina",
+      "Kolkikoina",
+      "Kolkikoina B"
+    ],
+    "correct": 1,
+    "explanation": "Demekolcina është më pak toksike."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-237",
+    "question": "Cila nga alternativat e mëposhtme, mbi grupin kimik ku bën pjesë kolkicina, është e sakta:",
+    "answers": [
+      "Alkaloidet terpenike",
+      "Alkaloidet steroidike",
+      "Protoalkaloidet",
+      "Alkaloidet indolike"
+    ],
+    "correct": 2,
+    "explanation": "Kolkicina është protoalkaloid (azoti jashtë unazës)."
+  },
+  {
+    "id": "farmaci-farmakognozi-fitoterapi-238",
+    "question": "Radix Valerianae përdoret në formë të çajrave hipnotik e përzier me njërën nga drogat e mëposhtme:",
+    "answers": [
+      "Herba Hyperici",
+      "Flores Tiliae",
+      "Flores Sambuci",
+      "Flores Lupuli"
+    ],
+    "correct": 3,
+    "explanation": "Valeriana kombinohet me lupulinë."
+  }
+]

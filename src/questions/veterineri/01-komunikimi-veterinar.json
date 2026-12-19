@@ -1,0 +1,542 @@
+[
+  {
+    "id": "veterineri-komunikimi-veterinar-001",
+    "question": "Çfarë është komunikimi në mjekësinë veterinare?",
+    "answers": [
+      "Imponim i mendimit mjekësor",
+      "Elokuencë ndërveprimi verbal",
+      "Proces i të kuptuarit dhe ndarjes së mendimit",
+      "Shqiptim fjalësh"
+    ],
+    "correct": 2,
+    "explanation": "Komunikimi është proces i dyanshëm i të kuptuarit dhe ndarjes së mendimit, jo imponim."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-002",
+    "question": "Në mardhënien veteriner – klient – pacient, cila bisedë konsiderohet më efikase?",
+    "answers": [
+      "Konsumizëm",
+      "Partneritetit",
+      "Bisedë e lirë",
+      "Paternalist"
+    ],
+    "correct": 1,
+    "explanation": "Biseda e partneritetit e trajton klientin si bashkëvendimmarrës dhe jep rezultatet më të mira."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-003",
+    "question": "Në procesin e vendimmarrjes mjekësore këshillohet t’i lihet më shumë hapësirë:",
+    "answers": [
+      "Vendimit të klientit",
+      "Vendimit të veterinerit",
+      "Duke parë e duke bërë",
+      "Mirëkuptimit të ndërsjelltë"
+    ],
+    "correct": 0,
+    "explanation": "Vendimmarrja e përqendruar te klienti kërkon t'i lihet atij hapësira kryesore."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-004",
+    "question": "Çfarë nënkupton komunikimi jo verbal?",
+    "answers": [
+      "Një bisedë me shumë xheste trupore",
+      "Veprimet flasin më shumë se fjalët",
+      "Mungesë vëmendje ndaj tjetrit",
+      "Komunikim në distancë"
+    ],
+    "correct": 1,
+    "explanation": "Komunikimi joverbal shprehet me veprime, qëndrim dhe mimikë, jo me fjalë."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-005",
+    "question": "Çfarë nënkupton komunikimi verbal?",
+    "answers": [
+      "Komunikim me xheste",
+      "Komunikim me zë të lartë",
+      "Aftësinë për të dëgjuar",
+      "Aftësinë për të bërë pyetje"
+    ],
+    "correct": 3,
+    "explanation": "Komunikimi verbal përfshin shkëmbimin me fjalë, ku pyetja është mjeti kryesor."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-006",
+    "question": "Cila lloj pyetje i jep më shumë hapësirë klientit për të komunikuar?",
+    "answers": [
+      "Pyetja reflektuese",
+      "Pyetja e fokusuar",
+      "Pyetja e hapur",
+      "Pyetja hetimore"
+    ],
+    "correct": 2,
+    "explanation": "Pyetja e hapur nuk kufizon përgjigjen dhe i jep klientit hapësirë të tregojë."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-007",
+    "question": "Dëgjimi me vëmendje i anamnezës që jep pacienti kontribuon në sa % të vendosjes së diagnozës?",
+    "answers": [
+      "Pak",
+      "Rreth 50%",
+      "Rreth 85%",
+      "100%"
+    ],
+    "correct": 2,
+    "explanation": "Anamneza e dëgjuar me vëmendje jep rreth 85% të informacionit diagnostik."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-008",
+    "question": "Cilët njerëz janë dëgjues më të mirë?",
+    "answers": [
+      "Ato që janë shumë të duruar",
+      "Ato që kanë më shumë shprehi teknike",
+      "Ato që shpesh karakterizohen nga ndjenja e ankthit",
+      "Personat e mbyllur"
+    ],
+    "correct": 0,
+    "explanation": "Durimi është tipari kryesor i dëgjuesit të mirë."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-009",
+    "question": "Pasi keni marrë anamnezën dhe keni përfunduar ekzaminimin klinik, si do t’ia shprehni konkluzionet pronarit në lidhje me kafshën?",
+    "answers": [
+      "Do të lini pronarin ta marrë vetë vendimin",
+      "Do t’i ofroni opsionet me avantazhet dhe disavantazhet",
+      "I thuhet me autoritet çfarë duhet të bëjë",
+      "Duke parë e duke bërë"
+    ],
+    "correct": 1,
+    "explanation": "Ofrimi i opsioneve me përparësitë e mangësitë e lejon klientin të vendosë i informuar."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-010",
+    "question": "Gjatë një konsulte si duhet t’ia ofroni informacionin klientit?",
+    "answers": [
+      "Të jetë i gjatë, i detajuar dhe shterrues",
+      "Të mbështetemi kryesisht në fletë-palosje",
+      "Duke përdorur sa më shumë terminologji mjekësore",
+      "Të ndarë në pjesë të vogla duke veçuar prioritetet"
+    ],
+    "correct": 3,
+    "explanation": "Informacioni jepet i ndarë në pjesë të vogla, duke veçuar përparësitë."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-011",
+    "question": "A duhet dhënë “konsensusi i informuar” para procedurave të tilla si ndërhyrjet kirurgjikale?",
+    "answers": [
+      "Nuk është i rëndësishëm",
+      "Tremb dhe largon klientin",
+      "Është i rëndësishëm",
+      "E paraqet veterinerin jo kompetent"
+    ],
+    "correct": 2,
+    "explanation": "Konsensusi i informuar është kërkesë etike dhe ligjore para ndërhyrjeve."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-012",
+    "question": "Çfarë është konsensusi i nënkuptuar?",
+    "answers": [
+      "Detyrim ligjor me shkrim",
+      "Detyrim ligjor për informim",
+      "E njëjta gjë si konsensusi i informuar",
+      "Procedura pranohet si e mirëqenë"
+    ],
+    "correct": 3,
+    "explanation": "Konsensusi i nënkuptuar është pranimi i heshtur i një procedure rutinë."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-013",
+    "question": "Cili nga veprimet e mëposhtme mund të rrisë ndjenjën e fajit tek pronari gjatë kryerjes së një eutanazie?",
+    "answers": [
+      "T’i kërkohet atij ndihma aktive për të gjetur venën",
+      "Japim sqarime mbi mundësinë e reagimeve fiziologjike",
+      "E lejojmë pronarin që t’i prekë dhe mbajë kokën kafshës së tij",
+      "Konfirmimi verbal i vdekjes së kafshës"
+    ],
+    "correct": 0,
+    "explanation": "Kërkesa që pronari të ndihmojë aktivisht e bën atë bashkëpjesëmarrës në vdekjen e kafshës."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-014",
+    "question": "Si do ta jepnit ju nje lajm të keq mbi prognozën e kafshës?",
+    "answers": [
+      "Ja thoni atë klientit në një mjedis me njerëz",
+      "Duke zvogëluar implikimet për të ulur reagimin",
+      "E ndani informacioni në pjesë të vogla dhe jeni të vërtetë",
+      "T’i dilni para çdo të papriture duke zmadhuar pak implikimet"
+    ],
+    "correct": 2,
+    "explanation": "Lajmi i keq jepet i ndarë në pjesë të vogla, me ndershmëri."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-015",
+    "question": "Cili është perceptimi i pronarëve të kafshëve të shoqërimit për profesionin e veterinerit?",
+    "answers": [
+      "I duan vërtetë kafshët",
+      "Janë të nënpaguar",
+      "Njerëz të mirë",
+      "I intereson fitimi monetar"
+    ],
+    "correct": 0,
+    "explanation": "Pronarët e kafshëve të shoqërimit e perceptojnë veterinerin si dikë që i do kafshët."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-016",
+    "question": "Si ndikon dhënia e një fature me të gjitha kostot, para fillimit të procedurave?",
+    "answers": [
+      "Largon klientin",
+      "Krijon besim",
+      "Krijon konflikte",
+      "Nuk ka asnjë ndikim"
+    ],
+    "correct": 1,
+    "explanation": "Transparenca e kostove para procedurës krijon besim."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-017",
+    "question": "Nëse përballë kemi një klient të zemëruar si duhet të reagojmë që ta bëjmë atë të ndjehet mirë?",
+    "answers": [
+      "T’i përgjigjemi me ton të ftohtë",
+      "Të tregohemi imponues në mendimin tonë",
+      "Të zbulojmë pritshmëritë e tij",
+      "T’i shmangemi takimit me të"
+    ],
+    "correct": 2,
+    "explanation": "Zbulimi i pritshmërive të klientit e shuan zemërimin dhe e kthen bisedën në zgjidhje."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-018",
+    "question": "Si duhet të përballemi me gabimet mjekësore?",
+    "answers": [
+      "Të mundohemi t’i minimizojmë efektet e gabimit",
+      "T’i fshehim ato",
+      "Të përdorim një qasje dashamirëse, jo mohuese",
+      "Të mbrohemi"
+    ],
+    "correct": 2,
+    "explanation": "Qasja e hapur dhe jo mohuese është mënyra e duhur për t'u përballur me gabimin."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-019",
+    "question": "Cila do të ishte pjesa kryesore për të punësuar një anëtar të ri në klinikë?",
+    "answers": [
+      "Kërkesa e një CV-je të detajuar",
+      "Intervista në formë bashkëbisedimi me të gjithë anëtarët",
+      "Intervistë personale vetëm më drejtuesin e klinikës",
+      "Vlerësimi i referencave nga puna e mëparshme"
+    ],
+    "correct": 1,
+    "explanation": "Intervista në formë bashkëbisedimi me të gjithë ekipin tregon si përshtatet kandidati me stafin."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-020",
+    "question": "Çfarë periodiciteti konsiderohet optimal për të bërë vlerësimin e punës së stafit të klinikës?",
+    "answers": [
+      "Në fund të çdo muaji",
+      "Çdo tre muaj",
+      "Çdo gjashtë muaj",
+      "Një herë në vit"
+    ],
+    "correct": 2,
+    "explanation": "Vlerësimi i punës bëhet zakonisht çdo gjashtë muaj."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-021",
+    "question": "Cila është pyetja më normale që i bëhet punonjësit që po largohet nga puna?",
+    "answers": [
+      "Sa do ta doje rrogën që të vazhdoje të rrije",
+      "Çfarë do të rregulloje ti nëse do të ishe drejtuesi i klinikës",
+      "Arsyeja e largimit",
+      "Ku synon të punësohesh"
+    ],
+    "correct": 2,
+    "explanation": "Pyetja bazë te largimi është arsyeja e largimit."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-022",
+    "question": "Si do të veproni me një klienti i cili nuk është i juaji, por që për shkak të një urgjence paraqitet tek ju?",
+    "answers": [
+      "Nuk e marr përsipër rastin",
+      "Kryej shërbimin dhe insistoj ta tërheq klientin nga vetja",
+      "Kryej shërbimin dhe e këshilloj që të vazhdojë tek klinika nga erdhi",
+      "I shërbej me një cilësi sa për të kaluar radhën"
+    ],
+    "correct": 2,
+    "explanation": "Urgjenca kryhet, por klienti këshillohet të kthehet te klinika e vet."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-023",
+    "question": "Në rastin se ju si veteriner praktik duhet të përçoni një mesazh në median publike, cila do të ishte e saktë?",
+    "answers": [
+      "Të modifikoni faktet për të qenë sa më tërheqës",
+      "T’i mëshoni opinioneve personale",
+      "Mesazhet t’i përshtaten asaj që ka më shumë dëshirë të dëgjojë audienca",
+      "Mesazhet të jenë fakte korrekte"
+    ],
+    "correct": 3,
+    "explanation": "Në media përçohen fakte korrekte, pa modifikime dhe pa opinione personale."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-024",
+    "question": "Nga pikëpamja e stresit në punë, si konsiderohet profesioni i mjekut veterinar?",
+    "answers": [
+      "Profesion me pak stres për shkak të punës me kafshë",
+      "Njëlloj si të gjitha profesionet",
+      "Ndër profesionet më risk të lartë për shkak të stresit në punë",
+      "Stresi nuk luan rol"
+    ],
+    "correct": 2,
+    "explanation": "Veterinaria renditet ndër profesionet me rrezik të lartë stresi."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-025",
+    "question": "Cila opsion është tregues i një “simptome të sjelljes” nga stresi në punë?",
+    "answers": [
+      "Abuzim me alkoolin",
+      "Shqetësime në stomak",
+      "Ankth",
+      "Rrahje zemre"
+    ],
+    "correct": 0,
+    "explanation": "Abuzimi me alkoolin është simptomë sjelljeje; të tjerat janë fizike ose emocionale."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-026",
+    "question": "Cili nga elementët e listuar është burim më i fortë stresi në punën e një veterineri praktik?",
+    "answers": [
+      "Kërkesa për rrogë më të lartë",
+      "Klientë të vështirë ose kërkues",
+      "Problemet në familje",
+      "Largësia nga vendi i punës"
+    ],
+    "correct": 1,
+    "explanation": "Klientët e vështirë janë burimi kryesor i stresit në praktikën e përditshme."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-027",
+    "question": "Aftësia e komunikimit efektiv në një klinikë veterinare synon?",
+    "answers": [
+      "Më pak stres në punë",
+      "Rënien në shpërblim",
+      "Rezultate klinike më të mira",
+      "Fshehjen lehtë të ndonjë gabimi"
+    ],
+    "correct": 2,
+    "explanation": "Komunikimi efektiv përmirëson rezultatet klinike."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-028",
+    "question": "Cilin do të vlerësonit si moment më të përshtatshëm për të rekomanduar eutanazinë e një kafshe?",
+    "answers": [
+      "Kur pronari e kërkon me insistim",
+      "Kur sëmundja ka avancuar dhe kafsha ka më shumë ditë të këqija sesa të mira",
+      "Kur je në vështirësi për t’i zgjidhur një problem shëndetësor",
+      "Kur pronari nuk ka mjaftueshëm para për t’ju paguar"
+    ],
+    "correct": 1,
+    "explanation": "Eutanazia rekomandohet kur cilësia e jetës ka rënë dhe ditët e këqija mbizotërojnë."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-029",
+    "question": "Si do të vepronit ju me një klient të informuar që vjen me një diagnozë të vënë nga vetë ai?",
+    "answers": [
+      "Do ta refuzonit pa hezituar përpjekjen e pronarit",
+      "Bie dakort apriori me diagnozën e pronarit",
+      "Pas vendosjes së diagnozës i ofroni klientit edhe informacion për sëmundjen",
+      "Mundoheni ta bindni atë, që vendosja e diagnozës nuk është kompetencë e tij"
+    ],
+    "correct": 2,
+    "explanation": "Diagnoza vihet nga veterineri, por klientit i jepet edhe informacioni për sëmundjen."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-030",
+    "question": "Çfarë ndodh nëse një veteriner nuk paguhet mirë?",
+    "answers": [
+      "Pronarët e kafshëve ndjehen më mirë",
+      "Veterineri nuk do të ofrojë shërbimin më të mirë",
+      "Ulet kosto e trajtimit mjekësor",
+      "Kosto e ulët e bën më konkurent biznesin"
+    ],
+    "correct": 1,
+    "explanation": "Pagesa e dobët ul motivimin dhe cilësinë e shërbimit."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-031",
+    "question": "Cili nga veprimet e përmendura mëposhtë, është i ndaluar sipas kodit të etikës profesionale?",
+    "answers": [
+      "Alkooli, Droga",
+      "Edukimi I vazhdueshëm professional",
+      "Marëdheënie korrekte me koleget dhe klientët",
+      "Raporte të mira institucionale"
+    ],
+    "correct": 0,
+    "explanation": "Kodi i etikës ndalon ushtrimin e profesionit nën ndikimin e alkoolit ose drogës."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-032",
+    "question": "Cila konsiderohet si “distancë personale” gjatë një konsulte veterinare?",
+    "answers": [
+      "Deri në 45 cm",
+      "45 – 120 cm",
+      "1.2 – 3.6 m",
+      "Është shumë variabël"
+    ],
+    "correct": 1,
+    "explanation": "Distanca personale është rreth 45–120 cm."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-033",
+    "question": "Komunikimi i mirë redukton?",
+    "answers": [
+      "Eutanazitë",
+      "Rrjedhjen e informacionit konfidencial",
+      "Koston e shërbimeve",
+      "Praktikën e keqe"
+    ],
+    "correct": 3,
+    "explanation": "Komunikimi i mirë redukton praktikën e keqe dhe ankesat."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-034",
+    "question": "Në rast gabimi mjekësor të konfirmuar:",
+    "answers": [
+      "I duhet faturuar klientit tarifa e plotë",
+      "I duhet faturuar gjysëm tarife",
+      "Mundësisht të mos kenë detyrime financiare",
+      "T’i lihet në dorë klientit"
+    ],
+    "correct": 2,
+    "explanation": "Në gabim të konfirmuar klienti nuk duhet të mbetet me detyrime financiare."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-035",
+    "question": "Në rastin kur një klient për një rast ndërron klinikë, a duhet që:",
+    "answers": [
+      "Për të fituar klientin të fajësojmë apriori kolegun nga ai vjen",
+      "Të mos bëjmë asnjë koment mbi kolegun pa patur informacion të detajuar",
+      "Të mos e marrim rastin përsipër",
+      "Të mbifaturojmë klientin"
+    ],
+    "correct": 1,
+    "explanation": "Pa informacion të plotë nuk bëhet koment mbi kolegun."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-036",
+    "question": "Cili organizim pune është më efikas në një klinikë veterinare?",
+    "answers": [
+      "Sipas një protokolli me procedura standarde",
+      "Sipas rasteve që paraqiten gjatë ditës",
+      "Secili ta bëjë punën sipas mënyrës së tij",
+      "E vendos drejtuesi"
+    ],
+    "correct": 0,
+    "explanation": "Protokollet me procedura standarde japin organizimin më efikas."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-037",
+    "question": "Për të shmangur ankesat e stafit të klinikës, rotacionet në klinikë duhet të shpallen:",
+    "answers": [
+      "Në fillim të çdo muaji",
+      "Në fillim të çdo tremujori",
+      "Në fillim të çdo gjashtëmujori",
+      "Në fillim të vitit"
+    ],
+    "correct": 0,
+    "explanation": "Rotacionet shpallen në fillim të çdo muaji."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-038",
+    "question": "Çfarë nënkupton “struktura e raportimit” në një klinikë?",
+    "answers": [
+      "Raportohen klientët që nuk paguajnë",
+      "Raportohen shqëtësimet e stafit",
+      "Raportohen të rejat më të fundit",
+      "Raportohet mbi ecurinë e rasteve klinike"
+    ],
+    "correct": 3,
+    "explanation": "Struktura e raportimit i përket ecurisë së rasteve klinike."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-039",
+    "question": "Çfarë nënkupton pyetja “kemi harruar ndonjë gjë?” në fund të konsultës?",
+    "answers": [
+      "T’i themi me edukatë klientit që koha mbaroi",
+      "Ndjehemi të pasigurtë për rezultatin e konsultës",
+      "Të kontrollojmë nëse klienti është i kënaqur me rezultatin e konsultës",
+      "Të mundohemi të lemë përshtypje pozitive tek klienti"
+    ],
+    "correct": 2,
+    "explanation": "Pyetja kontrollon nëse klienti ka mbetur i kënaqur dhe pa paqartësi."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-040",
+    "question": "Ekzaminimi fizik gjatë konsultës është më mirë të kryhet:",
+    "answers": [
+      "Pa filluar marrja e anamnezës",
+      "Pasi është marrë anamneza",
+      "Atëherë kur e kërkon pronari i kafshës",
+      "Midis marrjes dhe dhënies së informacionit"
+    ],
+    "correct": 1,
+    "explanation": "Ekzaminimi fizik kryhet pasi është marrë anamneza."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-041",
+    "question": "A preferohen nga klientët veterinerët me pirsing në fytyrë, burra me flokë të gjatë, femra me funde të shkurtra?",
+    "answers": [
+      "Përgjithësisht po",
+      "Përgjithësisht jo",
+      "S’ka asnjë rëndësi",
+      "Konsiderohet paragjykim"
+    ],
+    "correct": 1,
+    "explanation": "Paraqitja jokonvencionale përgjithësisht nuk preferohet nga klientët."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-042",
+    "question": "Modeli i vendimmarrjes “veprim i bazuar” mbi një procedurë veterinare nënkupton:",
+    "answers": [
+      "Vendimin e merr klienti",
+      "Vendimi është produkt i dyanshëm",
+      "Vendimin e merr veterineri",
+      "Marrja e vendimit i lihet spontanitetit"
+    ],
+    "correct": 2,
+    "explanation": "Te modeli \"veprim i bazuar\" vendimin e merr veterineri mbi bazën e njohurive të tij."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-043",
+    "question": "Si duhet të bëhet komunikimi i rrezikut?",
+    "answers": [
+      "Duke e mbivlerësuar atë për të qenë brenda",
+      "Duke e zvogëluar atë për të mos trembur klientin",
+      "Ta shprehim rrezikun në përqindje",
+      "E komunikojmë në fund të procedurës"
+    ],
+    "correct": 2,
+    "explanation": "Rreziku komunikohet i shprehur në përqindje, pa zmadhim e pa zvogëlim."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-044",
+    "question": "Çfarë nënkupton “parimi i përfitimit” në provat klinike për qëllime kërkimore?",
+    "answers": [
+      "Kërkuesi të shmangë dëmet",
+      "Kërkuesi të ofrojë gjithë informacionin",
+      "Kërkuesi të përfshijë të drejtat e privatësisë",
+      "Pjesëmarrësi të kuptojë që studimi ndihmon edhe të tjerët"
+    ],
+    "correct": 3,
+    "explanation": "Parimi i përfitimit nënkupton që pjesëmarrja ndihmon edhe të tjerët."
+  },
+  {
+    "id": "veterineri-komunikimi-veterinar-045",
+    "question": "Nëse ju jeni drejtuesi i një klinike dhe ju parqitet një klient me ankesa, çfarë duhet të evitoni?",
+    "answers": [
+      "T’i kërkoni falje për dikë tjetër",
+      "I kërkoni atij të tregojë historinë nga fillimi",
+      "E falenderoni për problemin që sjell tek ju",
+      "Mbani shënime dhe i kontrolloni ato me klientin"
+    ],
+    "correct": 0,
+    "explanation": "Nuk kërkohet falje në emër të dikujt tjetër."
+  }
+]

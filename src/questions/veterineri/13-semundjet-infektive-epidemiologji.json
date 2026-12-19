@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-001",
+    "question": "Studimi i frekuencës, i shpërndarjes dhe i determinantëve të sëmundjes në një popullatë njihet si:",
+    "answers": [
+      "Mjekësi parandaluese",
+      "Epidemiologji",
+      "Shëndet publik veterinar",
+      "Shkenca e jetës"
+    ],
+    "correct": 1,
+    "explanation": "Epidemiologjia është studimi i frekuencës, shpërndarjes dhe determinantëve të sëmundjeve në popullata."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-002",
+    "question": "Komponenti kryesor i epidemiologjisë, që e dallon atë nga disiplinat e tjera, është fokusimi i saj tek:",
+    "answers": [
+      "Shëndeti i tufës",
+      "Shëndeti i kafshës",
+      "Sëmundjet e kafshëve",
+      "Popullatat"
+    ],
+    "correct": 3,
+    "explanation": "Dallimi thelbësor i epidemiologjisë është se njësia e studimit është popullata, jo individi."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-003",
+    "question": "Cila nga alternativat e mëposhtme përshkruan më së miri konceptin “Një Shëndet”:",
+    "answers": [
+      "Studimi i zoonozave",
+      "Një qasje bashkëpunuese multidisiplinare për arritjen e shëndetit optimal për njerëzit, kafshët dhe mjedisin",
+      "Përdorimi i kafshëve si modele për sëmundjet e njeriut",
+      "Rritja e ndikimit të shkencës veterinare në hartimin e politikave kombëtare e ndërkombëtare"
+    ],
+    "correct": 1,
+    "explanation": "\"Një Shëndet\" është qasja bashkëpunuese multidisiplinare që lidh shëndetin e njeriut, të kafshëve dhe të mjedisit."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-004",
+    "question": "Cila nga alternativat e mëposhtme nuk përfshihet në katër llojet kryesore të studimeve epidemiologjike:",
+    "answers": [
+      "Studimi Kohort (Cohort)",
+      "Studim rasti",
+      "Studim ndër sektorial (longitudinal)",
+      "Studimi Microarray"
+    ],
+    "correct": 3,
+    "explanation": "Microarray është teknikë laboratorike molekulare, jo tip studimi epidemiologjik."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-005",
+    "question": "Cila prej situatave të mëposhtme përdoret për të përshkruar më së miri termin pandemi:",
+    "answers": [
+      "Një sëmundje që prek një pjesë të madhe të popullatës në shumë vende",
+      "Një sëmundje që është vazhdimisht e pranishme në një nivel të lartë, duke prekur të gjitha grupmoshat në mënyrë të barabartë",
+      "Një rritje e papritur e numrit të rasteve të një sëmundjeje infektive në një popullatë",
+      "Sëmundje që ndodh në mënyrë të parregullt dhe të rastësishme"
+    ],
+    "correct": 0,
+    "explanation": "Pandemia është epidemi që kapërcen kufijtë e shumë vendeve dhe prek një pjesë të madhe të popullatës."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-006",
+    "question": "Cili nga opsionet në vijim përshkruan më mirë përqindjen e individëve jo të sëmurë në fillim të periudhës së studimit të cilët sëmuren gjatë kësaj periudhe:",
+    "answers": [
+      "Norma e incidencës",
+      "Incidenca kumulative",
+      "Prevalenca",
+      "Norma e prekjes"
+    ],
+    "correct": 1,
+    "explanation": "Incidenca kumulative është përqindja e individëve fillimisht të shëndetshëm që sëmuren gjatë periudhës së ndjekjes."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-007",
+    "question": "Cila nga alternativat e mëposhtme është përkufizimi i saktë i “periudhës së inkubacionit” të një infeksioni:",
+    "answers": [
+      "Periudha kohore midis infeksionit dhe eleminimit të agjentit",
+      "Periudha kohore midis fazave analoge të një sëmundjeje infektive, gjatë një infeksioni zinxhir që përhapet dkt nga kafsha tek kafsha",
+      "Periudha kohore e nevojshme për shumëzimin e patogjenit në mjedis",
+      "Periudha kohore midis infeksionit dhe zhvillimit të shenjave klinike"
+    ],
+    "correct": 3,
+    "explanation": "Periudha e inkubacionit është intervali nga infektimi deri në shfaqjen e shenjave të para klinike."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-008",
+    "question": "Duke ditur se agjentët patogjenë kanë mekanizma mbijetese që konsiderohen si “strategji për ruajtjen e tyre”. Cila nga alternativat e mëposhtme nuk është një strategji e tillë?",
+    "answers": [
+      "Variacioni antigjenik",
+      "Induksioni i imunosupresionit",
+      "Parazitizmi intracelular",
+      "Kufizimi për një specie të vetme bujtëse"
+    ],
+    "correct": 3,
+    "explanation": "Kufizimi te një specie e vetme e ngushton mbijetesën e patogjenit; strategji mbijetese janë variacioni antigjenik, imunosupresioni dhe parazitizmi intraqelizor."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-009",
+    "question": "Cili nga parametrat e mëposhtëm nuk është i nevojshëm për të llogaritur numrin bazë riprodhues, R0 (transmetueshmërinë e një sëmundjeje infektive/infeksioni):",
+    "answers": [
+      "d, kohëzgjatja e infektivitetit",
+      "β, rreziku i transmetimit për kontakt",
+      "S, përqindja e popullsisë që është e ndjeshme/receptive",
+      "κ, numri i kontakteve për njësi kohore"
+    ],
+    "correct": 2,
+    "explanation": "R0 llogaritet si prodhim i rrezikut të transmetimit për kontakt, numrit të kontakteve dhe kohëzgjatjes së infektivitetit; R0 përkufizohet për popullatë tërësisht receptive."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-010",
+    "question": "Cili nga opsionet e mëposhtme për madhësinë e mostrës që kërkohet për vlerësimin e përhapjes së një sëmundjeje në një popullatë, është e vërtetë:",
+    "answers": [
+      "Sa më e lartë saktësia e kërkuar, aq më e ulët është madhësia e kampionimit të kërkuar",
+      "Madhësia e kërkuar e kampionimit do të jetë më e madhe nëse prevalenca e pritshme është 5% krahasuar me 20%",
+      "Një kampionim i vetëm i rastësishëm kërkon një madhësi më të madhe të mostrës sesa një mostër e rastësishme e grupit",
+      "Madhësia e kërkuar e kampionimit do të jetë më e ulët nëse prevalenca e pritur është 65% krahasuar me 50%"
+    ],
+    "correct": 1,
+    "explanation": "Sa më e ulët prevalenca e pritshme, aq më i madh duhet të jetë kampioni për ta zbuluar me të njëjtën saktësi."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-011",
+    "question": "Bazuar në të dhënat e tabelës, cila nga alternativat e mëposhtme është formula e saktë për llogaritjen e rrezikut relativ? Tabela e kontigjencës 2 × 2 e ndërtuar për studimet vëzhguese. Komponenti Kafshë të sëmura Kafshë të pasëmura Totali Faktor i hipotezuar i rrezikut i pranishëm a b a + b Faktori i hipotezuar i rrezikut mungon c d c + d Totali a + c b + d a + b + c + d = n",
+    "answers": [
+      "[a/(a + b)] – [c/(c + d)]",
+      "[a/(a + b)]/[c/(c + d)]",
+      "[a/c]/[b/d]",
+      "[(b/a)/(a + b)] + [(d/c)/(c + d)]"
+    ],
+    "correct": 1,
+    "explanation": "Rreziku relativ është raporti i incidencës te të ekspozuarit ndaj incidencës te të paekspozuarit: [a/(a+b)]/[c/(c+d)]."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-012",
+    "question": "Cila nga alternativat e mëposhtme nuk do të ndikojë në prevalencën e antitrupave të pranishme në popullatë:",
+    "answers": [
+      "Shkalla e infeksionit",
+      "Kohëzgjatja e shenjave klinike",
+      "Koha nga fillimi i infeksionit",
+      "Gjysmëjeta e antitrupit"
+    ],
+    "correct": 1,
+    "explanation": "Prevalenca serologjike varet nga shkalla e infeksionit, koha nga infektimi dhe gjysmëjeta e antitrupave; kohëzgjatja e shenjave klinike nuk ndikon mbi antitrupat."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-013",
+    "question": "Cila nga alternativat e mëposhtme mund të shkaktojë një rezultat fallso-pozitiv në një test serologjik:",
+    "answers": [
+      "Testet insensitive",
+      "Testet në kohën e gabuar",
+      "Infeksioni aktual",
+      "Reaksionet e kryqëzuar"
+    ],
+    "correct": 3,
+    "explanation": "Reaksionet e kryqëzuara me antigjene të ngjashme të mikroorganizmave të tjerë janë shkaku kryesor i rezultateve fallso-pozitive."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-014",
+    "question": "Përqindja e rezultateve të vërteta pozitive që zbulohen nga një test diagnostik, i referohet termit:",
+    "answers": [
+      "Saktësi",
+      "Sensitivitet",
+      "Specifitet",
+      "Vlera parashikuese"
+    ],
+    "correct": 1,
+    "explanation": "Sensitiviteti është aftësia e testit për të zbuluar kafshët vërtet të sëmura."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-015",
+    "question": "Cila prej alternativave të mëposhtme mund të interpretojë vlerën pozitive të parashikuar të një testi diagnostik:",
+    "answers": [
+      "Prevalenca e pozitivëve të vërtetë midis kafshëve të rezultuara negativ ndaj testit",
+      "Prevalenca e rasteve të vërteta pozitive në popullatën e përgjithshme",
+      "Prevalenca e pozitivëve të vërtetë në kafshët e rezultuara pozitiv ndaj testit",
+      "Incidenca e pozitivëve të vërtetë të cilët rezultojnë pozitiv ndaj testit"
+    ],
+    "correct": 2,
+    "explanation": "Vlera parashikuese pozitive është përqindja e kafshëve vërtet të sëmura midis atyre që dolën pozitive në test."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-016",
+    "question": "Cili nga opsionet e mëposhtëme përkufizon më saktë rrugën e transmetimit të sëmundjes së Metritit kontagioz të pelave?",
+    "answers": [
+      "në rrugë aerogene.",
+      "me vektorë.",
+      "në rrugë digjestive.",
+      "në rrugë kongjenitale."
+    ],
+    "correct": 3,
+    "explanation": "Pelat bartëse e transmetojnë Taylorella equigenitalis te mëza gjatë pjelljes, të cilët mbeten bartës të heshtur - pra rruga kongjenitale."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-017",
+    "question": "Një protokoll testimi, në të cilin kafshët që rezultojnë pozitive për secilin nga dy testet diagnostike të kryera në të njëjtën kohë përshkruhet si testimi:",
+    "answers": [
+      "paralel",
+      "serial",
+      "sekuencial",
+      "diagnostik"
+    ],
+    "correct": 0,
+    "explanation": "Testimi paralel është kryerja e dy testeve njëkohësisht; ai rrit sensitivitetin e përgjithshëm."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-018",
+    "question": "Cila nga këto alternativa është përcaktimi më i mirë i termit “monitorim i sëmundjeve infektive”:",
+    "answers": [
+      "Identifikimi i modeleve të infeksionit aktual dhe atij të kaluar, duke përdorur teste serologjike",
+      "Investigimi i vazhdueshëm i një popullate të caktuar, për të zbuluar praninë e sëmundjes për qëllime kontrolli, që mund të përfshijë testimin e një pjese të popullsisë",
+      "Ekzaminimi i rasteve klinike të prekur nga sëmundjet e specifikuara",
+      "Mbledhja rutinë e informacionit mbi sëmundjet, produktivitetin dhe karakteristikat e tjera që mund të lidhen me to në një popullatë."
+    ],
+    "correct": 3,
+    "explanation": "Monitorimi është mbledhja rutinë e të dhënave për sëmundjen dhe treguesit e lidhur me të, pa qëllim të menjëhershëm ndërhyrjeje."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-019",
+    "question": "Cila nga këto përkufizime është më i mirë i \"survejancës së synuar/target\":",
+    "answers": [
+      "Mbledhja e informacionit specifik për një sëmundje të përcaktuar, në mënyrë që niveli i saj në një popullatë target mund të matet dhe të monitorohet mungesa e saj",
+      "Mbledhja e të dhënave në mënyrë që të sigurohet një vëzhgim i vazhdueshëm mbi sëmundjen",
+      "Ekzaminimi i rasteve klinike të prekura nga sëmundjet specifike",
+      "Marrjen e mostrave (duke përfshirë ekzaminimin post-mortem) të kafshëve klinikisht të shëndetshme në popullatë."
+    ],
+    "correct": 0,
+    "explanation": "Survejanca e synuar mbledh informacion për një sëmundje të përcaktuar, në një popullatë target, për të matur nivelin ose për të provuar mungesën e saj."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-020",
+    "question": "Cila nga alternativat e mëposhtme përshkruan më mirë një program, që ka për qëllim ndërhyrjen në shfaqjen e papritur të një sëmundjeje emergjente ndërkufitare, në një njësi epidemiologjike:",
+    "answers": [
+      "Erradikimi",
+      "Eliminimi",
+      "Kontrolli",
+      "Parandalimi"
+    ],
+    "correct": 2,
+    "explanation": "Ndërhyrja ndaj një shpërthimi të papritur, me qëllim ndalimin e përhapjes brenda njësisë epidemiologjike, përkufizohet si kontroll i sëmundjes."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-021",
+    "question": "Cila nga alternativat e mëposhtme zakonisht përcakton kohëzgjatjen e karantinës:",
+    "answers": [
+      "Periudha e inkubacionit të agjentit infektiv",
+      "Periudha e inkubacionit të sëmundjes",
+      "Koha e nevojshme për konfirmimin e diagnozës",
+      "Koha e nevojshme që një kafshë infektive të bëhet joinfektive"
+    ],
+    "correct": 1,
+    "explanation": "Kohëzgjatja e karantinës përcaktohet nga periudha maksimale e inkubacionit të sëmundjes, që kafshët e infektuara të shfaqen para lirimit."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-022",
+    "question": "Cila nga alternativat e mëposhtme përshkruan më së miri një strategji që përfshin therjen e të gjitha kafshëve të sëmura dhe në kontakt me to, eleminimin e kufomave të tyre dhe pastrimin e dezinfektimin e ambienteve:",
+    "answers": [
+      "Kthimin e ngarkesës",
+      "Mbulimin e plotë vaksinal",
+      "Asgjësimin e të gjithë kafshëve të prekura dhe atyre në kontakt me to",
+      "Therjen e kafshëve me shenja klinike"
+    ],
+    "correct": 2,
+    "explanation": "Asgjësimi i të gjitha kafshëve të prekura dhe në kontakt, me groposje e dezinfektim, është strategjia \"stamping out\"."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-023",
+    "question": "Sensitiviteti i një testi diagnostik përfaqëson ropabilitetin që një kafshë:",
+    "answers": [
+      "e sëmurë të rezultojë pozitiv në testin përkatës;",
+      "e cila nuk është e sëmurë të rezultojë negativ.",
+      "e cila nuk është e sëmurë rezulton pozitiv;",
+      "e sëmurë rezulton negativ në testin e aplikuar;"
+    ],
+    "correct": 0,
+    "explanation": "Sensitiviteti është probabiliteti që një kafshë e vërtet e sëmurë të dalë pozitive në test."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-024",
+    "question": "Specificiteti i një testi diagnostik përfaqëson propabilitetin që një kafshë:",
+    "answers": [
+      "e sëmurë të rezultojë pozitiv në testin përkatës;",
+      "e cila nuk është e sëmurë të rezultojë negativ.",
+      "e cila nuk është e sëmurë rezulton pozitiv;",
+      "e sëmurë rezulton negativ në testin e aplikuar;"
+    ],
+    "correct": 1,
+    "explanation": "Specificiteti është probabiliteti që një kafshë e shëndetshme të dalë negative në test."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-025",
+    "question": "Cila alternativë është e saktë lidhur me zbatimin e mjekimit të sëmundjeve infektive në kafshë. Mjekimi rekomandohet për:",
+    "answers": [
+      "të gjitha sëmundjet infektive",
+      "sëmundjet zoonotike",
+      "ëmundjet ndërkufitare",
+      "një pjesë të sëmundjeve infektive"
+    ],
+    "correct": 3,
+    "explanation": "Mjekimi zbatohet vetëm për një pjesë të sëmundjeve infektive; te shumë prej tyre ai ndalohet sepse krijon bartës dhe maskon diagnozën."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-026",
+    "question": "Cili nga alternativat e mëposhtme në lidhje me virusin e murtajës afrikane të derrit është e saktë:",
+    "answers": [
+      "Gjaku me EDTA është i papërshtatshëm për zbulimin direkt të virusit përmes PCR ose izolimit të virusit",
+      "Organet/indet janë më pak të përshtatshme për testin e PCR dhe izolimin e virusit",
+      "Mostrat e serumit nuk mund të përdoren për zbulimin e antitrupave",
+      "Virusi i murtajës afrikane të derrit edhe pse virus me mbështjellje, nuk inaktivizohet lehtësisht nëpërmjet autolizës, putrifikimit, proceseve të maturimit e ngrirjes."
+    ],
+    "correct": 3,
+    "explanation": "Virusi i murtajës afrikane, megjithëse me mbështjellje, është jashtëzakonisht rezistent dhe mbijeton në kufoma, mish e produkte për muaj të tërë."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-027",
+    "question": "Një sëmundje epizootike rishfaqet si pasojë e:",
+    "answers": [
+      "Ndryshimeve sasiore të popullatës",
+      "Ndryshimeve cilësore të popullatës",
+      "Ndryshimeve sasiore të vektorëve",
+      "Amplifikimit të infeksionit"
+    ],
+    "correct": 0,
+    "explanation": "Një sëmundje epizootike rishfaqet kur popullata receptive rritet sasiorisht (lindje të reja, futje kafshësh), duke rikrijuar masën kritike të ndjeshme."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-028",
+    "question": "Sëmundja e brucelozës përgjithësisht mbetet me karakter enzootik sepse:",
+    "answers": [
+      "Burimet e infeksionit janë të pamjaftueshëm",
+      "Periudha e inkubacionit është e gjatë",
+      "Rrugët e transmetimit janë të kufizuara",
+      "Agjenti shkaktar është i paqëndrueshëm në mjedis"
+    ],
+    "correct": 1,
+    "explanation": "Periudha e gjatë e inkubacionit dhe bartja e heshtur e mbajnë brucelozën në nivel të vazhdueshëm enzootik, pa shpërthime masive."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-029",
+    "question": "Leptomeningjiti infektiv hematogjen (infektimi i cipave të buta të trurit) favorizohet nga:",
+    "answers": [
+      "Infeksionet Bakteriale",
+      "Infeksionet Virale",
+      "Infeksionet Mykotike",
+      "Mos marrja e sasisë dhe cilësisë së kulloshtrës"
+    ],
+    "correct": 3,
+    "explanation": "Mosmarrja e kulloshtrës në sasi e cilësi lë kafshën pa imunitet pasiv, duke lejuar bakteremi dhe përhapje hematogjene në cipat e trurit."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-030",
+    "question": "Meningiti granulomatoz është tipar i infeksioneve me origjinë nga:",
+    "answers": [
+      "Bakteriet",
+      "Viruset",
+      "Prionet",
+      "Mykotoksinat"
+    ],
+    "correct": 0,
+    "explanation": "Meningjiti granulomatoz lidhet me baktere me rritje të ngadaltë brendaqelizore (mykobakteret, Listeria), të cilat nxisin përgjigje granulomatoze."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-031",
+    "question": "Shqipëria rrezikohet të preket nga sëmundja e:",
+    "answers": [
+      "Encefalitit Venezuelian",
+      "Encefalitit Japonez",
+      "Nilit Perëndimor",
+      "Encefaliti Lindor equin"
+    ],
+    "correct": 2,
+    "explanation": "Virusi i Nilit Perëndimor qarkullon në Mesdhe dhe Ballkan me shpendë shtegtarë dhe mushkonja Culex, prandaj Shqipëria është zonë me risk."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-032",
+    "question": "Një nga tiparet unike të shkaktarit të Listeriozës (Listeria monocitogenes) është:",
+    "answers": [
+      "Doza infektive shumë e ulët",
+      "Kalojnë nga qeliza-qelizë pa kaluar në hapsirën ndërqelizore",
+      "Nuk shumëzohen në brendësi të makrofagëve",
+      "Nxit përgjigje immune për gjithë jetën"
+    ],
+    "correct": 1,
+    "explanation": "Listeria monocytogenes lëviz drejtpërdrejt nga qeliza në qelizë me polimerizimin e aktinës, duke iu shmangur antitrupave jashtëqelizorë."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-033",
+    "question": "Sëmundja e Listeriozës nuk ka karakter:",
+    "answers": [
+      "Sporadik",
+      "Enzootik",
+      "Panzootik",
+      "Shpërthyes"
+    ],
+    "correct": 2,
+    "explanation": "Listerioza shfaqet sporadike, enzootike ose me shpërthime të kufizuara (lidhur me silazhin), por kurrë panzootike."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-034",
+    "question": "Tërbimi, pas shfaqjes së shenjave klinike në njerëz, e ka shkallën e letalitetit:",
+    "answers": [
+      "Pothuajse 100%",
+      "95%",
+      "100%",
+      "50%"
+    ],
+    "correct": 0,
+    "explanation": "Pas shfaqjes së shenjave klinike tërbimi është praktikisht gjithmonë fatal; raportohen vetëm pak raste të mbijetuara në botë."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-035",
+    "question": "Janë pjestarë të ciklit silvatik të tërbimit:",
+    "answers": [
+      "Njeriu",
+      "Kafshët ruminante",
+      "Dhelpra e kuqe",
+      "Macet"
+    ],
+    "correct": 2,
+    "explanation": "Dhelpra e kuqe është bartësi kryesor i ciklit silvatik të tërbimit në Evropë."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-036",
+    "question": "Forma humane e encefalopatisë spongiforme të gjedhit (BSE) quhet:",
+    "answers": [
+      "Sindromi Gerstmann‐Straussler (GSS)",
+      "Sëmundja Creutzfeldt‐Jacob (CJD)",
+      "Varianti i ri Creutzfeldt‐Jacob (vCJD)",
+      "Skrapi"
+    ],
+    "correct": 2,
+    "explanation": "Forma humane e lidhur me BSE është varianti i ri i sëmundjes Creutzfeldt-Jakob (vCJD)."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-037",
+    "question": "Periudha e inkubacionit të encefalopatisë spongiforme të gjedhit varion:",
+    "answers": [
+      "14 – 37 ditë",
+      "4 – 7 muaj",
+      "4 – 7 vite",
+      "Mbi 2 vite"
+    ],
+    "correct": 2,
+    "explanation": "Periudha e inkubacionit të BSE-së është shumë e gjatë, mesatarisht 4-7 vjet, prandaj sëmundja shfaqet te gjedhi i rritur."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-038",
+    "question": "Në gjedhin e sëmurë nga sëmundja e encefalopatisë spongioforme të gjedhit (BSE) nuk konsiderohet material me risk specifik (MRS):",
+    "answers": [
+      "Indi muskular",
+      "Truri",
+      "Retina",
+      "Ganglioni trigemin"
+    ],
+    "correct": 0,
+    "explanation": "Indi muskular nuk konsiderohet material me risk specifik; MRS janë truri, palca kurrizore, retina dhe ganglionet nervore."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-039",
+    "question": "Strategjia për kontrollin e sëmundjes së encefalopatisë spongioforme të gjedhit (BSE) është:",
+    "answers": [
+      "Ndalimi i importimit të kafshëve dhe produkteve nga vende të pastra",
+      "Ndalimi i përdorimit të miellit të mishit dhe kockave të ruminantëve",
+      "Vaksinimi me vaksina të çertifikuara nga autoritetet kompetente",
+      "Mjekimi i kafshëve me serume hiperimune"
+    ],
+    "correct": 1,
+    "explanation": "Burimi i infeksionit ishte mielli i mishit dhe kockave; ndalimi i përdorimit të tij në ushqimin e ripërtypësve është masa bazë e kontrollit."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-040",
+    "question": "Ju po punoni si inspektor veterinar në një zyrë veterinare rajonale dhe merrni një raport nga veterinerët praktikë në lidhje me testimin e një tufe gjedhi për qumësht. Tufa kishte 682 krerë të kategorive të ndryshme moshore dhe 225 individë kishin reaguar pozitivisht në provën standarde simultane të tuberkulinizimit (IDCST). Rezultatet janë përmbledhur në tabelën vijuese. Në kontrollin pas therjes 7 lopë kishin lezione në gjendrën limfatike supramamare dhe 14 viça kishin lezione në gjëndrat limfatike mezenteriale. Nga tufa u therën edhe 60 krerë gjedhë të cilët reaguan negativ dhe, çuditërisht në 25 prej tyre u ekzaminuan me lezione bTB. Lloji i kafshës Total Pozitiv Negativ Reagim me lezione Lopë 230 154 76 83 Dema 3 1 2 0 Viça 200 69 131 46 Mëzetër nën 2 vjeç 88 19 69 5 Qe/2vjeçar 66 4 62 0 Mëshqerra nën 2 vjeç 70 2 68 0 Mëshqerra/2vjeçare 21 3 18 0 Lopë të ardhura në 4 3 1 3 ekonomi nga viti i kaluar Total 682 255 427 137 Gjeni sensitivitetin diagnostik i tuberkulinizimit.",
+    "answers": [
+      "95%",
+      "84.6%",
+      "75.3%",
+      "54.4%"
+    ],
+    "correct": 1,
+    "explanation": "Sensitiviteti = pozitivët e vërtetë / (pozitivët e vërtetë + fallso-negativët) = 137/(137+25) = 84,6%."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-041",
+    "question": "Në kafshët e tuberkulinizuara në kuadër të survejancës së tuberkulinizimit të gjedhit, mund të shfaqen reaksione falso-negative. Cili nga faktorët e mëposhtëm nuk ka ndikim në shfaqjen e reaksioneve falso-negative?",
+    "answers": [
+      "Rastet e avancuara të tuberkulozit",
+      "Lopët e pjella 6 javë më parë apo lopët e vjetra",
+      "Kafshët me tuberkuloz lëkure ose të prekura nga paratuberkulozi",
+      "Potenca e ulët e tuberkulinës apo dozat e pasakta"
+    ],
+    "correct": 2,
+    "explanation": "Tuberkulozi i lëkurës dhe paratuberkulozi japin reaksione fallso-pozitive nga ndjeshmëria e kryqëzuar, jo fallso-negative."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-042",
+    "question": "Strategjia e kontrollit të tuberkulozit të gjedhit bazohet në:",
+    "answers": [
+      "Testin e tuberkulinizimit dhe survejancën në thertore",
+      "Mjekimin e kafshëve me antituberkuloidë",
+      "Vaksinimin e gjedhit që në moshë të re",
+      "Përdorimin e serumeve hiperimune"
+    ],
+    "correct": 0,
+    "explanation": "Kontrolli bazohet te testi i tuberkulinizimit me therje të reagentëve dhe te survejanca në thertore; vaksinimi dhe mjekimi janë të ndaluara."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-043",
+    "question": "Rruga kryesore e transmetimit të sëmundjes së tuberkulozit të gjedhit është:",
+    "answers": [
+      "Transkutane",
+      "Aerogene",
+      "Jatrogenike",
+      "Me vektorë"
+    ],
+    "correct": 1,
+    "explanation": "Transmetimi kryesor te gjedhi është aerogen, me pika aerosoli midis kafshëve të mbajtura ngushtë."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-044",
+    "question": "Cila nga speciet ka më shumë risk të mbetet bartëse (portatore) e virusit të aftës epizootike:",
+    "answers": [
+      "Gjedhi",
+      "Derri",
+      "Njëthundrakët",
+      "Qentë e macet"
+    ],
+    "correct": 0,
+    "explanation": "Gjedhi dhe buallica mbeten bartës të virusit në faring (kafshë \"carrier\") deri në disa vjet pas shërimit klinik."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-045",
+    "question": "Nëse jeni në pozicionin e kontrollit të vendit tonë ndaj aftës epizootike, cila do të ishte strategjia e zgjedhur:",
+    "answers": [
+      "Testimi dhe therja e kafshëve të infektuara dhe atyre në kontakt",
+      "Asgjësimi i kadavrave të kafshëve të prekura",
+      "Vaksinimi me shtamet e përshtatshme",
+      "Moslejimi i hyrjes së kafshëve/produkteve nga vende endemike, karantinimi në pikat e hyrjes"
+    ],
+    "correct": 3,
+    "explanation": "Për një vend të pastër strategjia është parandalimi: moslejimi i hyrjes së kafshëve e produkteve nga zonat endemike dhe kontrolli i rreptë kufitar."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-046",
+    "question": "Sëmundja e gjuhës blu ka mortalitetin më të lartë në:",
+    "answers": [
+      "Gjedhë",
+      "Derra",
+      "Dhen",
+      "Dhi"
+    ],
+    "correct": 2,
+    "explanation": "Dhentë janë speciet me shenja klinike më të rënda dhe me mortalitetin më të lartë nga gjuha blu."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-047",
+    "question": "Sëmundja e gjuhës blu në Shqipëri është përshkruar për të parën herë në vitin:",
+    "answers": [
+      "1940",
+      "1998",
+      "1975",
+      "2014"
+    ],
+    "correct": 1,
+    "explanation": "Gjuha blu u përshkrua për herë të parë në Shqipëri në vitin 1998."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-048",
+    "question": "Dallimi kryesor midis sëmundjes së septicemisë hemorragjike të gjedhit dhe ethes së transportit qëndron në faktin se në septiceminë hemorragjike është e pranishme:",
+    "answers": [
+      "Bronkopneumonia",
+      "Pleuriti",
+      "Gangrena pulmonare",
+      "Septicemia"
+    ],
+    "correct": 3,
+    "explanation": "Dallimi qëndron në përgjithësimin e infeksionit: septicemia hemorragjike ka ecuri septicemike, ndërsa ethja e transportit mbetet e lokalizuar në pulmone."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-049",
+    "question": "Ethja katarrale malinje është një sëmundje me përhapje:",
+    "answers": [
+      "Epizootike",
+      "Enzootike",
+      "Sporadike",
+      "Panzootike"
+    ],
+    "correct": 2,
+    "explanation": "Ethja katarrale malinje shfaqet në raste sporadike, pasi kafsha e prekur është \"rrugë qorre\" dhe nuk e përhap infeksionin."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-050",
+    "question": "Në një tufë dhensh shpërthen një sëmundje. Tufa ishte trajtuar një javë më parë kundër endoparazitëve me futjen e ilaçeve me pistoletë nga një person pa eksperiencë. Nga ekzaminimi i dhenve të sëmurë, vërehej dëmtimi i membranës mukoze të pjesës kaudale të grykës (faringut). Disa krerë, për shkak të verbimit endeshin pa kuptim. Të tjerët qëndronin shtrirë dhe e mbanin kokën në njërën anë (bashkë me veshin përkatës). Vërehej pareza e muskujve facialë. Dy krerë kishin ngordhur ndërkohë që bëhej ekzaminimi i mëtejshëm. Cila sëmundje ka gjasa të jetë shkaktuar:",
+    "answers": [
+      "Tërbimi",
+      "Listerioza",
+      "Leptospiroza",
+      "Tetanozi"
+    ],
+    "correct": 1,
+    "explanation": "Dëmtimi i mukozës faringeale nga pistoleta hapi portën e hyrjes për Listeria monocytogenes; verbimi, torticollis dhe pareza faciale janë tipike për listeriozën."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-051",
+    "question": "Në një tufë dhish evidentohet një kec rreth 3 muajsh me paralizë të gjymtyrëve të pasme, por nuk ka temperaturë apo çrregullime oreksi. Disa nga kafshët e rritura të tufës kanë artrite, veçanërisht në artikulacionin karpal, me çalime intermitente, ndërsa disa dhi vuajnë nga mastiti indurativ, kecat e tyre kanë shtesë peshe të ulët, madje vuajnë nga uria. Cila është sëmundja e mundëshme:",
+    "answers": [
+      "Masti",
+      "Maedi - Visna",
+      "Pareza",
+      "Arteriti encefaliti kaprin"
+    ],
+    "correct": 3,
+    "explanation": "Artriti karpal te të rriturat, mastiti indurativ (\"gji i gurtë\") dhe leukoencefalomieliti me parezë te kecat janë triada e artritit-encefalitit kaprin."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-052",
+    "question": "Një mëshqerrë paraqet kruarje intensive me prirje të theksuar për vetëdëmtimin e rajonit të ijeve. Ekzaminimi për ektoparazitë rezultoi negativ. Prognoza e saj ishte e keqe dhe ngordhi brenda 2 ditësh. Dy mace kishin ngordhur gjithashtu, por fillimisht ishin neglizhuar. Në të njëjtën fermë mbarështoheshin edhe derra. Për cilën sëmundje dyshoni:",
+    "answers": [
+      "Aujeszky",
+      "Tërbimi",
+      "Pseudotërbimi",
+      "Prurit infektiv"
+    ],
+    "correct": 0,
+    "explanation": "Kruarja e furishme me vetëdëmtim, ngordhja brenda pak ditësh dhe ngordhja e maceve në një fermë me derra janë tabllo klasike e sëmundjes së Aujeszky-t."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-053",
+    "question": "Sa mund të zgjasë periudha e inkubacionit të sëmundjes së tërbimit në qen:",
+    "answers": [
+      "6 muaj",
+      "2 javë",
+      "10 Javë",
+      "6 Javë"
+    ],
+    "correct": 0,
+    "explanation": "Periudha e inkubacionit të tërbimit te qeni është zakonisht 2-8 javë, por mund të zgjatet deri në 6 muaj, në varësi të vendit të kafshimit."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-054",
+    "question": "Një grup rrurëza-milorësh që kullosin në një zonë të infestuar me rriqna, shfaqin tremor muskular dhe një pozicion karakteristik pasojë e moskoordinimit të gjymtyrëve të pasme. Në shumicën e rasteve, ngordhjet rregjistrohen brënda 48 orëve. Sëmundja shkaktohet nga një flavivirus dhe përbën rrezik për njerëzit, duke u transmetur përmes rriqnave apo qumështit të papasterizuar të kafshëve të infektuara. Për cilën sëmundje infektive bëhet fjalë:",
+    "answers": [
+      "Paraliza e rriqnave",
+      "Sëmundja luping",
+      "Shmallemberg",
+      "Piemia e rriqnave"
+    ],
+    "correct": 1,
+    "explanation": "Sëmundja luping shkaktohet nga një flavivirus i transmetuar nga Ixodes ricinus, prek sistemin nervor dhe është zoonozë përmes qumështit të papasterizuar."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-055",
+    "question": "Cili nga opsionet e mëposhtëme përkufizon më saktë rrugën kryesore të transmetimit të sëmundjes së brucelozës në dhi?",
+    "answers": [
+      "kryesisht në rrugë aerogene.",
+      "kryesisht me vektorë.",
+      "kryesisht në rrugë digjestive.",
+      "kryesisht në rrugë kongjenitale."
+    ],
+    "correct": 2,
+    "explanation": "Bruceloza te dhitë merret kryesisht me rrugë digjestive, nga kullota dhe uji i ndotur me produkte dështimi."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-056",
+    "question": "Gjedhët preken nga një sëmundje tipike për këtë specie e quajtur diarreja virale e gjedhit. Nëse lopët infektohen gjatë fazës së parë të basmërisë, sidomos nga dita e 40 deri 120, lindin viça me infeksion persistent (IP) ose imunotolerant. Viçat IP që mbijetojnë kanë raportin Antigjen (Ag) /Antitrup (At):",
+    "answers": [
+      "Ag+/At+",
+      "Ag-/At+",
+      "Ag+/At-",
+      "Ag-/At-"
+    ],
+    "correct": 2,
+    "explanation": "Viçat me infeksion persistent janë imunotolerantë: mbajnë virusin (Ag+) por nuk prodhojnë antitrupa ndaj tij (At-)."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-057",
+    "question": "Dhentë preken nga një sëmundje tipike për këtë specie e quajtur sëmundja e kufirit (border disease). Nëse dhentë infektohen gjatë fazës së parë të basmërisë, sidomos para fitimit të imunokompetencës fetale, lindin qingja me infeksion persistent (IP) ose imunotolerant. Qingjat IP që mbijetojnë kanë raportin Antigjen (Ag) /Antitrup (At):",
+    "answers": [
+      "Ag+/At+",
+      "Ag-/At+",
+      "Ag+/At-",
+      "Ag-/At-"
+    ],
+    "correct": 2,
+    "explanation": "Edhe qingjat me infeksion persistent nga virusi i sëmundjes së kufirit janë imunotolerantë: Ag pozitivë dhe At negativë."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-058",
+    "question": "Cila sëmundje është çrrënjosur në nivel global :",
+    "answers": [
+      "Afta epizootike",
+      "Pleuropneumonia kontagioze e gjedhit",
+      "Murtaja e gjedhit",
+      "Septicemia hemorragjike"
+    ],
+    "correct": 2,
+    "explanation": "Murtaja e gjedhit (rinderpest) është e vetmja sëmundje shtazore e çrrënjosur në nivel global, shpallur në vitin 2011."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-059",
+    "question": "Një fermer bleu dhjetë lopë barse, të cilat u përzien me gjedhin e një tufë rezidente. Lopët e blera lindën dhe kishin viça në dukje normalë. Megjithatë, disa javë me vonë ndodhën shumë aborte (shpërthyese) në lopët që ishin të fermës (dështuan më shumë se 30% e tyre). Rezultatet laboratorike provuan se shkak ishte bruceloza. Cila është masa profilaktike e neglizhuar:",
+    "answers": [
+      "Vaksinimi i kafshëve të blera",
+      "Vaksinimi i kafshëve rezidente",
+      "Kontrolli i lëvizjes së kafshëve",
+      "Dezinfektimi parandalues"
+    ],
+    "correct": 2,
+    "explanation": "Lopët e blera ishin bartëse; mungesa e kontrollit të lëvizjes - karantina dhe testimi para futjes në tufë - lejoi hyrjen e infeksionit."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-060",
+    "question": "Cila nga sëmundjet e gjedhit ka tipike këto tre shenja: dehidratim, rrjedhje nga vrimat natyrale e diarre, përfundim fatal:",
+    "answers": [
+      "Murtaja e gjedhit",
+      "Afta epizootike",
+      "Pleuropneumania kontagioze e gjedhit",
+      "Ethja katarrale malinje"
+    ],
+    "correct": 0,
+    "explanation": "Dehidratimi i rëndë, rrjedhjet nga vrimat natyrale, diarreja profuze dhe përfundimi fatal janë tabllo klasike e murtajës së gjedhit."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-061",
+    "question": "Me cilin infeksion është ngatërruar afta epizootike në njerëz:",
+    "answers": [
+      "Infeksionin e shkaktuar nga virusi i stomatitit vesikular",
+      "Infeksionin e shkaktuar nga enterovirusi 71",
+      "Infeksionin e shkaktuar nga virusi i ekzantemës vesikulare",
+      "Infeksionin e shkaktuar nga virusi i stomatitit vesikular të derrave"
+    ],
+    "correct": 1,
+    "explanation": "Te njeriu afta epizootike është ngatërruar me sëmundjen \"dorë-këmbë-gojë\" të shkaktuar nga enterovirusi 71."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-062",
+    "question": "Cili është materiali patologjik i zgjedhur për diagnozën laboratorike direkte (izolim ose identifikim të virusit) të aftës epizootike:",
+    "answers": [
+      "Gjaku",
+      "Organet parenkimatoze",
+      "Fluidi dhe epiteli vesikular",
+      "Truri dhe zemra"
+    ],
+    "correct": 2,
+    "explanation": "Materiali i zgjedhur është epiteli dhe lëngu i vezikulave të freskëta, ku virusi gjendet në titër shumë të lartë."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-063",
+    "question": "Cili nga produktet ka më pak probabilitet për të transemtuar sëmundjen e aftës nga vendet ku sëmundja ka status enzootik në ato të pastra:",
+    "answers": [
+      "Mishi i dekockëzuar (pa kocka )",
+      "Mielli i kockave",
+      "Të brendëshmet",
+      "Lëkura, qimet dhe thundrat"
+    ],
+    "correct": 0,
+    "explanation": "Mishi i dekockëzuar, me pH që bie nën 6 pas maturimit, e inaktivizon virusin; kockat, të brendshmet dhe lëkurët e ruajnë atë."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-064",
+    "question": "Cili është shkaktari dhe toksina e sëmundjes së gojës së ujshme në qingja:",
+    "answers": [
+      "Escherichia coli/endotoksina",
+      "Escherichia coli/ekzotoksina",
+      "Clostridium perfringens tipi A/toksina alfa",
+      "Clostridium perfringens tipi D/toksina epsilon"
+    ],
+    "correct": 0,
+    "explanation": "Sëmundja e gojës së ujshme te qingjat shkaktohet nga endotoksina e E. coli te qingjat që kanë marrë pak kulloshtër."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-065",
+    "question": "Sëmundja e enterotoksiemisë kontrollohet me sukses përmes vaksinimit. Në cilën specie ato kanë efikasitet më të ulët:",
+    "answers": [
+      "Në gjedhë",
+      "Në dhen",
+      "Në gjedhë e dhen",
+      "Në dhi"
+    ],
+    "correct": 3,
+    "explanation": "Te dhitë vaksinat klostridiale japin titër më të ulët dhe mbrojtje më të shkurtër, prandaj kërkojnë rivaksinime më të shpeshta."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-066",
+    "question": "Encefalomalacia vatrore simetrike e cila ka karakter sporadik dhe haset në qingat e shkëputur dhe dhentë e rritura 10-14 ditë pas transferimit të tyre në kullota të pasura apo pas përdorimit të tantihelmintikëve, shkaktohet nga:",
+    "answers": [
+      "Toksina alfa e Clostridium perfringens tipi A",
+      "Toksina epsilon e Clostridium perfringens tipi D",
+      "Endotoksina e Escherichia coli",
+      "Ekzotoksina e Escherichia coli"
+    ],
+    "correct": 1,
+    "explanation": "Encefalomalacia vatrore simetrike është forma nervore e enterotoksemisë nga toksina epsilon e Clostridium perfringens tipi D."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-067",
+    "question": "Gangrena e thatë terminale në gjedhë shkaktohet nga vaskuliti i enëve periferike të gjymtyrëve të pasme dhe bishtit, si pasojë e veprimit të Endotoksinave të:",
+    "answers": [
+      "Salmonella dublin",
+      "Escherichi coli, shtame septicemike",
+      "Escherichi coli, shtame enteroadezive",
+      "Pseudomonas aureginosae"
+    ],
+    "correct": 0,
+    "explanation": "Salmonella dublin jep vaskulit endotoksik të enëve periferike, me gangrenë të thatë të majave të gjymtyrëve, veshëve dhe bishtit."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-068",
+    "question": "Cila nga sëmundjet përbën shembullin më të spikatur për të kuptuar/shpjeguar formën iseberg të shfaqjes së sëmundjeve infektive:",
+    "answers": [
+      "Leukoza enzootike e gjedhit",
+      "Tuberkulozi i gjedhit",
+      "Paratuberkulozi",
+      "Diarreja virale e gjedhit"
+    ],
+    "correct": 2,
+    "explanation": "Paratuberkulozi është shembulli klasik i \"aisbergut\": për çdo rast klinik ka dhjetëra kafshë të infektuara subklinike."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-069",
+    "question": "Cila është rruga kryesore e transmetimit të sëmundjes së paratuberkulozit:",
+    "answers": [
+      "Kulloshtra",
+      "Qumështi pluhur",
+      "Iatrogenike",
+      "Transplacentare"
+    ],
+    "correct": 0,
+    "explanation": "Viçat infektohen në ditët e para të jetës nga kulloshtra dhe qumështi i ndotur me feçe të nënave bartëse."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-070",
+    "question": "Izolimi i shkaktarit të paratuberkulozit kërkon 8-16 javë e madje deri një vit. Cilin nga testet do të rekomandoni si më racional:",
+    "answers": [
+      "RLK (Reaksioni i lidhjes së komplementit)",
+      "AGID (Agar xhel imunodifuzioni)",
+      "ELISA.",
+      "Testi i lëkurës duke përdorur alergjenin Joninë"
+    ],
+    "correct": 2,
+    "explanation": "ELISA jep rezultat brenda pak orësh, është e lirë dhe e përshtatshme për testim masiv, ndryshe nga kultura që kërkon muaj."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-071",
+    "question": "Cila nga masat e mëposhtme nuk përdoret aktualisht për kontrollin e sëmundjes së paratuberkulozit në gjedhë e dhen:",
+    "answers": [
+      "Moslejimi i hyrjes së kafshëve nga tufa të infektuara në tufat e pastra",
+      "Testimi periodik dhe therja e kafshëve pozitive",
+      "Ndarja e kafshëve të porsalindura nga nënat pozitive",
+      "Vaksinimi me vaksina të gjalla"
+    ],
+    "correct": 3,
+    "explanation": "Vaksinat e gjalla nuk përdoren sot, sepse interferojnë me testin e tuberkulinizimit dhe me diagnozën serologjike."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-072",
+    "question": "Sëmundja e mukozave në gjedhë është një formë me përfundim fatal e diarresë virale të gjedhit. Cili është shkaktari i saj:",
+    "answers": [
+      "Shtamet jocitopatike të virusit të diarresë virale të gjedhit",
+      "Shtamet citopatike të virusit të diarresë virale të gjedhit",
+      "Shtamet e virusit të diarresë virale të gjedhit që kalojnë barrierën placentare",
+      "Shtamet e gjenotipit 1 të virusit të diarresë virale të gjedhit"
+    ],
+    "correct": 1,
+    "explanation": "Sëmundja e mukozave shfaqet kur kafsha me infeksion persistent superinfektohet me një shtam citopatik të të njëjtit virus."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-073",
+    "question": "Identifikimi i kafshëve me infeksion persistent nga virusi i diarresë virale të gjedhit, është një nga elementët kryesorë për kontrollin e sëmundjes. Cili është grupi target i popullatës së gjedhit për testim:",
+    "answers": [
+      "Gjedhi i rritur",
+      "Lopët e qumështit",
+      "Viçat në ditët e para të lindjes",
+      "Viçat meshkujt mbi 12 muajsh"
+    ],
+    "correct": 2,
+    "explanation": "Testimi bëhet te viçat në ditët e para të jetës, sepse kafshët me infeksion persistent identifikohen që në lindje dhe hiqen para se të infektojnë tufën."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-074",
+    "question": "Për konfirmimin e diagnozës së plasjes nuk dërgohet në laborator:",
+    "answers": [
+      "Gjak",
+      "Shpretka",
+      "Tampon",
+      "Strisho mikroskopike"
+    ],
+    "correct": 1,
+    "explanation": "Kufoma e dyshuar për plasje nuk hapet kurrë, prandaj shpretka nuk merret; dërgohen gjak nga vena periferike, tampon dhe strisho."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-075",
+    "question": "Strategjia e miratuar për kontrollin e plasjes në Shqipëri bazohet në dy masa kryesore. Cilat janë ato:",
+    "answers": [
+      "Vaksinimi me vaksina me shtam shtern dhe mjekim me antibiotikë",
+      "Vaksinimi me vaksina të certifikuara dhe asgjësimin e sigurtë të kadavrave të kafshëve të ngordhura.",
+      "Vaksinimi me vaksina me shtam sporale dhe mjekim me antibiotikë",
+      "Dezinfektim dhe therje e kafshëve të prekura dhe atyre në kontakt."
+    ],
+    "correct": 1,
+    "explanation": "Strategjia bazohet në vaksinimin vjetor me vaksina të çertifikuara dhe në asgjësimin e sigurt të kufomave, që të mos krijohen vatra sporesh."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-076",
+    "question": "Groposja e kadavrave të kafshëve të ngordhura nga plasja, duhet bërë në gropa me thellësi:",
+    "answers": [
+      "Rreth 1 metër",
+      "Rreth 4 metër",
+      "Rreth 3 metër",
+      "Sipërfaqja e sipërme e kadavrave të jetë të paktën 1 metër nga sipërfajqa e tokës."
+    ],
+    "correct": 2,
+    "explanation": "Gropa duhet të jetë rreth 3 metra e thellë, që kufoma të mbulohet me shtresë të trashë dheu dhe sporet të mos dalin në sipërfaqe."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-077",
+    "question": "Sporet e plasjes në mjedis jetojnë për dekada. Vetëm pak dezinfektantë kimikë janë në gjendje të inaktivojnë sporet e plasjes. Cili është dezinfektanti i zgjedhur që përdoret për dezinfektimin e një kafshe që ngordh në stallë, sa është përqëndrimi i solucionit të punës dhe koha e kontaktit që garanton dekontaminimin e sigurtë:",
+    "answers": [
+      "Fenol, 15%, 7 orë",
+      "Formalinë, 2%, 10 orë",
+      "Formalinë, 5 - 10%, 4 orë",
+      "NaOH, 10%, një natë"
+    ],
+    "correct": 2,
+    "explanation": "Formalina 5-10% me kontakt të paktën 4 orë është dezinfektanti i zgjedhur për sporet e plasjes në vendin ku ngordhi kafsha."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-078",
+    "question": "Groposja e kadavrave të kafshëve të ngordhura nga plasja duhet të bëhet në vende të licensuara nga pushteti lokal. Sa është minimumi i largësisë (në metra) nga vendburimet e ujrave sipërfaqësore dhe puseve, që duhet të jenë varrezat:",
+    "answers": [
+      "15 m",
+      "25 m",
+      "150 m",
+      "500 m"
+    ],
+    "correct": 2,
+    "explanation": "Varrezat duhet të jenë të paktën 150 metra larg vendburimeve ujore dhe puseve, për të shmangur ndotjen e ujit të pijshëm."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-079",
+    "question": "Leukoza enzootike e gjedhit është:",
+    "answers": [
+      "Zoonozë e rëndësishme",
+      "Zoonozë e neglizhuar",
+      "Sëmundje që nuk prek njeriun",
+      "Zoonozë e dorës së dytë"
+    ],
+    "correct": 2,
+    "explanation": "Virusi i leukozës enzootike të gjedhit nuk shkakton sëmundje te njeriu, prandaj nuk konsiderohet zoonozë."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-080",
+    "question": "Biosiguria në fermë është element me rëndësi për parandalimin e transmetimit të infeksionit midis fermave/tufave dhe brenda tufave. Nëse një fermë zbaton remontimin e brendshëm, nuk lejon blerjen e kafshëve nga burime të tjera, por lejon pjesëmarrjen e tyre në ekspozita, ajo klasifikohet si fermë e kategorisë së:",
+    "answers": [
+      "parë",
+      "dytë",
+      "tretë",
+      "katërt"
+    ],
+    "correct": 1,
+    "explanation": "Remontimi i brendshëm pa blerje kafshësh, por me pjesëmarrje në ekspozita, e vendos fermën në kategorinë e dytë të biosigurisë."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-081",
+    "question": "Kontrolli i sëmundjes së brucelozës në gjedhin me drejtim për qumësht, në tufat komerciale në Shqipëri para së gjithash bazohet në:",
+    "answers": [
+      "Vaksinimin me shtamin Brucella abortus RB51",
+      "Survejancën aktive testim dhe therje të krerëve pozitivë",
+      "Vaksinimin me shtamin Brucella abortus S19",
+      "Mjekimin e kafshëve të sëmura dhe kastrimin e meshkujve"
+    ],
+    "correct": 1,
+    "explanation": "Në tufat komerciale të qumështit kontrolli bazohet te survejanca aktive me testim serologjik dhe therje të krerëve pozitivë."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-082",
+    "question": "Kontrolli i sëmundjes së brucelozës në dhen e dhi në Shqipëri bazohet kryesisht në:",
+    "answers": [
+      "Survejancën pasive,",
+      "Survejancën aktive testim dhe therjen e krerëve pozitivë",
+      "Vaksinimin me shtamin Brucella abortus S19 në rrugë intrakonjunktivale",
+      "Vaksinimin me shtamin B.melitensis Rev 1 në rrugë intrakonjunktivale"
+    ],
+    "correct": 3,
+    "explanation": "Te të imtat përdoret vaksina e gjallë B. melitensis Rev 1 në rrugë intrakonjunktivale, që jep imunitet të fortë me interferencë minimale serologjike."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-083",
+    "question": "Në një tufë dhensh shpërthen një sëmundje infektive me karakter enzootik, e cila manifestohet me dështime (deri 30%) në muajin e fundit të barsmërisë, placentit, trashje dhe edemë të indeve midis kotiledoneve, edemë të mëlçisë së fetusit dhe prani të vatrave nekrotike sa koka e gjilpërës. Shkaktari eleminohet në qumësht dhe është zoonozë e rrezikshme sidomos për gratë shtatzëna. Cila sëmundje ka më shumë gjasa të ketë prekur tufën, duke përjashtuar brucelozën dhe paratifon:",
+    "answers": [
+      "Klamidioza",
+      "Ethja e Maleve Shkëmbore",
+      "Ethja Q",
+      "Kampylobakterioza"
+    ],
+    "correct": 2,
+    "explanation": "Dështimet në fund të barrsmërisë me placentit, nekroza fetale dhe rreziku i lartë për gratë shtatzëna janë tipare të ethes Q (Coxiella burnetii)."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-084",
+    "question": "Përllogaritjet tregojnë se numri bazë riprodhues, R0, për një sëmundje është 5 (aftësia që ka një individ i infektuar për të infektuar individë të tjerë receptivë në një popullatë të paekspozuar më parë). Sa duhet të jetë shkalla e mbulimit vaksinal, nëse supozohet që vaksina ka efikasitet 100% (hipotetike) dhe popullata është homogjene:",
+    "answers": [
+      "50%",
+      "60%",
+      "70%",
+      "80%"
+    ],
+    "correct": 3,
+    "explanation": "Pragu i imunitetit të tufës llogaritet 1 - 1/R0 = 1 - 1/5 = 0,8, pra 80% mbulim vaksinal."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-085",
+    "question": "Cila vaksinë duhet përdorur ndaj sëmundjes së Aujeszkit, që vaksinimi të jetë në përputhje me një skemë erradikimi të bazuar në testimin serologjike dhe therjen:",
+    "answers": [
+      "e vrarë",
+      "e gjallë",
+      "marker",
+      "polivalente"
+    ],
+    "correct": 2,
+    "explanation": "Vaksina marker (gE-negative) lejon dallimin serologjik të kafshëve të vaksinuara nga ato të infektuara (parimi DIVA), i domosdoshëm për skemat e çrrënjosjes."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-086",
+    "question": "Ju kërkohet të kastroni një mëz të ri. Si mund ta mbroni atë ndaj tetanozit, në qoftë se ai nuk është vaksinuar paraprakisht dhe operacioni duhet kryer menjëherë:",
+    "answers": [
+      "Duke marrë masa biosigurie të përgjithshme",
+      "Duke bërë vaksinimin e tij",
+      "Duke injektuar serum antitetanik",
+      "Duke përdorur antibiotikë dhe antiseptikë antitetanik"
+    ],
+    "correct": 2,
+    "explanation": "Në mungesë të vaksinimit paraprak jepet imunitet pasiv i menjëhershëm me serum antitetanik (antitoksinë) përpara ndërhyrjes."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-087",
+    "question": "Përdorimi i vaksinave intranasale për sëmundjet respiratore ka avantazhe në kafshë, përveçse:",
+    "answers": [
+      "Nuk shkakton dështime në kafshët barsa",
+      "Nuk shmang krijimin e portatorëve",
+      "Përdoren në rastet kur ka shpërthyer sëmundja",
+      "Nuk interferon me imunitetin maternal"
+    ],
+    "correct": 1,
+    "explanation": "Vaksinat intranazale nuk e shmangin krijimin e bartësve; avantazhet e tyre janë siguria te barrsat, përdorimi gjatë shpërthimit dhe mosinterferimi me imunitetin maternal."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-088",
+    "question": "Vaksinimi përbën ”mjetin” biologjik më të fuqishme për kontrollin e sëmundjeve infektive, megjithatë ka raste kur ai mund të jetë i pasuksesëshëm. Cila prej alternativave nuk është e saktë:",
+    "answers": [
+      "Mospërputhja e shtamit vaksinal me atë infektiv që qarkullon në popullatë",
+      "Tretja me tretës të papërshtatshëm",
+      "Përdorimi i vaksinave heterologe kur ka shpërthyer sëmundja",
+      "Mos zbatimi i zinxhirit ftohës për ruajtjen e vaksinave"
+    ],
+    "correct": 2,
+    "explanation": "Përdorimi i vaksinave heterologe gjatë shpërthimit nuk është shkak dështimi; dështimi vjen nga mospërputhja e shtamit, tretësi i gabuar dhe mosruajtja në zinxhir ftohës."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-089",
+    "question": "Dezinfektimi me komponentë kimikë përbën një nga masat e rëndësishme për kontrollin e sëmundjeve infektive, megjithatë ka raste kur ai mund të jetë i pasuksesëshëm. Cila prej alternativave nuk është e saktë:",
+    "answers": [
+      "Mospërputhja e dezinfektantit me agjentin patogjen",
+      "Përdorimi i përqëndrimeve të ulta të përbërjeve kimike",
+      "Lënia në kontakt përtej minimumit të rekomanduar",
+      "Prania e lëndës organike dhe përdorimi i ujit me përmbajtje të lartë kriprash (ujë i fortë)"
+    ],
+    "correct": 2,
+    "explanation": "Qëndrimi në kontakt më gjatë se koha minimale e rrit efikasitetin e dezinfektimit, nuk e dëmton atë."
+  },
+  {
+    "id": "veterineri-semundjet-infektive-epidemiologji-090",
+    "question": "Cila nga sëmundjet nuk shkakton dështime si pasojë e përhapjes sistemike (formës septicemike):",
+    "answers": [
+      "Ethja Q",
+      "Bruceloza",
+      "Fruthi i derrave",
+      "Ethja e luginës Rift"
+    ],
+    "correct": 2,
+    "explanation": "Fruthi i derrave jep septicemi dhe dermatit, por nuk konsiderohet shkaktar tipik dështimesh; ethja Q, bruceloza dhe ethja e luginës Rift janë abortigjene klasike."
+  }
+]

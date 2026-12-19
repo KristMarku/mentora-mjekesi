@@ -20,11 +20,15 @@ const fieldDefinitions = [
   { id: "pranimi", title: "Pranimi në Fakultetin e Mjekësisë" },
   { id: "licenca", title: "Provimi i Licencës" },
   { id: "specializimi", title: "Provimet e Specializimit" },
+  { id: "stomatologji", title: "Stomatologjia" },
+  { id: "farmaci", title: "Farmacia" },
+  { id: "veterineri", title: "Veterinaria" },
 ];
 
 function makeTitle(value) {
   return value
     .replace(/\.json$/i, "")
+    .replace(/^\d+[-_.\s]*/, "")
     .replaceAll("-", " ")
     .replace(/\b\p{L}/gu, (letter) => letter.toLocaleUpperCase("sq-AL"));
 }
@@ -61,6 +65,7 @@ for (const field of fieldDefinitions) {
     .filter((entry) => entry.isDirectory() || entry.isFile() && entry.name.toLowerCase().endsWith(".json"))
     .sort((left, right) => left.name.localeCompare(right.name));
   let topicOrder = 0;
+  let veterinaryTrialQuestionsRemaining = field.id === "veterineri" ? 50 : 0;
   let firstQuestionTopic = true;
 
   if (field.id === "specializimi") {
@@ -148,16 +153,23 @@ for (const field of fieldDefinitions) {
       continue;
     }
 
+    const sortOrder = topicOrder++;
+    const isVeterinaryTrialTopic = field.id === "veterineri" && veterinaryTrialQuestionsRemaining > 0;
+    const trialQuestionCount = isVeterinaryTrialTopic ? veterinaryTrialQuestionsRemaining : 50;
     const result = await importTopicFile({
       field,
       filePath: path.join(fieldDirectory, entry.name),
       fileName: entry.name,
       parentId: null,
-      sortOrder: topicOrder++,
+      sortOrder,
       isFree: firstQuestionTopic,
-      isTrialTopic: firstQuestionTopic,
+      isTrialTopic: field.id === "veterineri" ? isVeterinaryTrialTopic : firstQuestionTopic,
+      trialQuestionCount,
       questionIds,
     });
+    if (field.id === "veterineri" && isVeterinaryTrialTopic) {
+      veterinaryTrialQuestionsRemaining -= result.questions.filter((question) => question.is_trial).length;
+    }
     fieldTopics.push(result.topic);
     fieldQuestions.push(...result.questions);
     keyRows.push(...result.keys);
@@ -179,15 +191,15 @@ await upsertInBatches("question_keys", keyRows, "question_id");
 
 console.log(`Imported ${fields.length} exam paths, ${topics.length} subjects/topics, and ${questionRows.length} questions.`);
 
-async function importTopicFile({ field, filePath, fileName, parentId, sortOrder, isFree, isTrialTopic, questionIds }) {
+async function importTopicFile({ field, filePath, fileName, parentId, sortOrder, isFree, isTrialTopic, trialQuestionCount = 50, questionIds }) {
   const questions = JSON.parse(await readFile(filePath, "utf8"));
   if (!Array.isArray(questions)) throw new Error(`${filePath} must contain a JSON array.`);
 
   const topicId = `${field.id}__${parentId ? `${parentId.replace(`${field.id}__`, "")}__` : ""}${fileName.replace(/\.json$/i, "")}`;
-  return importQuestionList({ field, questions, topicId, title: makeTitle(fileName), parentId, sortOrder, isFree, isTrialTopic, questionIds });
+  return importQuestionList({ field, questions, topicId, title: makeTitle(fileName), parentId, sortOrder, isFree, isTrialTopic, trialQuestionCount, questionIds });
 }
 
-function importQuestionList({ field, questions, topicId, title, parentId, sortOrder, isFree, isTrialTopic, questionIds }) {
+function importQuestionList({ field, questions, topicId, title, parentId, sortOrder, isFree, isTrialTopic, trialQuestionCount = 50, questionIds }) {
   const topic = {
     id: topicId,
     field_id: field.id,
@@ -224,7 +236,7 @@ function importQuestionList({ field, questions, topicId, title, parentId, sortOr
       image_alt: question.imageAlt ?? null,
       points: Number.isInteger(question.points) ? question.points : 2,
       sort_order: questionIndex,
-      is_trial: isTrialTopic && questionIndex < 50,
+      is_trial: isTrialTopic && questionIndex < trialQuestionCount,
     });
     keys.push({
       question_id: String(question.id),

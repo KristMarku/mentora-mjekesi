@@ -1,6 +1,6 @@
 # Question banks
 
-Add one folder per exam path. Licenca topics are JSON files directly inside `licenca`. Pranimi uses one subject subfolder per subject (`biologji`, `fizike`, `kimi`), with one JSON file per topic inside that subject folder. File and folder names sort alphabetically and determine order. The first topic in each exam path is the free topic.
+Add one folder per exam path. Licenca, Stomatologjia, Farmacia, and Veterinaria topics are JSON files directly inside `licenca`, `stomatologji`, `farmaci`, and `veterineri`. Pranimi uses one subject subfolder per subject (`biologji`, `fizike`, `kimi`), with one JSON file per topic inside that subject folder. File names sort alphabetically and determine order; numeric prefixes set order but are omitted from the displayed topic title. The first topic in each exam path is the free topic. The guest trial uses up to 50 questions from the first topic; Veterinaria takes any remaining trial questions from the second topic.
 
 Each file must contain a JSON array in this format:
 

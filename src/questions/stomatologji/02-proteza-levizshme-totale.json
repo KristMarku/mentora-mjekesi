@@ -1,0 +1,3590 @@
+[
+  {
+    "id": "stomatologji-proteza-levizshme-totale-001",
+    "question": "Kufiri i bazës së shabllonit duhet të jetë:",
+    "answers": [
+      "1-2mm më i shkurtër se kufiri i modelit",
+      "Varet nga grada e atrofisë",
+      "1-2mm më i gjatë se kufiri i modelit",
+      "Sa kufiri i modelit"
+    ],
+    "correct": 0,
+    "explanation": "Baza e shabllonit bëhet 1–2 mm më e shkurtër se kufiri i modelit, që të mos lëndojë sulkuset gjatë provave."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-002",
+    "question": "Dhëmbët anatomikë (me tuberkula të lartë) përdoren me sukses në protezat totale në nofulla:",
+    "answers": [
+      "Shumë të atrofizuara",
+      "Me atrofi jouniforme",
+      "Të pa atrofizuara",
+      "Me kreshta reziduale në formë thike"
+    ],
+    "correct": 2,
+    "explanation": "Dhëmbët anatomikë me tuberkula të lartë kërkojnë kreshta të forta e të pa atrofizuara që të mos destabilizojnë protezën."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-003",
+    "question": "Atrofia e maksilës karakterizohet nga:",
+    "answers": [
+      "Perimetri që mbetet i pandryshuar",
+      "Zmadhim i perimetrit të saj",
+      "Zvogëlim i perimetrit të saj",
+      "Varet nga veçoritë klinike individuale"
+    ],
+    "correct": 2,
+    "explanation": "Maksila atrofizohet në mënyrë centripetale (nga jashtë-brenda), ndaj perimetri i saj zvogëlohet."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-004",
+    "question": "Silikoni light A (adicioni) përdoret në protezat totale për:",
+    "answers": [
+      "Marrje mase anatomike",
+      "Ribazim direkt",
+      "Marrje mase funksionale",
+      "Riparim indirekt"
+    ],
+    "correct": 2,
+    "explanation": "Silikoni light përdoret si material i hollë korrigjues në masën funksionale."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-005",
+    "question": "Gjatë shqiptimit të gërmës \"Ah\" të lehtë dhe të zgjatur, tek pacienti vërehet:",
+    "answers": [
+      "Ulje poshtë e qiellzës së butë",
+      "Tërheqje e ligamenteve pterigo-mandibularë",
+      "Ngritje lart e qiellzës së butë",
+      "Formimi i hapësirës minimale fonetike"
+    ],
+    "correct": 2,
+    "explanation": "Gjatë \"Ah\"-së qiellza e butë ngrihet, duke treguar kufirin e saj të lëvizshëm."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-006",
+    "question": "Gjatë shqiptimit të germës \"S\" tek pacienti vërehet:",
+    "answers": [
+      "Formimi i hapësirës minimale fonetike",
+      "Ngritje lart e qiellzës së butë",
+      "Tërheqje e ligamenteve pterigo-mandibularë",
+      "Ulje poshtë e qiellzës së butë"
+    ],
+    "correct": 0,
+    "explanation": "Gjatë \"S\"-së dhëmbët afrohen maksimalisht pa u prekur: hapësira minimale fonetike."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-007",
+    "question": "Gjatë shqiptimit të gërmës \"Ah\" të prerë dhe të fortë, ose gjatë shfryrjes së hundës me vrima të mbyllura, tek pacienti vërehet:",
+    "answers": [
+      "Ngritje lart e qiellzës së butë",
+      "Ulje poshtë e qiellzës së butë",
+      "Tërheqje e ligamenteve pterigo-mandibularë",
+      "Formimi i hapësirës minimale fonetike"
+    ],
+    "correct": 1,
+    "explanation": "\"Ah\" i fortë ose manovra Valsalva e ulin qiellzën e butë, duke shfaqur linjën anteriore të vibrimit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-008",
+    "question": "Gjatë shqiptimit të gërmës \"Ah\" të lehtë dhe të zgjatur, tek pacienti formohet:",
+    "answers": [
+      "Linja anteriore e vibrimit",
+      "Hapësira e lirë fiziologjike",
+      "Hapësira minimale fonetike",
+      "Linja posteriore e vibrimit"
+    ],
+    "correct": 3,
+    "explanation": "\"Ah\" i lehtë e i zgjatur tregon linjën posteriore të vibrimit, ku qiellza e butë lëviz."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-009",
+    "question": "Gjatë shqiptimit të gërmës \"Ah\" të prerë dhe të fortë, ose gjatë shfryrjes së hundës me vrima të mbyllura, tek pacienti formohet:",
+    "answers": [
+      "Linja posteriore e vibrimit",
+      "Linja anteriore e vibrimit",
+      "Hapësira minimale fonetike",
+      "Hapësira e lirë fiziologjike"
+    ],
+    "correct": 1,
+    "explanation": "\"Ah\" i fortë ose shfryrja e hundës me vrima të mbyllura tregon linjën anteriore të vibrimit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-010",
+    "question": "Në metodën e lodhjes së muskujve gjatë përcaktimit të okluzionit qendror, pacientin e instruktojmë të bëjë:",
+    "answers": [
+      "Lëvizje hapje dhe mbyllje të gojës",
+      "Lëvizje të gjuhës dhe gëlltitje",
+      "Lëvizje të kokës në gjithë drejtimet",
+      "Lëvizje laterale dhe propulsive"
+    ],
+    "correct": 0,
+    "explanation": "Hapje-mbyllje të përsëritura lodhin pterigoidët lateralë dhe mandibula shkon në relacion qendror."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-011",
+    "question": "Gjatë shqiptimit të gërmës \"M\" tek pacienti formohet:",
+    "answers": [
+      "Hapësira e lirë fiziologjike",
+      "Linja posteriore e vibrimit",
+      "Hapësira minimale fonetike",
+      "Linja anteriore e vibrimit"
+    ],
+    "correct": 0,
+    "explanation": "Shqiptimi i \"M\"-së e çon mandibulën në pozicionin e qetësisë, me hapësirën e lirë fiziologjike."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-012",
+    "question": "Nëpërmjet Harkut facial tek pacienti regjistrohet:",
+    "answers": [
+      "Lartësia e okluzionit",
+      "Pozicioni i Okluzionit qendror",
+      "Gjatësia e brinjës së Trekëndëshit të Bonwill-it",
+      "Madhësia e maksilës"
+    ],
+    "correct": 2,
+    "explanation": "Harku facial regjistron raportin e maksilës me boshtin kondilar, pra distancën kondil–pikë incizivale (brinja e trekëndëshit Bonwill)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-013",
+    "question": "Në artikulatorët me vlera individuale ose pjesërisht individuale, aksesori \"Guida Bi- dimensionale\" (kalota) ka të inkorporuar:",
+    "answers": [
+      "Planin Camper",
+      "Dy kurbat e kompensimit Spee dhe Willson",
+      "Guidën kondilare",
+      "Horizontalen e Frankfurtit"
+    ],
+    "correct": 1,
+    "explanation": "Kalota (guida bidimensionale) përmban kurbat e kompensimit Spee dhe Wilson."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-014",
+    "question": "Në dhëmbët natyralë të pa abraduar, këndi i pjerrësisë së tuberkulave është mesatarisht:",
+    "answers": [
+      "10-12 gradë",
+      "20-22 gradë",
+      "40-45 gradë",
+      "30-33 gradë"
+    ],
+    "correct": 3,
+    "explanation": "Te dhëmbët natyralë të paabraduar këndi i tuberkulave është mesatarisht rreth 33°."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-015",
+    "question": "Në dhëmbët artificialë me morfologji të reduktuar, që përdoren në protezat e lëvizshme, këndi i pjerrësisë së tuberkulave është:",
+    "answers": [
+      "10-12 gradë",
+      "40-45 gradë",
+      "30-33 gradë",
+      "20-22 gradë"
+    ],
+    "correct": 3,
+    "explanation": "Dhëmbët artificialë me morfologji të reduktuar kanë tuberkula rreth 20°."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-016",
+    "question": "Në dhëmbët artificialë anatomikë, që përdoren në protezat e lëvizshme, këndi i pjerrësisë së tuberkulave është:",
+    "answers": [
+      "30-33 gradë",
+      "20-22 gradë",
+      "10-12 gradë",
+      "40-45 gradë"
+    ],
+    "correct": 0,
+    "explanation": "Dhëmbët artificialë anatomikë kanë tuberkula rreth 30–33°."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-017",
+    "question": "Në dhëmbët artificialë joanatomikë, që përdoren në protezat e lëvizshme, këndi I pjerrësisë së tuberkulave është:",
+    "answers": [
+      "20-25 gradë",
+      "10-12 gradë",
+      "30-33 gradë",
+      "0 gradë"
+    ],
+    "correct": 3,
+    "explanation": "Dhëmbët joanatomikë janë të sheshtë, me kënd 0°."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-018",
+    "question": "Në artikulatorët me vlera mesatare, aksesori që orienton për vendosjen e modeleve në artikulator dhe rreshtimin e dhëmbëve përfaqëson:",
+    "answers": [
+      "Planin e okluzionit",
+      "Planin horizontal",
+      "Planin sagital",
+      "Kurbën Willson"
+    ],
+    "correct": 0,
+    "explanation": "Aksesori i artikulatorit me vlera mesatare përfaqëson planin e okluzionit për montimin e modeleve dhe rreshtimin."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-019",
+    "question": "Brinja e Trekëndëshit të Bonwill-it është mesatarisht:",
+    "answers": [
+      "100-108 mm",
+      "10,8 mm",
+      "180-188 mm",
+      "158 mm"
+    ],
+    "correct": 0,
+    "explanation": "Brinja e trekëndëshit të Bonwill-it është rreth 10 cm (100–108 mm)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-020",
+    "question": "Kurba Spee formohet në planin:",
+    "answers": [
+      "Frontal",
+      "Sagital",
+      "Horizontal",
+      "Në të tre planet"
+    ],
+    "correct": 1,
+    "explanation": "Kurba Spee është kurba anteroposteriore në planin sagital."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-021",
+    "question": "Kurba Willson formohet në planin:",
+    "answers": [
+      "Sagital",
+      "Horizontal",
+      "Frontal",
+      "Në të tre planet"
+    ],
+    "correct": 2,
+    "explanation": "Kurba Wilson është kurba transversale në planin frontal."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-022",
+    "question": "Boshti gjatësor i lateralëve maksilarë (12/22) në lidhje me planin sagital:",
+    "answers": [
+      "Divergon distalisht",
+      "Konvergon distalisht",
+      "Divergon mezialisht",
+      "Është paralel"
+    ],
+    "correct": 1,
+    "explanation": "Laterali maksilar ka koronën të pjerrët mezialisht, ndaj boshti i tij konvergon distalisht drejt rrënjës."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-023",
+    "question": "Atrofia e mandibulës karakterizohet nga:",
+    "answers": [
+      "Zvogëlim i perimetrit të saj",
+      "Perimetër që mbetet i pandryshuar",
+      "Zmadhim i perimetrit të saj",
+      "Varet nga veçoritë klinike individuale"
+    ],
+    "correct": 2,
+    "explanation": "Mandibula atrofizohet në mënyrë centrifugale, ndaj perimetri i saj duket më i madh."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-024",
+    "question": "Kyçi i okluzionit ose Kyçi i Angel-it ka të bëjë më raportin e:",
+    "answers": [
+      "Molarit të dytë (7) lart me molarin e dytë (7) poshtë",
+      "Molarit të parë (6) lart me molarin e parë (6) poshtë",
+      "Molarit të parë (6) lart me molarin e dytë (7) poshtë",
+      "Molarit të dytë (7) lart me molarin e parë (6) poshtë"
+    ],
+    "correct": 1,
+    "explanation": "Kyçi i Angle-it është raporti i molarit të parë lart me molarin e parë poshtë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-025",
+    "question": "Në nofullën e sipërme harku i dhëmbëve ka formë:",
+    "answers": [
+      "Parabole",
+      "Elipsi",
+      "Trekëndore",
+      "Katërkëndore"
+    ],
+    "correct": 1,
+    "explanation": "Harku i sipërm ka formë elipsi."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-026",
+    "question": "Në nofullën e poshtme harku i dhëmbëve ka formë:",
+    "answers": [
+      "Elipsi",
+      "Trekëndore",
+      "Parabole",
+      "Katërkëndore"
+    ],
+    "correct": 2,
+    "explanation": "Harku i poshtëm ka formë parabole."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-027",
+    "question": "Në dhëmbët distalë maksilarë tuberkulat funksionalë janë:",
+    "answers": [
+      "Tuberkulum Carabeli",
+      "Tuberkulat vestibularë",
+      "Tuberkulat palatinalë",
+      "Tuberkulat vestibularë dhe palatinalë"
+    ],
+    "correct": 2,
+    "explanation": "Te dhëmbët distalë maksilarë tuberkulat funksionalë (mbajtës) janë palatinalët."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-028",
+    "question": "Në dhëmbët distalë mandibularë tuberkulat funksionalë janë:",
+    "answers": [
+      "Tuberkulat lingualë",
+      "Tuberkulat vestibularë dhe lingualë",
+      "Tuberkulum Carabeli",
+      "Tuberkulat vestibularë"
+    ],
+    "correct": 3,
+    "explanation": "Te dhëmbët distalë mandibularë tuberkulat funksionalë janë vestibularët."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-029",
+    "question": "Në rastin e mosprotezimit për një kohë të gjatë të një pacienti me mungesë të plotë dhëmbësh, vërehet:",
+    "answers": [
+      "Zvogëlim i përmasave të gjuhës",
+      "Zmadhim i përmasave të gjuhës",
+      "Kandidozë orale",
+      "Atrofi e gjuhës"
+    ],
+    "correct": 1,
+    "explanation": "Pa dhëmbë për kohë të gjatë gjuha zgjerohet dhe zë hapësirën bosh."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-030",
+    "question": "Një masë anatomike në nofulla pa dhëmbë merret me:",
+    "answers": [
+      "Rezine vetëpolimerizuese",
+      "Repinë (Oksid zink-eugenol)",
+      "Silikon light ose very light",
+      "Alginat"
+    ],
+    "correct": 3,
+    "explanation": "Masa anatomike në nofullat pa dhëmbë merret zakonisht me alginat dhe lugë serie."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-031",
+    "question": "Një masë funksionale në nofulla pa dhëmbë merret me:",
+    "answers": [
+      "Repinë (Oksid zink-eugenol)",
+      "Alginat",
+      "Silikon putty",
+      "Rezine fotopolimerizuese"
+    ],
+    "correct": 0,
+    "explanation": "Masa funksionale merret me pastë oksid zink-eugenoli (ose silikon light) në lugë individuale."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-032",
+    "question": "Shabllonat shërbejnë për:",
+    "answers": [
+      "Përcaktimin e okluzionit qendror",
+      "Marrjen e masës funksionale",
+      "Marrjen e masës anatomike",
+      "Analizën e modeleve"
+    ],
+    "correct": 0,
+    "explanation": "Shabllonat (bazat me rul dylli) përdoren për përcaktimin e okluzionit qendror."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-033",
+    "question": "Luga individuale mund të konstruktohet me:",
+    "answers": [
+      "Dyll",
+      "Rezine vetëpolimerizuese",
+      "Silikon",
+      "Rezine elastike"
+    ],
+    "correct": 1,
+    "explanation": "Luga individuale konstruktohet me rezine vetëpolimerizuese (ose fotopolimerizuese)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-034",
+    "question": "Cili nga këto formacione anatomike duhet të përfshihet nga baza e protezës totale:",
+    "answers": [
+      "Ligamenti pterigomandibular",
+      "Frenulum linguae",
+      "Plika bukale anteriore",
+      "Kreshta mylohioide"
+    ],
+    "correct": 3,
+    "explanation": "Baza e protezës së poshtme duhet të mbulojë kreshtën milohioide, që shpërndan forcat."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-035",
+    "question": "Cili nga këta formacione anatomike nuk përfshihet nga kufiri i bazës së protezës:",
+    "answers": [
+      "Linja oblike e jashtme (linea obliqua externa)",
+      "Frenulum labi inferior",
+      "Zona e vibrimit (postdamit)",
+      "Linja oblike e brendshme (linea obliqua interna)"
+    ],
+    "correct": 1,
+    "explanation": "Frenulumet nuk mbulohen nga baza; protezës i hapen incizura për to."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-036",
+    "question": "Baza e protezës totale të përfunduar konstruktohet me:",
+    "answers": [
+      "Rezine fotopolimerizuese (që forcohet me dritë)",
+      "Rezine që forcohet me nxehtësi (me zierje)",
+      "Rezine vetëpolimerizuese",
+      "Rezine elastike"
+    ],
+    "correct": 1,
+    "explanation": "Baza përfundimtare bëhet me rezine termopolimerizuese, me cilësi më të mira mekanike."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-037",
+    "question": "Ndikon pozitivisht në qëndrueshmërinë e protezës totale:",
+    "answers": [
+      "Sasia e pakët e pështymës",
+      "Sasia e shtuar e pështymës",
+      "Sasia mesatare e pështymës",
+      "Kserostomia"
+    ],
+    "correct": 2,
+    "explanation": "Sasia mesatare dhe konsistenca e mirë e pështymës lejon adezion dhe kohezion optimal."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-038",
+    "question": "Linja mediane dhe linja kanine në shabllonin e sipërm, orientojnë për zgjedhjen e:",
+    "answers": [
+      "Gjerësisë së dhëmbëve frontalë maksilarë",
+      "Gjatësisë së dhëmbëve frontalë maksilarë",
+      "Kurbaturës vestibulare të dhëmbëve frontalë",
+      "Gjatësisë së dhëmbëve distalë"
+    ],
+    "correct": 0,
+    "explanation": "Linja mediane dhe linjat kanine përcaktojnë gjerësinë e gjashtë frontalëve maksilarë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-039",
+    "question": "Linja e të qeshurit dhe buza e poshtme e shabllonit të sipërm, orientojnë për zgjedhjen e:",
+    "answers": [
+      "Kurbaturës vestibulare të dhëmbëve frontalë",
+      "Gjerësisë së dhëmbëve frontalë maksilarë",
+      "Gjatësisë së dhëmbëve frontalë maksilarë",
+      "Gjerësisë së dhëmbëve distalë"
+    ],
+    "correct": 2,
+    "explanation": "Linja e buzëqeshjes dhe buza e poshtme e shabllonit përcaktojnë gjatësinë e frontalëve maksilarë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-040",
+    "question": "Molarët e parë lart (16/26) prekin planin horizontal me:",
+    "answers": [
+      "Të gjithë tuberkulat",
+      "Tuberkulin mezio-palatinal",
+      "Tuberkulin disto-palatinal",
+      "Tuberkulin mezio-vestibular"
+    ],
+    "correct": 1,
+    "explanation": "Molari i parë lart e prek planin vetëm me tuberkulin mezio-palatinal."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-041",
+    "question": "Molarët e dytë lart (17/27) në lidhje me planin horizontal kanë këtë pozitë:",
+    "answers": [
+      "E prekin me të gjithë tuberkulat",
+      "E prekin me tuberkulin mezio-palatinal",
+      "E prekin me tuberkulin disto-palatinal",
+      "Nuk e prekin fare"
+    ],
+    "correct": 3,
+    "explanation": "Molari i dytë lart nuk e prek fare planin horizontal (kurba e kompensimit)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-042",
+    "question": "Në molarët e parë lart (16/26) më larg planit horizontal qëndron tuberkuli:",
+    "answers": [
+      "Tuberkuli mezio-palatinal",
+      "Tuberkuli disto-vestibular",
+      "Tuberkuli disto-palatinal",
+      "Tuberkuli mezio-vestibular"
+    ],
+    "correct": 1,
+    "explanation": "Te molari i parë lart tuberkuli disto-vestibular është më larg planit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-043",
+    "question": "Në molarët e dytë lart (17/27) më afër planit horizontal qëndron tuberkuli:",
+    "answers": [
+      "Tuberkuli disto-palatinal",
+      "Tuberkuli mezio-vestibular",
+      "Tuberkuli mezio-palatinal",
+      "Tuberkuli disto-vestibular"
+    ],
+    "correct": 2,
+    "explanation": "Te molari i dytë lart më afër planit qëndron tuberkuli mezio-palatinal."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-044",
+    "question": "Në molarët e dytë lart (17/27) më larg planit horizontal qëndron tuberkuli:",
+    "answers": [
+      "Tuberkuli disto-vestibular",
+      "Tuberkuli mezio-vestibular",
+      "Tuberkuli disto-palatinal",
+      "Tuberkuli mezio-palatinal"
+    ],
+    "correct": 0,
+    "explanation": "Te molari i dytë lart më larg planit qëndron tuberkuli disto-vestibular."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-045",
+    "question": "Ndikon negativisht në qëndrueshmërinë e protezës totale:",
+    "answers": [
+      "Tuberi maksilar",
+      "Tuberkulum alveolar mandibulae",
+      "Llozha bucinatore",
+      "Frenulum linguae"
+    ],
+    "correct": 3,
+    "explanation": "Frenulumi lingual lëviz dhe ngre protezën nëse nuk çlirohet."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-046",
+    "question": "Glosalgjia (djegia e gjuhës) vërehet në pacientë me:",
+    "answers": [
+      "Okluzion të kryqëzuar",
+      "Okluzion të lartë",
+      "Okluzion të ulët",
+      "Okluzion të hapur"
+    ],
+    "correct": 2,
+    "explanation": "Okluzioni i ulët ndryshon pozicionin e gjuhës dhe lidhet me djegien e gjuhës."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-047",
+    "question": "Në okluzion normal në protezat totale, over-bite (mbulimi incizival) duhet të jetë:",
+    "answers": [
+      "3-4mm",
+      "1-2mm",
+      "2-3mm",
+      "0,5-1 mm"
+    ],
+    "correct": 1,
+    "explanation": "Në protezat totale overbite-i mbahet i vogël, rreth 1–2 mm, që frontalët të mos destabilizojnë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-048",
+    "question": "Në okluzion normal në protezat totale, over-jet (distanca midis frontalëve lart dhe sipërfaqes vestibulare të frontalëve poshtë) duhet të jetë:",
+    "answers": [
+      "1-2mm",
+      "0,5 mm",
+      "2-3mm",
+      "3-4mm"
+    ],
+    "correct": 2,
+    "explanation": "Overjet-i në protezat totale mbahet rreth 2–3 mm."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-049",
+    "question": "Okludatorët janë aparatet që imitojnë (riprodhojnë):",
+    "answers": [
+      "Të gjitha lëvizjet e ATM",
+      "Vetëm lëvizjet laterale",
+      "Vetëm lëvizjet vertikale (sharnier)",
+      "Vetëm lëvizjet propulsive"
+    ],
+    "correct": 2,
+    "explanation": "Okludatorët riprodhojnë vetëm lëvizjen vertikale (sharnier)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-050",
+    "question": "Artikulatorët janë aparatet që imitojnë (riprodhojnë):",
+    "answers": [
+      "Vetëm lëvizjet vertikale (sharnier)",
+      "Lëvizjet vertikale, laterale dhe propulsive të ATM",
+      "Vetëm lëvizjet laterale",
+      "Vetëm lëvizjet propulsive"
+    ],
+    "correct": 1,
+    "explanation": "Artikulatorët riprodhojnë lëvizjet vertikale, laterale dhe propulsive."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-051",
+    "question": "Nëpërmjet metodës së gëlltitjes (në protezat totale) ne përcaktojmë:",
+    "answers": [
+      "Lartësinë e okluzionit",
+      "Pozicionin meziodistal të mandibulës",
+      "Hapësirën minimale fonetike",
+      "Planin e okluzionit"
+    ],
+    "correct": 1,
+    "explanation": "Gjatë gëlltitjes mandibula shkon në relacion qendror, ndaj metoda përcakton pozicionin mezio-distal."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-052",
+    "question": "Në metodën e zakonshme të polimerizimit, në fillim të ciklit të polimerizimit të rezines, mufla futet në ujë me temperaturë:",
+    "answers": [
+      "0 gradë",
+      "60-65 gradë",
+      "Temperaturë ambjenti",
+      "100 gradë"
+    ],
+    "correct": 2,
+    "explanation": "Mufla futet në ujë në temperaturë ambienti dhe ngrohet gradualisht, për të shmangur porozitetet."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-053",
+    "question": "Për të realizuar shkrirjen dhe shplarjen e dyllit nga mufla, muflën e fusim për rreth 10 minuta në ujë me temperaturë:",
+    "answers": [
+      "0 gradë",
+      "Temperaturë ambjenti",
+      "100 gradë",
+      "60-65 gradë"
+    ],
+    "correct": 2,
+    "explanation": "Dylli shkrihet duke futur muflën në ujë që vlon (100 °C) rreth 10 minuta."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-054",
+    "question": "Riparimet me dorë të lirë indikohen kur:",
+    "answers": [
+      "Duhet të shtohen kroshe",
+      "Kemi thyerje të protezës me mungesë të pjesëve",
+      "Kemi thyerje të protezës pa mungesë të pjesëve",
+      "Proteza lëviz"
+    ],
+    "correct": 2,
+    "explanation": "Riparimi me dorë të lirë bëhet kur fragmentet përputhen saktë dhe nuk mungojnë pjesë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-055",
+    "question": "Për nje ribazim indirekt të një proteze totale duhet të merret masë:",
+    "answers": [
+      "Anatomike me lugë serie",
+      "Funksionale me lugë individuale",
+      "E pjesshme situacioni",
+      "Funksionale me protezën ekzistuese"
+    ],
+    "correct": 3,
+    "explanation": "Për ribazim indirekt merret masë funksionale me vetë protezën si lugë, në okluzion."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-056",
+    "question": "Një ribazim direkt mund të realizohet me:",
+    "answers": [
+      "Rezine fotopolimerizuese",
+      "Alginat",
+      "Oksid zink-eugenol",
+      "Rezine vetëpolimerizuese"
+    ],
+    "correct": 3,
+    "explanation": "Ribazimi direkt bëhet në gojë me rezine vetëpolimerizuese."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-057",
+    "question": "Në një riparim indirekt masa merret me:",
+    "answers": [
+      "Oksid zink-eugenol",
+      "Alginat",
+      "Rezine vetëpolimerizuese",
+      "Stenc"
+    ],
+    "correct": 1,
+    "explanation": "Te riparimi indirekt merret masë me alginat me protezën në gojë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-058",
+    "question": "Premolarët e parë lart (14/24) mund të mos vendosen në protezat totale në sensivitetit e:",
+    "answers": [
+      "Prognatisë",
+      "Okluzionit normal",
+      "Okluzionit të thellë",
+      "Progenisë"
+    ],
+    "correct": 3,
+    "explanation": "Në progeni harku i sipërm është i vogël, ndaj premolarët e parë lart mund të mos vendosen."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-059",
+    "question": "Premolarët e parë poshtë (34/44) mund të mos vendosen në protezat totale në sensivitetit e:",
+    "answers": [
+      "Progenisë",
+      "Okluzionit normal",
+      "Prognatisë",
+      "Okluzionit të kryqëzuar"
+    ],
+    "correct": 2,
+    "explanation": "Në prognati harku i poshtëm është i vogël, ndaj premolarët e parë poshtë mund të mos vendosen."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-060",
+    "question": "Ndikon pozitivisht në qëndrueshmërinë e protezës totale të sipërme:",
+    "answers": [
+      "Torusi palatinal",
+      "Tuberi maksilar",
+      "Torusi mandibular",
+      "Ruga palatine kanine"
+    ],
+    "correct": 1,
+    "explanation": "Tuberat maksilare ofrojnë mbështetje dhe kundërveprojnë lëvizjeve horizontale të protezës."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-061",
+    "question": "Ndikon pozitivisht në qëndrueshmërinë e protezës totale:",
+    "answers": [
+      "Linea oblique interna",
+      "Apofizat geniane",
+      "Frenulum linguae",
+      "Tuberkulum alveolar mandibulare"
+    ],
+    "correct": 3,
+    "explanation": "Tuberkulumi alveolar mandibular (pad-i retromolar) jep mbështetje dhe mbyllje periferike."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-062",
+    "question": "Ndikon pozitivisht në qëndrueshmërinë e protezës totale të poshtme:",
+    "answers": [
+      "Plika bukale anteriore",
+      "Linea obliqua interna",
+      "Llozha retro-milohioide",
+      "Torus mandibular"
+    ],
+    "correct": 2,
+    "explanation": "Llozha retro-milohioide lejon zgjatjen e krahut lingual dhe rrit retencionin."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-063",
+    "question": "Thyerja e protezës së sipërme në nivel të linjës mediane mund të shkaktohet nga:",
+    "answers": [
+      "Rreshtimi i dhëmbëve distalë më të lingualizuar",
+      "Gjatësia më e madhe në zonën e postdam-it",
+      "Mos lehtësimi i tuberit maksilar të shprehur",
+      "Mos lehtësimi i torusit palatinal të shprehur"
+    ],
+    "correct": 3,
+    "explanation": "Torusi palatinal i palehtësuar shërben si mbështetje që thyen protezën në vijën mediane."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-064",
+    "question": "Refleksi i të vjellit nga proteza e sipërme mund të shkaktohet nga:",
+    "answers": [
+      "Mos lehtësimi i torusit palatinal të shprehur",
+      "Gjatësia më e madhe në zonën e postdam-it",
+      "Mos lehtësimi i tuberit maksilar të shprehur",
+      "Përcaktimi i gabuar i planit të okluzionit"
+    ],
+    "correct": 1,
+    "explanation": "Kufiri posterior shumë i gjatë mbi qiellzën e butë provokon refleksin e të vjellit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-065",
+    "question": "Ndikon negativisht në qëndrueshmërinë e protezës totale të sipërme:",
+    "answers": [
+      "Zona e postdam-it (vibrimit)",
+      "Torusi palatin i shprehur",
+      "Papilla incizivale",
+      "Tuberi maksilar"
+    ],
+    "correct": 1,
+    "explanation": "Torusi palatinal i shprehur e lëkund protezën si \"mbështetje qendrore\"."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-066",
+    "question": "Lartësia e katit të mesëm të fytyrës na ndihmon për përcaktimin e:",
+    "answers": [
+      "Lartësisë së okluzionit qendror",
+      "Pozicionit mezio-distal të mandibulës",
+      "Nivelit të planit të okluzionit",
+      "Drejtimit të planit të okluzionit"
+    ],
+    "correct": 0,
+    "explanation": "Metoda antropometrike përdor barazinë e kateve të fytyrës për lartësinë e okluzionit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-067",
+    "question": "Në protezat totale interferencat (paratakimet):",
+    "answers": [
+      "Ndikojnë pozitivisht",
+      "Nuk ndikojnë",
+      "Ndikojnë negativisht",
+      "Varet nga veçoritë individuale"
+    ],
+    "correct": 2,
+    "explanation": "Paratakimet destabilizojnë protezën totale dhe dëmtojnë mukozën."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-068",
+    "question": "Disku artikular ka formë:",
+    "answers": [
+      "Sferike",
+      "Bikonvekse",
+      "Bikonkave",
+      "Të sheshtë"
+    ],
+    "correct": 2,
+    "explanation": "Disku artikular është bikonkav."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-069",
+    "question": "Kondili artikular ka formë:",
+    "answers": [
+      "Sferike të çrregullt",
+      "Të sheshtë",
+      "Elipsi të çrregullt",
+      "Trekëndore"
+    ],
+    "correct": 2,
+    "explanation": "Kondili ka formë elipsi të çrregullt."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-070",
+    "question": "Në një artikulacion temporo-mandibular normal, në fazën fillestarë të hapjes së gojës, disku artikular ndodhet:",
+    "answers": [
+      "Në mes kondilit dhe fosës artikulare",
+      "Prapa kondilit artikular",
+      "Para kondilit artikular",
+      "Varet nga veçoritë individuale"
+    ],
+    "correct": 0,
+    "explanation": "Në ATM normale disku qëndron mes kondilit dhe fosës në fillim të hapjes."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-071",
+    "question": "Ndikojnë pozitivisht në protezimin me proteza totale, kreshtat reziduale:",
+    "answers": [
+      "Me atrofi jouniforme",
+      "Konvergjente",
+      "Divergjente",
+      "Paralele"
+    ],
+    "correct": 3,
+    "explanation": "Kreshtat paralele e mbajnë më mirë protezën."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-072",
+    "question": "Gjatë rregullimit funksional të lugës individuale në zonën e vibrimit (post-damit) pacienti instruktohet:",
+    "answers": [
+      "Të shfryjë hundët me vrima të mbyllura",
+      "Të shqiptojë gërmën \"S\"",
+      "Të shqiptojë gërmën \"M\"",
+      "Të shqiptojë \"Ah\" të lehtë e të zgjatur"
+    ],
+    "correct": 3,
+    "explanation": "Zona e post-damit rregullohet duke shqiptuar \"Ah\" të lehtë e të zgjatur."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-073",
+    "question": "Gjatë rregullimit funksional të lugës individuale në zonën anteriore vestibulare, pacienti instruktohet:",
+    "answers": [
+      "Të gëlltitet",
+      "Të hapë gojën në maksimum",
+      "Të bëjë lëvizje të gjuhës",
+      "Të bëjë sikur fërshëllen"
+    ],
+    "correct": 3,
+    "explanation": "Zona anteriore vestibulare rregullohet duke bërë sikur fërshëllen (lëvizje e buzëve)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-074",
+    "question": "Gjatë fleksionit (përkuljes) së kokës maksimalisht prapa, mandibula shkon vetëvetiu në pozicionin e:",
+    "answers": [
+      "Qetësisë",
+      "Protruzionit maksimal",
+      "Formimit të hapësirës fiziologjike",
+      "Relacionit qëndror"
+    ],
+    "correct": 3,
+    "explanation": "Me kokën në hiperekstension mandibula shkon vetvetiu në relacion qendror."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-075",
+    "question": "Hapësira e lirë fiziologjike është mesatarisht:",
+    "answers": [
+      "2-3mm",
+      "0,5-1mm",
+      "5mm",
+      "6mm"
+    ],
+    "correct": 0,
+    "explanation": "Hapësira e lirë fiziologjike është mesatarisht 2–3 mm."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-076",
+    "question": "Nuk mund të konstruktohet një protezë immediate në një pacient me:",
+    "answers": [
+      "Probleme alergjike",
+      "Hemofili",
+      "Kandidozë",
+      "Artrite"
+    ],
+    "correct": 1,
+    "explanation": "Protezë imediate kërkon ekstraksione të shumta; te hemofilia rreziku i hemorragjisë e kundërindikon."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-077",
+    "question": "Ka qëndrueshmëri më të lartë proteza totale e sipërme:",
+    "answers": [
+      "Me pllakë të plote rezine",
+      "Me pllakë të reduktuar",
+      "Axhuste",
+      "Me pllakë të plotë metalike"
+    ],
+    "correct": 3,
+    "explanation": "Pllaka metalike e plotë është e hollë dhe e saktë, ndaj jep qëndrueshmëri më të mirë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-078",
+    "question": "Paraqet vështirësi për ribazim një protezë e sipërme:",
+    "answers": [
+      "Me pllakë të plotë metalike",
+      "Me pllakë të reduktuar",
+      "Me pllakë të plote rezine",
+      "Axhuste"
+    ],
+    "correct": 0,
+    "explanation": "Pllaka metalike nuk ribazohet lehtë, sepse rezina nuk lidhet mirë me metalin."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-079",
+    "question": "Në dhëmbët distalë maksilarë tuberkulat jofunksionalë janë:",
+    "answers": [
+      "Tuberkulat palatinalë",
+      "Tuberkulum Carabeli",
+      "Tuberkulat vestibularë",
+      "Tuberkulat vestibularë dhe palatinalë"
+    ],
+    "correct": 2,
+    "explanation": "Te maksilarët tuberkulat jofunksionalë janë vestibularët."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-080",
+    "question": "Në dhëmbët distalë mandibularë tuberkulat jofunksionalë janë:",
+    "answers": [
+      "Tuberkulat vestibularë dhe lingualë",
+      "Tuberkulat vestibularë",
+      "Tuberkulum Carabeli",
+      "Tuberkulat lingualë"
+    ],
+    "correct": 3,
+    "explanation": "Te mandibularët tuberkulat jofunksionalë janë lingualët."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-081",
+    "question": "Në protezimin me protezë totale në një pacient me torus palatinal të shprehur, bëhet:",
+    "answers": [
+      "Gravim i modelit në zonën e torusit",
+      "Lehtësim ortopedik ose kirurgjikal i torusit",
+      "Lënie e torusit jashtë kufirit të protezës",
+      "Thellim kirurgjikal i sulkuseve"
+    ],
+    "correct": 1,
+    "explanation": "Torusi i shprehur lehtësohet ortopedikisht (në model) ose kirurgjikalisht."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-082",
+    "question": "Gjatë rregullimit funksional të lugës individuale në sulkusin pterigo-maksilar, pacientit i thuhet të:",
+    "answers": [
+      "Bëjë sikur fërshëllen",
+      "Lëvizë gjuhën anash",
+      "Hapë gojën në maksimum",
+      "Gëlltitet"
+    ],
+    "correct": 2,
+    "explanation": "Sulkusi pterigo-maksilar rregullohet duke hapur gojën në maksimum."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-083",
+    "question": "Gjatë rregullimit funksional të lugës individuale në zonën sublinguale, pacientit i thuhet të:",
+    "answers": [
+      "Bëjë sikur fërshëllen",
+      "Hapë gojën në maksimum",
+      "Të shqiptojë \"Ah\" të lehtë e të zgjatur",
+      "Lëvizë gjuhën anash e të gëlltitet"
+    ],
+    "correct": 3,
+    "explanation": "Zona sublinguale rregullohet me lëvizje të gjuhës anash dhe gëlltitje."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-084",
+    "question": "Kufiri posterior i protezës së sipërme duhet të shtrihet:",
+    "answers": [
+      "2-3 mm para linjës posteriore të vibrimit",
+      "2-3 mm pas linjës posteriore të vibrimit",
+      "2-3 mm para linjës anteriore të vibrimit",
+      "0,5-1mm pas linjës posteriore të vibrimit"
+    ],
+    "correct": 3,
+    "explanation": "Kufiri posterior shtrihet pak, rreth 0.5–1 mm, pas linjës posteriore të vibrimit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-085",
+    "question": "Një masë për proteza totale, e marrë me alginat:",
+    "answers": [
+      "Mund të rrijë gjatë pa u derdhur",
+      "Futet në një enë me ujë, derisa të derdhet",
+      "Duhet të izolohet para derdhjes",
+      "Duhet të derdhet brenda 5-10 min"
+    ],
+    "correct": 3,
+    "explanation": "Alginati humbet ose thith ujë, ndaj derdhet brenda 5–10 minutave."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-086",
+    "question": "Një masë për proteza totale, e marrë me allçi:",
+    "answers": [
+      "Duhet të izolohet para derdhjes",
+      "Duhet të derdhet brenda 5-10 min",
+      "Deformohet po të rrijë gjatë pa u derdhur",
+      "Futet në një enë me ujë, derisa të derdhet"
+    ],
+    "correct": 0,
+    "explanation": "Masa me allçi izolohet para derdhjes që modeli të ndahet nga masa."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-087",
+    "question": "Duhet të izolohet para derdhjes një masë e marrë me:",
+    "answers": [
+      "Allçi",
+      "Alginat",
+      "Repinë",
+      "Silikon të hollë"
+    ],
+    "correct": 0,
+    "explanation": "Masa me allçi duhet izoluar para derdhjes me allçi."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-088",
+    "question": "Në protezën biofunksionale, për vendosjen e centralëve lart bazohemi në pozicionin e:",
+    "answers": [
+      "Frenulum labi superior",
+      "Frenulum labi inferior",
+      "Papilës incizivale",
+      "Plikave bukale"
+    ],
+    "correct": 2,
+    "explanation": "Papila incizivale orienton vendosjen e centralëve lart."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-089",
+    "question": "Në protezën biofunksionale, për vendosjen e kaninëve lart bazohemi në pozicionin e:",
+    "answers": [
+      "Frenulum labi superior",
+      "Papilës incizivale",
+      "Rugave palatinale kanine",
+      "Plikave bukale"
+    ],
+    "correct": 2,
+    "explanation": "Rugat palatinale kanine orientojnë vendosjen e kaninëve lart."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-090",
+    "question": "Cili nga tuberkulat e molarit të parë lart është më afër planit horizontal:",
+    "answers": [
+      "Mezio-vestibular",
+      "Disto-palatinal",
+      "Disto-vestibular",
+      "Mezio-palatinal"
+    ],
+    "correct": 3,
+    "explanation": "Molari i parë lart e prek planin me tuberkulin mezio-palatinal."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-091",
+    "question": "Zona më e rëndësishme për qëndrueshmërinë e protezës së sipërme është:",
+    "answers": [
+      "Tuberat maksilare",
+      "Torusi palatinal",
+      "Sulkusi pterigomaksilar",
+      "Zona posteriore e qiellzës së fortë (linja ah)"
+    ],
+    "correct": 3,
+    "explanation": "Zona posteriore e qiellzës (linja Ah) jep mbylljen periferike posteriore."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-092",
+    "question": "Kurba e kompensimit sagital formohet në nivel të:",
+    "answers": [
+      "Kaninëve",
+      "Molarit të parë",
+      "Premolarit të parë",
+      "Lateralëve"
+    ],
+    "correct": 1,
+    "explanation": "Kurba sagitale fillon në nivel të molarit të parë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-093",
+    "question": "Në protezën totale përdoret muflimi:",
+    "answers": [
+      "Indirekt",
+      "Direkt",
+      "I kombinuar",
+      "Sipas dëshirës"
+    ],
+    "correct": 0,
+    "explanation": "Në protezën totale përdoret muflimi indirekt: dhëmbët kalojnë në pjesën e sipërme të muflës."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-094",
+    "question": "Torusi mandibular ndodhet:",
+    "answers": [
+      "Në pjesën linguale të mandibulës në nivel të premolarëve",
+      "Në pjesën vestibulare të mandibulës në nivel të molarëve",
+      "Në pjesën vestibulare të mandibulës në nivel të kaninëve",
+      "Në pjesën linguale të mandibulës në nivel të molarëve"
+    ],
+    "correct": 0,
+    "explanation": "Torusi mandibular ndodhet lingualisht në nivel të premolarëve."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-095",
+    "question": "Plani i okluzionit në pjesën distale është paralel me:",
+    "answers": [
+      "Planin Camper",
+      "Horizontalen e Frankfurtit",
+      "Vijën bipupilare",
+      "Mesin e procesit alveolar"
+    ],
+    "correct": 0,
+    "explanation": "Plani i okluzionit distalisht është paralel me planin Camper."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-096",
+    "question": "Kufiri i protezës totale shtrihet në:",
+    "answers": [
+      "Mukozën fikse",
+      "Mukozën pasive të lëvizshme (neutrale)",
+      "Mukozën aktive të lëvizshme",
+      "Sipas rastit"
+    ],
+    "correct": 1,
+    "explanation": "Kufiri shtrihet në mukozën pasive të lëvizshme (neutrale)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-097",
+    "question": "Rruga jofiziologjike e transmetimit të forcës përtypëse shkakton:",
+    "answers": [
+      "Kandidozë bukale",
+      "Probleme fonetike",
+      "Atrofi të mëtejshme të procesit alveolar",
+      "Dekubituse në mukozë të lëvizshme"
+    ],
+    "correct": 2,
+    "explanation": "Te proteza totale forca kalon nga mukoza te kocka (rrugë jofiziologjike) dhe nxit atrofinë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-098",
+    "question": "Tuberkulum alveolar apo trigonumi retromolar ndodhet në:",
+    "answers": [
+      "Pjesën distale, në fund të procesit alveolar mandibular",
+      "Pjesën linguale të mandibulës në nivel të premolarëve",
+      "Fund të qiellzes së fortë",
+      "Mes të qiellzës së fortë"
+    ],
+    "correct": 0,
+    "explanation": "Tuberkulumi alveolar/trigonumi retromolar ndodhet në fund të procesit alveolar mandibular."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-099",
+    "question": "Në prognati dhëmbët distalë rekomandohen të zgjidhen të:",
+    "answers": [
+      "Tipit N",
+      "Tipit K",
+      "Dhëmbë joanatomike",
+      "Tipit T"
+    ],
+    "correct": 1,
+    "explanation": "Në prognati rekomandohen dhëmbët distalë të tipit K."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-100",
+    "question": "Në cilin nga formacionet e mëposhtme bëhet lehtësimi ortopedik ose kirurgjikal, në sensivitetit kur ai është shume i zhvilluar?",
+    "answers": [
+      "Plikat bukale",
+      "Tuberkulum alveolar mandibulae",
+      "Torus palatinal",
+      "Llozha vestibulare bucinatore"
+    ],
+    "correct": 2,
+    "explanation": "Torusi palatinal i zhvilluar lehtësohet ortopedikisht ose kirurgjikalisht."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-101",
+    "question": "Zona më e rëndësishme për qëndrueshmërinë e protezës së poshtme është:",
+    "answers": [
+      "Llozha retromylohyoide",
+      "Zona e kristës mylohyoide",
+      "Zona e tuberkulum alveolar mandibular",
+      "Zona sublinguale anteriore"
+    ],
+    "correct": 0,
+    "explanation": "Llozha retromilohioide lejon zgjatjen e krahut lingual dhe është kyçe për qëndrueshmërinë e protezës së poshtme."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-102",
+    "question": "Ribazimi i protezave totale bëhet kur:",
+    "answers": [
+      "Proteza lëviz dhe ka okluzion normal",
+      "Proteza lëviz dhe okluzioni qendror nuk është i rregullt",
+      "Proteza lëviz dhe ka okluzion të lartë",
+      "Proteza lëviz dhe ka okluzion të ulët"
+    ],
+    "correct": 0,
+    "explanation": "Ribazimi bëhet kur proteza lëviz, por okluzioni është normal."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-103",
+    "question": "Në pjesën distale linguale, pllaka e protezës së poshtme modelohet:",
+    "answers": [
+      "E trashë",
+      "Konvekse",
+      "E sheshtë",
+      "Konkave"
+    ],
+    "correct": 3,
+    "explanation": "Pllaka linguale distale modelohet konkave që gjuha ta mbajë protezën."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-104",
+    "question": "Në okluzion normal, sipas raportit të dhëmbëve kuspid-fosë, kemi raporte të tilla:",
+    "answers": [
+      "Kuspidet vestibularë lart okludojnë në fosat e poshtme",
+      "Kuspidet lingualë poshtë okludojnë në fosat lart",
+      "Varet nga situata klinike individuale",
+      "Kuspidet palatinalë lart okludojnë në fosat e poshtme"
+    ],
+    "correct": 3,
+    "explanation": "Kuspidet palatinalë lart okludojnë në fosat e poshtme."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-105",
+    "question": "Bëhet gjithmonë gravim në:",
+    "answers": [
+      "Zonën rreth torusit palatin",
+      "Zonën vestibulare të procesit alveolar",
+      "Linjën posteriore të vibrimit",
+      "Tuber maksilae"
+    ],
+    "correct": 2,
+    "explanation": "Gravimi bëhet gjithmonë në linjën posteriore të vibrimit (post-dam)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-106",
+    "question": "Pas marrjes së masës anatomike, trashësia e alginatit brenda lugës duhet të jetë:",
+    "answers": [
+      "Jouniforme",
+      "Uniforme",
+      "Varet nga situata klinike",
+      "S'ka rëndësi"
+    ],
+    "correct": 1,
+    "explanation": "Alginati duhet të ketë trashësi uniforme brenda lugës."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-107",
+    "question": "Kufiri posterior i lugës (së serisë) së sipërme për marrjen e masës anatomike duhet:",
+    "answers": [
+      "Të jetë para fovea palatine",
+      "Varet nga situata klinike individuale",
+      "Nuk ka kufi të përcaktuar",
+      "Të shtrihet rreth 5 mm prapa fovea palatine"
+    ],
+    "correct": 3,
+    "explanation": "Luga e sipërme duhet të shtrihet rreth 5 mm prapa foveave palatine."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-108",
+    "question": "Ndryshimet në raportin pluhur/ujë të alginatit:",
+    "answers": [
+      "Nuk ndikojnë në kohën e forcimit",
+      "Pakësojnë kohën e forcimit të materialit",
+      "Rrisin kohën e forcimit të materialit",
+      "Ndryshojnë veçoritë kimike të materialit"
+    ],
+    "correct": 3,
+    "explanation": "Ndryshimi i raportit pluhur/ujë ndryshon vetitë e materialit; koha e forcimit rregullohet me temperaturën e ujit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-109",
+    "question": "Në pikën më të ulët të kreshtës reziduale të mandibulës, gjatë rreshtimit për protezën totale, duhet të vendoset:",
+    "answers": [
+      "Premolari i dytë",
+      "Molari i dytë",
+      "Molari i parë",
+      "Kanini"
+    ],
+    "correct": 2,
+    "explanation": "Molari i parë vendoset në pikën më të ulët të kreshtës mandibulare."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-110",
+    "question": "Dhëmbi i parë që vendoset në rreshtimin në protezën totale është:",
+    "answers": [
+      "Laterali lart",
+      "Molari i parë poshtë",
+      "Kanini lart",
+      "Incizivi central lart"
+    ],
+    "correct": 3,
+    "explanation": "Rreshtimi fillon me centralin e sipërm."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-111",
+    "question": "Në një okluzion normal, dhëmbët frontalë krijojnë kontakt:",
+    "answers": [
+      "Në okluzion qendror",
+      "Në lëvizjen laterale djathtas",
+      "Në lëvizjen laterale majtas",
+      "Vetëm në protrusion të mandibulës"
+    ],
+    "correct": 3,
+    "explanation": "Në protezat totale frontalët kontaktojnë vetëm në propulsion."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-112",
+    "question": "Reaksioni i polimerizimit të rezines është reaksion:",
+    "answers": [
+      "Pa ndryshime temperature",
+      "Endotermik",
+      "Ekzotermik",
+      "Varet nga raporti pluhur/lëng"
+    ],
+    "correct": 2,
+    "explanation": "Polimerizimi i rezines është reaksion ekzotermik."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-113",
+    "question": "Temperatura e ujit të alginatit ndikon në:",
+    "answers": [
+      "Kohën e forcimit të materialit",
+      "Vetitë mekanike të alginatit",
+      "Elasticitetin e alginatit",
+      "Precizionin e masës"
+    ],
+    "correct": 0,
+    "explanation": "Temperatura e ujit ndikon kohën e forcimit të alginatit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-114",
+    "question": "Rezina fotopolimerizuese përdoret për:",
+    "answers": [
+      "Marrje mase anatomike",
+      "Konstruktimin e gjithë bazës së protezës",
+      "Përgatitjen e lugëve individuale",
+      "Riparime të ndryshme të protezës"
+    ],
+    "correct": 2,
+    "explanation": "Rezina fotopolimerizuese përdoret për lugët individuale."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-115",
+    "question": "Mungesa e hapësirës minimale fonetike tregon që:",
+    "answers": [
+      "Lartësia e okluzionit është më e lartë se sa duhet",
+      "Lartësia e okluzionit është më e ulët se sa duhet",
+      "Pozicioni mezio-distal i mandibules është përcaktuar gabim",
+      "Plani i okluzionit është përcaktuar gabim"
+    ],
+    "correct": 0,
+    "explanation": "Mungesa e hapësirës minimale fonetike tregon okluzion më të lartë se duhet."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-116",
+    "question": "Cila mënyrë e bashkimit të qiellzës së fortë me qiellzën e butë ndikon më pozitivisht në qëndrueshmërinë e protezës totale:",
+    "answers": [
+      "Bashkimi me kënd 180 gradë",
+      "Bashkimi me kënd 120 gradë",
+      "Bashkimi me kënd 135 gradë",
+      "Bashkimi me kënd 90 gradë"
+    ],
+    "correct": 0,
+    "explanation": "Qiellza e butë pak e pjerrët (rreth 180°) jep zonë të gjerë mbylljeje."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-117",
+    "question": "Apofizat geniane ndodhen në pjesën:",
+    "answers": [
+      "Linguale të mandibulës në dy anët e linjës mediane",
+      "Vestibulare të mandibulës në nivel të linjës mediane",
+      "Vestibulare të mandibulës në nivel të premolarëve",
+      "Linguale të mandibulës në nivel të molarëve"
+    ],
+    "correct": 0,
+    "explanation": "Apofizat geniane ndodhen lingualisht në dy anët e vijës mediane."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-118",
+    "question": "Trekëndëshi i Bonwill-it formohet nga bashkimi i qendrës së dy kondileve dhe:",
+    "answers": [
+      "Pikës incizivale",
+      "Spina nasalis posterior",
+      "Spina nasalis anterior",
+      "Mentumit"
+    ],
+    "correct": 0,
+    "explanation": "Trekëndëshi Bonwill formohet nga dy kondilet dhe pika incizivale."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-119",
+    "question": "Dhëmbët joanatomikë (pa tuberkula) përdoren me sukses në protezat totale në nofulla:",
+    "answers": [
+      "Të pa atrofizuara",
+      "Shumë të atrofizuara",
+      "Me atrofi jouniforme",
+      "Me kreshta reziduale të gjera"
+    ],
+    "correct": 1,
+    "explanation": "Dhëmbët joanatomikë përdoren në nofulla shumë të atrofizuara."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-120",
+    "question": "Në progeny Kyçi i Angel-it (Kyçi i okluzionit) është:",
+    "answers": [
+      "I mezializuar",
+      "Varet nga grada e progenisë",
+      "Normal",
+      "I distalizuar"
+    ],
+    "correct": 0,
+    "explanation": "Në progeni kyçi i Angle-it është i mezializuar."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-121",
+    "question": "Në prognati Kyçi i Angel-it (Kyçi i okluzionit) është:",
+    "answers": [
+      "Normal",
+      "I distalizuar",
+      "I mezializuar",
+      "Varet nga grada e prognatisë"
+    ],
+    "correct": 1,
+    "explanation": "Në prognati kyçi i Angle-it është i distalizuar."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-122",
+    "question": "Në okluzionin e balancuar bilateral, gjatë lëvizjes laterale, në anën e punës kemi:",
+    "answers": [
+      "Kontakt të dhëmbëve distalë lart dhe poshtë me tuberkulat me emër të njëjtë",
+      "Kontakt të dhëmbëve distalë lart dhe poshtë me tuberkulat me emër të kundërt",
+      "Mungesë kontakti midis dhëmbëve distal lart dhe poshtë",
+      "Rrëshqitje të kaninit poshtë në sipërfaqen palatinale të kaninit lart"
+    ],
+    "correct": 0,
+    "explanation": "Në anën e punës kontaktojnë tuberkulat me emër të njëjtë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-123",
+    "question": "Në okluzionin e balancuar bilateral, gjatë lëvizjes laterale, në anën balancuese kemi:",
+    "answers": [
+      "Kontakt të dhëmbëve distalë lart dhe poshtë me tuberkulat me emër të njëjtë",
+      "Kontakt të dhëmbëve distalë lart dhe poshtë me tuberkulat me emër të kundërt",
+      "Mungesë kontakti midis dhëmbëve distalë lart dhe poshtë",
+      "Rrëshqitje të kaninit poshtë në sipërfaqen palatinale të kaninit lart"
+    ],
+    "correct": 1,
+    "explanation": "Në anën balancuese kontaktojnë tuberkulat me emër të kundërt."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-124",
+    "question": "Në okluzionin e balancuar unilateral, gjatë lëvizjes laterale, në anën balancuese kemi:",
+    "answers": [
+      "Kontakt të dhëmbëve distalë lart dhe poshtë me tuberkulat me emër të kundërt",
+      "Mungesë kontakti midis dhëmbëve distalë lart dhe poshtë",
+      "Kontakt të dhëmbëve distalë lart dhe poshtë me tuberkulat me emër të njëjtë",
+      "Rrëshqitje të kaninit poshtë në sipërfaqen palatinale të kaninit lart"
+    ],
+    "correct": 1,
+    "explanation": "Në okluzionin unilateral nuk ka kontakt në anën balancuese."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-125",
+    "question": "Cili nga pohimet është i vërtetë?",
+    "answers": [
+      "Plani i okluzionit është rreth 2mm mbi buzën e sipërme",
+      "Plani i okluzionit është rreth 2mm mbi buzën e poshtme",
+      "Plani i okluzionit është në një nivel me tuberin maksilar",
+      "Plani i okluzionit është rreth 2mm nën buzën e sipërme"
+    ],
+    "correct": 3,
+    "explanation": "Plani i okluzionit ndodhet rreth 2 mm nën buzën e sipërme."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-126",
+    "question": "Plani i okluzionit distalisht është në nivelin:",
+    "answers": [
+      "E tuber maksilae",
+      "E torusit mandibular",
+      "E ndarjes së 1/3 së sipërme nga 2/3 e poshtme të tuberkulum alveolar mandibulare",
+      "E ndarjes së 1/3 së sipërme nga 2/3 e poshtme të tuber maksilare"
+    ],
+    "correct": 2,
+    "explanation": "Distalisht plani kalon në kufirin 1/3 e sipërme – 2/3 e poshtme e tuberkulumit alveolar mandibular."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-127",
+    "question": "Cili nga pohimet është i vërtetë?",
+    "answers": [
+      "Maksila atrofizohet 4 herë më shpejt se mandibula",
+      "Mandibula atrofizohet 4 herë më shpejt se maksila",
+      "Maksila dhe mandibula atrofizohen me të njejtën shpejtësi",
+      "Maksila atrofizohet 2 herë më shpejt se mandibula"
+    ],
+    "correct": 1,
+    "explanation": "Mandibula atrofizohet rreth 4 herë më shpejt se maksila."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-128",
+    "question": "Zona e vetme që mund të shfrytëzohet për të zgjeruar sipërfaqen e protezës së poshtme në atrofi të shprehura të saj, është:",
+    "answers": [
+      "Zona sublinguale anteriore",
+      "Llozha retro-mylohioide",
+      "Dyshemeja e gojës dhe muskuli mylohioid",
+      "Zona e forniksit vestibular anterior"
+    ],
+    "correct": 1,
+    "explanation": "Llozha retro-milohioide është zona që mund të shfrytëzohet në atrofitë e shprehura."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-129",
+    "question": "Kur gjatë lëvizjes së gjuhës majtas, konstatohet lëvizje e protezës së poshtme, kemi një protezë me:",
+    "answers": [
+      "Kufi më të gjatë sublingual majtas",
+      "Kufi më të gjatë vestibular djathtas",
+      "Kufi më të gjatë sublingual djathtas",
+      "Kufi më të gjatë vestibular majtas"
+    ],
+    "correct": 2,
+    "explanation": "Kur gjuha lëviz majtas, ngrihet dyshemeja e anës së djathtë; lëvizja tregon kufi sublingual të gjatë djathtas."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-130",
+    "question": "Në pacientin për protezë totale, metoda e gëlltitjes shfrytëzohet për të përcaktuar:",
+    "answers": [
+      "Planin e okluzionit",
+      "Lartësinë e okluzionit",
+      "Pozicionin mezio-distal të mandibulës",
+      "Përmasat e dhëmbëve artificialë"
+    ],
+    "correct": 2,
+    "explanation": "Gëlltitja e çon mandibulën në relacion qendror."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-131",
+    "question": "Në pacientin për protezë totale, metoda e fleksionit të kokës prapa shfrytëzohet për të përcaktuar:",
+    "answers": [
+      "Planin e okluzionit",
+      "Pozicionin mezio-distal të mandibulës",
+      "Përmasat e dhëmbëve artificialë",
+      "Lartësinë e okluzionit"
+    ],
+    "correct": 1,
+    "explanation": "Fleksioni i kokës prapa e çon mandibulën në relacion qendror."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-132",
+    "question": "Në pacientin për protezë totale, metoda antropometrike (ndarja e fytyrës në kate të barabarta) shfrytëzohet për të përcaktuar:",
+    "answers": [
+      "Lartësinë e okluzionit",
+      "Planin e okluzionit",
+      "Përmasat e dhëmbëve artificial",
+      "Pozicionin mezio-distal të mandibulës"
+    ],
+    "correct": 0,
+    "explanation": "Metoda antropometrike përcakton lartësinë e okluzionit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-133",
+    "question": "Në pacientin për protezë totale, metoda e Ëalkoff-it (prekja e fundit të qiellzës me majën e gjuhës) shfrytëzohet për të përcaktuar:",
+    "answers": [
+      "Planin e okluzionit",
+      "Pozicionin mezio-distal të mandibulës",
+      "Lartësinë e okluzionit",
+      "Planin Camper"
+    ],
+    "correct": 1,
+    "explanation": "Prekja e fundit të qiellzës me gjuhë e tërheq mandibulën prapa në relacion qendror."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-134",
+    "question": "Pamja e thelluar e plikave nasolabiale dhe e sulkusit labio mental, tregojnë për një:",
+    "answers": [
+      "Lartësi okluzioni më të ulët se sa duhet",
+      "Lartësi okluzioni më të lartë se sa duhet",
+      "Pozicion mezio-distal të gabuar",
+      "Plan okluzioni jo të saktë"
+    ],
+    "correct": 0,
+    "explanation": "Plikat nasolabiale të thelluara tregojnë okluzion të ulët."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-135",
+    "question": "Pamja e tërhequr e plikave nasolabiale dhe e sulkusit labio mental, tregojnë për një:",
+    "answers": [
+      "Plan okluzioni jo të saktë",
+      "Lartësi okluzioni më të ulët se sa duhet",
+      "Pozicion mezio-distal të gabuar",
+      "Lartësi okluzioni më të madhe se sa duhet"
+    ],
+    "correct": 3,
+    "explanation": "Plikat e tërhequra tregojnë okluzion më të lartë se duhet."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-136",
+    "question": "Në një pacient me mungesë të plotë të dhëmbëve, dalja e mentumit shumë përpara tregon për një:",
+    "answers": [
+      "Atrofi pak të shprehur",
+      "Ulje të tonusit muskular",
+      "Prognati",
+      "Atrofi shumë të shprehur"
+    ],
+    "correct": 3,
+    "explanation": "Mentumi del përpara në atrofi të shprehura (pseudoprogeni)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-137",
+    "question": "Sipërfaqja vestibulare e centralëve maksilarë, në lidhje me përgjysmoren horizontale të papilës incizivale është:",
+    "answers": [
+      "1-2 mm më përpara",
+      "4-5 mm më prapa",
+      "7-9 mm më përpara",
+      "5-6 mm më prapa"
+    ],
+    "correct": 2,
+    "explanation": "Sipërfaqja vestibulare e centralëve është rreth 8–10 mm para papilës incizivale."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-138",
+    "question": "Sipërfaqja vestibulare e kaninëve maksilarë, në lidhje me pikën më distale të rugave palatine kanine është:",
+    "answers": [
+      "1-2 mm më përpara",
+      "5-6 mm më prapa",
+      "4-5 mm më përpara",
+      "7-9 mm më përpara"
+    ],
+    "correct": 0,
+    "explanation": "Kanini është rreth 1–2 mm para rugës kanine distale."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-139",
+    "question": "Në pjesën frontale lartësia e shabllonit të sipërm duhet të jetë mesatarisht:",
+    "answers": [
+      "22mm",
+      "18mm",
+      "15mm",
+      "27mm"
+    ],
+    "correct": 0,
+    "explanation": "Shablloni i sipërm në pjesën frontale është rreth 22 mm."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-140",
+    "question": "Në pjesën frontale lartësia e shabllonit të poshtëm duhet të jetë mesatarisht:",
+    "answers": [
+      "15mm",
+      "22mm",
+      "18mm",
+      "27mm"
+    ],
+    "correct": 2,
+    "explanation": "Shablloni i poshtëm në pjesën frontale është rreth 18 mm."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-141",
+    "question": "Në lidhje me kufirin e bashkimit të mukozës me papilla të gjuhës dhe mukozës së lëmuar të saj, plani i okluzionit i protezës totale duhet të jetë:",
+    "answers": [
+      "2-3mm më lart se kufiri i bashkimit të dy mukozave",
+      "Në nivelin e bashkimit të dy mukozave",
+      "2-3mm më ulët se kufiri i bashkimit të dy mukozave",
+      "4-5mm më ulët se kufiri i bashkimit të dy mukozave"
+    ],
+    "correct": 1,
+    "explanation": "Plani i okluzionit duhet të jetë në nivelin e kufirit mes mukozës me papila dhe mukozës së lëmuar të gjuhës."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-142",
+    "question": "Sipas formulave të Pound-it, gjatësia e centralëve maksilarë është:",
+    "answers": [
+      "Sa 1/160 e gjatësisë së trupit",
+      "Sa 1/10 e gjatësisë së fytyrës",
+      "Sa 1/16 e gjerësisë së fytyrës",
+      "Sa 1/16 e gjatësisë së fytyrës"
+    ],
+    "correct": 3,
+    "explanation": "Sipas Pound-it, gjatësia e centralit është 1/16 e gjatësisë së fytyrës."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-143",
+    "question": "Sipas formulave të Pound-it, gjerësia e centralëve maksilarë është:",
+    "answers": [
+      "Sa 1/160 e gjerësisë së trupit",
+      "Sa 1/16 e gjerësisë së fytyrës",
+      "Sa 1/16 e gjatësisë së fytyrës",
+      "Sa 1/10 e gjerësisë së fytyrës"
+    ],
+    "correct": 1,
+    "explanation": "Sipas Pound-it, gjerësia e centralit është 1/16 e gjerësisë së fytyrës."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-144",
+    "question": "Në rreshtimin e dhëmbëve në protezat totale në progeny:",
+    "answers": [
+      "Frontalët lart rreshtohen në mes të procesit alveolar",
+      "Frontalët lart rreshtohen më brenda se normalisht",
+      "Frontalët poshtë rreshtohen më jashtë se normalisht",
+      "Frontalët lart rreshtohen më jashtë se normalisht"
+    ],
+    "correct": 3,
+    "explanation": "Në progeni frontalët lart rreshtohen më jashtë se normalisht për të ulur shkallën."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-145",
+    "question": "Në rreshtimin e dhëmbëve në protezat totale në prognati:",
+    "answers": [
+      "Frontalët lart rreshtohen më brenda se normalisht",
+      "Frontalët lart rreshtohen më jashtë se normalisht",
+      "Frontalët poshtë rreshtohen më brenda se normalisht",
+      "Frontalët poshtë rreshtohen në mes të procesit alveolar"
+    ],
+    "correct": 0,
+    "explanation": "Në prognati frontalët lart rreshtohen më brenda se normalisht."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-146",
+    "question": "Gjatë rregullimit funksional të lugës individuale të sipërme, në zonën e tuberave maksilarë pacienti:",
+    "answers": [
+      "Bën sikur fërshëllen",
+      "Bën qeshje të ekzagjeruar (ngërdheshet)",
+      "Hap gojën në maksimum dhe lëviz majtas-djathtas mandibulën",
+      "Shqipton \"Ah\" të lehtë e të zgjatur"
+    ],
+    "correct": 2,
+    "explanation": "Zona e tuberave rregullohet me hapje maksimale dhe lëvizje anësore të mandibulës (procesi koronoid)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-147",
+    "question": "Gjatë rregullimit funksional të lugës individuale të sipërme, në zonën e vibrimit (post-damit), pacienti:",
+    "answers": [
+      "Bën sikur fërshëllen",
+      "Shqipton \"Ah\" të lehtë e të zgjatur",
+      "Bën qeshje të ekzagjeruar (Ngërdheshet)",
+      "Hap gojën në maksimum dhe lëviz majtas-djathtas mandibulën"
+    ],
+    "correct": 1,
+    "explanation": "Post-dami rregullohet duke shqiptuar \"Ah\" të lehtë e të zgjatur."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-148",
+    "question": "Në okludator punimet konstruktohen sipas okluzionit:",
+    "answers": [
+      "Prognatik",
+      "Të balancuar bilateral",
+      "Organik (të mbrojtur në mënyrë të dyanshme)",
+      "Të balancuar unilateral"
+    ],
+    "correct": 3,
+    "explanation": "Okludatori lejon vetëm okluzion të balancuar unilateral."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-149",
+    "question": "Në artikulator punimet konstruktohen sipas okluzionit:",
+    "answers": [
+      "Të balancuar unilateral",
+      "Organik (të mbrojtur në mënyrë të dyanshme)",
+      "Të balancuar bilateral",
+      "Progenik"
+    ],
+    "correct": 2,
+    "explanation": "Në artikulator realizohet okluzioni i balancuar bilateral."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-150",
+    "question": "Në rastin e atrofive të shprehura të maksilës, papilla incizivale orienton për vendosjen (rreshtimin) e:",
+    "answers": [
+      "Kaninëve maksilarë",
+      "Lateralëve maksilarë",
+      "Centralëve maksilarë",
+      "Centralëve mandibularë"
+    ],
+    "correct": 2,
+    "explanation": "Papila incizivale orienton centralët maksilarë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-151",
+    "question": "Në rastin e atrofive të shprehura të maksilës, ruga palatinale kanine orienton për vendosjen (rreshtimin) e:",
+    "answers": [
+      "Centralëve maksilarë",
+      "Kaninëve maksilarë",
+      "Lateralëve maksilarë",
+      "Kaninëve mandibularë"
+    ],
+    "correct": 1,
+    "explanation": "Ruga kanine orienton kaninët maksilarë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-152",
+    "question": "Gjatë rreshtimit në okluzion normal, centralët maksilarë (11/21) kanë drejtimin:",
+    "answers": [
+      "Qafa në një nivel me margon",
+      "Qafa më e dalë sesa margoja",
+      "Qafa më e futur sesa margoja",
+      "Sipas karakteristikave individuale"
+    ],
+    "correct": 2,
+    "explanation": "Centralët lart rreshtohen me qafën më të futur se margon (pjerrje labiale e koronës)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-153",
+    "question": "Gjatë rreshtimit në okluzion normal, lateralët maksilarë (12/22) kanë drejtimin:",
+    "answers": [
+      "Sipas karakteristikave individuale",
+      "Qafa më e dalë sesa margoja",
+      "Qafa në një nivel me margon",
+      "Qafa më e futur sesa margoja"
+    ],
+    "correct": 3,
+    "explanation": "Lateralët lart rreshtohen me qafën më të futur se margon."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-154",
+    "question": "Në lidhje me planin horizontal, laterali maksilar (12/22) ka këtë raport:",
+    "answers": [
+      "E takon me gjithë margon prerëse",
+      "Qëndron 0,5-1mm më lart",
+      "Qëndron 0,5-1mm më ulët",
+      "Qëndron 2-3mm më lart"
+    ],
+    "correct": 1,
+    "explanation": "Laterali qëndron rreth 0.5–1 mm mbi planin horizontal."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-155",
+    "question": "Protezat me pllakë të reduktuar nuk mund të përdoren në pacientë me:",
+    "answers": [
+      "Refleks të vjelli",
+      "Atrofi të shprehur të maksilës",
+      "Humbje të shijes",
+      "Tubera maksilarë shumë të shprehur"
+    ],
+    "correct": 1,
+    "explanation": "Pllaka e reduktuar nuk jep retencion të mjaftueshëm në atrofitë e shprehura."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-156",
+    "question": "Në muflimin indirekt të protezës totale, gjatë vendosjes së modelit në bazën e muflës, mbulohen me allçinë e bazës së muflës:",
+    "answers": [
+      "Dhëmbët artificialë",
+      "Vetëm anët e modelit",
+      "Dhëmbët dhe baza e protezës",
+      "Baza prej dylli e protezës"
+    ],
+    "correct": 1,
+    "explanation": "Në muflimin indirekt mbulohen vetëm anët e modelit; dhëmbët dhe dylli kalojnë në kundërmuflë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-157",
+    "question": "Gjatë ciklit të polimerizimit me nxehtësi të rezines, rekomandohet të mbahet temperatura konstante për rreth 1 orë në intervalin:",
+    "answers": [
+      "20-30 gradë",
+      "30-40 gradë",
+      "60-65 gradë",
+      "40-50 gradë"
+    ],
+    "correct": 2,
+    "explanation": "Mbajtja 1 orë në 60–65 °C lejon polimerizim gradual pa porozitete."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-158",
+    "question": "Ndikon pozitivisht në qëndrueshmërinë e protezës totale të sipërme një qiellzë e fortë:",
+    "answers": [
+      "Në formë \"V\" je të përmbysur",
+      "Në formë \"U\" je të përmbysur",
+      "E sheshtë",
+      "Me mukozë me reziliencë të shtuar"
+    ],
+    "correct": 1,
+    "explanation": "Qiellza në formë \"U\" ofron sipërfaqe dhe rezistencë më të madhe."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-159",
+    "question": "Rreshtimi i kryqëzuar i dhëmbëve distalë përdoret në:",
+    "answers": [
+      "Prognati",
+      "Okluzion normal",
+      "Atrofi të shprehur të të dyja nofullave",
+      "Okluzion të thellë"
+    ],
+    "correct": 2,
+    "explanation": "Në atrofinë e shprehur të të dy nofullave raporti i kreshtave kërkon rreshtim të kryqëzuar."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-160",
+    "question": "Rreshtimi i kryqëzuar i dhëmbëve distalë përdoret në:",
+    "answers": [
+      "Okluzion normal",
+      "Progeni",
+      "Prognati",
+      "Okluzion të thellë"
+    ],
+    "correct": 1,
+    "explanation": "Në progeni distalët rreshtohen të kryqëzuar."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-161",
+    "question": "Në rreshtimin e dhëmbëve në protezat totale në prognati, over-bite dhe over-jet:",
+    "answers": [
+      "Rriten",
+      "Janë normale",
+      "Zvogëlohen",
+      "Bëhen 0 (zero)"
+    ],
+    "correct": 0,
+    "explanation": "Në prognati overbite-i dhe overjet-i rriten."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-162",
+    "question": "Në rreshtimin e dhëmbëve në protezat totale në progeni, over-bite dhe over-jet:",
+    "answers": [
+      "Bëhen 0 (zero)",
+      "Rriten",
+      "Ruhen të pandryshuara",
+      "Janë normale"
+    ],
+    "correct": 0,
+    "explanation": "Në progeni frontalët vendosen buzë më buzë (0)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-163",
+    "question": "Nëse një protezë totale e sipërme bie gjatë hapjes maksimale të gojës, kemi një kufi më të gjatë se sa duhet në zonën:",
+    "answers": [
+      "Vestibulare frontale",
+      "E sulkusit pterigomaksilar dhe ligamentit pterigo-mandibular",
+      "E plikave bukale",
+      "E postdam-it (linjës Ah)"
+    ],
+    "correct": 1,
+    "explanation": "Kufiri i gjatë në sulkusin pterigomaksilar tërhiqet nga ligamenti gjatë hapjes."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-164",
+    "question": "Baza e trashë e protezës gjatë modelimit me dyll, rrit mundësinë për:",
+    "answers": [
+      "Stomatite protetike",
+      "Kafshim të faqeve",
+      "Dekubituse",
+      "Porozitete në rezine"
+    ],
+    "correct": 1,
+    "explanation": "Baza e trashë vestibulare ngushton hapësirën e faqeve dhe rrit rrezikun e kafshimit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-165",
+    "question": "Në okluzionin e balancuar unilateral, gjatë lëvizjes laterale, në anën e punës kemi:",
+    "answers": [
+      "Kontakt të dhëmbëve distalë lart dhe poshtë me tuberkulat me emër të njëjtë",
+      "Kontakt të dhëmbëve distalë lart dhe poshtë me tuberkulat me emër të kundërt",
+      "Mungesë kontakti midis dhëmbëve distalë lart dhe poshtë",
+      "Rrëshqitje të kaninit poshtë në sipërfaqen palatinale të kaninit lart"
+    ],
+    "correct": 0,
+    "explanation": "Në anën e punës kontaktojnë tuberkulat me emër të njëjtë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-166",
+    "question": "Fenomeni i alergjisë nga rezina e protezës shkaktohet nga:",
+    "answers": [
+      "Polimeri (pluhuri)",
+      "Lëndët ngjyruese",
+      "Monomeri (lëngu)",
+      "Inhibitorët e rezines"
+    ],
+    "correct": 2,
+    "explanation": "Alergjia shkaktohet nga monomeri i mbetur."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-167",
+    "question": "Gjatë polimerizimit primar të rezines, faza ku fillon reaksioni kimik i polimerizimit ndërmjet polimerit dhe monomerit, është faza e:",
+    "answers": [
+      "Parë",
+      "Tretë",
+      "Dytë",
+      "Katërt"
+    ],
+    "correct": 2,
+    "explanation": "Reaksioni fillon në fazën e dytë (fijezore)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-168",
+    "question": "Nëse gjatë përzierjes së polimerit me monomerin prishet raporti pluhur-lëng duke shtuar sasinë e monomerit (lëngut), proteza e përfunduar do të:",
+    "answers": [
+      "Japë ngacmim të mukozës",
+      "Ketë kufinj jo të saktë",
+      "Ketë lartësi okluzioni më të madhe",
+      "Shkaktojë dekubituse"
+    ],
+    "correct": 0,
+    "explanation": "Monomeri i tepërt mbetet i lirë dhe ngacmon mukozën."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-169",
+    "question": "Në atrofitë e shprehura mund të shkaktohen dhimbje nevralgjike nga komprimimi i nervit dhe dalja në mes të kreshtës reziduale i:",
+    "answers": [
+      "Foramen mentale",
+      "Foramen palatinum minor",
+      "Foramen incizivale",
+      "Foramen palatinum major"
+    ],
+    "correct": 0,
+    "explanation": "Në atrofitë e shprehura foramen mentale del në kreshtë dhe nervi shtypet."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-170",
+    "question": "Mund të realizohet me riparim direkt në gojën e pacientit:",
+    "answers": [
+      "Shtesa e një krosheje",
+      "Shtesa e një pjesë të vogël të pllakës vestibulare",
+      "Shtesa e disa dhëmbëve",
+      "Ngjitja e dy pjesëve të thyera"
+    ],
+    "correct": 1,
+    "explanation": "Një shtesë e vogël e pllakës mund të bëhet direkt në gojë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-171",
+    "question": "Ribazimi indirekt kryhet kur:",
+    "answers": [
+      "Proteza është thyer dhe fragmentet përputhen",
+      "Proteza ka gabim okluzioni",
+      "Proteza lëviz se ka ndryshuar forma e kreshtave reziduale",
+      "Ka ulje të lartësisë së okluzionit"
+    ],
+    "correct": 2,
+    "explanation": "Ribazimi indirekt bëhet kur proteza lëviz nga ndryshimi i kreshtave."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-172",
+    "question": "Gjatë parapërgatitjes kirurgjikale të gojës për protezë immediate ekstraktohen:",
+    "answers": [
+      "Dhëmbët distalë dhe ruhet vetëm një çift që ruan lartësinë e",
+      "Dhëmbët frontalë dhe ruhen distalët",
+      "Të gjithë dhëmbët e mbetur",
+      "Sipas dëshirës së pacientit"
+    ],
+    "correct": 0,
+    "explanation": "Ekstraktohen distalët dhe ruhet një çift që mban lartësinë e okluzionit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-173",
+    "question": "Nëse gjatë përzierjes së polimerit me monomerin prishet raporti pluhur-lëng duke shtuar sasinë e polimerit (pluhuri), proteza e përfunduar do të:",
+    "answers": [
+      "Ketë lartësi okluzioni më të madhe",
+      "Ketë lartësi okluzioni më të madhe",
+      "Pësojë deformim gjatë polimerizimit",
+      "Japë ngacmim të mukozës"
+    ],
+    "correct": 2,
+    "explanation": "Pluhuri i tepërt jep brumë të thatë që deformohet dhe bëhet poroz."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-174",
+    "question": "Zona muskulare me tonus (tonicitet) të lartë, që ndikon pozitivisht në qëndrueshmërinë e protezës totale, është:",
+    "answers": [
+      "Muskujt pterigoid-lateralë",
+      "Muskuli mylohioid",
+      "Modiolusi",
+      "Muskujt geniohiod"
+    ],
+    "correct": 2,
+    "explanation": "Modiolusi ka tonus të lartë dhe stabilizon protezën."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-175",
+    "question": "Modelimi konkav i pllakës vestibulare distale të protezës shkakton:",
+    "answers": [
+      "Atrofi më të shpejtë të kreshtave",
+      "Grumbullim të mbeturinave ushqimore",
+      "Stomatit protetik",
+      "Kafshim të gjuhës"
+    ],
+    "correct": 1,
+    "explanation": "Konkaviteti i tepërt vestibular distal krijon hapësirë ku grumbullohet ushqim."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-176",
+    "question": "Modelimi konkav i pllakës vestibulare distale të protezës shkakton:",
+    "answers": [
+      "Atrofi më të shpejtë të kreshtave",
+      "Kafshim të gjuhës",
+      "Vështirësi në shqiptimin e gërmës \"S\"",
+      "Kafshim të faqeve"
+    ],
+    "correct": 3,
+    "explanation": "Modelimi i gabuar vestibular distal favorizon kafshimin e faqeve."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-177",
+    "question": "Linja e POUNDIT formohet gjatë rreshtimit të dhëmbëve:",
+    "answers": [
+      "Distalë poshtë",
+      "Distalë lart",
+      "Frontalë lart",
+      "Frontalë poshtë"
+    ],
+    "correct": 0,
+    "explanation": "Linja Pound orienton distalët poshtë (nga kanini te ana linguale e pad-it retromolar)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-178",
+    "question": "Zona me resiliencë më të madhe në mukozën e nofullës së sipërme është:",
+    "answers": [
+      "Zonat gjendrore të Shroeder-it",
+      "Zona e torusit palatinal",
+      "Zona e procesit alveolar",
+      "Zona e tuberave maksilarë"
+    ],
+    "correct": 0,
+    "explanation": "Zonat gjëndrore Schröder kanë rezilencë më të madhe."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-179",
+    "question": "Cilët janë dhëmbët që në rreshtimin e Gizit takojnë plotësisht planin horizontal:",
+    "answers": [
+      "1,3,5",
+      "3,6,7",
+      "1,2,5",
+      "4,6,7"
+    ],
+    "correct": 0,
+    "explanation": "Sipas Gysi, centrali, kanini dhe premolari i dytë e takojnë plotësisht planin."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-180",
+    "question": "Rreshtimi i dhëmbëve artificialë distalë më jashtë se mesi i procesit alveolar shkakton:",
+    "answers": [
+      "Vështirësi në gëlltitje",
+      "Thyerje të protezës në linjën mediane",
+      "Vështirësi në të folur",
+      "Parakontakte në okluzion"
+    ],
+    "correct": 1,
+    "explanation": "Distalët e vendosur jashtë kreshtës krijojnë levë që thyen protezën në mes."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-181",
+    "question": "Në një riparim indirekt për të shtuar një pjesë të thyer (që mungon) të pllakës së protezës duhet:",
+    "answers": [
+      "Të merret masa në okluzion qendror",
+      "Të merret masa pa protezë",
+      "Të merret masa me protezë në gojë",
+      "Të bëhet shtesa në goje me rezine vetëpolimerizuese"
+    ],
+    "correct": 2,
+    "explanation": "Masa merret me protezën në gojë që pjesa të rindërtohet saktë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-182",
+    "question": "Lartësia e 1/3 së poshtme të fytyrës në okluzion qëndror është:",
+    "answers": [
+      "Sa lartësia gjatë shqiptimit të germës M",
+      "Sa lartësia në pozicionin e qetësisë",
+      "1-2mm më e lartë se lartësia e pozicionit të qetësisë",
+      "1-2mm më e ulët se lartësia e pozicionit të qetësisë"
+    ],
+    "correct": 3,
+    "explanation": "Lartësia në okluzion qendror është 2–3 mm (1–2 mm) më e ulët se pozicioni i qetësisë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-183",
+    "question": "Masa anatomike me presion (kompresive) merret me:",
+    "answers": [
+      "Silikon të trashë (putty)",
+      "Repinë",
+      "Alginat",
+      "Allçi"
+    ],
+    "correct": 0,
+    "explanation": "Masa kompresive merret me silikon të trashë (putty)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-184",
+    "question": "Kufiri i lugës individuale të konstruktuar në një model të përfituar nga një masë e marrë me alginat duhet të jetë:",
+    "answers": [
+      "1-2mm më i gjatë se kufiri i modelit",
+      "1-2mm më i shkurtër se kufiri i modelit",
+      "Sa kufiri i modelit",
+      "3-4 mm më i shkurtër se kufiri i modelit"
+    ],
+    "correct": 1,
+    "explanation": "Luga individuale bëhet 1–2 mm më e shkurtër se kufiri i modelit, për vend të materialit korrigjues."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-185",
+    "question": "Torusi mandibular ndodhet:",
+    "answers": [
+      "Në pjesën linguale të mandibulës në nivel të premolarëve",
+      "Në pjesën vestibulare të mandibulës në nivel të molarëve",
+      "Në pjesën vestibulare të mandibulës në nivel te kaninëve",
+      "Në pjesën linguale të mandibulës në nivel të molarëve"
+    ],
+    "correct": 0,
+    "explanation": "Torusi mandibular është lingual, në nivel të premolarëve."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-186",
+    "question": "Plani i okluzionit në pjesën frontale është paralel me:",
+    "answers": [
+      "Mesin e procesit alveolar",
+      "Horizontalen e Frankfurtit",
+      "Planin Camper",
+      "Vijën bipupilare"
+    ],
+    "correct": 3,
+    "explanation": "Frontalisht plani i okluzionit është paralel me vijën bipupilare."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-187",
+    "question": "Ribazimii protezave totale bëhet kur:",
+    "answers": [
+      "Proteza lëviz dhe okluzioni qendror nuk është i rregullt",
+      "Proteza lëviz dhe ka okluzion të ulët",
+      "Proteza lëviz dhe ka okluzion të lartë",
+      "Proteza lëviz dhe ka okluzion normal"
+    ],
+    "correct": 3,
+    "explanation": "Ribazimi bëhet kur proteza lëviz me okluzion normal."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-188",
+    "question": "Ribazimi i protezave totale me materiale elastike bëhet kur:",
+    "answers": [
+      "Proceset alveolare janë të pa atrofizuar",
+      "Mukoza është atrofike dhe ka resiliencë shumë të ulët",
+      "Mukoza ka resiliencë të shtuar dhe është e trashë",
+      "Ka fenomen spatule pozitiv të dyanshëm"
+    ],
+    "correct": 1,
+    "explanation": "Materialet elastike përdoren te mukoza atrofike e hollë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-189",
+    "question": "Lehtësimi ortopedik i formacioneve të caktuara anatomike bëhet me:",
+    "answers": [
+      "Dyllë",
+      "Stenc",
+      "Fletë plumbi (stanjolle)",
+      "Rezine të fortë vetëpolimerizuese"
+    ],
+    "correct": 2,
+    "explanation": "Lehtësimi ortopedik bëhet me fletë plumbi (stanjolë) në model."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-190",
+    "question": "Lehtësimi i protezës bëhet në:",
+    "answers": [
+      "Linjën AH",
+      "Linjën oblike interne të shprehur",
+      "Linjën oblike eksterne shumë të shprehur",
+      "Llozhën retromylohioide"
+    ],
+    "correct": 1,
+    "explanation": "Linja oblike interne e shprehur lehtësohet."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-191",
+    "question": "Vendosja e modeleve në artikulatorin Stratos 200 bëhet duke u bazuar në:",
+    "answers": [
+      "Papilën incizivale dhe përgjysmoret e saj",
+      "Tuberkulum alveolar mandibulae dhe përgjysmoret e tij",
+      "Frenulum labi superior",
+      "Tuberat maxilarë"
+    ],
+    "correct": 0,
+    "explanation": "Te Stratos 200 modelet montohen sipas papilës incizivale dhe përgjysmoreve."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-192",
+    "question": "Maceracionet e këndeve të buzëve janë shenjë e një:",
+    "answers": [
+      "Proteze me okluzion të lartë",
+      "Proteze që lëviz",
+      "Stomatiti kandidozik",
+      "Proteze me gabim okluzioni"
+    ],
+    "correct": 2,
+    "explanation": "Maceracionet e këndeve janë shenjë e kandidozës (keilit angular)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-193",
+    "question": "Mbajtja e temperaturës konstante për një orë, në 60-65 gradë gjatë polimerizimit tradicional të plastmasës, bën që proteza e përfunduar:",
+    "answers": [
+      "Të ketë kufinj të saktë",
+      "Të ndahet lehtësisht nga modeli pas polimerizimit",
+      "Të jetë pa porozitete",
+      "Të llustrohet më me lehtësi"
+    ],
+    "correct": 2,
+    "explanation": "Temperatura konstante 60–65 °C shmang avullimin e monomerit, ndaj porozitetet."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-194",
+    "question": "Masa anatomike me presion mesatar merret me:",
+    "answers": [
+      "Silikon të trashë (putty)",
+      "Repinë",
+      "Alginat",
+      "Allçi"
+    ],
+    "correct": 2,
+    "explanation": "Masa me presion mesatar merret me alginat."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-195",
+    "question": "Tuberkulum alveolar apo trigonumi retromolar ndodhet në:",
+    "answers": [
+      "Në mes të qiellzës së fortë",
+      "Në pjesën linguale të mandibulës në nivel të premolarëve",
+      "Në pjesën distale, në fund të procesit alveolar mandibular.",
+      "Në fund të qiellzës së fortë"
+    ],
+    "correct": 2,
+    "explanation": "Trigonumi retromolar ndodhet në fund të procesit alveolar mandibular."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-196",
+    "question": "Simptomat e Sindromit Disfunksional (fenomeni Costen) janë pasojë e:",
+    "answers": [
+      "Uljes së shprehur të lartësisë së okluzionit",
+      "Një okluzioni më të lartë sesa duhet",
+      "Mungesës së hapësirës minimale fonetike",
+      "Mungesës së gjithë dhëmbëve frontalë"
+    ],
+    "correct": 0,
+    "explanation": "Sindroma Costen lidhet me ulje të shprehur të lartësisë së okluzionit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-197",
+    "question": "Në modelin e nxjerrë nga një masë anatomike me allçi, kufiri i lugës inividuale duhet të jetë:",
+    "answers": [
+      "1-2 mm më i shkurtër se kufiri i modelit",
+      "1mm më i gjatë se kufiri i modelit",
+      "Sa kufiri i shënuar në model",
+      "3-4mm më i shkurtër se kufiri i modelit"
+    ],
+    "correct": 2,
+    "explanation": "Masa me allçi është e saktë, ndaj luga shtrihet deri te kufiri i shënuar."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-198",
+    "question": "Rreshtimi normal i dhëmbëve distale bëhet kur:",
+    "answers": [
+      "Boshti interalveolar formon një kënd 120 gradë me planin e",
+      "Boshti interalveolar formon një kënd 80-90 gradë me planin e okluzionit",
+      "Boshti interalveolar formon një kënd 50 gradë me planin e okluzionit",
+      "Boshti interalveolar formon një kënd 70 gradë me planin e okluzionit"
+    ],
+    "correct": 1,
+    "explanation": "Rreshtimi normal bëhet kur boshti interalveolar bën kënd 80–90° me planin."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-199",
+    "question": "Në protezat totale në progeny overbite dhe overjet janë:",
+    "answers": [
+      "3-4mm",
+      "1-2mm",
+      "0",
+      "5mm"
+    ],
+    "correct": 2,
+    "explanation": "Në progeni frontalët vendosen buzë më buzë (0)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-200",
+    "question": "Në protezën totale transmetimi i presionit përtypës bëhet sipas rrugës:",
+    "answers": [
+      "Fiziologjike",
+      "Jofiziologjike.",
+      "Jofiziologjike-fiziologjike",
+      "Fiziologjike-jofiziologjike"
+    ],
+    "correct": 1,
+    "explanation": "Te proteza totale forca kalon mukozë–kockë: rrugë jofiziologjike."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-201",
+    "question": "Forma e dhëmbëve frontalë lart zgjidhet sipas:",
+    "answers": [
+      "Formës së fytyrës së pacientit",
+      "Formës së dhëmbëve distal",
+      "Linjave estetike ndihmëse",
+      "Formës së torusit palatinal"
+    ],
+    "correct": 0,
+    "explanation": "Forma e frontalëve zgjidhet sipas formës së fytyrës."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-202",
+    "question": "Në atrofi të shprehura të mandibulës, këndi (angulus mandibulae):",
+    "answers": [
+      "Varet nga karakteristikat individuale të pacientit",
+      "Nuk ndryshon",
+      "Zvogëlohet",
+      "Rritet"
+    ],
+    "correct": 3,
+    "explanation": "Në atrofi të mandibulës këndi i saj rritet (hapet)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-203",
+    "question": "Gjerësia e zonës së vibrimit (Post-dam-it) varet nga:",
+    "answers": [
+      "Këndi i bashkimit të qiellzës së fortë me qiellzën e butë",
+      "Grada e atrofisë së proceseve alveolare",
+      "Thellësia e qiellzës",
+      "Forma e qiellzës së fortë (U,V, e sheshtë)"
+    ],
+    "correct": 0,
+    "explanation": "Gjerësia e post-damit varet nga këndi i bashkimit të qiellzës së fortë me të butën."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-204",
+    "question": "Rezilienca e mukozës së nofullës së poshtme është mesatarisht:",
+    "answers": [
+      "1,5mm",
+      "0,4-0,6mm",
+      "0,6-1mm",
+      "1mm"
+    ],
+    "correct": 1,
+    "explanation": "Rezilienca e mukozës së poshtme është rreth 0.4–0.6 mm."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-205",
+    "question": "Rezilienca e mukozës së nofullës së sipërme është mesatarisht:",
+    "answers": [
+      "2mm",
+      "1,5mm",
+      "0,4-0,6mm",
+      "0,6-1mm"
+    ],
+    "correct": 3,
+    "explanation": "Rezilienca e mukozës së sipërme është rreth 0.6–1 mm."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-206",
+    "question": "Hapësira minimale fonetike vihet në dukje kur:",
+    "answers": [
+      "Pacienti shqipton germën \"S\"",
+      "Pacienti shqipton germën \"F,V\"",
+      "Pacienti shqipton germën \"E\"",
+      "Pacienti shqipton germën \"M\""
+    ],
+    "correct": 0,
+    "explanation": "Hapësira minimale fonetike shfaqet gjatë shqiptimit të \"S\"-së."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-207",
+    "question": "Rezina vetëpolimerizuese përdoret për:",
+    "answers": [
+      "Riparime të ndryshme të protezës",
+      "Marrje mase funksionale",
+      "Konstruktimin e gjithë bazës së protezës",
+      "Marrje mase anatomike"
+    ],
+    "correct": 0,
+    "explanation": "Rezina vetëpolimerizuese përdoret për riparime."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-208",
+    "question": "Rreshtimi i kryqëzuar i dhëmbëve distalë bëhet kur:",
+    "answers": [
+      "Boshti interalveolar formon një kënd 90 gradë me planin e okluzionit",
+      "Boshti interalveolar formon një kënd nën 70 gradë me planin e okluzionit",
+      "Boshti interalveolar formon një kënd 80-90 gradë me planin e",
+      "Boshti interalveolar formon një kënd 80 gradë me planin e okluzionit"
+    ],
+    "correct": 1,
+    "explanation": "Rreshtimi i kryqëzuar bëhet kur boshti interalveolar bën kënd nën 70–80°."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-209",
+    "question": "Në rreshtimin e dhëmbëve artificialë në progeni dhe rreshtim të kryqëzuar, kurba Wilson është:",
+    "answers": [
+      "Normale",
+      "E përmbysur",
+      "Më e theksuar (e përkulur)",
+      "Sipas rastit"
+    ],
+    "correct": 1,
+    "explanation": "Në rreshtimin e kryqëzuar kurba Wilson përmbyset."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-210",
+    "question": "Linja anteriore e vibrimit (Silverman) vihet në dukje kur pacienti:",
+    "answers": [
+      "Hap gojën në maksimum",
+      "Shqipton bashkëtingëlloren S",
+      "Shfryn hundët me vrima të mbyllura",
+      "Shqipton AH të lehtë e të zgjatur"
+    ],
+    "correct": 2,
+    "explanation": "Linja anteriore e vibrimit shfaqet me shfryrjen e hundës me vrima të mbyllura."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-211",
+    "question": "Linja posteriore e vibrimit (Silverman) vihet në dukje kur pacienti:",
+    "answers": [
+      "Shfryn hundët me vrima të mbyllura",
+      "Shqipton AH të lehtë e të zgjatur",
+      "Hap gojën në maksimum",
+      "Shqipton bashkëtingëlloren S"
+    ],
+    "correct": 1,
+    "explanation": "Linja posteriore e vibrimit shfaqet me \"Ah\" të lehtë e të zgjatur."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-212",
+    "question": "Për marrjen e masës funksionale në protezat totale cili është materiali më i përshtatshëm:",
+    "answers": [
+      "Silikoni i trashë (putty)",
+      "Pastat e oksid zink eugenolit",
+      "Alginati",
+      "Rezina vetëpolimerizuese"
+    ],
+    "correct": 1,
+    "explanation": "Pastat oksid zink-eugenol janë ndër materialet më të përshtatshme për masën funksionale."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-213",
+    "question": "Për të shtuar një kroshe në një protezë (me riparim indirekt) duhet të:",
+    "answers": [
+      "Merret masë pa protezë në gojë",
+      "Bëhet shtesa në gojë me rezine vetëpolimerizuese",
+      "Merret masë me protezë në gojë",
+      "Merret masë në okluzion qendror"
+    ],
+    "correct": 2,
+    "explanation": "Për shtimin e kroshesë merret masë me protezën në gojë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-214",
+    "question": "Dhëmbët artificiale për proteza totale fabrikohen me tuberkula:",
+    "answers": [
+      "Sa dhëmbët natyralë që zëvëndësojnë",
+      "Më të larta se dhëmbët natyralë që zëvëndësojnë",
+      "Pa tuberkula (të sheshtë)",
+      "Më të ulta se dhëmbët natyralë"
+    ],
+    "correct": 3,
+    "explanation": "Dhëmbët artificialë kanë tuberkula më të ulëta se natyralët për stabilitet."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-215",
+    "question": "Vendosja e manshetave të dyllit në masën funksionale ka si qëllim:",
+    "answers": [
+      "Të mos lejojë deformimin e masës",
+      "Të lehtësojë procedurën e derdhjes së modelit",
+      "Të mos lejojë rrjedhjen e allçisë gjatë derdhjes së masës",
+      "Të riprodhojë në model gjatësinë dhe trashësinë e kufirit të masës funksionale"
+    ],
+    "correct": 3,
+    "explanation": "Manshetat e dyllit riprodhojnë në model gjatësinë dhe trashësinë e kufirit funksional."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-216",
+    "question": "Proteza me pllakë të reduktuar nuk mund të përdoret në pacientë me:",
+    "answers": [
+      "Kandidozë bukale",
+      "Qiellzë të thellë",
+      "Egzostoza të shumta",
+      "Atrofi të theksuar të procesit alveolar"
+    ],
+    "correct": 3,
+    "explanation": "Në atrofi të theksuar pllaka e reduktuar nuk jep retencion."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-217",
+    "question": "Në protezën totale me okluzion normal dhëmbët frontalë sipër:",
+    "answers": [
+      "Mbulojnë rreth 3-3,5 mm frontalët poshtë dhe kanë kontakt me to",
+      "Mbulojnë rreth 3-3,5 mm frontalët poshtë dhe nuk kanë kontakt me to",
+      "Mbulojnë rreth 0,5-1 mm frontalët poshtë dhe nuk kanë kontakt me to",
+      "Mbulojnë rreth 1 mm frontalët poshtë dhe kanë kontakt me to"
+    ],
+    "correct": 2,
+    "explanation": "Në protezat totale frontalët lart mbulojnë pak (0.5–1 mm) dhe nuk kontaktojnë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-218",
+    "question": "Në një riparim direkt për të shtuar një pjesë të thyer të pllakës së protezës duhet:",
+    "answers": [
+      "Të merret masa me protezë në gojë",
+      "Të bëhet shtesa në gojë me rezine vetëpolimerizuese",
+      "Të merret masa pa protezë",
+      "Të merret masa në okluzion qëndror"
+    ],
+    "correct": 1,
+    "explanation": "Riparimi direkt bëhet në gojë me rezine vetëpolimerizuese."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-219",
+    "question": "Për ribazimin indirekt të protezës totale merret:",
+    "answers": [
+      "Masë anatomike me lugë serie",
+      "Masë e imët",
+      "Masë funksionale me protezë në okluzion qëndror",
+      "Masë me protezë, e presuar me dorë"
+    ],
+    "correct": 2,
+    "explanation": "Për ribazim indirekt merret masë funksionale me protezën në okluzion qendror."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-220",
+    "question": "Lehtësimi i protezës bëhet në:",
+    "answers": [
+      "Tuberkulum alveolar mandibular të zhvilluar",
+      "Linjën AH",
+      "Ligamentin pterigomandibular",
+      "Torus mandibular të zhvilluar"
+    ],
+    "correct": 3,
+    "explanation": "Torusi mandibular i zhvilluar lehtësohet."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-221",
+    "question": "Gjatë shqiptimit të bashkëtingelloreve F dhe V, centralët lart duhet:",
+    "answers": [
+      "Të mos e prekin buzën e poshtme duke qëndruar 1.5mm larg saj",
+      "Të mos e prekin buzën e poshtme duke qëndruar 0,5mm larg saj",
+      "Të prekin lehtë buzën e poshtme në kufirin mes pjesës së lagur dhe asaj të thatë të mukozës së buzës",
+      "Të prekin buzën e poshtme duke u zhytur rreth 1 mm në të"
+    ],
+    "correct": 2,
+    "explanation": "Gjatë \"F/V\"-së centralët prekin lehtë buzën e poshtme në kufirin e lagur-thatë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-222",
+    "question": "Kurba e kompensimit transversal formohet në nivel të:",
+    "answers": [
+      "Kaninëve",
+      "Molarëve",
+      "Premolarëve",
+      "Centralëve"
+    ],
+    "correct": 1,
+    "explanation": "Kurba transversale (Wilson) formohet në nivel të molarëve."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-223",
+    "question": "Kërcitja e dhëmbëve gjatë të folurit në një pacient me protezë totale tregon për një protezë me okluzion:",
+    "answers": [
+      "Të ulët",
+      "Të kryqëzuar",
+      "Prognatik",
+      "Të lartë"
+    ],
+    "correct": 3,
+    "explanation": "Kërcitja gjatë të folurit tregon okluzion të lartë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-224",
+    "question": "Kufiri i protezës totale të përfunduar duhet të jetë:",
+    "answers": [
+      "I hollë dhe i mprehtë",
+      "Në trashësinë e buzëve të masës funksionale",
+      "Në trashësinë e buzëve të masës anatomike",
+      "I hollë dhe i rrumbullakosur"
+    ],
+    "correct": 1,
+    "explanation": "Kufiri riprodhon trashësinë e buzëve të masës funksionale."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-225",
+    "question": "Proteza axhuste përdoret kur:",
+    "answers": [
+      "Atrofia e procesit alveolar është e madhe",
+      "Procesi alveolar frontal në nofullën e sipërme është shumë i zhvilluar",
+      "Qiellza është shumë e cekët",
+      "Kur buza e sipërme është shumë e gjatë"
+    ],
+    "correct": 1,
+    "explanation": "Proteza axhuste (pa krah vestibular frontal) përdoret kur procesi alveolar frontal lart është shumë i zhvilluar."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-226",
+    "question": "Ribazimi i protezave totale bëhet kur:",
+    "answers": [
+      "Proteza lëviz dhe ka okluzion normal",
+      "Proteza lëviz dhe okluzioni qëndror nuk është i rregullt",
+      "Proteza lëviz dhe ka okluzion të lartë",
+      "Proteza lëviz dhe ka okluzion ulët"
+    ],
+    "correct": 0,
+    "explanation": "Ribazimi bëhet kur proteza lëviz me okluzion normal."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-227",
+    "question": "Në rreshtimin e dhëmbëve në prognati kurbat Spee dhe Wilson janë:",
+    "answers": [
+      "Të sheshta",
+      "Më të përkulura",
+      "Normale",
+      "Inverse (të përmbysura)"
+    ],
+    "correct": 1,
+    "explanation": "Në prognati kurbat Spee e Wilson bëhen më të përkulura."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-228",
+    "question": "Gravimi i modeleve bëhet për:",
+    "answers": [
+      "Lehtësimin e protezës në formacionet anatomike të zhvilluara",
+      "Për të eleminuar paratakimet",
+      "Për të evituar fundosjen e protezës",
+      "Për të rritur qëndrueshmërinë e protezës në nofulla me procese alveolare të atrofizuara"
+    ],
+    "correct": 3,
+    "explanation": "Gravimi rrit mbylljen periferike dhe qëndrueshmërinë në nofullat e atrofizuara."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-229",
+    "question": "Pasta e repinës është:",
+    "answers": [
+      "Tiokol",
+      "Silikon",
+      "Oksid zink eugenol",
+      "Agar-agar"
+    ],
+    "correct": 2,
+    "explanation": "Repina është pastë oksid zink-eugenoli."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-230",
+    "question": "Në protezat e lëvizshme në fëmijë përdoren:",
+    "answers": [
+      "Kroshe më të holla se zakonisht (0,7mm)",
+      "Nuk përdoren kroshe",
+      "Kroshe më të trasha (1mm)",
+      "Kroshe të zakonshme"
+    ],
+    "correct": 0,
+    "explanation": "Te fëmijët përdoren kroshe më të holla (0.7 mm) që të mos pengojnë rritjen."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-231",
+    "question": "Linja anteriore e vibrimit zakonisht ka formë:",
+    "answers": [
+      "Të drejtë",
+      "Konkave",
+      "Të lakuar të dyfishte (bikonkave)",
+      "Konvekse"
+    ],
+    "correct": 2,
+    "explanation": "Linja anteriore e vibrimit ka zakonisht formë të lakuar të dyfishtë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-232",
+    "question": "Në atrofi të shprehura të mandibulës, fossa (gropa) artikulare:",
+    "answers": [
+      "Varet nga karakteristikat individuale të pacientit",
+      "Nuk ndryshon",
+      "Bëhet më e thellë",
+      "Zgjerohet (bëhet më e cekët)"
+    ],
+    "correct": 3,
+    "explanation": "Në atrofitë e shprehura fosa artikulare sheshohet."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-233",
+    "question": "Në pacientët më protezë totale:",
+    "answers": [
+      "Relacioni qendror përputhet me okluzionin qendror",
+      "Relacioni qendror është rreth 0,5-1mm më prapa se okluzioni",
+      "Relacioni qendror është rreth 0,5-1mm më përpara se okluzioni qëndror",
+      "Relacioni qendror është rreth 3-4mm më përpara se okluzioni qëndror"
+    ],
+    "correct": 0,
+    "explanation": "Te proteza totale dhëmbët ndërtohen në relacion qendror, ndaj ai përputhet me okluzionin qendror."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-234",
+    "question": "Këndi i pjerrësisë së kondileve formohet gjatë:",
+    "answers": [
+      "Lëvizjes së hapjes së gojës",
+      "Lëvizjes së mbylljes së gojës",
+      "Lëvizjes propulsive të mandibulës",
+      "Lëvizjes laterale të mandibulës"
+    ],
+    "correct": 2,
+    "explanation": "Këndi i pjerrësisë kondilare formohet gjatë propulsionit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-235",
+    "question": "Këndi i Bennet-it ka mesatarisht një vlerë prej:",
+    "answers": [
+      "17 gradë",
+      "40 gradë",
+      "30 gradë",
+      "37 gradë"
+    ],
+    "correct": 0,
+    "explanation": "Këndi Bennett është mesatarisht rreth 15–17°."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-236",
+    "question": "Metoda e polimerizimit të rezines me presion (SR-Ivocap) ka avantazh kryesor:",
+    "answers": [
+      "Kohën më të shkurtër të polimerizimit",
+      "Lidhjen më të fortë midis dhëmbëve dhe rezines",
+      "Evitimin e tkurrjes dhe deformimit të protezës",
+      "Peshën më të ulët të protezës së përfunduar"
+    ],
+    "correct": 2,
+    "explanation": "Ivocap kompenson tkurrjen me presion të vazhdueshëm dhe shmang deformimin."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-237",
+    "question": "Këndi i Pjerrësisë së kondileve ka mesatarisht një vlerë prej:",
+    "answers": [
+      "7 gradë",
+      "50-60 gradë",
+      "17 gradë",
+      "30-33 gradë"
+    ],
+    "correct": 3,
+    "explanation": "Pjerrësia kondilare është mesatarisht 30–33°."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-238",
+    "question": "Midis planit Camper dhe planit të okluzionit ka një distancë mesatarisht:",
+    "answers": [
+      "14mm",
+      "24mm",
+      "44mm",
+      "34mm"
+    ],
+    "correct": 1,
+    "explanation": "Plani Camper dhe plani i okluzionit janë paralelë, rreth 24 mm larg njëri-tjetrit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-239",
+    "question": "Linja që bashkon spina nasalis anterior me porus acusticus externus (tragusin e veshit) përfaqëson:",
+    "answers": [
+      "Horizontalen e Frankfurtit",
+      "Planin Camper",
+      "Kurbën Spee",
+      "Kurbën Wilson"
+    ],
+    "correct": 1,
+    "explanation": "Spina nasalis anterior – tragus përbën planin Camper."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-240",
+    "question": "Linja që bashkon pikën më të ulët të margos infraorbitale me porus acusticus externus (tragusin e veshit) përfaqëson:",
+    "answers": [
+      "Horizontalen e Frankfurtit",
+      "Planin Camper",
+      "Kurbën Spee",
+      "Kurbën Wilson"
+    ],
+    "correct": 0,
+    "explanation": "Margo infraorbitale – tragus përbën horizontalen e Frankfurtit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-241",
+    "question": "Në teknikën seksionale (zonale) të rregullimit funksional të lugës individuale përdoret si material:",
+    "answers": [
+      "Dylli kerr",
+      "Rezina fotopolimerizuese",
+      "Repina (oksid zink-eugenoli)",
+      "Bazis plate"
+    ],
+    "correct": 0,
+    "explanation": "Në teknikën seksionale përdoret dylli Kerr (stenc), zonë pas zone."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-242",
+    "question": "Në teknikën globale (në një kohë) të rregullimit funksional të lugës individuale përdoret si material:",
+    "answers": [
+      "Bazis plate",
+      "Rezina fotopolimerizuese",
+      "Dylli kerr",
+      "Silikoni A (adicioni)"
+    ],
+    "correct": 3,
+    "explanation": "Teknika globale bëhet me silikon adicioni (në një kohë)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-243",
+    "question": "Hapësira neutrale e ekuilibrit protetik përfaqëson zonën (hapësirën) ku duhet të vendosen:",
+    "answers": [
+      "Dhëmbët artificialë të dy protezave",
+      "Pllakat (bazat) e protezave",
+      "Kufiri i protezave të përfunduara",
+      "Gjuha dhe muskuli mylohyoid"
+    ],
+    "correct": 0,
+    "explanation": "Hapësira neutrale është zona ku vendosen dhëmbët artificialë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-244",
+    "question": "Mukoza neutrale (pasive e lëvizshme) përfaqëson zonën ku duhet të vendoset:",
+    "answers": [
+      "Dhëmbët artificialë të dy protezave",
+      "Pllaka (baza) e protezave",
+      "Kufiri i protezave të përfunduara",
+      "Gjuha dhe muskuli mylohyoid"
+    ],
+    "correct": 2,
+    "explanation": "Kufiri i protezës vendoset në mukozën neutrale."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-245",
+    "question": "Ngacmimet kronike nga një kufi i gjatë, i hollë dhe prerës i bazës së protezës mund të shkaktojnë:",
+    "answers": [
+      "Hiperplazi të mukozës",
+      "Kreshta fluktuante",
+      "Atrofi të zonës përkatëse",
+      "Stomatit protetik"
+    ],
+    "correct": 0,
+    "explanation": "Ngacmimi kronik nga kufi i gjatë e prerës shkakton hiperplazi të mukozës."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-246",
+    "question": "Kur konstatohet gabim okluzioni në një protezë totale të përfunduar, defekti mund të korrigjohet duke:",
+    "answers": [
+      "Përsëritur të dy protezat",
+      "Bërë ribazim direkt të protezave",
+      "Bërë ribazim indirekt të protezave",
+      "Përsëritur një nga protezat"
+    ],
+    "correct": 3,
+    "explanation": "Gabimi i okluzionit korrigjohet duke rindërtuar njërën protezë pas rregjistrimit të ri."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-247",
+    "question": "Në pacientët më dhëmbë natyralë dhe punime fikse relacioni qëndror:",
+    "answers": [
+      "Është rreth 0,5-1mm më përpara se okluzioni qëndror",
+      "Përputhet me okluzionin qëndror",
+      "Është rreth 0,5-1mm më prapa se okluzioni qëndror",
+      "Është rreth 3-4mm më përpara se okluzioni qëndror"
+    ],
+    "correct": 2,
+    "explanation": "Te dhëmbët natyralë relacioni qendror është rreth 0.5–1 mm më prapa se okluzioni qendror."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-248",
+    "question": "Në pacientin për protezë totale, metoda grafike (me përdorimin e gnatometrit) shfrytëzohet për të përcaktuar:",
+    "answers": [
+      "Planin e okluzionit",
+      "Lartësinë e okluzionit",
+      "Pozicionin mezio-distal të mandibulës",
+      "Përmasat e dhëmbëve artificiale"
+    ],
+    "correct": 2,
+    "explanation": "Gnatometri (harku gotik) regjistron pozicionin mezio-distal të mandibulës."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-249",
+    "question": "Në artikulatorin me rregullim të pjesshëm, gjatë vendosjes së modeleve sipas regjistrimeve me hark facial, në artikulator vendoset:",
+    "answers": [
+      "Fillimisht Modeli i poshtëm",
+      "Fillimisht Modeli i sipërm",
+      "Të dy modelet njëherësh",
+      "Sipas zgjedhjes së laborantit"
+    ],
+    "correct": 1,
+    "explanation": "Me hark facial montohet fillimisht modeli i sipërm."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-250",
+    "question": "Mungesa e Koridorit bukal në protezën totale, bën që:",
+    "answers": [
+      "Plani i okluzionit të duket i shtrembër",
+      "Arkada dentare të duket shumë e ngushtë",
+      "Arkada dentare të duket josimetrike",
+      "Arkada dentare të duket shumë e gjerë"
+    ],
+    "correct": 3,
+    "explanation": "Pa korridor bukal arkada duket shumë e gjerë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-251",
+    "question": "Këndi Gotik (i lëvizjeve laterale në pikën incizivale) ka një vlerë mesatare prej:",
+    "answers": [
+      "120 gradë",
+      "90 gradë",
+      "33 gradë",
+      "150 gradë"
+    ],
+    "correct": 0,
+    "explanation": "Këndi gotik është rreth 120°."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-252",
+    "question": "Gjatë përcaktimit të okluzionit qendror, me metodën e lodhjes së muskujve, ne tentojmë të lodhim muskujt:",
+    "answers": [
+      "Maseter",
+      "Pterigoid lateral",
+      "Temporal",
+      "Mylohioid"
+    ],
+    "correct": 1,
+    "explanation": "Metoda e lodhjes synon pterigoidët lateralë, që e shtyjnë mandibulën përpara."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-253",
+    "question": "Adezioni ndërmjet pllakës së protezës dhe mukozës rritet kur:",
+    "answers": [
+      "Rritet distanca midis protezës dhe mukozës",
+      "Zvogëlohet sipërfaqja e kontaktit",
+      "Rritet sipërfaqja e kontaktit",
+      "Ulet sasia e pështymës"
+    ],
+    "correct": 2,
+    "explanation": "Adezioni rritet me sipërfaqen e kontaktit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-254",
+    "question": "Gravimet bëhen në zona të mukozës ku rezilienca e saj është:",
+    "answers": [
+      "E ulët",
+      "Mesatare",
+      "Mungon",
+      "E lartë"
+    ],
+    "correct": 3,
+    "explanation": "Gravimet bëhen në zona me rezilencë të lartë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-255",
+    "question": "Lehtësimet ortopedike bëhen në zona të mukozës ku rezilienca e saj është:",
+    "answers": [
+      "E lartë",
+      "Mesatare",
+      "E ulët ose mungon",
+      "Shumë e lartë"
+    ],
+    "correct": 2,
+    "explanation": "Lehtësimet bëhen në zona me rezilencë të ulët ose që mungon."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-256",
+    "question": "Kreshtat fluktuante shkaktohen nga:",
+    "answers": [
+      "Dekubituse të kronicizuar",
+      "Mbingarkesa e regjionit frontal të procesit alveolar",
+      "Stomatite protetike",
+      "Proteza të trasha e poroze"
+    ],
+    "correct": 1,
+    "explanation": "Kreshtat fluktuante lindin nga mbingarkesa e regjionit frontal."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-257",
+    "question": "Masat hiperplazike shkaktohen nga:",
+    "answers": [
+      "Kandidoza",
+      "Stomatitet protetike",
+      "Ngacmim kronik (i përsëritur) nga proteza",
+      "Proteza me kufinj të trashë"
+    ],
+    "correct": 2,
+    "explanation": "Masat hiperplazike shkaktohen nga ngacmimi kronik nga proteza."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-258",
+    "question": "Mbetjet e dyllit në brendësi të muflës, të paeleminuara gjatë procedurës së shpëlarjes, do të shkaktojnë në protezën e përfunduar:",
+    "answers": [
+      "Parakontakte në okluzion",
+      "Rritje të lartësisë së okluzionit",
+      "Tkurrje të rezines",
+      "Mos forcim të plotë të rezines"
+    ],
+    "correct": 3,
+    "explanation": "Mbetjet e dyllit pengojnë polimerizimin e plotë të rezines."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-259",
+    "question": "Këndi i pjerrësisë së kondileve (pjerrësia e rrugës kondilare) është mesatarisht:",
+    "answers": [
+      "13 gradë",
+      "23 gradë",
+      "43 gradë",
+      "33 gradë"
+    ],
+    "correct": 3,
+    "explanation": "Pjerrësia kondilare është mesatarisht rreth 33°."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-260",
+    "question": "Këndi i pjerrësisë incizale është mesatarisht:",
+    "answers": [
+      "10 gradë",
+      "20 gradë",
+      "40 gradë",
+      "30 gradë"
+    ],
+    "correct": 2,
+    "explanation": "Pjerrësia incizale është mesatarisht rreth 40°."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-261",
+    "question": "Sindroma e djegies së gojës haset më shumë:",
+    "answers": [
+      "Në burra mbi 50 vjeç",
+      "Në persona me tonus muskular të ulët",
+      "Njësoj në të dy sekset",
+      "Në gratë në menopauz"
+    ],
+    "correct": 3,
+    "explanation": "Sindroma e djegies së gojës haset më shumë te gratë në menopauzë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-262",
+    "question": "Në kandidozat orale mjekimi medikamentoz shoqërohet me ribazim:",
+    "answers": [
+      "Direkt të protezës me rezine të fortë vetëpolimerizuese",
+      "Direkt të protezës me materiale elastike",
+      "Indirekt, ku vishet me material të ri baza ekzistuese",
+      "Indirekt, ku hiqet gjithë baza e protezës"
+    ],
+    "correct": 1,
+    "explanation": "Në kandidozë protezat ribazohen direkt me material elastik (tissue conditioner)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-263",
+    "question": "Materialet me të cilat merret masa funksionale duhet të:",
+    "answers": [
+      "Forcohen shpejt",
+      "Jenë termoplastikë",
+      "Jenë hidrofobë",
+      "Forcohen ngadalë"
+    ],
+    "correct": 3,
+    "explanation": "Materiali i masës funksionale duhet të forcohet ngadalë që të lejojë lëvizjet funksionale."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-264",
+    "question": "Për të rritur stabilitetin e protezës totale të poshtme, molarët e parë poshtë (36/46) duhet të vendosen:",
+    "answers": [
+      "Sa më të vestibularizuar",
+      "Në pikën më të lartë të procesit alveolar",
+      "Sa më të lingualizuar",
+      "Në pikën më të ulët të procesit alveolar"
+    ],
+    "correct": 3,
+    "explanation": "Molari i parë vendoset në pikën më të ulët të kreshtës për stabilitet."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-265",
+    "question": "Materialet me të cilat merret masa funksionale duhet te:",
+    "answers": [
+      "Jenë hidrofile",
+      "Forcohen shpejt",
+      "Jenë hidrofobe",
+      "Jenë termoplastikë"
+    ],
+    "correct": 0,
+    "explanation": "Materiali duhet të jetë hidrofil për të riprodhuar mukozën e lagur."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-266",
+    "question": "Porozitetet në rezinen e bazës së protezës favorizohen nga:",
+    "answers": [
+      "Modelimi jo i mirë i dyllit",
+      "Baza e hollë e protezës",
+      "Mbetje të dyllit në brendësi të muflës",
+      "Ngritja e shpejtë e temperaturës gjatë ciklit të polimerizimit"
+    ],
+    "correct": 3,
+    "explanation": "Ngritja e shpejtë e temperaturës avullon monomerin dhe krijon porozitete."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-267",
+    "question": "Në protezën totale dhëmbët artificialë duhet të vendosen në zonën ku:",
+    "answers": [
+      "Barazohet forca e gjuhës, me forcën e faqeve dhe të buzëve",
+      "Predominon forca e gjuhës",
+      "Predominon forca e buzëve",
+      "Predominojnë forcat e faqeve"
+    ],
+    "correct": 0,
+    "explanation": "Dhëmbët vendosen ku barazohen forcat e gjuhës dhe të faqeve/buzëve."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-268",
+    "question": "Në kandidozat orale mjekimi medikamentoz shoqërohet me:",
+    "answers": [
+      "Ribazim Direkt të protezës me rezine vetëpolimerizuese",
+      "Përgatitjen e një proteze të re",
+      "Ribazim Direkt të protezës me materiale elastike",
+      "Ribazim Indirekt, ku vishet me material të ri baza ekzistuese"
+    ],
+    "correct": 2,
+    "explanation": "Në kandidozë proteza ribazohet direkt me material elastik krahas antimykotikëve."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-269",
+    "question": "Këndi që formohet ndërmjet Planit Camper dhe Horizontales së Frankfurtit është rreth:",
+    "answers": [
+      "25 gradë",
+      "15 gradë",
+      "30 gradë",
+      "40 gradë"
+    ],
+    "correct": 1,
+    "explanation": "Mes planit Camper dhe Frankfurtit ka rreth 15°."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-270",
+    "question": "Në personat me dhëmbë natyralë, pozicioni i relacionit qendror përputhet me okluzionin qendror në:",
+    "answers": [
+      "20 % të njerëzve",
+      "5-10% të njerëzve",
+      "50 % të njerëzve",
+      "100 % të njerëzve"
+    ],
+    "correct": 1,
+    "explanation": "Te dhëmbët natyralë relacioni qendror përputhet me okluzionin qendror vetëm në rreth 5–10% të njerëzve."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-271",
+    "question": "Në personat me proteza totale, pozicioni i relacionit qendror përputhet me okluzionin qendror në:",
+    "answers": [
+      "5-10% të njerëzve",
+      "100 % të njerëzve",
+      "50 % të njerëzve",
+      "20 % të njerëzve"
+    ],
+    "correct": 1,
+    "explanation": "Te protezat totale ato përputhen në 100%, sepse proteza ndërtohet në relacion qendror."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-272",
+    "question": "Gjatë lëvizjes në planin sagital, kur mandibula lëviz lateralisht në njërën anë, kondili i anës së kundërt:",
+    "answers": [
+      "Lëviz prapa dhe lart",
+      "Lëviz përpara dhe poshtë",
+      "Lëviz prapa dhe poshtë",
+      "Rri në të njëjtin pozicion"
+    ],
+    "correct": 1,
+    "explanation": "Kondili i anës balancuese lëviz përpara dhe poshtë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-273",
+    "question": "Në një artikulacion temporo-mandibular disfunksional, në fazën fillestare të hapjes së gojës, disku artikular ndodhet:",
+    "answers": [
+      "Varet nga veçoritë individuale",
+      "Prapa kondilit artikular",
+      "Në mes kondilit dhe fosës artikulare",
+      "Para kondilit articular"
+    ],
+    "correct": 3,
+    "explanation": "Në disfunksion disku zhvendoset përpara kondilit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-274",
+    "question": "Tek okludatorët, distanca midis dhëmbëve dhe aksit të rrotullimit (rotacionit) është:",
+    "answers": [
+      "Sa distanca reale në kafkë",
+      "Më e gjatë se distanca në kafkë",
+      "Varet nga veçoritë individuale",
+      "Më e shkurtër se distanca në kafkë"
+    ],
+    "correct": 3,
+    "explanation": "Te okludatorët distanca dhëmbë–bosht është më e shkurtër se në kafkë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-275",
+    "question": "Në artikulatorët Arkon elementet kondilarë dhe fosat mekanike janë të vendosura në:",
+    "answers": [
+      "Elementet kondilarë lart, fosat poshtë",
+      "Dhe Elementet kondilarë dhe fosat në pjësën e poshtme",
+      "Dhe Elementet kondilarë dhe fosat në pjësën e sipërme",
+      "Elementet kondilarë poshtë, fosat lart"
+    ],
+    "correct": 3,
+    "explanation": "Arcon: elementet kondilare poshtë, fosat lart, si në anatomi."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-276",
+    "question": "Në artikulatorët JoArkon elementet kondilarë dhe fosat mekanike janë të vendosura:",
+    "answers": [
+      "Dhe elementet kondilarë dhe fosat në pjësën e poshtme",
+      "Elementet kondilarë poshtë, fosat lart",
+      "Dhe elementet kondilarë dhe fosat në pjësën e sipërme",
+      "Elementet kondilarë lart, fosat poshtë"
+    ],
+    "correct": 3,
+    "explanation": "Jo-arcon: elementet kondilare lart, fosat poshtë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-277",
+    "question": "Ndërtimi anatomik i Artikulacionit Temporo-Mandibular dhe i kapsulës artikulare, bën që të jenë shumë të kufizuara lëvizjet e tij:",
+    "answers": [
+      "Propulsive (përpara)",
+      "Djathtas",
+      "Majtas",
+      "Retropulsive (prapa)"
+    ],
+    "correct": 3,
+    "explanation": "Lëvizjet prapa janë shumë të kufizuara nga ligamentet dhe kapsula."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-278",
+    "question": "Në pacientin me mungesë të plotë të dhëmbëve, kondilet artikularë në fosë janë të zhvendosur:",
+    "answers": [
+      "Anterior",
+      "Postero-superior (mbapa lart)",
+      "Superior",
+      "Inferior"
+    ],
+    "correct": 1,
+    "explanation": "Te pacienti pa dhëmbë kondilet zhvendosen postero-superior."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-279",
+    "question": "Në stabilizimin më të mirë të protezave luan rol pozitiv muskuli:",
+    "answers": [
+      "Sternocleidomastoid",
+      "Bucinator",
+      "Geniogloss",
+      "Maseter"
+    ],
+    "correct": 1,
+    "explanation": "Bucinatori stabilizon protezën nga ana vestibulare."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-280",
+    "question": "Masa pa presion aplikohet në:",
+    "answers": [
+      "Atrofi të shprehur të kreshtave reziduale",
+      "Mukozë me reziliencë të shtuar",
+      "Mukozë të hollë e atrofike",
+      "Mukozë me kandidozë e stomatite"
+    ],
+    "correct": 1,
+    "explanation": "Masa pa presion aplikohet te mukoza me rezilencë të shtuar (fluktuante)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-281",
+    "question": "Këndi i pjerrësisë incizivale formohet gjatë lëvizjeve të mandibulës:",
+    "answers": [
+      "Anash dhe poshtë",
+      "Para dhe poshtë",
+      "Anash dhe lart",
+      "Prapa dhe poshtë"
+    ],
+    "correct": 1,
+    "explanation": "Pjerrësia incizivale formohet gjatë lëvizjeve para dhe poshtë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-282",
+    "question": "Mos presimi i duhur i muflës gjatë polimerizimit bën që proteza e ardhshme të jetë:",
+    "answers": [
+      "Me kufij më të shkurtër",
+      "Më e trashë",
+      "Me kufij më të gjatë",
+      "Poroze"
+    ],
+    "correct": 1,
+    "explanation": "Mufla e pashtypur mirë jep protezë më të trashë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-283",
+    "question": "Lehtësimi ortopedik i formacioneve të caktuara anatomike bëhet me:",
+    "answers": [
+      "Rezine të fortë vetëpolimerizuese",
+      "Dyllë",
+      "Stenc",
+      "Rezine elastike"
+    ],
+    "correct": 1,
+    "explanation": "Lehtësimi ortopedik bëhet duke vendosur dyll (ose fletë plumbi) në model."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-284",
+    "question": "Mos presimi i duhur i muflës gjatë polimerizimit bën që proteza e ardhshme të jetë:",
+    "answers": [
+      "Me kufij më të shkurtër",
+      "Më e trashë",
+      "Me kufij më të gjatë",
+      "Me lartësi kafshimi më të madhe"
+    ],
+    "correct": 3,
+    "explanation": "Mufla e pashtypur mirë jep protezë me lartësi kafshimi më të madhe."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-285",
+    "question": "Allçia rekomandohet për marrjen e masës për protezat totale në nofulla:",
+    "answers": [
+      "Shumë të atrofizuara",
+      "Me egzostoza të shumta",
+      "Me mukozë me reziliencë të shtuar",
+      "Me mukozë të hollë me reziliencë shumë të ulët"
+    ],
+    "correct": 2,
+    "explanation": "Allçia (mukostatike) rekomandohet te mukoza me rezilencë të shtuar."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-286",
+    "question": "Maceracionet e këndeve të buzëve në një pacient janë shenjë e një:",
+    "answers": [
+      "Kandidozë bukale",
+      "Proteze me gabim okluzioni",
+      "Proteze me okluzion të lartë",
+      "Mukozë me reziliencë të shtuar"
+    ],
+    "correct": 0,
+    "explanation": "Maceracionet e këndeve janë shenjë e kandidozës bukale."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-287",
+    "question": "Mjekimi ortopedik i sindromit COSTEN konsiston në:",
+    "answers": [
+      "Uljen e lartësisë së kafshimit",
+      "Mezializimin e mandibulës",
+      "Ngritjen e lartësisë së kafshimit",
+      "Distalizimin e mandibulës"
+    ],
+    "correct": 2,
+    "explanation": "Sindroma Costen trajtohet duke ngritur lartësinë e kafshimit."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-288",
+    "question": "Dukuria Christensen vërehet gjatë:",
+    "answers": [
+      "Mbylljes së gojës",
+      "Lëvizjeve laterale të mandibulës",
+      "Hapjes së gojës",
+      "Lëvizjeve propulsive"
+    ],
+    "correct": 3,
+    "explanation": "Fenomeni Christensen vërehet në propulsion, kur hapet hapësira distale."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-289",
+    "question": "Këndi i BENETIT formohet gjatë lëvizjeve:",
+    "answers": [
+      "Laterale në anën nga zhvendoset mandibula",
+      "Propulsive",
+      "Laterale në anën e kundërt të zhvendosjes",
+      "Vertikale"
+    ],
+    "correct": 2,
+    "explanation": "Këndi Bennett formohet nga kondili i anës së kundërt (balancuese)."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-290",
+    "question": "Nëpërmjet Harkut facial bëhet orientimi individual i modeleve sipas:",
+    "answers": [
+      "Planit horizontal",
+      "Planit tuberal ose frontal",
+      "Planit Camper",
+      "Asnjë përgjigje e saktë"
+    ],
+    "correct": 2,
+    "explanation": "Harku facial orienton modelin e sipërm sipas planit Camper/boshtit kondilar."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-291",
+    "question": "Rreshtimi i dhëmbëve artificialë distalë më brënda se mesi i procesit alveolar shkakton:",
+    "answers": [
+      "Thyerje të protezës në linjën mediane",
+      "Vështirësi në gëlltitje",
+      "Kafshim të faqeve",
+      "Vështirësi në të folur"
+    ],
+    "correct": 3,
+    "explanation": "Distalët e vendosur brenda kreshtës ngushtojnë gjuhën dhe pengojnë të folurin."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-292",
+    "question": "Lartësia e 1/3 së poshtme të fytyrës gjatë shqiptimit të gërmës M është:",
+    "answers": [
+      "Sa lartësia në pozicionin e qetësisë",
+      "1-2mm më e ulët se lartësia e okluzionit qëndror",
+      "Sa lartësia e okluzionit qëndror",
+      "1-2mm më e lartë se pozicioni i qetësisë"
+    ],
+    "correct": 0,
+    "explanation": "Gjatë \"M\"-së mandibula është në pozicionin e qetësisë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-293",
+    "question": "Masa anatomike pa presion (me presion minimal) merret me:",
+    "answers": [
+      "Alginat",
+      "Allçi",
+      "Silikon të trashë (putty)",
+      "Repinë"
+    ],
+    "correct": 1,
+    "explanation": "Masa pa presion (mukostatike) merret me allçi."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-294",
+    "question": "Këndi Gotik formohet gjatë:",
+    "answers": [
+      "Hapjes së gojës",
+      "Lëvizjeve propulsive",
+      "Lëvizjeve laterale",
+      "Mbylljes së gojës"
+    ],
+    "correct": 2,
+    "explanation": "Këndi gotik formohet gjatë lëvizjeve laterale."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-295",
+    "question": "Në protezën imediate dhëmbët ekstraktohen:",
+    "answers": [
+      "Para marrjes së masës funksionale",
+      "Në provën me dhëmbë",
+      "Para përcaktimit të okluzionit qëndror",
+      "Pasi proteza është plotësisht e përfunduar"
+    ],
+    "correct": 3,
+    "explanation": "Te proteza imediate dhëmbët ekstraktohen pasi proteza është gati, që të vendoset menjëherë."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-296",
+    "question": "Gravimi i modeleve bëhet kur:",
+    "answers": [
+      "Proceset alveolare janë shumë të zhvilluara",
+      "Proceset alveolare janë shumë të atrofizuaar",
+      "Qiellza është shumë e thellë",
+      "Kur ka egzostoza të shumta"
+    ],
+    "correct": 1,
+    "explanation": "Gravimi bëhet kur proceset alveolare janë shumë të atrofizuara."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-297",
+    "question": "Vendosja e modeleve në artikulatorin Stratos 200 bëhet duke u bazuar në:",
+    "answers": [
+      "Papilën incizivale dhe përgjysmoret e saj",
+      "Frenulum labi superior",
+      "Tuberat maksilare",
+      "Tuberkulum alveolar mandibulae dhe përgjysmoret e tij"
+    ],
+    "correct": 0,
+    "explanation": "Te Stratos 200 modelet montohen sipas papilës incizivale."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-298",
+    "question": "Maceracionet e këndeve të buzëve janë shenje e një:",
+    "answers": [
+      "Protezë me okluzion të lartë",
+      "Protezë që lëviz",
+      "Protezë me okluzion të ulët",
+      "Protezë me gabim okluzioni"
+    ],
+    "correct": 2,
+    "explanation": "Maceracionet e këndeve lidhen me okluzion të ulët."
+  },
+  {
+    "id": "stomatologji-proteza-levizshme-totale-299",
+    "question": "Në protezën e poshtme me krahë, zona ku shtrihen krahët e protezës është:",
+    "answers": [
+      "Llozha bucinatore",
+      "Zona e plikave bukale",
+      "Zona sublinguale anteriore",
+      "Llozha retromylohyoide"
+    ],
+    "correct": 3,
+    "explanation": "Krahët e protezës së poshtme shtrihen në llozhën retromilohioide."
+  }
+]

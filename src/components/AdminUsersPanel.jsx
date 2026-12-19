@@ -209,7 +209,7 @@ export default function AdminUsersPanel({ onClose, isPage = false }) {
       || grants.some((grant) => grant.user_id === account.id && grant.field_id === listFilter);
     return matchesSearch && matchesFilter;
   });
-  const studyFieldOrder = ["pranimi", "licenca", "specializimi"];
+  const studyFieldOrder = ["pranimi", "licenca", "specializimi", "stomatologji", "farmaci", "veterineri"];
   const orderedStudyFields = [...fields].sort((first, second) => studyFieldOrder.indexOf(first.id) - studyFieldOrder.indexOf(second.id));
   const presenceByUser = new Map(presence.map((entry) => [entry.user_id, entry.last_seen]));
   const onlineUsers = users.filter((account) => {
@@ -236,7 +236,7 @@ export default function AdminUsersPanel({ onClose, isPage = false }) {
         {activeTab === "add" && <>
         <form className="adminCreateForm" onSubmit={createUser}>
           <label>Username<input type="text" required minLength={3} maxLength={32} pattern="[a-zA-Z0-9._-]+" value={newUsername} onChange={(event) => setNewUsername(event.target.value)} placeholder="username" /></label>
-          <label>Paketa e blerë<select required value={newFieldId} onChange={(event) => setNewFieldId(event.target.value)}><option value="">Zgjidh paketën</option>{fields.map((field) => <option key={field.id} value={field.id}>{field.title}</option>)}</select></label>
+          <label>Paketa e blerë<select required value={newFieldId} onChange={(event) => setNewFieldId(event.target.value)}><option value="">Zgjidh paketën</option><optgroup label="Mjekësia e Përgjithshme">{fields.filter((field) => ["pranimi", "licenca", "specializimi"].includes(field.id)).map((field) => <option key={field.id} value={field.id}>{field.title}</option>)}</optgroup><optgroup label="Fusha të tjera">{fields.filter((field) => ["stomatologji", "farmaci", "veterineri"].includes(field.id)).map((field) => <option key={field.id} value={field.id}>{field.title}</option>)}</optgroup></select></label>
           <label>Kodi i hyrjes<div className="adminCodeGroup"><input type="text" readOnly required minLength={8} maxLength={8} pattern="[A-Za-z0-9]{8}" value={newPassword} placeholder="Gjenero kodin" /><button className="adminGenerateCodeButton" type="button" onClick={handleGenerateCode}>Gjenero</button></div></label>
           <label>Akses deri më<input type="date" required min={todayDate()} value={newExpiry} onChange={(event) => setNewExpiry(event.target.value)} /></label>
           <button type="submit" disabled={!newFieldId || !newExpiry || newPassword.length < 8}>Krijo llogarinë</button>

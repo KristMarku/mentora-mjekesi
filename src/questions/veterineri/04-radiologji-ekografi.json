@@ -1,0 +1,542 @@
+[
+  {
+    "id": "veterineri-radiologji-ekografi-001",
+    "question": "Cila është arsyeja që shkencëtarët i përkufizuan rrezatimet jonizues si rreze-X?",
+    "answers": [
+      "Shkencëtarët përdorën rendin alfabetik për emërtimin e rrezatimeve të reja dhe ishte rradha e shkronjës X.",
+      "Shkencëtarët i quajtën rreze-X sepse ishin të panjohura në kohën që u zbuluan.",
+      "Shkencëtarët i quajtën rreze-X sepse qendroni të kryqëzuara si shkronja X.",
+      "Shkencëtarët i quajtën rreze-X për nder të fizikantit që i zbuloj."
+    ],
+    "correct": 1,
+    "explanation": "Rëntgeni e quajti rrezatimin e ri \"X\" sepse natyra e tij ishte e panjohur në momentin e zbulimit (1895); X-i simbolizon të panjohurën në matematikë."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-002",
+    "question": "Cilën prej teknikave të mëposhtme përdorim për ekzaminimin e pacientëve nën ndikimin e rrezeve-X?",
+    "answers": [
+      "CT-Computed Tomography (Skaner)",
+      "MRI-Magnetic Resonance Imaging (Rezonanca Manjetike )",
+      "Ekografia",
+      "Endoskopia"
+    ],
+    "correct": 0,
+    "explanation": "CT-ja ndërton imazhe tomografike nga rrezet-X; MRI përdor fushë magnetike, ekografia ultratinguj dhe endoskopia dritë të dukshme."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-003",
+    "question": "Cili prej materialeve të mëposhtme bën të mundur përthithjen e rrezeve-X duke mos i tejkaluar ato në ambjentet e jashtme?",
+    "answers": [
+      "Zhiva",
+      "Alumini",
+      "Bakri",
+      "Plumbi"
+    ],
+    "correct": 3,
+    "explanation": "Plumbi ka numër atomik dhe densitet shumë të lartë, prandaj përthith rrezet-X dhe përdoret për mbrojtjen e mureve, përparëseve dhe dorezave."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-004",
+    "question": "Në rastet kur kemi ekzaminimin radiografik të pacientit me përdorim të gazeve natyrale si O 2 dhe CO , atëherë kemi të bëjmë me kontrastografi: 2",
+    "answers": [
+      "Me kontrast vajor.",
+      "Me kontrast të dyfishtë.",
+      "Me kontrast negativ.",
+      "Me kontrast pozitiv."
+    ],
+    "correct": 2,
+    "explanation": "Gazet (O2, CO2) kanë densitet shumë të ulët dhe japin kontrast negativ (radio-transparent), ndryshe nga bariumi apo jodi që japin kontrast pozitiv."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-005",
+    "question": "Çfarë do të kuptojmë me termin “gjatësi vale” në fushën e rontegenodiagnostikës?",
+    "answers": [
+      "Distancën midis kulmit të një vale me kulmin e valës pasardhëse.",
+      "Distancën midis kulmit të valës së parë dhe kulmit të valës së fundit.",
+      "Përfaqëson sasinë e valëve për të prodhuar rreze-X.",
+      "Gjatësinë e prodhimit të rrezeve-X."
+    ],
+    "correct": 0,
+    "explanation": "Gjatësia e valës është distanca midis dy kulmeve të njëpasnjëshme të valës; sa më e shkurtër, aq më penetruese janë rrezet-X."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-006",
+    "question": "Lëndët e kontrastit pozitiv përdoren gjatë ekzaminit të pacientëve për cilën nga arsyet e mëposhtme?",
+    "answers": [
+      "Për të rritur radio-opacitetin e strukturave dhe organeve të ndryshme.",
+      "Për të rritur radio-transparencën e strukturave dhe organeve të ndryshme.",
+      "Për të eliminuar artefaktet nga filmi radiografik.",
+      "Për të qetësuar pacientin."
+    ],
+    "correct": 0,
+    "explanation": "Lëndët e kontrastit pozitiv (barium sulfat, përbërje jodi) kanë numër atomik të lartë, e për pasojë rrisin radio-opacitetin e organit që mbushin."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-007",
+    "question": "Cilat janë 5 etapat e proçesimit manual të filmit radiografik?",
+    "answers": [
+      "Zhvillimi, larja, fiksimi, shpëlarja dhe tharja.",
+      "Zhvillimi, shpëlarja, fiksimi, larja dhe tharja.",
+      "Fiksimi, larja, zhvillimi, shpëlarja dhe tharja.",
+      "Fiksimi, shpëlarja, zhvillimi, larja dhe tharja."
+    ],
+    "correct": 1,
+    "explanation": "Rendi i saktë i proçesimit manual është: zhvillim, shpëlarje (stop), fiksim, larje përfundimtare dhe tharje."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-008",
+    "question": "Gratë shtatëzana:",
+    "answers": [
+      "Lejohet të qendrojnë në ambjentet radiologjike",
+      "Lejohet të qendrojnë në ambjentet radiologjike gjatë 3 mujorit të parë të shtatëzanisë.",
+      "Lejohet të qendrojnë në ambjentet radiologjike gjatë 3 mujorit të fundit të shtatëzanisë.",
+      "Nuk lejohet në mënyrë kategorike të qendrojnë në ambjentet radiologjike."
+    ],
+    "correct": 3,
+    "explanation": "Rrezatimi jonizues është teratogjen; gratë shtatzëna përjashtohen kategorikisht nga ambientet radiologjike në çdo fazë të shtatzënisë."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-009",
+    "question": "Nëse objekti i kontrollit të pacientit është stomaku dhe zorrët, përpara studimit duhet që këto organe të boshatisen nga përmbajtja ushqimore ose kafsha të lihet në diet urie për:",
+    "answers": [
+      "1-2 orë.",
+      "2-6 orë.",
+      "12-24 orë.",
+      "Më shumë se 24 orë."
+    ],
+    "correct": 2,
+    "explanation": "Për radiografi të stomakut dhe zorrëve kërkohet dietë urie 12-24 orë, që përmbajtja ushqimore të mos krijojë imazhe mbivendosëse."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-010",
+    "question": "Çfarë përfaqëson tubi i rrezeve-X?",
+    "answers": [
+      "Përfaqëson pjesën në të cilën kryhet kontrolli i 3 parametrave kryesor të cilët janë: kVp, mA dhe koha.",
+      "Përfaqëson proçesimin e filmit radiografik pas ekspozimit nga rrezet-X.",
+      "Përfaqëson gjenezën (prodhimi) e rrezeve-X.",
+      "Përfaqëson furnzimin me energji elektrike të aparatit të rrezeve-X"
+    ],
+    "correct": 2,
+    "explanation": "Tubi i rrezeve-X është vendi ku prodhohen rrezet: elektronet nga katoda përshpejtohen dhe frenohen në anodë; paneli i kontrollit rregullon kVp, mA dhe kohën."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-011",
+    "question": "Raporti i grilës ka të bëjë me:",
+    "answers": [
+      "Bashkëlidhjen midis peshës së shiritave prej plumbi të grilës dhe distancës midis tyre.",
+      "Numrin e grilave që vendosim gjatë një ekzaminimi radiologjik.",
+      "Tipet e grilave që vendosim gjatë ekzaminimit radiologjik.",
+      "Efikasitetin e përdorimit të grilave gjatë ekzaminimit radiologjik."
+    ],
+    "correct": 0,
+    "explanation": "Raporti i grilës është raporti midis lartësisë së shiritave të plumbit dhe distancës midis tyre; sa më i madh, aq më mirë absorbohet rrezatimi i shpërndarë."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-012",
+    "question": "Ekranet përforcuese dhe filmi radiografik janë receptor imazherik, të cilat ndodhen në:",
+    "answers": [
+      "Panelin e kontrollit.",
+      "Tubin e rrezeve X.",
+      "Gjenerator.",
+      "Kasetë."
+    ],
+    "correct": 3,
+    "explanation": "Kaseta radiografike përmban filmin dhe ekranet përforcuese, pra përbën receptorin e imazhit."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-013",
+    "question": "Rrezet-X të cilat përdoren për terapinë sipërfaqësore në dermatologji, quhen:",
+    "answers": [
+      "Rreze Grenz.",
+      "Rreze difraktive.",
+      "Rreze diagnostike.",
+      "Rreze sipërfaqësore."
+    ],
+    "correct": 0,
+    "explanation": "Rrezet Grenz janë rreze-X shumë të buta (voltazh i ulët), me penetrim minimal, prandaj përdoren për terapi sipërfaqësore dermatologjike."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-014",
+    "question": "Rrezet-X të cilat përdoren për terapinë e indeve të thella, quhen?",
+    "answers": [
+      "Rreze sipërfaqësore dhe diagnostike.",
+      "Rreze Grenz dhe supervoltazh.",
+      "Rreze supervoltazh dhe orthovoltazh.",
+      "Rreze diagnostike dhe difraktive."
+    ],
+    "correct": 2,
+    "explanation": "Terapia e indeve të thella kërkon rreze shumë penetruese, pra orthovoltazh dhe supervoltazh."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-015",
+    "question": "Si do të paraqitet prania e gazrave në filmin radiografik?",
+    "answers": [
+      "Më radio-transparente të masës fekale në zorrë.",
+      "Më radio-opake të masës fekale në zorrë.",
+      "Izoekogene me masën fekale.",
+      "Hiperekoike-homogjene."
+    ],
+    "correct": 0,
+    "explanation": "Gazet kanë densitet shumë të ulët dhe absorbojnë pak rreze, prandaj dalin më radio-transparente (më të errëta) se masa fekale."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-016",
+    "question": "Në momentin e prodhimit të rrezeve-X, u theksua se:",
+    "answers": [
+      "Nga frenimi i menjëhershëm i elektroneve çlirohej 99% nxehtësi dhe vetëm 1% shkojnë për formimin e rrezeve-X.",
+      "Nga frenimi i menjëhershëm i elektroneve çlirohej vetëm 1% nxehtësi dhe 99% shkojnë për formimin e rrezeve-X.",
+      "Nga frenimi i menjëhershëm i elektroneve çlirohej 50% nxehtësi dhe 50% shkojnë për formimin e rrezeve-X.",
+      "Nga frenimi i menjëhershëm i elektroneve çlirohej vetëm 10% nxehtësi dhe 90% shkojnë për formimin e rrezeve-X."
+    ],
+    "correct": 0,
+    "explanation": "Vetëm rreth 1% e energjisë kinetike të elektroneve shndërrohet në rreze-X; 99% humbet si nxehtësi, prandaj anoda ka nevojë për ftohje."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-017",
+    "question": "Në rastet kur kemi të bëjmë me një anodë të dëmtuar, rrezet-X që do të prodhohen:",
+    "answers": [
+      "Janë shumë herë më të mira për diagnostikimin e pacientit pasi pacienti nuk eksopozohet nga një sasi e lartë rreze-X.",
+      "Do të shpërndahen në drejtime të ndryshme për shkak të pranisë së kratereve.",
+      "Do të ulin kohën e ekspozimit të pacientit.",
+      "Do të shfaqin në filmin radiografik qartësi dhe konture cilësore të organeve."
+    ],
+    "correct": 1,
+    "explanation": "Kraterët në sipërfaqen e anodës së dëmtuar shkaktojnë shpërndarje të parregullt të rrezeve në drejtime të ndryshme, duke ulur cilësinë e imazhit."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-018",
+    "question": "Cilat prej karakteristikave të mëposhtme janë të pranishme në njësitë radiologjikë të cilat përdoren për terapi?",
+    "answers": [
+      "Anodë rrotullues, zonë fokale të vogël, këndi shenjë i vogël.",
+      "Anodë stacionare, zonë fokale të madhe, këndi shenjë i madh.",
+      "Anodë stacionare, zonë fokale të madhe, këndi shenjë i vogël.",
+      "Anodë rrotulluese, zonë fokale të vogël, këndi shenjë i madh."
+    ],
+    "correct": 1,
+    "explanation": "Njësitë terapeutike punojnë me ekspozime të gjata dhe nuk kërkojnë detaj të imët, prandaj kanë anodë stacionare, zonë fokale të madhe dhe kënd shenjë të madh."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-019",
+    "question": "Rritja e voltazhit midis katodës dhe anodës së një tubi të rrezeve-X, rrit paksa numrin e rrezeve-X të prodhuara, por më e rëndësishme nga ana radiografike është që cilësia e rrezeve- X të prodhuara do të ndryshojë. Kjo ndodh për shkak se?",
+    "answers": [
+      "Elektronet janë më pak të lidhura me filamentin.",
+      "Anoda ndodhet në një temperaturë tjetër.",
+      "Energjia kinetike goditëse e elektroneve është e lartë.",
+      "Materiali shenjë zakonisht është i vendosur në një kënd të ndryshëm."
+    ],
+    "correct": 2,
+    "explanation": "Voltazhi më i lartë u jep elektroneve energji kinetike më të madhe, prandaj rrezet e prodhuara janë më penetruese (cilësi/fortësi më e lartë)."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-020",
+    "question": "Në rastet klinike në të cilat dyshohet dhe konfirmohet nga klienti se pacienti ka konsumuar një trup të huaj para 4 ditësh dhe ka 2 ditë më konstipacione dhe nuk mund të defekoj. Cila është metoda diagnostike me efektive për vendosjen e një diagnoze definitive duke treguar pozicionimin e trupi te huaj brenda organizmit?",
+    "answers": [
+      "Ultrasonografia.",
+      "Fluoroskopia.",
+      "Kontrastografia.",
+      "Endoskopia."
+    ],
+    "correct": 2,
+    "explanation": "Pas 4 ditësh trupi i huaj ka kaluar përtej stomakut; kontrastografia tregon pozicionin e saktë dhe shkallën e obstruksionit përgjatë gjithë traktit."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-021",
+    "question": "Në cilin princip fizik bazohet prodhimi i ultratingullit gjatë ekzaminimit ekografik?",
+    "answers": [
+      "Elektricitetin.",
+      "Piezoelektricitetin.",
+      "Radioaktivitetin.",
+      "Fusha magnetike."
+    ],
+    "correct": 1,
+    "explanation": "Kristali piezoelektrik i sondës shndërron energjinë elektrike në valë ultratingulli dhe anasjelltas."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-022",
+    "question": "Cilat janë mënyrat e shfaqjes së imazhit gjatë ekzaminimit ekografik?",
+    "answers": [
+      "A Mode, B Mode, C Mode.",
+      "B Mode, D Mode, L Mode.",
+      "B Mode, C Mode, M Mode.",
+      "A Mode, B Mode, M Mode."
+    ],
+    "correct": 3,
+    "explanation": "Mënyrat bazë të shfaqjes janë A Mode (amplitudë), B Mode (shkëlqim, imazhi 2D) dhe M Mode (lëvizja në kohë, i përdorur në kardiologji)."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-023",
+    "question": "Artefakti “Hija posterior” ndodh kur ultratingujt kalojnë në këto formacione:",
+    "answers": [
+      "Gurë, kocka dhe ajër.",
+      "Likide dhe gjak.",
+      "Hematoma dhe inde dhjamore.",
+      "Absese, eksudate dhe transudate."
+    ],
+    "correct": 0,
+    "explanation": "Gurët, kockat dhe ajri reflektojnë ose bllokojnë pothuajse tërësisht tufën, duke lënë pas një zonë pa eko - hijen posteriore."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-024",
+    "question": "Teknika Doopler është e rëndësishme veçanërisht në ekzaminimin e aparatit:",
+    "answers": [
+      "Respirator.",
+      "Urinar.",
+      "Kardiovaskular.",
+      "Tretës."
+    ],
+    "correct": 2,
+    "explanation": "Doppler-i mat shpejtësinë dhe drejtimin e rrjedhjes së gjakut, prandaj është thelbësor në vlerësimin kardiovaskular."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-025",
+    "question": "Pse është e rëndësishme përgatitja e pacientit para ekzaminimit ultrasonografik?",
+    "answers": [
+      "Për të shmangur traumatizimin.",
+      "Për të qetësuar kafshën.",
+      "Qimet, lëkura dhe papastërtitë ndikojnë në cilësinë e imazhit.",
+      "Për të shmangur përdorimin e qetësuesve."
+    ],
+    "correct": 2,
+    "explanation": "Ajri midis sondës dhe lëkurës e bllokon ultratingullin; qethja, pastrimi dhe xheli sigurojnë kontakt akustik dhe imazh cilësor."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-026",
+    "question": "Termi Hipoekogen në ultrasonografi përdoret për të përshkruar formacione:",
+    "answers": [
+      "Me përmbajtje likuide jo të pastër me natyrë korpuskulare.",
+      "Me përmbajtje të kalcifikuara.",
+      "Me përmbajtje gazore.",
+      "Me përmbajtje ushqimore dhe fekale."
+    ],
+    "correct": 0,
+    "explanation": "Hipoekogjene quhen formacionet që reflektojnë pak eko, tipike për përmbajtje likuide jo të pastër me elemente korpuskulare; të kalcifikuarat janë hiperekogjene."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-027",
+    "question": "Termi Izoekogen në ekografi përdoret për të përshkruar formacione:",
+    "answers": [
+      "Me ekogjenicitet të ndryshëm me organet fqinjë.",
+      "Me ekogjenicitet më të lartë se organet fqinjë.",
+      "Me ekogjenicitet të njëjtë me organet fqinjë.",
+      "Me ekogjenicitet më të ulët se organet fqinjë."
+    ],
+    "correct": 2,
+    "explanation": "Izoekogjen do të thotë me të njëjtin ekogjenicitet si indi ose organi fqinj, prandaj formacioni dallohet me vështirësi."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-028",
+    "question": "Për ekzaminimin e zemrës, cila është sonda më e mirë për t‘u përdorur:",
+    "answers": [
+      "lineare.",
+      "konvekse.",
+      "mikrokonvekse.",
+      "sektoriale."
+    ],
+    "correct": 3,
+    "explanation": "Sonda sektoriale ka sipërfaqe kontakti të vogël dhe fushë të gjerë në thellësi, prandaj kalon lehtë midis brinjëve për ekokardiografi."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-029",
+    "question": "Cili është pozicioni i duhur i sondës gjatë ekzaminimit të mëlçisë në kafshët e shoqërimit:",
+    "answers": [
+      "Duke e vendosur në vijën mediane dhe zhvendosur majtas dhe djathtas.",
+      "Duke e vendosur në vijën mediane dhe drejtuar kaudalisht.",
+      "Duke vendosur sondën në proçesin ksifoidal dhe lëvizur majtas-djathtas dhe lart-poshtë.",
+      "Duke e vendosur poshtë brinjës së fundit në krahun e majtë."
+    ],
+    "correct": 2,
+    "explanation": "Mëlçia qëndron pas harkut brinjor; sonda vendoset në proçesin ksifoidal dhe lëvizet majtas-djathtas e lart-poshtë për të skanuar të gjithë parenkimën."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-030",
+    "question": "Vlerësoni ekogjenicitetin e saktë të organeve parenkimatoze të mëposhtme:",
+    "answers": [
+      "Korteksi renal < Hepari < Shpretka.",
+      "Hepari < Shpretka < Korteksi renal.",
+      "Shpretka < Hepari < Korteksi renal.",
+      "Hepari < Korteksi renal < Shpretka."
+    ],
+    "correct": 0,
+    "explanation": "Renditja normale e ekogjenicitetit është: korteksi renal < hepari < shpretka; shpretka është organi më ekogjen i tre."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-031",
+    "question": "Çfarë do të vëreni gjatë ekzaminimit ekografik të fshikëzës së tëmthit në rastet kur kemi pezmatim të saj, duke ditur pamjen normale të fshikëzës së tëmthit?",
+    "answers": [
+      "Trashje të mureve të fshikëzës.",
+      "Lëngu i tëmthit bëhet më ekogjenik.",
+      "Dilatim të mureve të fshikëzës.",
+      "Pamja e fshikëzës bëhët e njëjtë më të heparit."
+    ],
+    "correct": 0,
+    "explanation": "Kolecistiti shfaqet me trashje dhe shpesh shtresëzim të murit të fshikëzës së tëmthit, me ose pa sediment brenda."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-032",
+    "question": "Kur rekomandohet fillimi i ekzaminimit ultrasonografik të barrsmërisë në qen:",
+    "answers": [
+      "Nga dita 22.",
+      "Nga dita 28.",
+      "Nga dita 34.",
+      "Nga dita 38."
+    ],
+    "correct": 1,
+    "explanation": "Ekografia e barrësisë në qen rekomandohet nga dita e 28-të, kur vezikulat fetale dhe rrahjet e zemrës dallohen me siguri."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-033",
+    "question": "Gjatë ekzaminimit ekografik të traktit gastro-intestinal trupat e huaj duken si formacione:",
+    "answers": [
+      "Anekoike.",
+      "Homogjene.",
+      "Hiperekoike.",
+      "Hipoekoike."
+    ],
+    "correct": 2,
+    "explanation": "Trupat e huaj japin interfaqe fort reflektuese, pra duken hiperekoikë dhe lënë hije akustike posteriore."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-034",
+    "question": "Çfarë janë artefaktet gjatë ekzaminimit ultrasonografik?",
+    "answers": [
+      "Imazhe që nuk i përgjigjen strukturës reale të organit.",
+      "Imazhe dy dimensionale të organit.",
+      "Imazhe tre dimensionale të organit.",
+      "Imazhe patologjike të organit."
+    ],
+    "correct": 0,
+    "explanation": "Artefaktet janë imazhe që nuk i korrespondojnë strukturës reale të organit, por lindin nga vetitë fizike të përhapjes së ultratingullit."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-035",
+    "question": "Pse gjatë ekzaminimit të kavitetit abnominal kemi vështirësi në indentifikim e gjetjeve ekografike dhe në vendosjen e nje diagnoze definitive?",
+    "answers": [
+      "Na pengon gjatësia e madhe e aparatit tretës në kavitetin abdominal",
+      "Nuk kemi pajisje të duhura për ekzaminimin e kavitetit abdominal.",
+      "Ka një numër të madh të anzave të zorrëve.",
+      "Ka prani të mëdha të masave ushqimore, fekaleve dhe gazeve."
+    ],
+    "correct": 3,
+    "explanation": "Masat ushqimore, fekalet dhe sidomos gazet në zorrë e reflektojnë tërësisht tufën dhe pengojnë vizualizimin e organeve të thella."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-036",
+    "question": "Gjatë ekzaminimit ekografik të kavitetit abdominal mitra në gjëndjë normale (boshe ) si dallohet?",
+    "answers": [
+      "Dallohet me vështirësi.",
+      "Dallohet me lehtësi.",
+      "Nuk dallohet.",
+      "Mbulohet nga duodeni dhe fillimi i jejunumit."
+    ],
+    "correct": 0,
+    "explanation": "Mitra bosh ka diametër të vogël dhe ekogjenicitet të ngjashëm me zorrët përreth, prandaj dallohet me vështirësi."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-037",
+    "question": "Cila është pamja normale e pjesës kortikale të veshkës gjatë ekzaminimit ekografik të kavitetit abdominal?",
+    "answers": [
+      "Anekoik me granula të mëdha dhe ekogjenicitet të barabartë me shpretkën.",
+      "Hiperekoike me granula të imta dhe ekogjenicitet të barabartë me shpretkën.",
+      "Hipoekoike me granula të imta dhe ekogjenicitet më të madh së shpretka.",
+      "Izoekogen dhe me granula të mëdha."
+    ],
+    "correct": 2,
+    "explanation": "Korteksi renal normal është hipoekoik, me strukturë të imët homogjene; dallimi i tij nga medulla dhe nga sinusi është kriteri bazë i vlerësimit."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-038",
+    "question": "Për ekzaminimin e kavitetit abdominal me rekumbencë dorzale, pacienti qethet dhe pastrohet nga:",
+    "answers": [
+      "Proçesi ksifoidal deri te oss pubis duke ndjekur harqet ndërbrinjore.",
+      "Oss ischi deri te harqet ndërbrinjore.",
+      "Pjesën kaudale të rajonit umbilikal.",
+      "Sternum, harqet ndërbrinjore dhe pjesa kraniale e rajonit umbilikal."
+    ],
+    "correct": 0,
+    "explanation": "Për rekumbencë dorzale qethet e gjithë zona nga proçesi ksifoidal deri te oss pubis, duke përfshirë harqet ndërbrinjore."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-039",
+    "question": "Cila është pamja normale e fshikëzës së tëmthit gjatë ekaminimit ultrasonografik të heparit?",
+    "answers": [
+      "Ndodhet brenda parenkimës së heparit dhe e çrregullt me mure hiperekoike.",
+      "Ndodhet brenda parenkimës së heparit, ovale dhe me mure të holla me përmbajtje anekoike.",
+      "Ndodhet e zhvendosur nga parenkima e heparit dhe me përmbajtje hipoekoike.",
+      "Ndodhet e zhvendosur nga parenkima e heparit me përmbajtje hiperekoike."
+    ],
+    "correct": 1,
+    "explanation": "Fshikëza e tëmthit normale duket si strukturë ovale brenda parenkimës së heparit, me mure shumë të holla dhe përmbajtje anekoike."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-040",
+    "question": "Artefakti i riverberacionit ndodh kur:",
+    "answers": [
+      "Ultratingujt përplasen para-mbrapa ndërmjet dy sipërfaqeve reflektive.",
+      "Ultratingujt përplasen majtas-djathtas ndërmjet dy sipërfaqeve reflektive.",
+      "Ultratingujt përplasen para-majtas ndërmjet dy sipërfaqeve reflektive.",
+      "Ultratingujt përplasen para-djathtas ndërmjet dy sipërfaqeve reflektive."
+    ],
+    "correct": 0,
+    "explanation": "Riverberacioni lind kur tufa përplaset para-mbrapa midis dy sipërfaqeve shumë reflektuese, duke dhënë vija paralele ekuidistante."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-041",
+    "question": "Cila është metoda diagnostike që përdorim në rastet klinike kur duam të bëjmë evidentimin e ndonjë mase tumorale në pjesën e zorrëve të trasha të traktik gastro-intestinal?",
+    "answers": [
+      "Endoskopia.",
+      "Gastroskopia.",
+      "Kolonoskopia.",
+      "Vaginoskopi."
+    ],
+    "correct": 2,
+    "explanation": "Kolonoskopia vizualizon drejtpërdrejt mukozën e zorrës së trashë dhe lejon biopsi të masës tumorale."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-042",
+    "question": "Metoda diagnostike e cila përdor në të njëjtën kohë dy mënyra ekzaminimi të pacientit si ekografi dhe endoskopi, quhet:",
+    "answers": [
+      "Endosonografi.",
+      "Endoradiologji.",
+      "Endoskopia pa gjak.",
+      "Endoskopia me gjak."
+    ],
+    "correct": 0,
+    "explanation": "Endosonografia kombinon endoskopinë me sondën ekografike në majë të endoskopit, duke parë edhe përtej murit të organit."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-043",
+    "question": "Metoda diagnostike e cila përdor në të njëjtën kohë dy mënyra ekzaminimi të pacientit si radiologji dhe endoskopi, quhet:",
+    "answers": [
+      "Endosonografi.",
+      "Endoradiologji.",
+      "Endoskopia pa gjak.",
+      "Endoskopia me gjak."
+    ],
+    "correct": 1,
+    "explanation": "Endoradiologjia kombinon ekzaminimin endoskopik me atë radiologjik në të njëjtën kohë."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-044",
+    "question": "Çfarë do të kuptojmë me termin Laparaskopi?",
+    "answers": [
+      "Ekzaminimin në kohë reale me endoskop të kavitetit torakal.",
+      "Ekzaminimin në kohë reale me endoskop të kavitetit abdominal.",
+      "Ekzaminimin në kohë reale me endoskop të kavitetit pelvik.",
+      "Ekzaminimin në kohë reale me endoskop të artikulacioneve."
+    ],
+    "correct": 1,
+    "explanation": "Laparoskopia është ekzaminimi endoskopik në kohë reale i kavitetit abdominal; për torakun quhet torakoskopi dhe për nyjet artroskopi."
+  },
+  {
+    "id": "veterineri-radiologji-ekografi-045",
+    "question": "Cilat prej metodave diagnostike të mëposhtme përdoren gjatë ekzaminimit endoskopik të aparatit respirator?",
+    "answers": [
+      "Rinoskopia, Ezofagoskopia dhe Trakeoskopia.",
+      "Oroskopia, Trakeoskopia dhe Bronkoskopia.",
+      "Rinoskopia, Trakeoskopia dhe Bronkoskopia.",
+      "Trakeoskopia, Artroskopia dhe Otoskopia"
+    ],
+    "correct": 2,
+    "explanation": "Aparati respirator ekzaminohet me rinoskopi (hundë), trakeoskopi (trake) dhe bronkoskopi (bronke); ezofagoskopia i përket aparatit tretës."
+  }
+]

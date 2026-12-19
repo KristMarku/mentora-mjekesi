@@ -40,6 +40,9 @@ export default async function generateQuiz(currentNode, rootNode, shuffleLesson 
     imageAlt: question.image_alt,
     points: question.points ?? 2,
   }));
+  const orderedQuestions = currentNode.type === "trial" && currentNode.fieldId === "veterineri"
+    ? [...questions].sort((left, right) => left.topicId.localeCompare(right.topicId))
+    : questions;
 
   return {
     title: currentNode.title,
@@ -47,7 +50,7 @@ export default async function generateQuiz(currentNode, rootNode, shuffleLesson 
     fieldId: currentNode.fieldId ?? rootNode.id,
     subjectId: currentNode.subjectId ?? null,
     questions: currentNode.type === "lesson" && shuffleLesson
-      ? shuffleQuestions(questions)
-      : questions,
+      ? shuffleQuestions(orderedQuestions)
+      : orderedQuestions,
   };
 }

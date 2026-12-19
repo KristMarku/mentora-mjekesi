@@ -1,0 +1,902 @@
+[
+  {
+    "id": "veterineri-semundjet-e-derrave-001",
+    "question": "Cili nga agjentët e mëposhtëm është shkaktari i Epidermitit eksudativ në derra?",
+    "answers": [
+      "Sui pox virus",
+      "Sarcoptes scabiei",
+      "Staphylococcus hyicus",
+      "Hematopinus suis"
+    ],
+    "correct": 2,
+    "explanation": "Epidermiti eksudativ (\"sëmundja e derrit të yndyrshëm\") shkaktohet nga Staphylococcus hyicus, i cili prodhon toksina eksfoliative."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-002",
+    "question": "Në një çerdhe me gica me moshë 10 ditëshe është diagnostikuar një sëmundje lëkure. Lëkura fillimisht mbulohet me kruste të holla nën të cilat gjenden vezikula shumë të vogla ose pustula. Lëkura komplet mbulohet me një eksudat ngjitës gri-në kafe. Më vonë kafshët e prekura bëhen apatike, ato ushqehen në mënyrë të çrregullt dhe për pasojë shfaqen shenja të dehidratimit dhe humbje të peshës. Sipërfaqja e lëkurës ashpërsohet në mënyrë progresive dhe në të formohen rrudha shumë të dukshme, të cilat në vijat e përthyerjes ja lenë vendin fisurave të thella. Cili është shkaku më i mundshëm i këtyre gjetjeve?",
+    "answers": [
+      "Zgjebe me infeksion bakterial sekondar",
+      "Lija e derrave me infeksion sekondar bakterial",
+      "Fruthi i derrave",
+      "Epidermiti eksudativ"
+    ],
+    "correct": 3,
+    "explanation": "Krustat e holla me pustula të vogla, eksudati ngjitës gri-kafe dhe fisurat e thella pa kruajtje janë tablo tipike e epidermitit eksudativ te gicat e vogla."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-003",
+    "question": "Cili është medikamenti i zgjedhur për mjekimin e zgjebes dhe infestimit nga morrat në nje tufë derrash?",
+    "answers": [
+      "Ivermectin",
+      "Squfur",
+      "Lindani",
+      "Carbaryl"
+    ],
+    "correct": 0,
+    "explanation": "Ivermektina vepron sistemikisht njëkohësisht ndaj Sarcoptes scabiei var. suis dhe Haematopinus suis, me një trajtim të vetëm për të gjithë tufën."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-004",
+    "question": "Cila sëmundje e lëkurës shoqërohet me vdekshmëri të lartë?",
+    "answers": [
+      "Infektimi nga Sarcoptes scabiei var. suis",
+      "Pityriasis rosea",
+      "Infeksioni nga Staphylococcus hyicus",
+      "Dermatomikoza"
+    ],
+    "correct": 2,
+    "explanation": "Infeksioni me Staphylococcus hyicus te gicat e vogla shoqërohet me humbje masive lëngjesh përmes lëkurës dhe vdekshmëri që mund t'i kalojë 50%."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-005",
+    "question": "Cili është shkaktari i Pseudorabies në derra?",
+    "answers": [
+      "Rabdovirus",
+      "Herpesvirus",
+      "Orthomyxovirus",
+      "Pestivirus"
+    ],
+    "correct": 1,
+    "explanation": "Sëmundja e Aujeszky-t (pseudorabia) shkaktohet nga Suid herpesvirus 1."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-006",
+    "question": "Cila nga këto sëmundje që prekin derrat nuk ka karakter zoonotik?",
+    "answers": [
+      "Pseudorabia",
+      "Fruthi",
+      "Infeksioni nga Streptococcus suis",
+      "Salmoneloza"
+    ],
+    "correct": 0,
+    "explanation": "Virusi i Aujeszky-t nuk infekton njeriun; fruthi (erizipeloidi), Streptococcus suis dhe salmoneloza janë zoonoza të njohura."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-007",
+    "question": "Në një tufë derrash majmërie u shfaq një sëmundje që karakterizohej nga ethe, karavatje, paraliza, çrregullime digjestive, paraliza dhe shenja respiratore. Cili është shkaku i këtyre gjetjeve klinike?",
+    "answers": [
+      "Pneumonia enzootike",
+      "Gripi i derrave",
+      "Listerioza",
+      "Aujeszky"
+    ],
+    "correct": 3,
+    "explanation": "Kombinimi i etheve, shenjave nervore (karavatje, paraliza), çrregullimeve digjestive dhe atyre respiratore në kategori të ndryshme është tipik për sëmundjen e Aujeszky-t."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-008",
+    "question": "Cili është shkaktari i fruthit të derrave?",
+    "answers": [
+      "Bakter",
+      "Virus",
+      "Parazit",
+      "Alergji ushqimore"
+    ],
+    "correct": 0,
+    "explanation": "Fruthi i derrave shkaktohet nga bakteri Erysipelothrix rhusiopathiae."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-009",
+    "question": "Cilat kategori të derrave preken më shumë nga fruthi?",
+    "answers": [
+      "Gicat e porsalindur",
+      "Gicat e shkëputur",
+      "Derrat në rritje",
+      "Derrat me moshë 3 muajsh deri në 3 vjet"
+    ],
+    "correct": 3,
+    "explanation": "Fruthi prek kryesisht derrat nga 3 muaj deri në 3 vjeç; gicat e vegjël mbrohen nga antitrupat kolostralë."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-010",
+    "question": "Në një tufë derrash është shfaqur një formë klinike e fruthit që karakterizohet nga njolla të kuqe të lëkurës në formën e prerjeve të diamantit. Cilës formë të fruthit i përkasin këto shenja?",
+    "answers": [
+      "Formës hiperakute",
+      "Formës akute",
+      "Formës sub-akute",
+      "Formës kronike"
+    ],
+    "correct": 2,
+    "explanation": "Njollat romboidale (\"diamond skin\") janë shenja patognomonike e formës subakute (urtikariale) të fruthit."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-011",
+    "question": "Në një tufë derrash majmërie u shfaq klinikisht një sëmundje që manifestohet me ngritje të temperaturës deri në 41ºC, depresion, anoreksi, rrjedhje nga hundët, sytë dhe nganjëherë fotofobi, ecje e pasigurt, lëvizje rrotulluese rreth vetes, dridhje muskulare, shtrëngim i maseterëve dhe në fund të sëmundjes pareza dhe paraliza të gjymtyrëve. Cila semundje i shkakton këto shenja?",
+    "answers": [
+      "Aujeszky",
+      "Murtaja klasike",
+      "Listerioza",
+      "Techen"
+    ],
+    "correct": 0,
+    "explanation": "Ethet e larta, fotofobia, lëvizjet rrotulluese, dridhjet muskulare dhe parezat ngjitëse përbëjnë tabllonë klasike nervore të sëmundjes së Aujeszky-t."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-012",
+    "question": "Cili është virusi shkaktar i Murtajës klasike të derrave?",
+    "answers": [
+      "Herpes virus",
+      "Coronavirus",
+      "Pestivirus",
+      "Rabvovirus"
+    ],
+    "correct": 2,
+    "explanation": "Murtaja klasike e derrave shkaktohet nga një pestivirus i familjes Flaviviridae."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-013",
+    "question": "Cili është virusi shkaktar i Murtajës Afrikane të derrave:",
+    "answers": [
+      "Pestivirus",
+      "Asfarvirus (Irridovirus)",
+      "Coronavirus",
+      "Herpesvirus"
+    ],
+    "correct": 1,
+    "explanation": "Murtaja Afrikane shkaktohet nga virusi i familjes Asfarviridae, me ADN dyfijëshe."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-014",
+    "question": "Gjatë kontrollit të disa derrave të therur në thertore, në zemër u gjetën lezione të një endokarditi proliferativ mbi valvulat e zemrës dhe gjithashtu artrite proliferative. Cila sëmundje është përgjegjëse për këto lezione?",
+    "answers": [
+      "Staphylococcus aureus",
+      "Streptococcus suis",
+      "Salmonela typhimurium",
+      "Erysipelothrix rhusiopathiae"
+    ],
+    "correct": 3,
+    "explanation": "Endokarditi vegjetativ proliferativ mbi valvulat dhe artritet proliferative janë lezione kronike tipike të Erysipelothrix rhusiopathiae."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-015",
+    "question": "Në nekropsinë e një derri të ngordhur, ndër të tjera u vërejt gjendje septike dhe hemorragji në fshikëzën e urinës, të shoqëruara me çrregullime të koagulimit. Këto lezione shkaktohen nga:",
+    "answers": [
+      "Actinobacillus pleuropneumoniae",
+      "Pestivirus",
+      "Brachyspira hyodysenteriae",
+      "Salmonela cholerae suis"
+    ],
+    "correct": 3,
+    "explanation": "Salmonella cholerae suis jep formën septicemike të salmonelozës, me koagulim intravaskular të përhapur dhe hemorragji në fshikëzën e urinës."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-016",
+    "question": "Vaksina për parambrojtjen e derrave nga Murtaja përdoret për:",
+    "answers": [
+      "Murtajën Afrikane",
+      "Murtajën klasike",
+      "Për Murtajën Afrikane dhe atë Klasike",
+      "Për asnjerën nga Murtajat"
+    ],
+    "correct": 1,
+    "explanation": "Ekziston vaksinë efikase vetëm për murtajën klasike; për murtajën afrikane nuk ka vaksinë të miratuar në përdorim."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-017",
+    "question": "Në një kompleks derrash u shfaq një sëmundje që manifestohej me cianozë të lëkurës, ethe me temperaturë të lartë, hemorragji në cipat seroze dhe në organe të ndryshme si në shpretkë, nyje linfatike, palcë e kockave dhe veshka. Lezionet me të zakonshme ishin hemoragjitë e veshkave, splenomegalia dhe adeniti hemorragjik. Sëmundja shoqërohej me ngordhje të shumta. Cila sëmundje është përgjegjëse për këto lezione?",
+    "answers": [
+      "Murtaja klasike",
+      "Murtaja afrikane",
+      "Salmoneloza hiperakute",
+      "Fruthi hiperakut"
+    ],
+    "correct": 1,
+    "explanation": "Splenomegalia e theksuar, adeniti hemorragjik, cianoza dhe ngordhjet masive janë tablo klasike e murtajës afrikane."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-018",
+    "question": "Nekropsia e një derri 9 javësh zbuloi një eksudat fibrinopurulent në mëlçi dhe zemër. Shkaqet më të mundshme të kësaj gjetje janë:",
+    "answers": [
+      "Septisemia nga Salmonella typhimurium dhe infeksioni nga Mycoplasma hyorhinis",
+      "Infeksioni nga Haemophilus parasuis dhe M. hyorhinis",
+      "Infeksioni nga Actinobacillus pleuropneumoniae dhe M. hyosynoviae",
+      "Infeksioni nga M. hyorhinis dhe M. hyosynoviae"
+    ],
+    "correct": 1,
+    "explanation": "Eksudati fibrinopurulent në serozat (poliseroziti) te gicat pas shkëputjes shkaktohet tipikisht nga Haemophilus parasuis dhe Mycoplasma hyorhinis."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-019",
+    "question": "Riniti atrofik shkaktohet nga:",
+    "answers": [
+      "Bordetella brochiseptica",
+      "Pasteurella multocida",
+      "Bashkëveprimi i B. Bronchiseptica dhe P. multocida",
+      "Nga bashkëveprimi i B. bronchiseptica dhe Streptococcus suis"
+    ],
+    "correct": 2,
+    "explanation": "Riniti atrofik progresiv kërkon bashkëveprimin e Bordetella bronchiseptica (dëmtimi fillestar) me shtamet toksigjene të Pasteurella multocida (atrofia e turbinateve)."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-020",
+    "question": "Cili është agjenti etiologjik në sëmundjen e Glasser?",
+    "answers": [
+      "Streptococcus suis tipi II",
+      "Haemophilus parasuis",
+      "Actinobacillus pleuropneumoniae",
+      "Mycoplasma hyorhinis"
+    ],
+    "correct": 1,
+    "explanation": "Sëmundja e Glasser-it shkaktohet nga Haemophilus parasuis (Glaesserella parasuis), me poliserozit, artrit dhe meningjit."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-021",
+    "question": "Mycoplasmoza shkaktohet nga:",
+    "answers": [
+      "Bakter",
+      "Virus",
+      "Parazit",
+      "Myk"
+    ],
+    "correct": 0,
+    "explanation": "Mykoplazmat janë bakterie pa mur qelizor, prandaj janë rezistente ndaj penicilinave dhe trajtohen me makrolidë e tetraciklina."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-022",
+    "question": "Gripi i derrave shkaktohet nga virus i familjes:",
+    "answers": [
+      "Orthomyxoviridae",
+      "Paramyxovidae",
+      "Rheoviridae",
+      "Herpesviridae"
+    ],
+    "correct": 0,
+    "explanation": "Gripi i derrave shkaktohet nga virusi i influencës A, familja Orthomyxoviridae."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-023",
+    "question": "Në një fermë derrash, në fund të vjeshtës dhe fillimin e dimrit, u shfaq një sëmudje që manifestohej me shenja klinike, kryesisht të aparatit respirator si ethe, temperaturë rektale 41- 42oC si dhe simptoma të përgjithëshme anoreksi dhe gjendje të rëndë depresive. Më pas u shfaqën shenja respiratore si: kollë, rrjedhje nga hundët dhe çrregullime të frymëmarrjes. Përgjegjëse për këto shenja është:",
+    "answers": [
+      "Pneumonia enzootike",
+      "Pleuropneumonia",
+      "Sëmundja e Glasser",
+      "Gripi"
+    ],
+    "correct": 3,
+    "explanation": "Fillimi i papritur, ethet e larta, kolla dhe përfshirja e shpejtë e të gjithë tufës në stinën e ftohtë janë karakteristikë e gripit të derrave."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-024",
+    "question": "Në gicat me moshë 1-ditëshe diarreja që është jo hemoragjike dhe nuk prodhon lezione të dukshme në nekropsi shkaktohet nga:",
+    "answers": [
+      "Koksidioza",
+      "Infeksioni nga Escherichia coli",
+      "Infeksioni nga Rotavirusi",
+      "Mjedisi shumë i nxehtë i stallës"
+    ],
+    "correct": 1,
+    "explanation": "Diarreja e bardhë, jo hemorragjike, pa lezione të dukshme në nekropsi te gicat 1-ditëshe shkaktohet nga shtamet enterotoksigjene të E. coli."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-025",
+    "question": "Diarea hemorragjike e gicave të prosalindur shkaktohet nga:",
+    "answers": [
+      "Rotavirusi i derrave",
+      "Brachyspira hyodysenteriae",
+      "Bacillus perfringens tipi C",
+      "Escherichia coli"
+    ],
+    "correct": 2,
+    "explanation": "Clostridium (Bacillus) perfringens tipi C prodhon toksinën beta, që shkakton enterit nekrotik hemorragjik te gicat e sapolindur."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-026",
+    "question": "Në një stallë derrash ndodhi një shpërthim akut i të vjellave dhe diarresë në gica me moshë 1 javëshe dhe u manifestua me një sëmundshmëri të lartë dhe një shkallë të lartë të vdekshmërisë. Cili është shkaku më i mundshëm i kësaj situate?",
+    "answers": [
+      "Infeksioni nga Bacillus perfringens tipi C",
+      "Infeksioni nga Rotavirusi",
+      "Infeksioni nga Escherichia coli",
+      "Infeksioni nga Gastro-enteriti i transmetueshëm"
+    ],
+    "correct": 3,
+    "explanation": "Shpërthimi i papritur i të vjellave dhe diarresë me sëmundshmëri dhe vdekshmëri shumë të lartë te gicat nën 2 javë është tipik për gastroenteritin e transmetueshëm."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-027",
+    "question": "Tiflokoliti mukohemorragjik në derra shkaktohet nga:",
+    "answers": [
+      "Salmonella typhimurium",
+      "Bacillus perfringens tipi C",
+      "Brachyspira hyodysenteriae",
+      "Escherichia coli endotoksikogjen"
+    ],
+    "correct": 2,
+    "explanation": "Brachyspira hyodysenteriae shkakton dizanterinë e derrave, me tiflokolit mukohemorragjik në zorrën e trashë."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-028",
+    "question": "Sëmundja e edemave shkaktohet nga:",
+    "answers": [
+      "Salmonela typhimurium",
+      "Escherichia coli",
+      "Nga myqet",
+      "Proteina e tepërt në ushqim"
+    ],
+    "correct": 1,
+    "explanation": "Sëmundja e edemave shkaktohet nga shtamet verotoksigjene (shiga-toksike) të E. coli pas shkëputjes."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-029",
+    "question": "Tek gicat 5-ditësh antimikrobikët janë shumë efektivë në trajtimin e:",
+    "answers": [
+      "Kolibacilozës e komplikuar nga infeksioni rotaviral",
+      "Infeksionit me Arterivirus (sindromi riprodhues dhe respirator i derrit)",
+      "Enteritit akut klostridial",
+      "Gastroenteritit të transmetueshëm akut"
+    ],
+    "correct": 0,
+    "explanation": "Kolibaciloza ka shkaktar bakterial, prandaj i përgjigjet antimikrobikëve; viroza dhe enteriti klostridial tashmë i instaluar nuk i përgjigjen."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-030",
+    "question": "Cili nga medikamentet e mëposhtëm është më i përshtatshëm për trajtimin e dizanterisë hemorragjike të derrave?",
+    "answers": [
+      "Linkomicina dhe Tiamulina",
+      "Penicilina",
+      "Sulfatiazoli",
+      "Tilmikozina"
+    ],
+    "correct": 0,
+    "explanation": "Linkomicina dhe tiamulina kanë veprim specifik ndaj spiroketës Brachyspira hyodysenteriae."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-031",
+    "question": "Në një tufë gicash në maternitet u shfaq një sëmundje me ngordhje të papritura të gicave 24-36 orë pas lindjes, me shenja diareje me ngjyrë gri të errët, e cila më vonë kthehej në diarre me ngjyrë të kuqe. Sëmundja karakterizohet nga ngordhshmëri e lartë. Cili është shkaktari për këtë sëmundje?",
+    "answers": [
+      "Escherichia coli enterotoksikogjen",
+      "Balantidium coli",
+      "Bacillus perfringens tipi C",
+      "Brachyspira hyodysenteriae"
+    ],
+    "correct": 2,
+    "explanation": "Ngordhjet 24-36 orë pas lindjes me diarre gri që kthehet në të kuqe janë tabllo e enteritit nekrotik nga C. perfringens tipi C."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-032",
+    "question": "Nga sëmundja e edemave preken gicat në:",
+    "answers": [
+      "laktacion me moshë 10 ditore",
+      "laktacion me moshë 20 ditore",
+      "laktacion me moshë 30 ditore",
+      "shkëputje nga gjiri i dosave"
+    ],
+    "correct": 3,
+    "explanation": "Sëmundja e edemave shfaqet 1-2 javë pas shkëputjes nga gjiri, kur mbrojtja kolostrale mbaron dhe ndryshon racioni."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-033",
+    "question": "Si mjekohet sëmundja e edemave tek derrat?",
+    "answers": [
+      "vetëm me antibiotikë",
+      "vetëm me dietë ushqimore",
+      "vetëm me elektrolitë dhe vitamina",
+      "vetëm me antibiotikë dhe dietë ushqimore"
+    ],
+    "correct": 3,
+    "explanation": "Trajtimi kërkon antibiotikë ndaj E. coli së bashku me kufizim e ndryshim të racionit (më pak proteinë, më shumë fibër) për të ndalur prodhimin e toksinës."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-034",
+    "question": "Në cilën periudhë të barsmërisë vaksinohen dosat për parambrojtjen e gicave nga enterotoksiemia:",
+    "answers": [
+      "Në momentin e lindjes",
+      "Në momentin e ndërzimit",
+      "Në ditën pas lindjes",
+      "3 javë para lindjes"
+    ],
+    "correct": 3,
+    "explanation": "Dosat vaksinohen rreth 3 javë para lindjes, që antitrupat të kalojnë në kulloshtër dhe të mbrojnë gicat në ditët e para."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-035",
+    "question": "Në nekropsinë e një derri majmërie u konstatua përmbajtje të shtuar mukusi, trashje e mukozës dhe përmbajtje gjaku mbi mucus. Cila sëmundje e shkakton një lezion të tillë:",
+    "answers": [
+      "Enterotoksemia",
+      "Salmoneloza",
+      "Dizanteria hemorragjike",
+      "Koliobakterioza endotoksike"
+    ],
+    "correct": 2,
+    "explanation": "Mukusi i shtuar, trashja e mukozës së kolonit dhe gjaku mbi mukus janë lezione tipike të dizanterisë hemorragjike."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-036",
+    "question": "Shkaktari i sindromit PRRS në derra është:",
+    "answers": [
+      "Salmonela typhimurium",
+      "Parvovirusi i derrave",
+      "Herpes virusi",
+      "Arterovirusi"
+    ],
+    "correct": 3,
+    "explanation": "PRRS shkaktohet nga një arterivirus i familjes Arteriviridae."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-037",
+    "question": "Në një kompleks derrrash me cikël të mbyllur lindje-majmëri, u shfaq një sëmundje që preku të gjitha kategoritë e derrave. Sëmundja u manifestua me fenomene riprodhimi tek dosat barsa, të tilla si: dështime, lindje gicash të ngordhur, ulje e indeksit të ndërzimeve. Në gicat e maternitetit pati dëmtime dhe zhvillim të vonuar. Në kategoritë e gicave në majmëri u manifestuan fenomene respiratore si: kollë e fortë dhe fenomene septisemike me cianozë të theksuar të veshëve, si të ngjyrosur me blu, aq sa sëmundja mori emrin dhe sëmundja e veshëve blu. Cila sëmundje është përgjegjëse për këto shfaqje klinike?",
+    "answers": [
+      "Murtaja klasike",
+      "Murtaja Afrikane",
+      "Sindromi PRRS",
+      "Salmoneloza hiperakute"
+    ],
+    "correct": 2,
+    "explanation": "Dështimet, gicat e ngordhur, kolla dhe cianoza e veshëve (\"sëmundja e veshëve blu\") në të gjitha kategoritë përbëjnë tabllonë klasike të PRRS-it."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-038",
+    "question": "Shkaktari i aktinomykozës në derra është:",
+    "answers": [
+      "Mycoplasma hyosynoviae",
+      "Aflatoksinat",
+      "Zearalenoni",
+      "Actinomyces suis"
+    ],
+    "correct": 3,
+    "explanation": "Aktinomikoza e derrave (sidomos mastiti granulomatoz i dosave) shkaktohet nga Actinomyces suis."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-039",
+    "question": "Një tufë derrash manifeston shenja të ndryshme klinike. Gicat neonatale në tufë manifestojnë dridhje intense kurse gicat e zvjerdhur rishtaz kanë diarre, dispne, ikter dhe lezione të lëkurës me kruste. Nekropsia e një kafshe çon në diagnozën e sëmundjes së porcine multisystemic wasting disease të shkaktuar nga një infeksion cirkovirus i tipit II. Cili është opsioni më i mirë i trajtimit për këtë tufë?",
+    "answers": [
+      "Nuk kërkohet trajtim; tufa do të vetëpastrohet nga infeksionin me kalimin e kohës",
+      "Shpopullim dhe ripopullim i tufës",
+      "Antibiotiko-terapi nëpërmjet ushqimit",
+      "Zbatojnë një politikë vaksinimi"
+    ],
+    "correct": 3,
+    "explanation": "Për cirkovirusin e tipit II nuk ka trajtim specifik; kontrolli bazohet në vaksinimin sistematik të gicave dhe të dosave."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-040",
+    "question": "Cili nga agjentët e mëposhtëm nuk shkakton zakonisht abort tek derrat?",
+    "answers": [
+      "Erysipelothrix rhusiopathiae",
+      "Leptospira interrogans serovar Pomona",
+      "Herpes virus suis",
+      "Parvovirus suis"
+    ],
+    "correct": 0,
+    "explanation": "Erysipelothrix rhusiopathiae jep septicemi, dermatit dhe artrit, por nuk konsiderohet shkaktar tipik dështimesh; parvovirusi, leptospira dhe herpesvirusi janë abortigjenë klasikë."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-041",
+    "question": "Në dosa, vdekja e të gjithë embrioneve në ditën e 10 pas fekondimit rezulton në:",
+    "answers": [
+      "Kthim i vonuar në estrus",
+      "Pseudobarsmëri",
+      "Kthim në estrus në një interval të rregullt",
+      "Endometrit dhe anestrus"
+    ],
+    "correct": 2,
+    "explanation": "Humbja e të gjithë embrioneve para ditës së 12-të nuk e mban trupin e verdhë, prandaj dosa kthehet në afsh në intervalin normal 18-24 ditë."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-042",
+    "question": "Cila sëmundje është më e zakonshme tek gicat e porsalindur?",
+    "answers": [
+      "Hipoglicemia",
+      "Mungesa e hekurit",
+      "Meningjiti streptokoksik",
+      "Tremori kongjenital"
+    ],
+    "correct": 0,
+    "explanation": "Gicat lindin me rezerva shumë të vogla glikogjeni dhe pa yndyrë kafe; hipoglicemia është çrregullimi më i shpeshtë i ditëve të para."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-043",
+    "question": "Cilat nga kategoritë e mëposhtëme të derrave preken nga gastroenteritis i transmetueshëm?",
+    "answers": [
+      "Të gjitha kategoritë e derrave",
+      "Gicat e porsalindur",
+      "Gicat e shkëputur",
+      "Riprodhuesit"
+    ],
+    "correct": 0,
+    "explanation": "Virusi i gastroenteritit të transmetueshëm prek të gjitha kategoritë e derrave, por vdekshmëria është pothuajse 100% vetëm te gicat nën 2 javë."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-044",
+    "question": "Cilat prej kategorive të mëposhtëme të derrave preken zakonisht nga rotaviroza?",
+    "answers": [
+      "Riprodhuesit",
+      "Gicat në rritje",
+      "Derrat e majmërisë",
+      "Gicat në 2 javët e para të jetës dhe ato të porsa shkëputur nga dosa"
+    ],
+    "correct": 3,
+    "explanation": "Rotaviroza prek gicat në dy javët e para dhe sidomos ato të sapo shkëputura, kur mbrojtja laktogjene ndërpritet."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-045",
+    "question": "Në një kopmpleks derrash me cikël të mbyllur u shfaqën manifestime klinike të sferës së riprodhimit, shoqëruar me gica të lindur të mumifikuar, gica të lindur jo vitalë, reduktim të numrit të gicave të lindur për dosë dhe rikthime në afshe normale të dosave të ndërzyera. Në asnjë rast nuk u vërejtën dështime të dosave. Cila sëmundje është përgjegjëse për këtë situatë?",
+    "answers": [
+      "Murtaja klasike e derrave",
+      "Aujeszky",
+      "Parvoviroza",
+      "Sindromi PRRS"
+    ],
+    "correct": 2,
+    "explanation": "Mumifikimet, gicat jo vitalë, reduktimi i madhësisë së pjellës dhe rikthimet në afsh pa dështime janë tabllo klasike e parvovirozës (sindromi SMEDI)."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-046",
+    "question": "Leptospiroza është një sëmundje bakteriale infective dhe mund të prekë dhe të shkaktojë mjaft dëmtime në kafshë, përfshirë edhe derrat. Infeksioni mund të përhapet përmes vektorëve, si minjtë e infektuar, pellgjeve të ujrave të ndotura, urines së kontaminuar, etj. Cila nga alternativat e mëposhtme nuk përfshihet në klinikën e sëmundjes:",
+    "answers": [
+      "Prania e etheve të forta, që mund të shkaktojnë meningjite me simptoma nervore.",
+      "Shpesh lindin gica të mumifikuar, të vdekur, të vegjël dhe të fryrë nga lëngjet.",
+      "Avancimi i sëmundjes (periudha të mëvonshme) mund të shoqërohet me aborte.",
+      "Nuk shfaqen problem në pjellori dhe lindja e gicave është normale."
+    ],
+    "correct": 3,
+    "explanation": "Alternativa e gabuar: leptospiroza shkakton pikërisht çrregullime riprodhuese - dështime, gica të mumifikuar dhe të ngordhur."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-047",
+    "question": "Infeksioni i dosave me parvovirusin e derrave pas ditës së 70të të barrës çon në:",
+    "answers": [
+      "Krijimin e mumjeve",
+      "Ndërprerjen e barrsmërisë dhe krijimin e infertilitetit të përhershëm tek dosat",
+      "Zhvillimin normal të barrës me përfundim lindjen e gicave normalë",
+      "Lindjen e gicave të ngordhur në përfundim të periudhës së barrsmërisë"
+    ],
+    "correct": 2,
+    "explanation": "Pas ditës së 70-të fetusi është imunokompetent dhe prodhon vetë antitrupa, prandaj mbijeton dhe lind normal."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-048",
+    "question": "Nekropsia e disa gicave të ngordhur, të shkëputur nga gjiri, me moshën rreth 35-40 ditëshe tregoi lezione që përfaqësohen nga edema të nënlëkurës, edemë me natyrë sero-xhelatinoze të submukozës së stomakut, e lokalizuar kryesisht në pjesën e kardias, edema e kolonit spiral dhe edema e mezenteriumit. Nga cila sëmundje shkaktohen këto lezione?",
+    "answers": [
+      "Salmoneloza kronike",
+      "Enterotoksemia kronike",
+      "Shtame endotoksikë të E. coli",
+      "Coronavirusi"
+    ],
+    "correct": 2,
+    "explanation": "Edema seroxhelatinoze e submukozës së stomakut te kardia, edema e kolonit spiral dhe e mezenteriumit janë lezione patognomonike të sëmundjes së edemave nga E. coli verotoksigjen."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-049",
+    "question": "Nga nekropsia që ju bë disa gicave të pashkëputur nga gjiri i dosës, të ngordhur, rezultoi se tablloja nekroskopike korrespondon me atë të një enteriti katarral dhe kjo tabllo dominohet nga një gjendje dehidratimi të gicave të ngordhur dhe me lezione që interesojnë zorrët e holla. Në to vihet re kongjestion i enëve mezenteriale shoqëruar me një distension të përgjithshëm të traktit tretës, i cili gjendet i mbushur plot me një likuid të qelbur. Lezioni më karakteristik konsiston në një hollim të pareteve të zorrëve, i theksuar ky sidomos në pjesët jejunale dhe ileale të zorrëve të holla. Nga cila sëmundje shkaktohet ky kuadër patologjik?",
+    "answers": [
+      "Gastroenteriti i transmetueshëm",
+      "Rotaviroza",
+      "Sëmundja e edemave",
+      "Kolibakterioza neonatale"
+    ],
+    "correct": 0,
+    "explanation": "Hollimi i theksuar i mureve të jejunumit dhe ileumit nga atrofia e vileve, me distension dhe dehidratim, është karakteristika kryesore e gastroenteritit të transmetueshëm."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-050",
+    "question": "Sëmundja vezikulare e derrave shkaktohet nga:",
+    "answers": [
+      "Poxvirus",
+      "Reovirus",
+      "Enterovirus",
+      "Herpesvirus"
+    ],
+    "correct": 2,
+    "explanation": "Sëmundja vezikulare e derrave shkaktohet nga një enterovirus i familjes Picornaviridae, i lidhur me virusin Coxsackie B5."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-051",
+    "question": "Nga sëmundja vezikulare preken:",
+    "answers": [
+      "Vetëm derrat",
+      "Derrat dhe kafshët njëthundrake",
+      "Derrat dhe gjedhët",
+      "Derrat, dhentë dhe dhitë"
+    ],
+    "correct": 0,
+    "explanation": "Sëmundja vezikulare e derrave prek vetëm derrat, gjë që e dallon epidemiologjikisht nga afta epizootike."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-052",
+    "question": "Kripa e tepërt në dietat e derrave mund të rezultojë në:",
+    "answers": [
+      "Meningjit i shkaktuar nga intoksikimi prej natriumit",
+      "Encefalit i shkaktuar nga intoksikimi prej natriumit",
+      "Gurë në veshka",
+      "Diarre kronike"
+    ],
+    "correct": 1,
+    "explanation": "Teprica e kripës me kufizim uji shkakton encefalopati me eozinofili perivaskulare - intoksikimi nga natriumi."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-053",
+    "question": "Sëmundja e Teschen (encefalomieliti infektiv) shkaktohet nga një:",
+    "answers": [
+      "virus i familjes picornaviridae",
+      "enterovirus",
+      "reovirus",
+      "herpes virus"
+    ],
+    "correct": 0,
+    "explanation": "Sëmundja e Teschen shkaktohet nga Teschovirusi i derrave, i familjes Picornaviridae."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-054",
+    "question": "Në një fermë derrash, në derrat e majmërisë u shfaq një sëmundje, e cila klinikisht karakterizohet nga paraliza të këmbëve të pasme të derrave, me qëndrim në pozicionin e sfinksit, me lëvizje rrotulluese rreth vetes dhe për t’u afruar tek ushqimi ata tërhiqen zvarrë. Cila sëmundje e shkakton këtë shfaqje klinike në derrat e majmërisë?",
+    "answers": [
+      "Aujeszky",
+      "Teschen",
+      "Forma nervore e listeriozës",
+      "Virusët hemaglutinues të encefalitit"
+    ],
+    "correct": 1,
+    "explanation": "Paraliza ngjitëse e pjesës së pasme me qëndrim sfinksi dhe zvarritje drejt ushqimit është tabllo tipike e encefalomielitit të Teschen-it."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-055",
+    "question": "Çala në derra shkaktohet nga:",
+    "answers": [
+      "Virusi i aftës epizootike",
+      "Virusi i sëmundjes vezikulare",
+      "Virusi i lisë së derrave",
+      "Fusobacterium necrophorum"
+    ],
+    "correct": 3,
+    "explanation": "Fusobacterium necrophorum shkakton nekrobacilozë të thundrës dhe panaricium, shkakun kryesor infektiv të çalës te derrat."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-056",
+    "question": "Në derrat me moshë rreth 6-8 javë u shfaqën njolla në formë pikash, të lokalizuara kryesisht në paretet abdominale dhe faqet e brendëshme të kofshëve, të cilat brenda një kohe të shkurtër transformohen në papula të rumbullakta me diametër rreth 1 cm, të ngritura dhe të rrethuara nga një brez hiperemik, të cilat transformohen në pustula, me një ngjyrë të kuqe-të përhimtë, më vonë pustulat transformohen në kruste me ngjyrë gri në të zezë. Cila është sëmundja që shkakton këto lezione?",
+    "answers": [
+      "Sëmundja vezikulare",
+      "Pytiriasis roseaa",
+      "Lija e derrave",
+      "Afta epizootike"
+    ],
+    "correct": 2,
+    "explanation": "Evolucioni papulë - pustulë - krustë me brez hiperemik në barkun dhe faqet e brendshme të kofshëve është tipik për lijën e derrave."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-057",
+    "question": "Pytiriasis rosea shkaktohet nga:",
+    "answers": [
+      "Viruse",
+      "Bakterie",
+      "Myqe",
+      "Shkaqe të panjohura"
+    ],
+    "correct": 3,
+    "explanation": "Pityriasis rosea e derrave ka etiologji të panjohur; dyshohet predispozicion trashëgues, pa shkaktar infektiv të provuar."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-058",
+    "question": "Në disa derra u shfaq një sëmundje lëkure, e cila karakterizohet nga lezione specifike, të cilat përfaqësohen nga një e ngritur e vogël e lëkurës, që në harkun e disa ditëve gradualisht transformohet në zona me diametër 5-10 cm, të kufizuara rreth e rrotull nga një kordon me ngjyrë të kuqe, me gjerësi 1-2 cm, me tendencë të zgjerohen, duke krijuar zona më të gjëra, të cilat nuk janë më rrethore por paraqiten me forma të paregullta. Në brendësi të këtyre zonave lëkura paraqitet me ngjyrë gri dhe e deskuamuar. Cila është kjo sëmundje?",
+    "answers": [
+      "Epidermiti eksudativ",
+      "Sëmundje parazitare e lëkurës",
+      "Sëmundje me bazë alergjike e lëkurës",
+      "Pytiriasi rosea"
+    ],
+    "correct": 3,
+    "explanation": "Unazat eritematoze që zgjerohen në mënyrë qendërikëse me qendër gri e të deskuamuar janë lezioni karakteristik i pityriasis rosea."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-059",
+    "question": "Pytiriasi rosea mjekohet me:",
+    "answers": [
+      "Antibiotikë",
+      "Antimykotikë",
+      "Antiparazitarë",
+      "Kalon vetë pa u mjekuar"
+    ],
+    "correct": 3,
+    "explanation": "Pityriasis rosea është vetëkufizuese dhe tërhiqet spontanisht brenda disa javësh, pa lënë pasoja."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-060",
+    "question": "Anemia e gicave latantë shkaktohet nga:",
+    "answers": [
+      "Sasia e pakët e kulloshtrës së dosës",
+      "Sasia e pakët e qumështit të dosës",
+      "Sasia e pamjaftueshme e hekurit në qumështin e dosës",
+      "Kequshqyerja e dosës gjatë periudhës së barrsmërisë"
+    ],
+    "correct": 2,
+    "explanation": "Qumështi i dosës përmban shumë pak hekur ndërsa gici rritet shpejt, prandaj pa suplement zhvillohet anemi hipokromike mikrocitare."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-061",
+    "question": "Nga autopsia që ju bë disa gicave të ngordhur të maternitetit u konstatua se në organe të ndryshme parenkimatoze si: mëlçi, zemër, veshka si dhe në muskujt e skeletit hasen ndryshime degjenerative dhe nekrotike, të cilat janë pasojë e hipoksisë së përgjithëshme të organizmit. Gjaku i këtyre gicave është me ngyrë rozë të hapur dhe shumë i hollë. Në nënlëkurë dhe kavitetet e trupit hasen edema të mbushura me transudat. Këto lezione shkaktohen nga:",
+    "answers": [
+      "Escherichia coli enterotoksikogjen",
+      "Rotavirusi",
+      "Bacillus perfringens",
+      "Anemia e gicave nga mungesa e hekurit"
+    ],
+    "correct": 3,
+    "explanation": "Gjaku i hollë rozë, edemat me transudat dhe degjenerimet hipoksike në organet parenkimatoze janë pasojë e anemisë së rëndë nga mungesa e hekurit."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-062",
+    "question": "Injeksioni i ferrodekstranit, për parandalimin e anemisë së gicave latantë, bëhet në ditën e:",
+    "answers": [
+      "3të të jetës së gicit",
+      "6të të jetës së gicit",
+      "9të të jetës së gicit",
+      "12të të jetës së gicit"
+    ],
+    "correct": 0,
+    "explanation": "Ferrodekstrani injektohet rreth ditës së 3-të të jetës, para se rezervat hepatike të hekurit të shterojnë."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-063",
+    "question": "Gjatë kontrollit të mishit dhe organeve të derrave në thertore u vu re nekrozë fibroze e mëlçisë, në formën e disa pikave të bardha, me pamjen si të njollave të qumështit. Kjo patologji shkaktohet nga:",
+    "answers": [
+      "Migrimi i larvave të Ascaris suum",
+      "Metastrongylus apri",
+      "Trichiuris suis",
+      "Strongyloides ransomi"
+    ],
+    "correct": 0,
+    "explanation": "\"Njollat e qumështit\" në mëlçi janë vatra fibroze nga migrimi i larvave të Ascaris suum përmes parenkimës hepatike."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-064",
+    "question": "Cili nga këta parazitë shkakton në kolonin e derrave nodula me pasojë zhvillimin e një enteriti katarral kronik:",
+    "answers": [
+      "Strongyloides ransomi",
+      "Hyostrongylus rhubidus",
+      "Trichiuris suis",
+      "Metastrongylus apri"
+    ],
+    "correct": 2,
+    "explanation": "Trichuris suis vendoset në cekum dhe kolon, ku pjesa e përparme futet në mukozë dhe shkakton nodula e enterit kronik katarral."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-065",
+    "question": "Gjatë kontrollit në thertore të disa derrave të therur u gjendën nodula me origjinë pasrazitare, me madhësi të konsiderueshme në cekum dhe kolon. Cili parazit është përgjegjës për këto lezione?",
+    "answers": [
+      "Metastrongylus apri",
+      "Oesophagostomum spp.",
+      "Hyostrogylus rhubidus",
+      "Strongyloides ransomi"
+    ],
+    "correct": 1,
+    "explanation": "Oesophagostomum spp. është \"krimbi nodular\" i derrave: larvat enkistohen në murin e cekumit dhe kolonit duke formuar nodula të dukshme."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-066",
+    "question": "Në disa derra u vërejtën shenja helmimi që manifestoheshin me methemoglobinemi karakterizuar nga ngjyrë e errët e gjakut, diarre, urinim me një ngjyrë të errët të urinës, ataksi, konvulsione dhe ngordhje. Ky helmim shkaktohet nga:",
+    "answers": [
+      "kripërat e hekurit",
+      "kripërat e bakrit",
+      "nitritet",
+      "substancat kumarinike që përdoren si rodenticide"
+    ],
+    "correct": 2,
+    "explanation": "Nitritet oksidojnë hemoglobinën në methemoglobinë; prandaj gjaku bëhet kafe-i errët dhe shfaqet hipoksi me konvulsione."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-067",
+    "question": "Në disa derra u shfaqën shenja helmimi, që manifestoheshin me dridhje të kokës, moskoordinim të lëvizjeve, çrregullime lokomotorre (ataksi), pareza dhe në rastet më të rënda qorrime. Derrat e helmuar lëviznin me vështirësi dhe tentojnë të qëndrojnë për një kohë të gjatë në pozicionin e qenit në bisht. Helmimi është shkaktuar nga:",
+    "answers": [
+      "Kripërat e bakrit",
+      "Acidi arsenilik",
+      "Helmimi nga sulfati i hekurit",
+      "Helmim nga plumbi"
+    ],
+    "correct": 1,
+    "explanation": "Acidi arsenilik, i përdorur dikur si shtesë ushqimore, shkakton neuropati periferike me ataksi, parezë dhe verbim te derrat."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-068",
+    "question": "Sindromi diarreik neonatal mjekohet me:",
+    "answers": [
+      "Vetëm me antibiotikë",
+      "Vetëm me elektrolitë",
+      "Me antibiotikë dhe elektrolitë",
+      "Vetëm me substanca adstrigjene"
+    ],
+    "correct": 2,
+    "explanation": "Diarreja neonatale kërkon antibiotikë ndaj shkaktarit bakterial dhe, mbi të gjitha, rihidratim me elektrolite, sepse vdekja vjen nga dehidratimi."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-069",
+    "question": "Sëmundja e edemave në gica mjekohet me:",
+    "answers": [
+      "Vetëm me antibiotikë",
+      "Vetëm me elektrolitë",
+      "Me elektrolitë dhe antibiotikë",
+      "Me dietë ushqimore dhe antibiotikë"
+    ],
+    "correct": 3,
+    "explanation": "Sëmundja e edemave trajtohet me antibiotikë dhe ndryshim të racionit; elektrolitet nuk e zgjidhin, sepse problemi është toksemia, jo dehidratimi."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-070",
+    "question": "Në disa gica femra të pa maturuara seksualisht u shfaqën shenja afshi si hiperestrogjenizëm, fryrje mamare dhe vulvare, vulvovaginit, estrus i zgjatur dhe pseudobarrsmëri. Cili ishte shkaku i këtyre shenjave?",
+    "answers": [
+      "Helmimi nga aflatoksinat",
+      "Helmimi nga mykotoksina Zearalenoni",
+      "Helmimi me bimë që përmbajnë substanca estrogjenike",
+      "Helmimi nga mykotoksina T 2"
+    ],
+    "correct": 1,
+    "explanation": "Zearalenoni është mykotoksinë me veprim estrogjenik: jep fryrje vulvare e mamare, vulvovaginit dhe pseudobarrsmëri te gicat e papjekura."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-071",
+    "question": "Në disa derra u vërejtën shenja helmimi që manifestonin uri intense, letargji, emetizëm, çregullime nervore, lezione dermike dhe epiteliale. Cili është shkaktari i këtyre simptomave?",
+    "answers": [
+      "Helmimi nga mykotoksina Ochratoxin",
+      "Helmimi nga aflatoxsin",
+      "Helmimi nga mykotoksina T 2",
+      "Helmimi nga mykotoksina Fumigaclavin"
+    ],
+    "correct": 2,
+    "explanation": "Toksina T-2 shkakton lezione dermike dhe epiteliale (stomatit, nekroza lëkure), emetizëm dhe çrregullime nervore."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-072",
+    "question": "Gjatë kontrollit të organeve të një derri të therur sforcimisht u vunë re lezione të një pneumonie intersticiale, të karakterizuar nga mushkëri të rënda jo në kolaps me konsistencë gomoze, me zona multifokale të kuqërremta, tipike për këtë lezion dhe që korrespondojnë me shkallë të ndryshme të ashpërsisë midis lobulave pulmonare. Ky tip lezioni shkaktohet nga:",
+    "answers": [
+      "Mykoplasma hyopneumoniae",
+      "Virusi i gripit të derrave",
+      "Virusi i sindromit PRRS",
+      "Virusi i murtajës klasike"
+    ],
+    "correct": 2,
+    "explanation": "Mushkëri të rënda, jo në kolaps, me konsistencë gomoze dhe pneumoni intersticiale multifokale janë lezionet tipike të PRRS-it."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-073",
+    "question": "Në nekropsinë që ju bë një derri të ngordhur u konstatuan aderenca të shumta të pleurës dhe peritoneumit, të cilat janë tregues të inflamacionit të disa sipërfaqeve seroze (poliseroziti). Në këtë rast, rezistenca dhe ngjyra e bardhë e ngjitjeve tregojnë një kurs kronik (poliseroziti fibroz). Ky lezion zakonisht lidhet me infeksionin e shkaktuar nga:",
+    "answers": [
+      "Actinobacillus pleuropneumoniae",
+      "Haemophilus parasuis (Glaesserella parasuis)",
+      "Bordetella bronchiseptica",
+      "Orthomyxovirus"
+    ],
+    "correct": 1,
+    "explanation": "Poliseroziti fibroz kronik me aderenca pleurale dhe peritoneale është pasojë klasike e sëmundjes së Glasser-it nga Haemophilus parasuis."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-074",
+    "question": "Nga nekropsia që ju bë një derri të ngordhur në mënyrë të papritur u vu re një sasi e madhe gjaku në stomak, sidomos në pjesën e kardias të stomakut, duke shkaktuar ngodhjen e menjëherëshme të kafshës nga hipovolemia. Ky lezion i stomakut shkaktohet nga:",
+    "answers": [
+      "Hyostrongylus rhubidus",
+      "Circovirus II",
+      "Helmimi me kripëra të metaleve të rënda",
+      "Ulçera gastroezofagale"
+    ],
+    "correct": 3,
+    "explanation": "Ulçera gastroezofagale e zonës së kardias është shkaku kryesor i ngordhjes së papritur nga hemorragjia gastrike te derrat e majmërisë."
+  },
+  {
+    "id": "veterineri-semundjet-e-derrave-075",
+    "question": "Në nekropsinë e një derri u konstatua ekzistenca e një enteriti fibrino-nekrotik ose ulçerativ. Mëlçia paraqitej me vatra të vogla nekroze me 1-2 mm diametër, me një ngjyrë të bardhë. Ekzaminimi histologjik tregoi praninë e një koliti nekrotik me trombozë të submukozës, të lamina propria dhe mikrogranuloma hepatike. Cila sëmunjde shkakton lezione të tilla?",
+    "answers": [
+      "Enterotoksemia",
+      "Gastroenteriti i transmetueshëm",
+      "Salmoneloza digjestive",
+      "Rotaviroza"
+    ],
+    "correct": 2,
+    "explanation": "Enteriti fibrino-nekrotik ose ulçerativ me mikrogranuloma hepatike (nodulat paratifoide) është lezion tipik i salmonelozës digjestive."
+  }
+]

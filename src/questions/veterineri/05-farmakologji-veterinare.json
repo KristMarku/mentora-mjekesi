@@ -1,0 +1,542 @@
+[
+  {
+    "id": "veterineri-farmakologji-veterinare-001",
+    "question": "Cili prej α2-agonistëve ka selektivitetin më të madh për α2-receptorët:",
+    "answers": [
+      "Xylazinë",
+      "Detomidinë",
+      "Romifidinë",
+      "Medetomidinë"
+    ],
+    "correct": 3,
+    "explanation": "Medetomidina ka raportin më të lartë të selektivitetit α2:α1 (rreth 1620:1), ndjekur nga detomidina, romifidina dhe ksilazina."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-002",
+    "question": "Cili është treguesi i parë i toksicitetit të anestetikut lokal?",
+    "answers": [
+      "Hipertensioni",
+      "Rigjiditeti muskular",
+      "Dridhja e muskujve të skeletit",
+      "Takikardia"
+    ],
+    "correct": 2,
+    "explanation": "Toksiciteti sistemik i anestetikëve lokalë fillon me shenja të SNQ-së: dridhje dhe fashikulacione muskulore, që mund të përparojnë në konvulsione."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-003",
+    "question": "Cili prej substancave të mëposhtme është antagonist i receptorit NMDA?",
+    "answers": [
+      "Izoflurani",
+      "Guaifenesina",
+      "Etomidate",
+      "Ketamina"
+    ],
+    "correct": 3,
+    "explanation": "Ketamina është antagonist jokonkurrues i receptorit NMDA, prej nga vijnë anestezia disociative dhe analgjezia somatike."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-004",
+    "question": "Cila nga substancat e mëposhtme pengon aktivitetin fiziologjik në gjëndrën mbiveshkore për disa orë pas hyrjes së tyre në organizëm?",
+    "answers": [
+      "Diazepami",
+      "Ksilazina",
+      "Etomidati",
+      "Acerpromazina"
+    ],
+    "correct": 2,
+    "explanation": "Etomidati frenon 11-β-hidroksilazën në korteksin mbiveshkor dhe shtyp sintezën e kortizolit për disa orë pas një doze të vetme."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-005",
+    "question": "Cila prej substancave të mëposhtme përdoret për kryerjen e proçedurave të shpejta në anestezinë e përgjithshme parenterale?",
+    "answers": [
+      "Ketamina",
+      "Diazepami",
+      "Tiopentali",
+      "Propofoli"
+    ],
+    "correct": 3,
+    "explanation": "Propofoli ka fillim shumë të shpejtë veprimi dhe zgjim të pastër e të shpejtë, prandaj është zgjedhja për procedura të shkurtra parenterale."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-006",
+    "question": "Cila nga substancat e mëposhtme është shumë i tretshëm në lipide me një kohëzgjatje të shkurtër veprimi?",
+    "answers": [
+      "Tiopentali",
+      "Pentobarbitali",
+      "Methoheksitali",
+      "Fenobarbitali"
+    ],
+    "correct": 0,
+    "explanation": "Tiopentali është jashtëzakonisht lipofil, kalon menjëherë barrierën hematoencefalike dhe zgjat pak sepse rishpërndahet shpejt në inde të tjera."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-007",
+    "question": "Në cilën prej situatave të mëposhtme klinike nuk mund të përdoret manitol 5%?",
+    "answers": [
+      "Oligourisë me shkakësi traumatike.",
+      "Presionit intraokular të rritur.",
+      "Edemë cerebrale me shkakësi traumatike.",
+      "Edemë e gjeneralizuar me origjinë kardiake."
+    ],
+    "correct": 3,
+    "explanation": "Manitoli rrit volumin intravaskular; në edemën e gjeneralizuar me origjinë kardiake kjo rëndon mbingarkesën dhe mund të precipitojë edemë pulmonare."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-008",
+    "question": "Cilën nga terapitë e mëposhtme do të korrigjonit?",
+    "answers": [
+      "Tetraciklina - Psitakoza në zogj.",
+      "Lincomycin - Dizenteria e derrave.",
+      "Kloramfenikol - pneumoni mykoplazmale në derra.",
+      "Metronidazol - Infeksion anaerob në mace."
+    ],
+    "correct": 2,
+    "explanation": "Kloramfenikoli është i ndaluar te kafshët që prodhojnë ushqim për njeriun (aplastike anemi te njeriu), prandaj kjo terapi te derrat duhet korrigjuar."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-009",
+    "question": "Cili prej kombinimeve të mëposhtme të antibiotikëve nuk përdoret në mënyrë sistemike për shkak të nefrotoksicitetit?",
+    "answers": [
+      "Kanamicina, Streptomicina, Bacitracina.",
+      "Polimiksina B, Bacitracina, Tiamulina.",
+      "Polimiksina B, Bacitracina, Neomicina.",
+      "Gentamicina, Neomicina, Rifampina."
+    ],
+    "correct": 2,
+    "explanation": "Polimiksina B, bacitracina dhe neomicina janë nefrotoksike dhe përdoren vetëm topikalisht, jo në mënyrë sistemike."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-010",
+    "question": "Cili nga antinematodalët e mëposhtëm përdoren në trajtimin e giardiazës në qen?",
+    "answers": [
+      "Ivermektina.",
+      "Fenbendazoli.",
+      "Levamisoli.",
+      "Piperazina."
+    ],
+    "correct": 1,
+    "explanation": "Fenbendazoli, përveç nematodeve, është efikas edhe ndaj Giardia-s dhe përdoret 5 ditë rresht te qeni."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-011",
+    "question": "Cila nga antinematodalët e mëposhtëm kur përdoret në mace rrisin çlirimin e neuropeptideve frenuese?",
+    "answers": [
+      "Febantel.",
+      "Emodepside.",
+      "Selamectin.",
+      "Pyrantel pamoate."
+    ],
+    "correct": 1,
+    "explanation": "Emodepsidi vepron në receptorin latrofilin të nematodeve duke rritur çlirimin e neuropeptideve frenuese, që shkakton paralizë flaside."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-012",
+    "question": "Cili nga preparatet ka efikasitet të qëndrueshëm kundër Taenia, Dipylidium, dhe Echinococcus në qen?",
+    "answers": [
+      "Praziquanteli.",
+      "Diklorofeni.",
+      "Fenbendazoli.",
+      "Pyranteli."
+    ],
+    "correct": 0,
+    "explanation": "Prazikuanteli është cestodicidi me spektër të gjerë e të qëndrueshëm ndaj Taenia, Dipylidium dhe Echinococcus, përfshirë format e papjekura."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-013",
+    "question": "Me cilin prej efekteve të mëposhtme lidhet stimulimi i α1-receptorëve?",
+    "answers": [
+      "Dilatimin pupilar.",
+      "Vasodilatacionin.",
+      "Bronkodilatacionin.",
+      "Hipertrofinë kardiake."
+    ],
+    "correct": 0,
+    "explanation": "Stimulimi i α1-receptorëve në muskulin dilatator të irisit jep midriazë; gjithashtu shkakton vazokonstriksion, jo vazodilatacion."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-014",
+    "question": "Cili prej medikamenteve të mëposhtme shkakton dilatim pupilar, pa shkaktuar cikloplegji?",
+    "answers": [
+      "Soproterenoli.",
+      "Pilocarpina.",
+      "Fenilefrina.",
+      "Tropicamidi"
+    ],
+    "correct": 2,
+    "explanation": "Fenilefrina është agonist i pastër α1: zgjeron pupilën pa prekur muskulin ciliar, pra pa cikloplegji; tropikamida jep edhe cikloplegji."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-015",
+    "question": "Cili prej preparateve të mëposhtme do të ndryshojë efektet e oksimorfinës në receptorin μ, ndërsa ende siguron analgjezi përmes stimulimit të receptorit κ.",
+    "answers": [
+      "Naloksoni.",
+      "Fentanili.",
+      "Tramadoli.",
+      "Nalbufina."
+    ],
+    "correct": 3,
+    "explanation": "Nalbufina është antagonist i receptorit μ (prandaj kthen efektet e oksimorfonit) dhe agonist i receptorit κ, duke ruajtur analgjezinë."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-016",
+    "question": "Cilat janë efektet anësore më të shpeshta të frenuesve të prostaglandinës?",
+    "answers": [
+      "Agranulocitozat.",
+      "Hepatitet.",
+      "Ulcerat gastrike.",
+      "Anemitë."
+    ],
+    "correct": 2,
+    "explanation": "Frenuesit e prostaglandinave heqin PGE2 mbrojtëse të mukozës gastrike, prandaj efekti anësor më i shpeshtë janë ulcerat dhe gastritet."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-017",
+    "question": "Kur do të aplikohet më shpesh digoxina në një qen me:",
+    "answers": [
+      "Kardiomiopati hipertrofike.",
+      "Sëmundjen e krimbave të zemrës.",
+      "Kardiomiopati të zgjeruar dhe fibrilacion atrial.",
+      "Perikardit."
+    ],
+    "correct": 2,
+    "explanation": "Digoksina ka indikacion klasik kardiomiopatinë e zgjeruar me fibrilacion atrial: rrit inotropizmin dhe ngadalëson përcjelljen atrioventrikulare."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-018",
+    "question": "Cili nga opsionet për agonistët α2-adrenergjik është i gabuar?",
+    "answers": [
+      "Aplikimi në muskuj i këtyre preparateve shkakton të vjella më shpesh se në aplikimet endovenoze.",
+      "Ruminantët janë më të ndjeshëm ndaj sedativëve se jo ruminantët.",
+      "Ato induktojnë antidiuresis.",
+      "Përdorimi i Ketaminës mund të dobësojë sinergjikisht funksionin kardiopulmonar."
+    ],
+    "correct": 2,
+    "explanation": "Pohimi i gabuar: α2-agonistët shkaktojnë diurezë, jo antidiurezë, sepse frenojnë çlirimin e ADH-së dhe rrisin filtrimin e ujit të lirë."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-019",
+    "question": "Cili prej medikamenteve trajton gjendjen e epilepsisë në qen:",
+    "answers": [
+      "Ketamin.",
+      "Acepromazin.",
+      "Etomidat",
+      "Diazepam."
+    ],
+    "correct": 3,
+    "explanation": "Diazepami intravenoz është barna e parë e zgjedhjes për ndërprerjen e krizës epileptike te qeni."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-020",
+    "question": "Cili ekspektorant, kur absorbohet, prish lidhjet disulfide brenda mukusit trakeal?",
+    "answers": [
+      "Jodur kaliumi.",
+      "Terbutalina.",
+      "Guaifenesina",
+      "N-acetilcisteina."
+    ],
+    "correct": 3,
+    "explanation": "N-acetilcisteina ka grup sulfhidril të lirë që prish lidhjet disulfide të glikoproteinave të mukusit, duke e holluar atë."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-021",
+    "question": "Cili prej antikonvulsantëve ekskretohet i pandryshuar nga veshkat?",
+    "answers": [
+      "Phenobarbitali.",
+      "Gabapentina.",
+      "Potasium bromide.",
+      "Diazepami."
+    ],
+    "correct": 2,
+    "explanation": "Bromuri i kaliumit nuk metabolizohet nga mëlçia; ekskretohet i pandryshuar nga veshkat, prandaj preferohet te qentë me insuficiencë hepatike."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-022",
+    "question": "Një α2-agonist i përdorur në venë shkakton të gjitha efektet farmakologjike të mëposhtme përveç:",
+    "answers": [
+      "Bradikardisë.",
+      "Shtimit të motorrikës gastrointestinale.",
+      "Hipertensionit kalimtar.",
+      "Diurezës."
+    ],
+    "correct": 1,
+    "explanation": "α2-agonistët e ulin motorikën gastrointestinale (ileus, timpani te ruminantët); bradikardia, hipertensioni kalimtar dhe diureza janë efekte të pranishme."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-023",
+    "question": "Biodisponibiliteti i karprofenit mund të shtohet nga:",
+    "answers": [
+      "Shtimi i pH.të urinës",
+      "Përdorimi i tabletave intenstinale.",
+      "Përdorimi i bikarbonatit të sodiumit P/O.",
+      "Mbajtja e një pH të ulët në stomak."
+    ],
+    "correct": 3,
+    "explanation": "Karprofeni është acid i dobët; në pH të ulët gastrik mbetet jo i jonizuar, prandaj kalon më lehtë membranat dhe thithja rritet."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-024",
+    "question": "Cili prej medikamenteve të mëposhtme antiinflamatore vepron nëpërmjet inhibimit enzimatik proteolitik për të rikthyer humbjen e mukopolisaharideve kartilagjene që ndodh në artrite?",
+    "answers": [
+      "Glukosaminoglikan polisulfat.",
+      "Dimetil sulfoksid.",
+      "Karprofen.",
+      "Fenilbutazon."
+    ],
+    "correct": 0,
+    "explanation": "Glukozaminoglikan polisulfati frenon enzimat proteolitike (metaloproteinazat) në kërc dhe nxit sintezën e mukopolisaharideve."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-025",
+    "question": "Një vazodilatator i aplikuar në venë do të ishte më i dobishëm në trajtimin e cilave nga gjendjeve të mëposhtme?",
+    "answers": [
+      "Kardiomiopatisë së zgjeruar kronike.",
+      "Endokarditit.",
+      "Kolapsit kardiovaskular.",
+      "Regurgitacioni mitral në edemën pulmonare akute."
+    ],
+    "correct": 3,
+    "explanation": "Vazodilatatori intravenoz ul menjëherë prengarkesën dhe presionin kapilar pulmonar, prandaj është jetëshpëtues në edemën pulmonare akute nga regurgitacioni mitral."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-026",
+    "question": "Rezistenca bakteriale që krijohet për shkak të aktivizimit të medikamenteve enzimatike është e rëndësishme për të gjithë antibiotikët e mëposhtëm përveç:",
+    "answers": [
+      "Tetraciklinës.",
+      "Ampicilinës.",
+      "Gentamicinës.",
+      "Cephalexinës."
+    ],
+    "correct": 0,
+    "explanation": "Rezistenca ndaj tetraciklinës realizohet kryesisht nga pompat e eflukusit dhe mbrojtja ribozomale, jo nga inaktivizimi enzimatik si te beta-laktamet dhe aminoglikozidet."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-027",
+    "question": "Cili nga pohimet e mëposhtëm në lidhje me receptorët e medikamenteve është i vërtetë?",
+    "answers": [
+      "Receptorët e medikamenteve luajnë një rol të rëndësishëm në biodisponibilitetin e një medikamenti.",
+      "Medikamenti nuk mund të veprojë nëse nuk lirohet së pari nga një receptor.",
+      "Medikamenti mund të veprojë si një antagonist edhe nëse është i lidhur me një receptor droge.",
+      "Medikamenti nuk mund të veprojë nëse nuk lidhen së pari me një receptor."
+    ],
+    "correct": 3,
+    "explanation": "Me përjashtim të barnave me veprim fiziko-kimik, një medikament duhet të lidhet me receptorin e tij specifik për të shkaktuar efekt."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-028",
+    "question": "Mekanizmi me të cilin thithen shumica e medikamenteve pas një injeksioni intramuskular është:",
+    "answers": [
+      "Difuzion i thjeshtë.",
+      "Transport aktiv.",
+      "Pinocitoza.",
+      "Difuzioni i lehtësuar."
+    ],
+    "correct": 0,
+    "explanation": "Pas injeksionit intramuskular medikamenti kalon në kapilarë me difuzion të thjeshtë, sipas gradientit të përqendrimit."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-029",
+    "question": "Organi kryesor për eleminimin e medikamentit është:",
+    "answers": [
+      "Truri.",
+      "Mëlçia.",
+      "Veshka.",
+      "Shpretka."
+    ],
+    "correct": 2,
+    "explanation": "Veshka është organi kryesor i eliminimit të medikamenteve dhe metabolitëve të tyre nëpërmjet filtrimit glomerular dhe sekretimit tubular."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-030",
+    "question": "Cila nga alternativat e mëposhtme është e saktë në lidhje me një agonist të pjesshëm?",
+    "answers": [
+      "Agonisti është një medikament, i cili prodhon përgjigjen e plotë të qelizës/indeve.",
+      "Agonisti është një medikament që shkakton një përgjigje, por përgjigja maksimale është më pak se përgjigja maksimale ndaj një agonisti të plotë.",
+      "Agonisti është një medikament që lidhet me receptorin, duke shtypur aktivitetin e brendshëm bazal të receptorit.",
+      "Agonisti është medikamenti që ka prirje të madhe për receptorin, por nuk ka aktivitet të brendshëm."
+    ],
+    "correct": 1,
+    "explanation": "Agonisti i pjesshëm lidhet me receptorin dhe jep përgjigje, por efekti maksimal i tij mbetet më i ulët se i agonistit të plotë, edhe me zënie të plotë të receptorëve."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-031",
+    "question": "Një qen që trajtohet me fenobarbital për kontrollin e epilepsisë mund të mos i përgjigjet terapisë antifungale me griseofulvin për shkak të fenobarbitalit sepse:",
+    "answers": [
+      "Formon një kompleks të patretshëm me griseo-fulvinën.",
+      "Bllokon marrjen e griseofulvinës nga qelizat pararendëse të keratinës.",
+      "Rrit fluksin renal të gjakut, duke shpejtuar ekskretimin e griseofulvinës.",
+      "Nxit enzimat mikrosomale hepatike, duke rritur metabolizmin e griseofulvinës."
+    ],
+    "correct": 3,
+    "explanation": "Fenobarbitali është induktor i fuqishëm i enzimave mikrosomale hepatike, prandaj përshpejton metabolizmin e griseofulvinës dhe ul nivelet terapeutike të saj."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-032",
+    "question": "Efikasiteti miotik i pilokarpinës mund të zvogëlohet në prani të:",
+    "answers": [
+      "Fenitoinës.",
+      "H1-antihistaminës.",
+      "Glukokortikoidëve.",
+      "Barnave anti-inflamatore jo-steroidale."
+    ],
+    "correct": 1,
+    "explanation": "H1-antihistaminikët kanë veprim antikolinergjik, prandaj kundërshtojnë stimulimin muskarinik të pilokarpinës dhe ulin miozën."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-033",
+    "question": "Ndërveprimi farmakodinamik që rezulton në antagonizëm të medikamentit mund të shkaktohet nga administrimi i njëkohshëm i penicilinës G dhe:",
+    "answers": [
+      "Cefaleksinës.",
+      "Gentamicinës.",
+      "Doksiciklinës.",
+      "Enrofloxacinës."
+    ],
+    "correct": 2,
+    "explanation": "Doksiciklina është bakteriostatike dhe ndalon shumëzimin bakterial; penicilina G vepron vetëm në qeliza që ndahen, prandaj efekti i saj antagonizohet."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-034",
+    "question": "Medikamentet që pengojnë metabolizmin mikrosomal të mëlçisë (metabolizmi i tipit I) nuk përfshijnë:",
+    "answers": [
+      "Fenilbutazon.",
+      "Ketokonazol.",
+      "Kloramfenikol.",
+      "Enrofloxacin."
+    ],
+    "correct": 0,
+    "explanation": "Fenilbutazoni është induktor i enzimave mikrosomale hepatike, ndryshe nga ketokonazoli dhe kloramfenikoli që janë frenues tipikë."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-035",
+    "question": "Cili nga kombinimet e mëposhtme është kombinim i pajtueshëm farmaceutik:",
+    "answers": [
+      "Amfotericina B - Desoksikolati i natriumit.",
+      "Tetraciklina - Riboflavina.",
+      "Ketamine HCl – Tiopental natriumi.",
+      "Penicilinë G - Sulfadimetoksinë."
+    ],
+    "correct": 0,
+    "explanation": "Amfotericina B është e patretshme në ujë dhe formulohet standardisht me desoksikolat natriumi, që formon micela të tretshme - kombinim i pajtueshëm."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-036",
+    "question": "Reagimet negative ndaj penicilinës tek kafshët manifestohen si shenja klinike që variojnë nga gërvishtjet e lëkurës, urtikaria, riniti, bronkokonstruksioni, diarreja deri tek shoku anafilaktik kërcënues për jetën. Cila lloj alergjie ndaj medikamenteve të ndërmjetësuar nga imuniteti jep reagimet negative të përshkruara më sipër?",
+    "answers": [
+      "Lloji I.",
+      "Lloji II.",
+      "Lloji III.",
+      "Lloji IV."
+    ],
+    "correct": 0,
+    "explanation": "Urtikaria, rinia, bronkokonstruksioni dhe shoku anafilaktik janë reaksione të menjëhershme të ndërmjetësuara nga IgE dhe çlirimi i histaminës - hipersensitivitet i tipit I."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-037",
+    "question": "Cili nga opsionet e mëposhtëm të kombinimit të medikamenteve pengon enzimat mikrosomale hepatike dhe mund të zgjasë veprimin e medikamenteve të tjera?",
+    "answers": [
+      "Cimetidine dhe Lindane.",
+      "Kloramfenikol dhe Griseofluvin.",
+      "Ketokonazol dhe Prednizolon.",
+      "Fenilbutazoni dhe Fenobarbitali."
+    ],
+    "correct": 1,
+    "explanation": "Kloramfenikoli dhe griseofulvina frenojnë citokromin P450 hepatik, prandaj ngadalësojnë metabolizmin dhe zgjasin veprimin e barnave të tjera."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-038",
+    "question": "Cili nga medikamentet e mëposhtme mund të përdoret tek macet?",
+    "answers": [
+      "Cisplatina.",
+      "Benzokaina.",
+      "Acetaminofeni.",
+      "Meloksikami."
+    ],
+    "correct": 3,
+    "explanation": "Meloksikami është i licencuar për macet në doza të kontrolluara; acetaminofeni dhe benzokaina shkaktojnë methemoglobinemi te macja, ndërsa cisplatina edemë pulmonare fatale."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-039",
+    "question": "Të gjitha medikamentet e mëposhtme mund të përdoren në doza/intervale të ulëta te qentë, përveç:",
+    "answers": [
+      "Kloramfenikolit.",
+      "Lidokainës.",
+      "Morfinës.",
+      "Gentamicinës."
+    ],
+    "correct": 3,
+    "explanation": "Gentamicina kërkon përqendrim të lartë maksimal me një dozë të vetme ditore; dozat e vogla e të shpeshta ulin efikasitetin dhe rrisin nefrotoksicitetin."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-040",
+    "question": "Cili nga grupet e mëposhtme të medikamenteve shkakton më shumë reaksione negative tek kafshët?",
+    "answers": [
+      "Qetësuesit/analgjezikët.",
+      "Medikamentet kardiovaskulare.",
+      "Medikamentet antiparazitare.",
+      "Medikamentet antimikrobike."
+    ],
+    "correct": 3,
+    "explanation": "Antimikrobikët janë grupi me përdorimin më të gjerë dhe raportohen me numrin më të madh të reaksioneve negative, nga alergjitë deri te dëmtimet organike."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-041",
+    "question": "Për ekzaminimin e kornesë, retinës dhe nervit optik të një qeni, cili medikament është më i përshtatshmi për zgjerimin e pupilës?",
+    "answers": [
+      "Atropina.",
+      "Pilokarpina.",
+      "Tropikamida.",
+      "Acetilkolina"
+    ],
+    "correct": 2,
+    "explanation": "Tropikamida jep midriazë të shpejtë dhe me kohëzgjatje të shkurtër (4-6 orë), ideale për ekzaminimin e fundusit; atropina zgjat ditë të tëra."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-042",
+    "question": "Një qen është paraqitur me shenja klasike të glaukomës duke përfshirë një presion shumë të lartë intraokular prej 65 mm Hg. Për të ulur presionin intraokular administrohet manitol në venë. Cili nga medikamentet e mëposhtme do të zvogëlonte sekretimin e lëngut ujor dhe do të siguronte paramentra normale të presionit.",
+    "answers": [
+      "Atropina.",
+      "Pilokarpina.",
+      "Demekarium.",
+      "Dorzolamida."
+    ],
+    "correct": 3,
+    "explanation": "Dorzolamida frenon anhidrazën karbonike në trupin ciliar, duke ulur prodhimin e humorit ujor dhe presionin intraokular."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-043",
+    "question": "Cila nga këto medikamente do të ishte më efektive në lehtësimin e rrjedhjes së lëngut ujor të syrit?",
+    "answers": [
+      "Latanoprost.",
+      "Flurbiprofen.",
+      "Pilokarpinë.",
+      "Demekarium."
+    ],
+    "correct": 0,
+    "explanation": "Latanoprosti është analog i prostaglandinës F2α që rrit fuqishëm daljen uveosklerale të humorit ujor."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-044",
+    "question": "Me shenja të keratokonjuktivitit dhe me rezultate të testit Schirmer (2 mm në secilin sy, ku 15- 25 mm është normale), çfarë medikamenti do të zgjidhni për të larguar simptomat e keratokonjuktivitit?",
+    "answers": [
+      "Pomadë ciklosporine.",
+      "Pilokarpinë.",
+      "Prednisolon acetat.",
+      "Një zëvendësues i lotit."
+    ],
+    "correct": 0,
+    "explanation": "Testi Schirmer 2 mm tregon keratokonjuktivit sikka; ciklosporina topike stimulon prodhimin e lotëve dhe e trajton shkakun imunitar, jo vetëm simptomën."
+  },
+  {
+    "id": "veterineri-farmakologji-veterinare-045",
+    "question": "Idoksuridine është medikament që përdoret për trajtimin e:",
+    "answers": [
+      "Glaukomës.",
+      "Infeksionit herpesvirus i konjuktivës.",
+      "Një keratiti fungal.",
+      "Një konjuktivi klamidial."
+    ],
+    "correct": 1,
+    "explanation": "Idoksuridina është analog nukleozidik antiviral që përdoret topikalisht për keratokonjuktivitin herpesviral, sidomos te macja."
+  }
+]

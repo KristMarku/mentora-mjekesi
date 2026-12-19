@@ -1,0 +1,1610 @@
+[
+  {
+    "id": "farmaci-legjislacioni-001",
+    "question": "Barnat xhenerike jane:",
+    "answers": [
+      "Barnat qe perdoren me shpesh",
+      "Barnat qe jepen pa recete ne farmaci",
+      "Barna te cilave ju ka skaduar afati i patentes",
+      "Preparate qe perdoren vetem ne industri"
+    ],
+    "correct": 2,
+    "explanation": "Xhenerik është bari me patentë të skaduar."
+  },
+  {
+    "id": "farmaci-legjislacioni-002",
+    "question": "Cili pohim nuk eshte i sakte:Ministri i Shëndetësisë, me propozimin e QKKB-së (sot Agjensia), urdhëron çregjistrimin e një bari nëse:",
+    "answers": [
+      "bari nuk ka cilësinë, sigurinë dhe efikasitetin, të deklaruara në dosjen e regjistrimit;",
+      "bari nuk plotëson më standardet kohore zyrtare për cilësinë, sigurinë dhe efikasitetin;",
+      "shfaq efekte të dëmshme gjatë përdorimit edhe kur është konsumuar në përputhje me udhëzimet e sakta.",
+      "Bari nuk preferohet nga pacientet"
+    ],
+    "correct": 3,
+    "explanation": "Preferenca e pacientëve nuk është shkak çregjistrimi."
+  },
+  {
+    "id": "farmaci-legjislacioni-003",
+    "question": "Cili nga pohimet eshte i sakte:",
+    "answers": [
+      "Praktikat e ruajtjes dhe të shpërndarjes së mirë miratohen nga Ministri i Shëndetësisë dhe janë të detyrueshme për t'u zbatuar nga importuesit, shpërndarësit dhe farmacitë.",
+      "Praktikat e ruajtjes dhe të shpërndarjes së mirë miratohen nga QKKB (sot Agjensia) dhe janë të detyrueshme për t'u zbatuar nga importuesit, shpërndarësit dhe farmacitë.",
+      "Praktikat e ruajtjes dhe të shpërndarjes së mirë miratohen nga DSHP-ja dhe janë të detyrueshme për t'u zbatuar nga importuesit, shpërndarësit dhe farmacitë.",
+      "Praktikat e ruajtjes dhe të shpërndarjes së mirë miratohen nga UFSH-ja dhe janë të detyrueshme për t'u zbatuar nga importuesit, shpërndarësit dhe farmacitë."
+    ],
+    "correct": 0,
+    "explanation": "Praktikat miratohen nga Ministri i Shëndetësisë."
+  },
+  {
+    "id": "farmaci-legjislacioni-004",
+    "question": "Cili nga pohimet nuk eshte i sakte:",
+    "answers": [
+      "Shpërndarësi farmaceutik mund të tregtojë me shumicë barna",
+      "Shpërndarësi farmaceutik mund të tregtojë me shumicë materiale mjekimi, aksesorë, si dhe artikuj higjieno-kozmetikë dhe dietetikë",
+      "Shpërndarësi farmaceutik mund të tregtojë edhe me pakice barnat",
+      "Shpërndarësi farmaceutik mund të tregtojë me shumicë si barnat ashtu edhe materiale mjekimi, aksesorë, si dhe artikuj higjieno-kozmetikë dhe dietetikë."
+    ],
+    "correct": 2,
+    "explanation": "Shpërndarësi tregton vetëm me shumicë."
+  },
+  {
+    "id": "farmaci-legjislacioni-005",
+    "question": "Cili pohim eshte i sakte: Licenca e drejtuesit teknik te shperndaresit farmaceutik jepet nga:",
+    "answers": [
+      "Ministria e Shendetesise",
+      "QKKB (sot Agjensia)",
+      "DSHPja",
+      "QKL"
+    ],
+    "correct": 1,
+    "explanation": "Licenca jepet nga QKKB (sot Agjencia)."
+  },
+  {
+    "id": "farmaci-legjislacioni-006",
+    "question": "Recetat e zakonshme te ekzekutuara në farmaci, ruhen si më poshtë:",
+    "answers": [
+      "2 vjet",
+      "3vjet",
+      "Mbi 3 vjet",
+      "Nuk ka nevoje te ruhen"
+    ],
+    "correct": 0,
+    "explanation": "Recetat e zakonshme ruhen 2 vjet."
+  },
+  {
+    "id": "farmaci-legjislacioni-007",
+    "question": "Recetat për barna narkotike e psikotrope, te ekzekutuara në farmaci ruhen si më poshtë:",
+    "answers": [
+      "2 vjet",
+      "3 vjet",
+      "4 vjet",
+      "Nuk ka nevoje te ruhen"
+    ],
+    "correct": 1,
+    "explanation": "Recetat e narkotikëve ruhen 3 vjet."
+  },
+  {
+    "id": "farmaci-legjislacioni-008",
+    "question": "Recetat e ekzekutuara ruhen në farmaci si më poshtë për barna helme me veprim të fortë",
+    "answers": [
+      "2vjet",
+      "3vjet",
+      "5 vjet",
+      "Nuk ka nevoje te ruhen"
+    ],
+    "correct": 2,
+    "explanation": "Recetat për helme me veprim të fortë ruhen 5 vjet."
+  },
+  {
+    "id": "farmaci-legjislacioni-009",
+    "question": "Cili nga pohimet nuk eshte i sakte:",
+    "answers": [
+      "Nuk lejohet ruajtja dhe përgatitja e barnave për shitje nga mjekët dhe stomatologët.",
+      "Lejohet ruajtja dhe përgatitja e barnave për shitje nga mjekët dhe stomatologët.",
+      "Sasia dhe lloji i lendeve qe mjeku stomatolog perdor dhe ruan ne klinike percaktohet nga lista e miratuar nga Ministri i Shëndetësisë.",
+      "Nuk lejohet ruajtja dhe përgatitja e barnave për shitje nga mjekët dhe stomatologët.Sasia dhe lloji i lendeve qe mjeku stomatolog perdor ne klinike, percaktohet nga lista e miratuar nga Ministri i Shëndetësisë."
+    ],
+    "correct": 1,
+    "explanation": "Shitja e barnave nga mjekët nuk lejohet."
+  },
+  {
+    "id": "farmaci-legjislacioni-010",
+    "question": "Cili nga pohimet nuk eshte i sakte:",
+    "answers": [
+      "Çmimi i barnave në treg është i kontrolluar",
+      "Kontrolli i çmimit të barnave në treg realizohet përmes marzheve të fabrikimit e të tregtimit, që përcaktohen nga Këshilli i Ministrave.",
+      "Çmimet e barnave të listës së rimbursimit përcaktohen me vendim të Këshillit të Ministrave",
+      "Çmimet e barnave percaktohen nga konkurenca e lire ne treg"
+    ],
+    "correct": 3,
+    "explanation": "Çmimet nuk përcaktohen nga tregu i lirë."
+  },
+  {
+    "id": "farmaci-legjislacioni-011",
+    "question": "Cili nga pohimet nuk eshte i sakte:",
+    "answers": [
+      "Lejohet reklama me mjetet e informimit masiv vetëm për barnat OTC,",
+      "Per barnat me recete nuk lejohet reklama me mjetet e informimit masiv",
+      "Lejohet reklama me mjetet e informimit masiv për te gjithe barnat",
+      "Për barnat me recete, bëhet promocion vetëm në literaturë ose në veprimtari shkencore profesionale."
+    ],
+    "correct": 2,
+    "explanation": "Reklama lejohet vetëm për barnat pa recetë."
+  },
+  {
+    "id": "farmaci-legjislacioni-012",
+    "question": "Lidhur me klasifikimin e lendeve narkotike e psikotrope: Cili nga pohimet nuk eshte i sakte:",
+    "answers": [
+      "Tabela I: bime dhe lende me rrezikshmeri te larte qe nuk perdoren ne mjekesi.",
+      "Tabela I: bime dhe lende me rrezikshmeri te larte qe perdoren ne mjekesi",
+      "Tabela II: bime dhe lende me rrezikshmeri te larte qe perdoren ne mjekesi.",
+      "Tabela III: bime dhe lende te rrezikshme qe perdoren ne mjekesi."
+    ],
+    "correct": 1,
+    "explanation": "Tabela I përmban lëndë me rrezikshmëri të lartë që nuk përdoren në mjekësi."
+  },
+  {
+    "id": "farmaci-legjislacioni-013",
+    "question": "Nje vleresim farmakoekonomik quhet i plote kur:",
+    "answers": [
+      "kryhet betem vleresimi i efektivitetit klinik per nje bar te dhene",
+      "kur kryhet vetem vleresimi i plote i kostove per nje bar te dhene",
+      "kur kryhet vleresimi i efektivitetit si dhe analiza e kostove per nje bar te dhene",
+      "kur kryhet vleresimi i efektivitetit si dhe analiza e kostove e behet ballafaqimi i te pakten dy alternativave"
+    ],
+    "correct": 3,
+    "explanation": "Vlerësimi i plotë krahason të paktën dy alternativa."
+  },
+  {
+    "id": "farmaci-legjislacioni-014",
+    "question": "Ne analizen kosto-dobi, cila eshte njesia matese e rezultatit:",
+    "answers": [
+      "vite jete te shpetuara,",
+      "rastet e zgjidhura,",
+      "rastet e parandaluara,",
+      "Vite jete te shpetuara X cilesine e jetes"
+    ],
+    "correct": 3,
+    "explanation": "Kosto-dobia matet në QALY."
+  },
+  {
+    "id": "farmaci-legjislacioni-015",
+    "question": "Cili eshte pohim jo i sakte lidhur me analizen kosto-efektivitet.Njesia matese e efektivitetit eshte:",
+    "answers": [
+      "vite jete te shpetuara,",
+      "rastet e zgjidhura,",
+      "rastet e parandaluara,",
+      "Vite jete te shpetuara X cilesine e jetes"
+    ],
+    "correct": 3,
+    "explanation": "QALY është njësi e dobisë, jo e efektivitetit."
+  },
+  {
+    "id": "farmaci-legjislacioni-016",
+    "question": "Cili eshte pohim jo i sakte lidhur me analizen kosto-efektivitet.Njesia matese e efektivitetit eshte:",
+    "answers": [
+      "vite jete te shpetuara,",
+      "rastet e zgjidhura,",
+      "rastet e parandaluara,",
+      "Perfitimet ekonomike qe shkakton ky trajtim"
+    ],
+    "correct": 3,
+    "explanation": "Përfitimet ekonomike maten te kosto-fitimi."
+  },
+  {
+    "id": "farmaci-legjislacioni-017",
+    "question": "Cili eshte pohimi i sakte lidhur me analizen kosto-fitim.Njesia matese e rezultatit eshte:",
+    "answers": [
+      "Njesi monetare",
+      "Njesi fizike",
+      "rastet e zgjidhura,",
+      "Njesi dobie"
+    ],
+    "correct": 0,
+    "explanation": "Kosto-fitimi matet në njësi monetare."
+  },
+  {
+    "id": "farmaci-legjislacioni-018",
+    "question": "Per analizen kosto-fitim cili eshte pohimi i sakte:",
+    "answers": [
+      "Rezultatet e analizes kane kuptim ne vetvete, pra nuk eshte e domosdoshme ti krahasosh me ato te programeve te tjera",
+      "Perfitimet maten ne terma te e dobise",
+      "Kriteri i vleresimit perfshin llogaritjen Kosto per QALY",
+      "Rezultatet vleresohen duke iu referuar paramatrave klinike te normalizimit si ulja e presionit diastolik ne trajtimin e hipertensionit arterial"
+    ],
+    "correct": 0,
+    "explanation": "Rezultatet monetare kanë kuptim në vetvete."
+  },
+  {
+    "id": "farmaci-legjislacioni-019",
+    "question": "Per analizen kosto-efektivitet cili eshte pohimi i sakte:",
+    "answers": [
+      "Rezultatet e analizes kane kuptim ne vetvete, pra nuk eshte e domosdoshme ti krahasosh me ato te programeve te tjera",
+      "Perfitimet maten ne terma te e dobise",
+      "Kriteri i vleresimit perfshin llogaritjen Kosto per QALY",
+      "Rezultatet vleresohen duke iu referuar paramatrave klinike te normalizimit si ulja e presionit diastolik ne trajtimin e hipertensionit arterial"
+    ],
+    "correct": 3,
+    "explanation": "Efektiviteti matet me parametra klinikë."
+  },
+  {
+    "id": "farmaci-legjislacioni-020",
+    "question": "Për analizën kosto-dobi cili është pohimi i saktë:",
+    "answers": [
+      "Përfitimet e analizës maten me terma monetarë",
+      "Kriteri i vlerësimit është vetëm mbijetesa",
+      "Kriteri i vlerësimit përfshin llogaritjen Kosto për QALY",
+      "Kriteri i vlerësimit është vetëm kosto më e ulët"
+    ],
+    "correct": 2,
+    "explanation": "Kosto-dobia llogarit koston për QALY."
+  },
+  {
+    "id": "farmaci-legjislacioni-021",
+    "question": "Per analizen kosto-minimizim cili eshte pohimi i sakte:",
+    "answers": [
+      "Rezultatet e analizes kane kuptim ne vetvete, pra nuk eshte e domosdoshme ti krahasosh me ato te programeve te tjera",
+      "Perfitimet maten ne terma te monetare",
+      "Kriteri i vleresimit perfshin llogaritjen Kosto per QALY",
+      "Ne kete analize merret si e mireqene barazvlefshmeria e rezultateve klinike misis dy alternativave"
+    ],
+    "correct": 3,
+    "explanation": "Kosto-minimizimi presupozon rezultate klinike të njëjta."
+  },
+  {
+    "id": "farmaci-legjislacioni-022",
+    "question": "Cila nga kostot e meposhtme qe perdoren ne analizat farmakoekonomike jane me te sakta:",
+    "answers": [
+      "Kostot indirekte",
+      "Kostot direkte",
+      "Kosot e padukshme",
+      "Kostot qe vijne si rezultat i fitimit te munguar"
+    ],
+    "correct": 1,
+    "explanation": "Kostot direkte janë më të sakta."
+  },
+  {
+    "id": "farmaci-legjislacioni-023",
+    "question": "Cili nga pohimet e meposhtme eshte i sakte:",
+    "answers": [
+      "Procedura e importit bëhet pranë QKKB (sot Agjensia), në prani të inspektorit farmaceutik",
+      "Procedura e importit bëhet pranë Ministrise se Shendetesise në prani të inspektorit farmaceutik",
+      "Procedura e importit bëhet pranë zyrave doganore të hyrjes, në prani të inspektorit farmaceutik",
+      "Procedura e importit bëhet pranë Drejtorise farmaceutike ne Ministrise e SHendetesise, në prani të inspektorit farmaceutik"
+    ],
+    "correct": 2,
+    "explanation": "Procedura kryhet në zyrat doganore."
+  },
+  {
+    "id": "farmaci-legjislacioni-024",
+    "question": "Cili nga perkufizimet e meposhtme eshte i pasakte. Në Republikën e Shqipërisë ndalohet:",
+    "answers": [
+      "kultivimi i hashashit (Papaver somniferum) për prodhimin e opiumit dhe të kashtës",
+      "kultivimi i bimës së kokës (Erythroxylon coca) për prodhimin e alkaloideve e të lëndëve aromatike",
+      "kultivimi i të gjitha llojeve dhe varieteteve të bimëve të gjinisë cannabis për prodhimin e kanabisit, të rrëshirës dhe vajit",
+      "kultivimi i kërpit (Cannabis sativa L) për qëllime industriale për prodhimin e fibrave dhe të farërave edhe për varietetet që përmbajnë jo më shumë se 0,1 për qind tetrahidrokanabinol"
+    ],
+    "correct": 3,
+    "explanation": "Kërpi industrial me THC të ulët lejohet."
+  },
+  {
+    "id": "farmaci-legjislacioni-025",
+    "question": "Gjeni alternativen e gabuar: Analiza rritese ( Inkrementale ICER) eshte nje tip i analizave farmakoekonomike.",
+    "answers": [
+      "Ndihmon per njehsimin e madhesise kosto /per njesi shtese efikasiteti",
+      "Shtron pyetjen nese vlera e gjetur (kosto per njesi shtese efikasiteti ) eshte e pranueshme nga ana e pacienteve",
+      "Vlera e gjetur (kosto per njesi shtese efikasiteti ) a eshte e pranueshme nga ana e Shoqerive te Sigurimit",
+      "Vlera e gjetur tregon vleren e dobise se perdorimit te barit ne rritjen e cilesise se jetes"
+    ],
+    "correct": 3,
+    "explanation": "ICER nuk mat dobinë."
+  },
+  {
+    "id": "farmaci-legjislacioni-026",
+    "question": "Gjeni alternativen e gabuar: Analiza rritese (Inkrementale ICER) eshte nje tip i analizave farmakoekonomike.",
+    "answers": [
+      "Ndihmon per njehsimin e madhesise kosto /per njesi shtese efikasiteti",
+      "Shtron pyetjen nese vlera e gjetur (kosto per njesi shtese efikasiteti) eshte e pranueshme nga ana e pacienteve",
+      "Vlera e gjetur tregon vleren e perfitimit monetar qe merret nga perdorimi i nje bari ne terapi",
+      "Vlera e gjetur (kosto per njesi shtese efikasiteti) a eshte e pranueshme nga ana e Shoqerive te Sigurimit?"
+    ],
+    "correct": 2,
+    "explanation": "ICER nuk mat përfitimin monetar."
+  },
+  {
+    "id": "farmaci-legjislacioni-027",
+    "question": "Ne rastin e parandalimit te infeksioneve spitalore, pas nderhyrjeve kirurgjikale perdoren terapi me antibiotike. Nqs presupozohet se antibiotiku A parandalon infeksionet spitalore me te njejtin efektivitet si antibiotiku B, cili tip i analizave farmakoeko",
+    "answers": [
+      "Analiza kosto-dobi",
+      "Analiza kosto-efektivitet",
+      "Analiza kosto-minimizim",
+      "Analiza kosto-fitim"
+    ],
+    "correct": 2,
+    "explanation": "Me efektivitet të njëjtë përdoret kosto-minimizimi."
+  },
+  {
+    "id": "farmaci-legjislacioni-028",
+    "question": "Ne rastin e trajtimit te kancerit me kemioterapi sigurohet nje mbijetese, por cilesia e jetes ka renie. Cili tip i analizes farmakoekonomike do te kryhet per te studjuar dy kemioterapiket qe mund te perdoren:",
+    "answers": [
+      "Analiza kosto-dobi",
+      "Analiza kosto-efektivitet",
+      "Analiza kosto-minimizim",
+      "Analiza kosto-fitim"
+    ],
+    "correct": 0,
+    "explanation": "Kur cilësia e jetës bie, përdoret kosto-dobia."
+  },
+  {
+    "id": "farmaci-legjislacioni-029",
+    "question": "Ne rastin e perdorimit te barnave te gjenerates se re ( me efektive por njekohesisht me te shtrenjte), ndaj barnave te nje gjenerate te meparshme, cili tip i analizes farmakoekonomike eshte i keshilluar te kryhet:",
+    "answers": [
+      "Analiza kosto-efektivitet",
+      "Analiza kosto-minimizim",
+      "Analiza kosto-fitim",
+      "Analiza kosto-dobi"
+    ],
+    "correct": 0,
+    "explanation": "Krahasimi efikasitet-kosto bëhet me kosto-efektivitet."
+  },
+  {
+    "id": "farmaci-legjislacioni-030",
+    "question": "Gjeni pohimin e gabuar: Kontrata e lidhur midis subjekteve farmaceutike dhe ISKSH. eshte e ndare ne kapituj ku cilesohen :",
+    "answers": [
+      "Objekti i kontrates, Detyrimet e subjektit",
+      "Detyrimet e ISKSH (sot Fondi)",
+      "Sanksionet",
+      "Lista e barnave OTC"
+    ],
+    "correct": 3,
+    "explanation": "Lista e barnave pa recetë nuk është pjesë e kontratës."
+  },
+  {
+    "id": "farmaci-legjislacioni-031",
+    "question": "Gjeni pohimin e sakte:",
+    "answers": [
+      "\"Formular farmaceutik\" është nje botim përmbledhës i produkteve te gatshme te importuara dhe te regjistruara ne RSH",
+      "\"Formular farmaceutik\" është manuali përmbledhës me autoritet ligjor i përgatesave farmaceutike më të zakonshme, të cilat mund të përgatiten në farmaci dhe të njihen si barna oficiale.",
+      "\"Formular farmaceutik\" është manuali përmbledhës i barnave te regjistruara qe rimbursohen nga ISKSH",
+      "\"Formular farmaceutik\" është manuali përmbledhës i përgatesave farmaceutike të cilat mund të përgatiten në farmaci, botim i Departamentit te Farmacise."
+    ],
+    "correct": 1,
+    "explanation": "Formulari është manuali me autoritet ligjor i përgatesave oficinale."
+  },
+  {
+    "id": "farmaci-legjislacioni-032",
+    "question": "Gjeni pohimin e gabuar:",
+    "answers": [
+      "Ndalohet fabrikimi, tregtimi, i barnave qe dëmtojnë dhe rrezikojnë shëndetin e njeriut.",
+      "Ndalohet përshkrimi dhe përdorimi i barnave që, drejtpërdrejt ose tërthorazi, dëmtojnë dhe rrezikojnë shëndetin e njeriut.",
+      "Ndalohet importimi, eksportimi i barnave që drejtpërdrejt ose tërthorazi, dëmtojnë dhe rrezikojnë shëndetin e njeriut.",
+      "Lejohet tregtimi i barnave që drejtpërdrejt ose tërthorazi, dëmtojnë dhe rrezikojnë shëndetin e njeriut."
+    ],
+    "correct": 3,
+    "explanation": "Tregtimi i barnave të dëmshme është i ndaluar."
+  },
+  {
+    "id": "farmaci-legjislacioni-033",
+    "question": "Gjeni pohimin e gabuar: \"Farmakopeja\" është libri përmbledhës i standardeve dhe i normave, që me fuqi ligjore kushtëzon:",
+    "answers": [
+      "përgatitjen",
+      "kontrollin e cilësisë",
+      "ruajtjen e barnave",
+      "Tregëtimin e barnave"
+    ],
+    "correct": 3,
+    "explanation": "Farmakopeja nuk rregullon tregtimin."
+  },
+  {
+    "id": "farmaci-legjislacioni-034",
+    "question": "Gjeni pohimin e sakte:",
+    "answers": [
+      "\"Seri\" është një sasi e caktuar e lëndës së parë, ose e produktit përfundimtar të prodhuar gjatë një procesi të vetëm ose disa proceseve në seri që siguron homogjenitetin e gjithë sasisë.",
+      "\"Seri\" është një sasi e caktuar e lëndës së parë, ose e produkteve ndermjetese të prodhuar gjatë proceseve të ndryshme te fabrikimit",
+      "\"Seri\" është një sasi e caktuar e lëndës së parë, ose e produktit përfundimtar të prodhuar gjate disa proceseve në seri pavaresisht heterogjenitetit te gjithë sasisë",
+      "\"Seri\" është një sasi e caktuar e lëndës së parë, e marre ne menyre te çfaredoshme ne proçese te ndryshme fabrikimi"
+    ],
+    "correct": 0,
+    "explanation": "Seria siguron homogjenitet të gjithë sasisë."
+  },
+  {
+    "id": "farmaci-legjislacioni-035",
+    "question": "Gjeni pohimin e pasakte: \"Standard\" është dokumenti ku përshkruhen:",
+    "answers": [
+      "normat e treguesve cilësorë",
+      "rregullat e marrjes së mostrës për analizë, metodat e analizave",
+      "rregullat e marketimit, transportit dhe ruajtjes së barnave",
+      "Normat e fitimit te farmacive"
+    ],
+    "correct": 3,
+    "explanation": "Normat e fitimit nuk janë pjesë e standardit."
+  },
+  {
+    "id": "farmaci-legjislacioni-036",
+    "question": "\"Listë rimbursimi\" është lista e barnave:",
+    "answers": [
+      "Që rimbursohen nga Instituti i Sigurimeve të Kujdesit Shëndetësor (Sot Fondi)",
+      "Qe shiten pa recete ne farmaci, sipas nje liste te miratuar nga Ministri i Shendetesise",
+      "Vetem e barnave xhenerike",
+      "E gjithe barnave te regjistruar nga QKKB (sot Agjensia) qe qarkullojne ne RSH"
+    ],
+    "correct": 0,
+    "explanation": "Lista e rimbursimit mbulohet nga Fondi."
+  },
+  {
+    "id": "farmaci-legjislacioni-037",
+    "question": "Gjeni pohimin e pasakte: \"Importues farmaceutik\" është njësia tregtare farmaceutike, që:",
+    "answers": [
+      "Mund te furnizohet direkt nga fabrikuesit e huaj",
+      "Mund te furnizohet nga shpërndarësit farmaceutikë të huaj (të autorizuar nga fabrikuesi)",
+      "Mund te furnizohet direkt nga fabrikuesit shqiptare",
+      "realizon importimin e barnave."
+    ],
+    "correct": 2,
+    "explanation": "Importuesi nuk furnizohet nga prodhuesit vendas."
+  },
+  {
+    "id": "farmaci-legjislacioni-038",
+    "question": "Gjeni pohimin e sakte: \"Eksportues farmaceutik\" është njësia tregtare farmaceutike, që:",
+    "answers": [
+      "furnizohet nga fabrikuesit vendas dhe të huaj që ushtrojnë veprimtarinë brenda territorit të Republikës së Shqipërisë",
+      "realizojnë importimin e barnave",
+      "furnizohet nga fabrikuesit vendas dhe të huaj që ushtrojnë veprimtarinë jashte territorit të Republikës së Shqipërisë",
+      "Furnizohet nga shpërndarësit farmaceutikë të huaj që ushtrojnë veprimtarinë jashte territorit të Republikës së Shqipërisë"
+    ],
+    "correct": 0,
+    "explanation": "Eksportuesi furnizohet nga prodhuesit brenda vendit."
+  },
+  {
+    "id": "farmaci-legjislacioni-039",
+    "question": "Regjistri i barnave me çmimet përkatëse dhe emrin e importuesve të autorizuar nga kompanitë mbajtëse të licencës së tregtimit ose nga kompanitë prodhuese pergatitet nga:",
+    "answers": [
+      "Ministria e shendetesise",
+      "QKKB (sot Agjensia)",
+      "Drejtoria farmaceutike",
+      "Drejtoria e Doganave"
+    ],
+    "correct": 1,
+    "explanation": "Regjistrin e përgatit QKKB (sot Agjencia)."
+  },
+  {
+    "id": "farmaci-legjislacioni-040",
+    "question": "QKKB-ja (sot Agjensia) është e detyruar të depozitojë regjistrin e barnave dhe përditësimet e tij pranë:",
+    "answers": [
+      "Drejtorisë së Përgjithshme të Doganave.",
+      "DSHP",
+      "ISKSH (sot Fondi)",
+      "DRSKSH"
+    ],
+    "correct": 0,
+    "explanation": "Regjistri depozitohet në Drejtorinë e Përgjithshme të Doganave."
+  },
+  {
+    "id": "farmaci-legjislacioni-041",
+    "question": "Gjeni alternativen e gabuar: Ministri i shëndetësisë autorizon importimine barnave të paregjistruara, sipas rregullave të përcaktuara me vendim të Këshillit të Ministrave.",
+    "answers": [
+      "Për përballimin e gjendjeve emergjente",
+      "në raste nevojash të shërbimit shëndetësor",
+      "Alternativa të vetme barnash për mjekim ambulator dhe spitalor",
+      "barna sipas kerkesave te depove farmaceutike"
+    ],
+    "correct": 3,
+    "explanation": "Kërkesat e depove nuk janë bazë autorizimi."
+  },
+  {
+    "id": "farmaci-legjislacioni-042",
+    "question": "Komisioni i Nomenklaturës së Barnave (KNB) (sot Komisioni i Perhershem i Barnave KPB) është organ këshillmor i:",
+    "answers": [
+      "Ministrit të Shëndetësisë.",
+      "Drejtorit te QKKB",
+      "Drejtorit te Drejtorise farmaceutike",
+      "Presidentit te UFSH"
+    ],
+    "correct": 0,
+    "explanation": "KNB është organ këshillimor i Ministrit."
+  },
+  {
+    "id": "farmaci-legjislacioni-043",
+    "question": "Komisioni i Nomenklaturës së Barnave (KNB) (sot Komisioni i Perhershem i Barnave KPB) është organ këshillmor i Ministrit të Shëndetësisë. Përbërja, organizimi dhe mënyra e funksionimit të tij rregullohen me urdhër të:",
+    "answers": [
+      "Drejtorit te Drejtorise farmaceutike",
+      "VKM",
+      "Ministrit të Shëndetësisë.",
+      "Drejtorit te QKKB (sot Agjensia)"
+    ],
+    "correct": 2,
+    "explanation": "Rregullohet me urdhër të Ministrit."
+  },
+  {
+    "id": "farmaci-legjislacioni-044",
+    "question": "Procedurat për prodhimin dhe stampimin e pullës së kontrollit përcaktohen:",
+    "answers": [
+      "Sipas vendimit të Këshillit të Ministrave.",
+      "Sipas rregullores se Ministrise se Shendetesise",
+      "Sipas urdherit te Drejtorit te QKKB",
+      "Sipas udhezimit te drejtorit te Drejtorise farmaceutike"
+    ],
+    "correct": 0,
+    "explanation": "Procedurat përcaktohen me vendim të Këshillit të Ministrave."
+  },
+  {
+    "id": "farmaci-legjislacioni-045",
+    "question": "Gjeni alternativen e sakte:",
+    "answers": [
+      "Ndalohet tregtimi i barnave të dhuruara, i mostrave promocionale dhe spitalore",
+      "Lejohet tregtimi i barnave të dhuruara, i mostrave promocionale dhe spitalore",
+      "Vetem ne raste te vecanta mund te lejohet tregtimi i barnave të dhuruara, i mostrave promocionale dhe spitalore",
+      "Lejohet ne farmaci te vecanta, tregtimi i barnave të dhuruara, i mostrave promocionale dhe spitalore"
+    ],
+    "correct": 0,
+    "explanation": "Tregtimi i mostrave dhe dhurimeve ndalohet."
+  },
+  {
+    "id": "farmaci-legjislacioni-046",
+    "question": "Gjeni alternativen e sakte:",
+    "answers": [
+      "Lejohet kryerja e provave klinike te njerëzit pa i informuar dhe pa marre edhe pëlqimin e tyre me shkrim",
+      "Lejohet kryerja e provave klinike te te burgosurit, pa i informuar dhe pa marre edhe pëlqimin e tyre me shkrim",
+      "Ndalohet kryerja e provave klinike te njerëzit pa i informuar dhe pa marre edhe pëlqimin e tyre me shkrim",
+      "Lejohet kryerja e provave klinike te pacientet e semure rende, pa i informuar dhe pa marre edhe pëlqimin e tyre me shkrim"
+    ],
+    "correct": 2,
+    "explanation": "Provat klinike kërkojnë pëlqim të informuar me shkrim."
+  },
+  {
+    "id": "farmaci-legjislacioni-047",
+    "question": "Gjeni alternativen e sakte: Organizimi i strukturave dhe mënyra e funksionimit të komiteteve të etikës percaktohen me:",
+    "answers": [
+      "Rregullore te miratuar nga Ministri i Shendetesise",
+      "Udhezim nga DSHPja",
+      "Udhezim nga drejtoria farmaceutike",
+      "Vendim të Keshillit të Ministrave"
+    ],
+    "correct": 3,
+    "explanation": "Komitetet e etikës rregullohen me vendim të Këshillit të Ministrave."
+  },
+  {
+    "id": "farmaci-legjislacioni-048",
+    "question": "Gjeni pergjigjen e gabuar:\"Provë klinike\" është një studim sistematik në njerëz:",
+    "answers": [
+      "për zbulime e verifikime terapeutike",
+      "per zbulimin e efekteve anësore të produkteve mjekësore",
+      "dhe për studimin e farmakokinetikës së tyre.",
+      "për zbulimin e efektit pas afatit te skadences per qellime te kompanive prodhuese"
+    ],
+    "correct": 3,
+    "explanation": "Studimi i efektit pas skadencës nuk është provë klinike."
+  },
+  {
+    "id": "farmaci-legjislacioni-049",
+    "question": "Barna në shitje të lirë OTC jane:",
+    "answers": [
+      "Barnat qe perdoren me shpesh",
+      "Barnat qe jepen pa recete ne farmaci",
+      "Barna te cilave ju ka skaduar afati i patentes",
+      "Preparate qe perdoren ne pediatri"
+    ],
+    "correct": 1,
+    "explanation": "OTC jepen pa recetë."
+  },
+  {
+    "id": "farmaci-legjislacioni-050",
+    "question": "Gjeni alternativev e sakte:\"Çmim CIF \" është:",
+    "answers": [
+      "Çmimi i përcaktuar për barin nga fabrikuesi deri në pikën doganore hyrëse në Republikën e Shqipërisë.",
+      "Çmimi me te cilin bari shitet ne farmaci",
+      "Çmimi me te cilin bari shitet nga depoja farmaceutike",
+      "Çmimi i alternatives me te lire ne listen e Rimbursimit"
+    ],
+    "correct": 0,
+    "explanation": "CIF është çmimi deri në pikën doganore."
+  },
+  {
+    "id": "farmaci-legjislacioni-051",
+    "question": "Gjeni alternativen e gabuar: Shpërndarës farmaceutik është njësia tregtare farmaceutike, që furnizohet nga importuesit farmaceutikë dhe prodhimet e fabrikave që ushtrojnë veprimtarinë brenda vendit,",
+    "answers": [
+      "për të realizuar shitjen me shumicë të barnave",
+      "për të realizuar shitjen me pakice të barnave",
+      "për të realizuar shitjen me shumicë edhe të materialeve te mjekimit",
+      "për të realizuar shitjen me shumicë edhe të aksesoreve mjekesore"
+    ],
+    "correct": 1,
+    "explanation": "Shpërndarësi nuk shet me pakicë."
+  },
+  {
+    "id": "farmaci-legjislacioni-052",
+    "question": "\"Listë rimbursimi\" është lista e barnave,",
+    "answers": [
+      "që rimbursohen nga Ministria e Shendetesise",
+      "qe rimbursohet nga ISHP",
+      "që rimbursohen nga QKKB (sot Agjensia)",
+      "që rimbursohen nga ISKSH (sot Fondi)"
+    ],
+    "correct": 3,
+    "explanation": "Rimbursimi bëhet nga Fondi."
+  },
+  {
+    "id": "farmaci-legjislacioni-053",
+    "question": "Gjeni alternativen e gabuar: Fabrikimi (sot Prodhimi) i barnave në Republikën e Shqipërisë bëhet në përputhje me:",
+    "answers": [
+      "dispozitat e ligjit te barnave e te sherbimit farmaceutik",
+      "praktikat e mira të fabrikimit",
+      "legjislacionin shqiptar për mbrojtjen e mjedisit",
+      "Formularin farmaceutik"
+    ],
+    "correct": 3,
+    "explanation": "Formulari nuk rregullon prodhimin industrial."
+  },
+  {
+    "id": "farmaci-legjislacioni-054",
+    "question": "Praktika e mirë e fabrikimit (GMP) miratohet nga Ministri i Shëndetësisë dhe është e detyrueshme të zbatohet:",
+    "answers": [
+      "nga të gjithë importuesit e barnave",
+      "nga të gjithë fabrikuesit e barnave",
+      "nga të gjithë eksportuesit e barnave",
+      "Farmacite e rrjetit te hapur"
+    ],
+    "correct": 1,
+    "explanation": "GMP zbatohet nga prodhuesit."
+  },
+  {
+    "id": "farmaci-legjislacioni-055",
+    "question": "Fabrikimi (sot Prodhimi) i barnave për eksport:",
+    "answers": [
+      "U nënshtrohet të gjitha rregullave, ashtu si dhe barnat e fabrikuara (sot Prodhuara) me destinacion tregun shqiptar.",
+      "Nuk eshte e nevojshme tu nënshtrohet rregullave, si u nenshtrohen barnat e fabrikuara (sot Prodhuara) me destinacion tregun shqiptar.",
+      "U nënshtrohet rregullave, me te forta ne krahasim me barnat e fabrikuara (sot Prodhuara) me destinacion tregun shqiptar.",
+      "U nënshtrohet rregullave, me te buta ne krahasim me barnat e fabrikuara (sot Prodhuara) me destinacion tregun shqiptar."
+    ],
+    "correct": 0,
+    "explanation": "Prodhimi për eksport ndjek të njëjtat rregulla."
+  },
+  {
+    "id": "farmaci-legjislacioni-056",
+    "question": "Barnat mund të fabrikohen (sot Prodhohen) në vend vetëm pas marrjes së autorizimit përkatës nga Ministri i Shëndetësisë, sipas propozimit të Komisionit të Verifikimit të Kushteve të Fabrikimit (sot Prodhimit) të Barnave.",
+    "answers": [
+      "Nga persona fizike te licencuar",
+      "Nga personat juridikë, të licencuar",
+      "Nga persona juridike te palicencuar",
+      "Nga persona fizike te palicencuar"
+    ],
+    "correct": 1,
+    "explanation": "Autorizimi u jepet personave juridikë të licencuar."
+  },
+  {
+    "id": "farmaci-legjislacioni-057",
+    "question": "Për barnat e përgatitura në farmaci, sipas formularit farmaceutik dhe recetës së mjekut:",
+    "answers": [
+      "Nuk kërkohet autorizim i veçantë",
+      "Kerkohet autorizim nga drejtori i drejtorise farmaceutike",
+      "Kerkohet autorizim nga drejtori i QKKBse (Sot Agjensise)",
+      "Kerkohet autorizim nga president i UFSH"
+    ],
+    "correct": 0,
+    "explanation": "Përgatesat sipas formularit nuk kërkojnë autorizim të veçantë."
+  },
+  {
+    "id": "farmaci-legjislacioni-058",
+    "question": "Qendra Kombëtare e Kontrollit të Barnave (QKKB) (sot Agjensia Kombetare e Barnave dhe Paisjeve Mjekesore)është:",
+    "answers": [
+      "Institucion i specializuar për analizën, regjistrimin, kontrollin e barnave dhe inspektimin e veprimtarive në fushën farmaceutike",
+      "Ent publik I interesuar per rregjistrimin dhe kontrollin e barnave",
+      "Shoqate profesionale qe merret me kontrollin e barnave",
+      "Organizate qe merret me kontrollin e veprimtarive farmaceutike"
+    ],
+    "correct": 0,
+    "explanation": "Agjencia është institucion i specializuar për analizë, regjistrim, kontroll dhe inspektim."
+  },
+  {
+    "id": "farmaci-legjislacioni-059",
+    "question": "Qendra Kombëtare e Kontrollit të Barnave (QKKB) (sot Agjensia Kombetare e Barnave dhe Paisjeve Mjekesore) është institucion i specializuar për analizën, regjistrimin, kontrollin e barnave dhe inspektimin e veprimtarive në fushën farmaceutike. Organizimi, struktura dhe mënyra e funksionimit të saj rregullohen:",
+    "answers": [
+      "Me urdher te Ministrit te Shendetesise",
+      "Me vendim të Këshillit të Ministrave",
+      "Me vendim te Parlamentit",
+      "Me rregullore te brendshme te institucionit"
+    ],
+    "correct": 1,
+    "explanation": "Rregullohet me vendim të Këshillit të Ministrave."
+  },
+  {
+    "id": "farmaci-legjislacioni-060",
+    "question": "Komisioni i Nomenklaturës së Barnave (KNB) (sot Komisioni i Perhershem i Barnave KPB) është organ këshillimor i:",
+    "answers": [
+      "Drejtorit te QKKB",
+      "Ministrit të Shëndetësisë",
+      "Drejtorit te ISKSH",
+      "Drejtorit te DSHP-se"
+    ],
+    "correct": 1,
+    "explanation": "KNB këshillon Ministrin e Shëndetësisë."
+  },
+  {
+    "id": "farmaci-legjislacioni-061",
+    "question": "Komisioni i Nomenklaturës së Barnave (KNB) (sot Komisioni i Perhershem i Barnave KPB) është organ këshillimor i Ministrit të Shëndetësisë. Përbërja, organizimi dhe mënyra e funksionimit të tij rregullohen:",
+    "answers": [
+      "me urdhër te Drejtorit te Drejtorise Farmaceutike",
+      "me urdhër te Drejtorit te DSHP-se",
+      "me urdhër te Drejtorit te QKKB (sot Agjensia)",
+      "me urdhër të Ministrit të Shëndetësisë."
+    ],
+    "correct": 3,
+    "explanation": "Rregullohet me urdhër të Ministrit."
+  },
+  {
+    "id": "farmaci-legjislacioni-062",
+    "question": "Për përballimin e gjendjeve emergjente (katastrofa natyrore, epidemi) ose në raste nevojash të shërbimit shëndetësor (alternativa të vetme barnash për mjekim ambulator dhe spitalor), autorizohet importimi i barnave të paregjistruara, sipas rregullave të:",
+    "answers": [
+      "Drejtori i Drejtorise Farmaceutike",
+      "Drejtorit te DSHP-se",
+      "Ministri i Shëndetësisë",
+      "Drejtorit i QSUT"
+    ],
+    "correct": 2,
+    "explanation": "Autorizimin e jep Ministri i Shëndetësisë."
+  },
+  {
+    "id": "farmaci-legjislacioni-063",
+    "question": "Gjeni pohimin e sakte: \"Eksportues farmaceutik\" është njësia tregtare farmaceutike, që:",
+    "answers": [
+      "furnizohet nga fabrikuesit vendas dhe të huaj që ushtrojnë veprimtarinë brenda territorit të Republikës së Shqipërisë",
+      "realizojnë importimin e barnave",
+      "furnizohet nga fabrikuesit vendas dhe të huaj që ushtrojnë veprimtarinë jashte territorit të Republikës së Shqipërisë",
+      "furnizohet nga shpërndarësit farmaceutikë të huaj që ushtrojnë veprimtarinë jashte territorit të Republikës së Shqipërisë"
+    ],
+    "correct": 0,
+    "explanation": "Eksportuesi furnizohet nga prodhuesit brenda vendit."
+  },
+  {
+    "id": "farmaci-legjislacioni-064",
+    "question": "Gjeni pohimin e pasakte: \"Importues farmaceutik\" është njësia tregtare farmaceutike, që:",
+    "answers": [
+      "Mund te furnizohet direkt nga fabrikuesit e huaj",
+      "Mund te furnizohet nga shpërndarësit farmaceutikë të huaj (të autorizuar nga fabrikuesi)",
+      "Mund te furnizohet direkt nga fabrikuesit shqiptare",
+      "realizon importimin e barnave."
+    ],
+    "correct": 2,
+    "explanation": "Importuesi nuk furnizohet nga prodhuesit vendas."
+  },
+  {
+    "id": "farmaci-legjislacioni-065",
+    "question": "Gjeni alternativen e gabuar. Fabrikuesit (sot Prodhuesit)vendas tregtojnë prodhimet e tyre vetëm:",
+    "answers": [
+      "Në shpërndarësit farmaceutikë",
+      "I eksportojnë ato në vende të tjera",
+      "Furnizojne direkt farmacite",
+      "Furnizojne depot farmaceutike te nivelit te dyte"
+    ],
+    "correct": 2,
+    "explanation": "Prodhuesit nuk furnizojnë drejtpërdrejt farmacitë."
+  },
+  {
+    "id": "farmaci-legjislacioni-066",
+    "question": "Shitja me pakicë e barnave kryhet nga:",
+    "answers": [
+      "farmacitë dhe agjencitë farmaceutike",
+      "shperndaresit me shumice",
+      "fabrikuesit",
+      "importuesit"
+    ],
+    "correct": 0,
+    "explanation": "Shitja me pakicë bëhet nga farmacitë dhe agjencitë."
+  },
+  {
+    "id": "farmaci-legjislacioni-067",
+    "question": "Gjeni alternativen e sakte:",
+    "answers": [
+      "Agjencia farmaceutike tregton barna me pakicë, në bazë të listës së miratuar nga DSHP rajonale",
+      "Agjencia farmaceutike tregton barna me pakicë, në bazë të listës së miratuar nga Ministri i Shëndetësisë",
+      "Agjencia farmaceutike tregton barna me shumice",
+      "Agjencia farmaceutike tregton barna, sipas kerkesave te mjekeve"
+    ],
+    "correct": 1,
+    "explanation": "Lista miratohet nga Ministri i Shëndetësisë."
+  },
+  {
+    "id": "farmaci-legjislacioni-068",
+    "question": "Gjeni alternativen e sakte. Në farmaci ose agjenci farmaceutike:",
+    "answers": [
+      "Ndalohet shitja pa receten e mjekut e te gjitha tipeve te barnave",
+      "Ndalohet shitja pa receten e mjekut e barnave OTC",
+      "Lejohet shitja pa receten e mjekut barnave narkotike e psikotrope",
+      "Lejohet shitja pa receten e mjekut e barnave OTC, sipas një liste të miratuar nga Ministri i Shëndetësisë"
+    ],
+    "correct": 3,
+    "explanation": "OTC shiten pa recetë sipas listës së miratuar."
+  },
+  {
+    "id": "farmaci-legjislacioni-069",
+    "question": "Gjeni alternativen e pasakte: Farmacitë dhe agjencitë farmaceutike janë të detyruara të mbajnë literaturë të përditësuar:",
+    "answers": [
+      "Legjislacionin farmaceutik, regjistrin e barnave",
+      "listën e barnave që rimbursohen",
+      "Botimet e fundit per barnat e aprovuar nga FDA per marketim ne SHBA",
+      "formularin farmaceutik, formularë të barnave dhe formularë terapeutikë"
+    ],
+    "correct": 2,
+    "explanation": "Botimet e FDA-së nuk janë detyrim."
+  },
+  {
+    "id": "farmaci-legjislacioni-070",
+    "question": "Importi i barnave të paregjistruara bëhet me:",
+    "answers": [
+      "autorizim të veçantë të drejtorit te drejtorise farmaceutike për çdo seri",
+      "autorizim të veçantë Drejtorit te QKKB (sot Agjensia) per cdo seri",
+      "autorizim të veçantë të ministrit të Shëndetësisë për çdo seri",
+      "autorizim të veçantë të Drejtorit te QSUT për çdo seri"
+    ],
+    "correct": 2,
+    "explanation": "Autorizimin e jep ministri për çdo seri."
+  },
+  {
+    "id": "farmaci-legjislacioni-071",
+    "question": "Importi i barnave të dhuruara bëhet me autorizim të veçantë të:",
+    "answers": [
+      "Drejtorit të Drejtorisë Farmaceutike në Ministrinë e Shëndetësisë për çdo seri",
+      "Drejtorit te QKKB (sot Agjensia) per cdo seri",
+      "Ministrit të Shëndetësisë për çdo seri",
+      "Drejtorit te QSUT për çdo seri"
+    ],
+    "correct": 2,
+    "explanation": "Autorizimin e jep ministri për çdo seri."
+  },
+  {
+    "id": "farmaci-legjislacioni-072",
+    "question": "Cili eshte pohimi i pasakte: Mbajtësit e autorizimit për tregtim janë përgjegjës për:",
+    "answers": [
+      "Mbajtjen e të dhënave të detajuara për të gjitha efektet e padëshiruar te barit",
+      "Mbajtjen e të dhënave të detajuara për të gjitha efektet të dyshuara te barit, në Republikën e Shqipërisë",
+      "Mbajtjen e të dhënave të detajuara për të gjitha efektet e padëshiruar te barit dhe në vendet e tjera ku tregtohet bari.",
+      "Nuk ka pergjegjesi për mbajtjen e të dhënave të detajuara për të gjitha efektet e padëshiruar te barit"
+    ],
+    "correct": 3,
+    "explanation": "Mbajtësi i autorizimit ka përgjegjësi për të dhënat."
+  },
+  {
+    "id": "farmaci-legjislacioni-073",
+    "question": "Cili eshte pohimi i pasakte: Mbajtësit e autorizimit për tregtim janë përgjegjës për:",
+    "answers": [
+      "Raportimin e menjëhershëm të të gjitha dyshimeve për efektet e padëshiruara të raportuara tek ai nga profesionistët e shëndetit",
+      "Raportimin e menjëhershëm të të gjitha dyshimeve për efektet të dëmshme, serioze, të raportuara tek ai nga profesionistët e shëndetit",
+      "Raportimin e të dhënave të detajuara për të gjitha efektet e padëshiruar te barit të ndodhura në vende të tjera ku qarkullon bari",
+      "Nuk ka pergjegjesi per raportimin e të dhënave të detajuara për të gjitha efektet e padëshiruar te barit të ndodhura në vende të tjera ku qarkullon bari"
+    ],
+    "correct": 3,
+    "explanation": "Mbajtësi ka detyrim raportimi edhe për vendet e tjera."
+  },
+  {
+    "id": "farmaci-legjislacioni-074",
+    "question": "Cili eshte pohimi i pasakte: Mbajtësit e autorizimit për tregtim janë përgjegjës për:",
+    "answers": [
+      "Emërimin e një personi përgjegjës për farmakovigjilencën, i cili deklarohet zyrtarisht që në çastin e aplikimit për regjistrim të barit",
+      "Emërimin e një personi përgjegjës për farmakovigjilencën, i cili nuk ka nevoje te deklarohet zyrtarisht",
+      "Raportimin e të dhënave të detajuara për të gjitha efektet e padëshiruar te barit të ndodhura në vende të tjera ku qarkullon bari",
+      "Mbajtjen e të dhënave të detajuara për të gjitha efektet të dyshuara te barit në Republikën e Shqipërisë"
+    ],
+    "correct": 1,
+    "explanation": "Personi përgjegjës deklarohet zyrtarisht."
+  },
+  {
+    "id": "farmaci-legjislacioni-075",
+    "question": "Cili eshte pohimi i pasakte: Mbajtësit e autorizimit për tregtim:",
+    "answers": [
+      "janë përgjegjës për emërimin e një personi te caktuar për farmakovigjilencën, i cili deklarohet zyrtarisht që në çastin e aplikimit për regjistrim të barit",
+      "janë përgjegjës për raportimin e të dhënave të detajuara për të gjitha efektet e padëshiruar te barit të ndodhura në vende të tjera ku qarkullon bari",
+      "janë përgjegjës për dorëzimin e raporteve periodike për sigurinë e barit pranë Qendres se Farmakovigjilences",
+      "nuk janë përgjegjës për dorëzimin e raporteve periodike për sigurinë e barit pranë Qendres se Farmakovigjilences"
+    ],
+    "correct": 3,
+    "explanation": "Raportet periodike janë detyrim."
+  },
+  {
+    "id": "farmaci-legjislacioni-076",
+    "question": "Cila eshte alternative e sakte lidhur me qellimin e ligjit Nr.7975, Per barnat narkotike dhe lendet psikotrope:",
+    "answers": [
+      "Të orientoje farmacistet",
+      "Te udhezoje farmacistet",
+      "Te keshilloje farmacistet",
+      "Të përcaktojë rregullat e prodhimit, fabrikimit, importimit, eksportimit, tregtimit, përdorimit, kontrollit dhe ruajtjes së barnave narkotike dhe lëndëve psikotrope."
+    ],
+    "correct": 3,
+    "explanation": "Ligji përcakton rregullat e qarkullimit të narkotikëve."
+  },
+  {
+    "id": "farmaci-legjislacioni-077",
+    "question": "Cila eshte alternativa e gabuar: Barnat narkotike dhe lëndët psikotrope me prejardhje natyrore ose sintetike janë një grup i vecantë lëndësh:",
+    "answers": [
+      "përdorimi abuziv i të cilave dëmton shëndetin",
+      "përdorimi abuziv rrit efektet terapeutike të tyre",
+      "përdorimi abuziv krijon varësi të përdoruesit nga këto lëndë",
+      "përdorimi abuziv rrezikon jeten e përdoruesi"
+    ],
+    "correct": 1,
+    "explanation": "Abuzimi nuk rrit efektet terapeutike."
+  },
+  {
+    "id": "farmaci-legjislacioni-078",
+    "question": "Të gjitha bimët dhe lëndët e klasifikuara si barna narkotike ose si lëndë psikotrope nga konventat ndërkombëtare ose akte të tjera në zbatim të këtyre konventave; përgatesat e tyre, si dhe gjithë bimët dhe lëndët e tjera të rrezikshme për shëndetin publik",
+    "answers": [
+      "2 tabela",
+      "3 tabela",
+      "4 tabela",
+      "5 tabela"
+    ],
+    "correct": 2,
+    "explanation": "Klasifikimi bëhet në katër tabela."
+  },
+  {
+    "id": "farmaci-legjislacioni-079",
+    "question": "Gjeni alternativen e gabuar: Përzierjet e ngurta ose tretësirat që përmbajnë një ose më shumë lëndë që kontrollohen nga ligji Per barnat narkotike dhe lendet psikotrope, si dhe lëndët psikotrope të dozuara, i nënshtrohen:",
+    "answers": [
+      "të njëjtit kontroll si dhe lëndët përbërëse të tyre",
+      "Përgatesat që përmbajnë dy lëndë, të cilat u nënshtrohen regjimeve të ndryshme kontrolli, do të trajtohen sipas regjimit të lëndës më të kontrolluar",
+      "Përgatesat që përmbajnë dy ose më shumë lëndë, të cilat u nënshtrohen regjimeve të ndryshme kontrolli, do të trajtohen sipas regjimit të lëndës më pak të kontrolluar",
+      "Përgatesat që përmbajnë tri ose me shume lëndë, të cilat u nënshtrohen regjimeve të ndryshme kontrolli, do të trajtohen sipas regjimit të lëndës më të kontrolluar"
+    ],
+    "correct": 2,
+    "explanation": "Zbatohet regjimi i lëndës më të kontrolluar."
+  },
+  {
+    "id": "farmaci-legjislacioni-080",
+    "question": "Gjeni alternativen e pasakte. Tabelat e lendeve narkotike e psikotrope janë përpiluar sipas:",
+    "answers": [
+      "Konventës Unike për Barnat Narkotikë të vitit 1961",
+      "Konventës për Lëndët Psikotrope të vitit 1971",
+      "Akteve te tjera ne zbatim te ketyre Konventave",
+      "Listes se barnave te miratuar nga QKKB (sot Agjensia)"
+    ],
+    "correct": 3,
+    "explanation": "Tabelat bazohen në konventat ndërkombëtare, jo në lista të Agjencisë."
+  },
+  {
+    "id": "farmaci-legjislacioni-081",
+    "question": "Gjeni alternative e sakte: Në Republikën e Shqipërisë kultivimi i kërpit (Cannabis sativa L), lejohet për qëllime industriale për prodhimin e fibrave dhe të farërave vetëm për varietetet që përmbajnë:",
+    "answers": [
+      "jo më shumë se 0,1 për qind tetrahidrokanabinol",
+      "jo më shumë se 0,5 për qind tetrahidrokanabinol",
+      "jo më shumë se 0,7 për qind tetrahidrokanabinol",
+      "jo më shumë se 1 për qind tetrahidrokanabinol"
+    ],
+    "correct": 0,
+    "explanation": "Lejohet deri 0.1% tetrahidrokanabinol."
+  },
+  {
+    "id": "farmaci-legjislacioni-082",
+    "question": "Gjeni alternativen e pasakte: Në Republikën e Shqipërisë:",
+    "answers": [
+      "ndalohen kultivimi i hashashit (Papaver somniferum) për prodhimin e opiumit",
+      "ndalohen kultivimi i bimës së kokës (Erythroxylon coca) për prodhimin e alkaloideve e të lëndëve aromatike",
+      "lejohet kultivimi i bimës së kokës (Erythroxylon coca) për prodhimin e alkaloideve e të lëndëve aromatike",
+      "ndalohen kultivimi i bimëve të gjinisë cannabis qe permbajne më shumë se 0,1 për qind tetrahidrokanabinol për prodhimin e kanabisit, të rrëshirës dhe vajit"
+    ],
+    "correct": 2,
+    "explanation": "Kultivimi i kokës është i ndaluar."
+  },
+  {
+    "id": "farmaci-legjislacioni-083",
+    "question": "Gjeni alternativen e pasakte: Në Republikën e Shqipërisë:",
+    "answers": [
+      "Ndalohet prodhimi, fabrikimi, tregtimi dhe shpërndarja me shumicë dhe pakicë, transportimi i lëndëve dhe përgatesave të përfshira në tabelën I",
+      "Ndalohet prodhimi mbajtja, furnizimi, dhënia me para ose falas, blerja e lëndëve dhe përgatesave të përfshira në tabelën I",
+      "Ndalohet prodhimi përdorimi, importimi, eksportimi i lëndëve dhe përgatesave të përfshira në tabelën I",
+      "Lejohet kalimi tranzit i bimëve, lëndëve dhe përgatesave të përfshira në tabelën I në territorin e Republikës së Shqipërisë"
+    ],
+    "correct": 3,
+    "explanation": "Tranziti i lëndëve të tabelës I është i ndaluar."
+  },
+  {
+    "id": "farmaci-legjislacioni-084",
+    "question": "Gjeni alternativen e sakte: Në Republikën e Shqipërisë:",
+    "answers": [
+      "Ndalohet prodhimi, fabrikimi, tregtimi dhe shpërndarja me shumicë dhe pakicë, transportimi i lëndëve dhe përgatesave të përfshira në tabelën I",
+      "Ndalohet prodhimi, fabrikimi, tregtimi dhe shpërndarja me shumicë dhe pakicë, transportimi i lëndëve dhe përgatesave të përfshira në tabelën II",
+      "Ndalohet prodhimi, fabrikimi, tregtimi dhe shpërndarja me shumicë dhe pakicë, transportimi i lëndëve dhe përgatesave të përfshira në tabelën III",
+      "Lejohet prodhimi, fabrikimi, tregtimi dhe shpërndarja me shumicë dhe pakicë, transportimi i lëndëve dhe përgatesave të përfshira në tabelën I"
+    ],
+    "correct": 0,
+    "explanation": "Lëndët e tabelës I janë të ndaluara."
+  },
+  {
+    "id": "farmaci-legjislacioni-085",
+    "question": "Gjeni alternativen e pasakte: Në Republikën e Shqipërisë:",
+    "answers": [
+      "Ndalohet prodhimi, fabrikimi, tregtimi dhe shpërndarja me shumicë dhe pakicë, transportimi i lëndëve dhe përgatesave të përfshira në tabelën I",
+      "Lejohet prodhimi, fabrikimi, tregtimi dhe shpërndarja me shumicë dhe pakicë, transportimi i lëndëve dhe përgatesave të përfshira në tabelën I",
+      "Lejohet prodhimi, fabrikimi, tregtimi dhe shpërndarja me shumicë dhe pakicë, transportimi i lëndëve dhe përgatesave të përfshira në tabelën II",
+      "Lejohet prodhimi, fabrikimi, tregtimi dhe shpërndarja me shumicë dhe pakicë, transportimi i lëndëve dhe përgatesave të përfshira në tabelën III"
+    ],
+    "correct": 1,
+    "explanation": "Lëndët e tabelës I nuk lejohen."
+  },
+  {
+    "id": "farmaci-legjislacioni-086",
+    "question": "Gjeni alternativen e gabuar: Ligjit Per barnat dhe Sherbimin farmaceutik i nënshtrohen pervec barnave te tjera edhe:",
+    "answers": [
+      "Lëndët e përfshira në tabelat II dhe përgatesat e tyre",
+      "Lëndët e përfshira në tabelat III dhe përgatesat e tyre",
+      "Lëndët e përfshira në tabelat I dhe përgatesat e tyre",
+      "Lendet psikotrope qe perdoren ne mjekesi"
+    ],
+    "correct": 2,
+    "explanation": "Lëndët e tabelës I nuk i nënshtrohen ligjit të barnave, sepse janë të ndaluara."
+  },
+  {
+    "id": "farmaci-legjislacioni-087",
+    "question": "Gjeni alternativen e sakte: Ligjit Per barnat dhe Sherbimin farmaceutik i nënshtrohen pervec barnave te tjera edhe:",
+    "answers": [
+      "Lëndët e përfshira në tabelen II dhe përgatesat e tyre",
+      "Lëndët e përfshira në tabelen I",
+      "përgatesat e lëndëve te përfshira në tabelen I",
+      "Aparaturat dhe dispozitivet mjekesore"
+    ],
+    "correct": 0,
+    "explanation": "Lëndët e tabelës II përdoren në mjekësi dhe rregullohen nga ky ligj."
+  },
+  {
+    "id": "farmaci-legjislacioni-088",
+    "question": "Leja për të përdorur objektet dhe ndërtesat që disponon një person juridik privat i autorizuar ose një ndërmarrje shtetërore te përcaktuar për prodhimin, fabrikimin, shitjen me shumicë, tregtinë ndërkombëtare dhe përdorimin e bimëve, lëndëve dhe përgatesave të tabelës II dhe III jepet nga:",
+    "answers": [
+      "Ministri i Shëndetësisë",
+      "Ministri i Financave",
+      "Ministri i Brendshëm",
+      "Drejtori i DPSH-së"
+    ],
+    "correct": 0,
+    "explanation": "Lejen e jep Ministri i Shëndetësisë."
+  },
+  {
+    "id": "farmaci-legjislacioni-089",
+    "question": "Leja për të përdorur të gjithën ose një pjesë të objekteve dhe ndërtesave për prodhimin, fabrikimin, shitjen me shumicë, tregtinë ndërkombëtare te lëndëve dhe përgatesave të tabelave II dhe III i jepet:",
+    "answers": [
+      "Një person juridik privat i autorizuar",
+      "Nje mjeku te interesuar",
+      "Nje personi fizik",
+      "Nje organizate OJF"
+    ],
+    "correct": 0,
+    "explanation": "Leja i jepet personit juridik privat të autorizuar."
+  },
+  {
+    "id": "farmaci-legjislacioni-090",
+    "question": "Leja për të përdorur të gjithën ose një pjesë të objekteve dhe ndërtesave për prodhimin, fabrikimin, shitjen me shumicë, tregtinë ndërkombëtare te lëndëve dhe përgatesave të tabelave II dhe III i jepet:",
+    "answers": [
+      "Nje mjeku te interesuar",
+      "Një ndërmarrje shtetërore e përcaktuar",
+      "Nje personi fizik",
+      "Nje organizate OJF"
+    ],
+    "correct": 1,
+    "explanation": "Leja i jepet edhe ndërmarrjes shtetërore të përcaktuar."
+  },
+  {
+    "id": "farmaci-legjislacioni-091",
+    "question": "Gjeni alternativen e gabuar: Leja për të përdorur të gjithën ose një pjesë të objekteve dhe ndërtesave për prodhimin, fabrikimin, shitjen me shumicë, tregtinë ndërkombëtare te lëndëve dhe përgatesave të tabelave II dhe III:",
+    "answers": [
+      "cilëson çdo objekt përdorimi i të ciles autorizohet.",
+      "precizon masat e sigurimit që do të zbatohen",
+      "cileson personin fizik a juridik që përgjigjet për zbatimin e masave te sigurimit",
+      "nuk cileson afatin e vlefshmërisë së saj."
+    ],
+    "correct": 3,
+    "explanation": "Leja duhet të përcaktojë afatin e vlefshmërisë."
+  },
+  {
+    "id": "farmaci-legjislacioni-092",
+    "question": "Sasitë maksimale të lëndëve dhe përgatesave të ndryshme te tabelave II dhe III, që çdo person juridik privat dhe shtetëror mund të mbajë, caktohet çdo vit nga:",
+    "answers": [
+      "Ministri i Brendshëm",
+      "Drejtori i QKKB (sot Agjensia)",
+      "Ministri i Shëndetësisë",
+      "Drejtori i ISKSH (sot Fondi)"
+    ],
+    "correct": 2,
+    "explanation": "Sasitë caktohen nga Ministri i Shëndetësisë."
+  },
+  {
+    "id": "farmaci-legjislacioni-093",
+    "question": "Kushtet dhe kriteret e përshkrimit dhe shitjes së barnave të tabelave II dhe III në spitale dhe qendra shëndetësore përcaktohen me:",
+    "answers": [
+      "Urdhër të ministrit te Shëndetësisë",
+      "Urdhër të ministrit te Ministrit te Brendshëm",
+      "VKM",
+      "Urdhër te drejtorit te Spitalit"
+    ],
+    "correct": 0,
+    "explanation": "Përcaktohen me urdhër të ministrit."
+  },
+  {
+    "id": "farmaci-legjislacioni-094",
+    "question": "Gjeni pohimin e gabuar: Barnat e tabelës II do të jepen:",
+    "answers": [
+      "Në receta të posaçme për këtë qëllim,",
+      "Modeli i recetave miratohet nga ministri i Shëndetësisë",
+      "Në recetë shënohet edhe me fjalë doza dhe numri,",
+      "Keto barna jane barna qe mund te merren pa recete"
+    ],
+    "correct": 3,
+    "explanation": "Këto barna jepen vetëm me recetë të posaçme."
+  },
+  {
+    "id": "farmaci-legjislacioni-095",
+    "question": "Barnat e tabelës II do të pershkruhen",
+    "answers": [
+      "Në receta modeli i të cilave miratohet nga ministri i Shëndetësisë",
+      "Në receta te zakonshme",
+      "Keto barna jane barna qe mund te merren pa recete",
+      "Keto substanca ndalohet te qarkullojne ne RSH"
+    ],
+    "correct": 0,
+    "explanation": "Modeli miratohet nga ministri."
+  },
+  {
+    "id": "farmaci-legjislacioni-096",
+    "question": "Ndalohet përshkrimi i nje recete që përshkruan barna të tabelës II për një periudhë më të gjatë se:",
+    "answers": [
+      "4 dite",
+      "5 dite",
+      "6 dite",
+      "7 dite"
+    ],
+    "correct": 3,
+    "explanation": "Nuk lejohet përshkrim për më shumë se 7 ditë."
+  },
+  {
+    "id": "farmaci-legjislacioni-097",
+    "question": "Analiza rritese (Inkrementale ICER) eshte nje tip i analizave farmakoekonomike. Ky tip analize studjon raportet:",
+    "answers": [
+      "Kosto/QALY",
+      "Kosto/fitim",
+      "kosto /per njesi shtese efikasiteti",
+      "kosto/efikasitet"
+    ],
+    "correct": 2,
+    "explanation": "ICER mat koston për njësi shtesë efikasiteti."
+  },
+  {
+    "id": "farmaci-legjislacioni-098",
+    "question": "Gjeni pohimin e gabuar. Të sëmurët që kanë marrë një recetë për një ose më shumë barna të tabelës II:",
+    "answers": [
+      "Ndalohen të marrin recetë të re për barna të të njëjtës tabelë gjatë periudhës së trajtimit të treguar në recetën e parë",
+      "Jane te detyruar te njoftojne mjekun për recetat e mëparshme",
+      "Lejohen të marrin recetë të re për barna të të njëjtës tabelë gjatë periudhës së trajtimit të treguar në recetën e parë",
+      "Lejohen të marrin recetë të re për barna të të njëjtës tabelë ne fund te periudhës së trajtimit të recetës se parë"
+    ],
+    "correct": 2,
+    "explanation": "Nuk lejohet recetë e re gjatë periudhës së trajtimit."
+  },
+  {
+    "id": "farmaci-legjislacioni-099",
+    "question": "Ndalohet ekzekutimi i recetave per barna te tabeles II, nqs. receta eshte lëshuar me shumë se:",
+    "answers": [
+      "3 ditë përpara paraqitjes së tyre.",
+      "4 ditë përpara paraqitjes së tyre.",
+      "5 ditë përpara paraqitjes së tyre.",
+      "7 ditë përpara paraqitjes së tyre."
+    ],
+    "correct": 0,
+    "explanation": "Receta ekzekutohet brenda 3 ditësh nga lëshimi."
+  },
+  {
+    "id": "farmaci-legjislacioni-100",
+    "question": "Farmacisti duhet t'i sistemojë recetat e barnave te tabeles II sipas rendit kronologjik dhe t'i ruajë ato për:",
+    "answers": [
+      "3 vjet",
+      "2 vjet",
+      "1 vit",
+      "Nuk ka nevoje ti ruaje"
+    ],
+    "correct": 0,
+    "explanation": "Recetat ruhen 3 vjet."
+  },
+  {
+    "id": "farmaci-legjislacioni-101",
+    "question": "Personat fizikë e juridikë, privatë e shtetërorë, që kryejnë veprime që lidhen me bimët, lëndët dhe përgatesat e trajtuara në ligjin e barnave narkotike e lendeve psikotrope, i dërgojnë raporte periodike:",
+    "answers": [
+      "Ministrit i Brendshëm",
+      "Drejtorit të QKKB (sot Agjensia)",
+      "Ministrit të Shëndetësisë",
+      "Drejtorit të ISKSH (sot Fondi)"
+    ],
+    "correct": 2,
+    "explanation": "Raportet i dërgohen Ministrit të Shëndetësisë."
+  },
+  {
+    "id": "farmaci-legjislacioni-102",
+    "question": "Gjeni pohimin e gabuar: Personat fizikë e juridikë, privatë e shtetërorë, që kryejnë veprime që lidhen me bimët, lëndët dhe përgatesat e trajtuara në ligjin e barnave narkotike e lendeve psikotrope, i dërgojnë raporte periodike ministrit të Shëndetësisë:",
+    "answers": [
+      "Cdo muaj",
+      "Cdo tre muaj",
+      "Cdo gjashte muaj",
+      "Cdo vit"
+    ],
+    "correct": 0,
+    "explanation": "Raportimi nuk është mujor."
+  },
+  {
+    "id": "farmaci-legjislacioni-103",
+    "question": "Gjeni pohimin e gabuar: Personat fizikë e juridikë, privatë e shtetërorë, që kryejnë veprime që lidhen me bimët, lëndët dhe përgatesat e trajtuara në ligjin e barnave narkotike e lendeve psikotrope, i dërgojnë raporte periodike ministrit të Shëndetësisë:",
+    "answers": [
+      "sasitë për çdo lëndë dhe përgatesë të prodhuar ose fabrikuar",
+      "sasitë e çdo lënde të përdorur për fabrikim:- lëndë dhe përgatesa që mbulohen nga ky ligj",
+      "sasitë e çdo lënde të përdorur për fabrikim - lëndë dhe përgatesa që nuk mbulohen nga ky ligj",
+      "Nuk jane te detyruar te raportojne per sasitë e lendeve e te pergatesave te fabrikuara"
+    ],
+    "correct": 3,
+    "explanation": "Raportimi i sasive është i detyrueshëm."
+  },
+  {
+    "id": "farmaci-legjislacioni-104",
+    "question": "Gjeni pohimin e sakte:",
+    "answers": [
+      "Të gjitha porositë për bimët, lëndët dhe përgatesat e tabelës II paraqiten nga blerësi në dy fletë me numër rendor nga një bllok tip i miratuar nga ministri i Brendshem",
+      "Të gjitha porositë për bimët, lëndët dhe përgatesat e tabelës II paraqiten nga blerësi në dy fletë me numër rendor nga një bllok tip i miratuar nga ministri i Financave",
+      "Të gjitha porositë për bimët, lëndët dhe përgatesat e tabelës II paraqiten nga blerësi në dy fletë me numër rendor nga një bllok tip i miratuar nga ministri i Shëndetesisë",
+      "Të gjitha porositë për bimët, lëndët dhe përgatesat e tabelës II meren me nje kerkese me goje nga pala e interesuar"
+    ],
+    "correct": 2,
+    "explanation": "Blloku miratohet nga ministri i Shëndetësisë."
+  },
+  {
+    "id": "farmaci-legjislacioni-105",
+    "question": "Të gjitha blerjet, transferimet, eksportet ose importet e bimëve, lëndëve dhe përgatesave të Tabelës II dhe III duhet të regjistrohen në kohën e kryerjes së veprimit në një regjistër të posaçëm me numër rendor dhe të sigluar nga:",
+    "answers": [
+      "organi i caktuar nga ministri i Brendshem",
+      "organi i caktuar nga ministri i Shëndetësisë",
+      "organi i caktuar nga ministri i Financave",
+      "organi i caktuar nga Drejtori i QKKB (sot Agjensia)"
+    ],
+    "correct": 1,
+    "explanation": "Regjistri siglohet nga organi i caktuar prej ministrit të Shëndetësisë."
+  },
+  {
+    "id": "farmaci-legjislacioni-106",
+    "question": "Gjeni pohimin e gabuar: Personat juridikë që fabrikojnë, përpunojnë ose ndajnë, dhe përdorin lëndët e tabelesse II e te III duhet të regjistrojnë në kohën e kryerjes së procesit:",
+    "answers": [
+      "llojin dhe sasitë e çdo lënde të përdorur",
+      "të evidentojnë llojin dhe sasinë e produktit të përftuar",
+      "Nuk eshte i detyruar regjistrimi i te dhenave te produktit te perftuar",
+      "të evidentojnë çdo humbje eventuale që rezulton gjatë proceseve të kryera"
+    ],
+    "correct": 2,
+    "explanation": "Regjistrimi i produktit të përftuar është i detyrueshëm."
+  },
+  {
+    "id": "farmaci-legjislacioni-107",
+    "question": "Gjeni pohimin e gabuar: Çdo shitje e barnave të tabelës II dhe III për të sëmurët do të regjistrohet nga personi i autorizuar në regjistrin e recetave. Do te regjistrohen:",
+    "answers": [
+      "emrin, specialitetin dhe adresën e autorit të recetës",
+      "emrin dhe adresën e të sëmurit, dhe për recetat e lëshuara nga mjeku",
+      "datën e lëshimit;- emrin e sasinë e barit ose formulën e përgatesës",
+      "nuk eshte e detyrueshme sipas ligjit regjistrimi"
+    ],
+    "correct": 3,
+    "explanation": "Regjistrimi është i detyrueshëm me ligj."
+  },
+  {
+    "id": "farmaci-legjislacioni-108",
+    "question": "Gjeni pohimin e gabuar: Personat e autorizuar që shesin barna të tabelës II dhe III shënojnë në një regjistër të veçantë çdo humbje:",
+    "answers": [
+      "të shkaktuar nga zjarri",
+      "të shkaktuar vjedhja ose çdo ngjarje tjetër",
+      "si dhe rrethanat në të cilat ndodh",
+      "nuk eshte e detyrueshme sipas ligjit regjistrimi"
+    ],
+    "correct": 3,
+    "explanation": "Regjistrimi i humbjeve është i detyrueshëm."
+  },
+  {
+    "id": "farmaci-legjislacioni-109",
+    "question": "Regjistri i recetave dhe regjistri i veçantë i barnave te tabeles II dhe III, jane te detyruar sipas ligjit te ruhen për ti paraqitur kur kërkohet nga organet kompetente, per periudhen:",
+    "answers": [
+      "për 3 vjet pas kryerjes së veprimit të fundit",
+      "për 5 vjet pas kryerjes së veprimit të fundit",
+      "për 10 vjet pas kryerjes së veprimit të fundit",
+      "për 15 vjet pas kryerjes së veprimit të fundit"
+    ],
+    "correct": 2,
+    "explanation": "Regjistrat ruhen 10 vjet."
+  },
+  {
+    "id": "farmaci-legjislacioni-110",
+    "question": "Çdo person fizik a juridik, privat e shtetëror, që mban për qëllime të veprimtarisë së përditëshme profesionale bimë, lëndë, përgatesa ose barna të tabelës II duhet t'i ruajë ato në kushtet e përcaktuara në:",
+    "answers": [
+      "Udhëzimin e përbashkët të ministrit të Shëndetësisë dhe ministrit të Brendshëm",
+      "Udhezimin e Drejtorit te Drejtorise farmaceutike",
+      "Udhezimin e drejtorit te QKKB (sot Agjensia)",
+      "Udhezimin e drejtorit te DSHP"
+    ],
+    "correct": 0,
+    "explanation": "Kushtet përcaktohen me udhëzim të përbashkët."
+  },
+  {
+    "id": "farmaci-legjislacioni-111",
+    "question": "Çdo person fizik a juridik, privat e shtetëror, që mban për qëllime të veprimtarisë së përditëshme profesionale bimë, lëndë, përgatesa ose barna të tabelës II detyrohet që të bëjë inventarin si dhe bilancin e hyrjeve dhe daljeve:",
+    "answers": [
+      "të paktën një herë në vit",
+      "të paktën një herë në 3 vjet",
+      "të paktën një herë në 5 vjet",
+      "të paktën një herë në 10 vjet"
+    ],
+    "correct": 0,
+    "explanation": "Inventari bëhet të paktën një herë në vit."
+  },
+  {
+    "id": "farmaci-legjislacioni-112",
+    "question": "Gjeni alternativen e sakte:",
+    "answers": [
+      "Ndalohet çdo reklamë e lëndëve, përgatesave dhe barnave të tabelës II dhe III që i drejtohet publikut të gjerë",
+      "Lejohet reklama e lëndëve, përgatesave dhe barnave të tabelës II dhe III që i drejtohet publikut të gjerë",
+      "Përgatesat dhe barnat e tabelës II dhe III mund te reklamohen ne mjetet e komunikimit masiv",
+      "Vetem përgatesat dhe barnat e tabelës III mund te reklamohen ne mjetet e komunikimit masiv"
+    ],
+    "correct": 0,
+    "explanation": "Reklama për publikun e gjerë ndalohet."
+  },
+  {
+    "id": "farmaci-legjislacioni-113",
+    "question": "Gjeni alternativen e sakte:",
+    "answers": [
+      "Lejohet shitja të sëmurëve e kampioneve të lëndëve, përgatesave dhe barnave të tabelës II dhe III",
+      "Lejohet shitja të sëmurëve vetem e kampioneve të lëndëve, përgatesave dhe barnave të tabelës III",
+      "Lejohet shitja të sëmurëve vetem e kampioneve të lëndëve, përgatesave dhe barnave të tabelës II",
+      "Ndalohet shitja të sëmurëve e kampioneve të lëndëve, përgatesave dhe barnave të tabelës II dhe III"
+    ],
+    "correct": 3,
+    "explanation": "Shitja e kampionëve ndalohet."
+  },
+  {
+    "id": "farmaci-legjislacioni-114",
+    "question": "Rregullorja për barnat OTC miratohet:",
+    "answers": [
+      "nga ministri i Shëndetësisë",
+      "nga ministri i Brendshëm",
+      "nga QKKB (sot Agjencia)",
+      "nga DSHP"
+    ],
+    "correct": 0,
+    "explanation": "Rregullorja miratohet nga ministri."
+  },
+  {
+    "id": "farmaci-legjislacioni-115",
+    "question": "Gjeni alternativen e sakte. Për nevoja të kërkimeve shkencore, mjekësore e të mësimdhënies, ministri i Shëndetësisë mund të autorizojë një person fizik të kultivojë, prodhojë, fabrikojë, blejë, importojë, bimë, lëndë dhe përgatesa të tabelave:",
+    "answers": [
+      "I, II dhe III në sasitë minimale te domosdoshme për këto nevoja.",
+      "Vetem te tabelave II dhe III në sasitë minimale te domosdoshme për këto nevoja",
+      "Vetem te tabeles III në sasitë minimale te domosdoshme për këto nevoja",
+      "Vetem te tabeles II në sasitë minimale te domosdoshme për këto nevoja"
+    ],
+    "correct": 0,
+    "explanation": "Autorizimi mbulon tabelat I, II dhe III në sasi minimale."
+  },
+  {
+    "id": "farmaci-legjislacioni-116",
+    "question": "Për nevoja të kërkimeve shkencore, mjekësore e të mësimdhënies, ministri i Shëndetësisë mund të autorizojë një person fizik të kultivojë, prodhojë, fabrikojë, blejë, importojë, bimë, lëndë dhe përgatesa të tabelave I,II,III i cili shënon në një regjistër",
+    "answers": [
+      "5 vjet nga regjistrimi i fundit",
+      "7vjet nga regjistrimi i fundit",
+      "10 vjet nga regjistrimi i fundit",
+      "Nuk ka nevoje te mbahet nje regjister i tille"
+    ],
+    "correct": 2,
+    "explanation": "Regjistri ruhet 10 vjet."
+  },
+  {
+    "id": "farmaci-legjislacioni-117",
+    "question": "Gjeni alternativen e gabuar. Për nevoja të kërkimeve shkencore, mjekësore e të mësimdhënies, ministri i Shëndetësisë mund të autorizojë një person fizik të kultivojë, prodhojë, fabrikojë, blejë, importojë, bimë, lëndë dhe përgatesa të tabelave I,II,III",
+    "answers": [
+      "operacionet e kryera",
+      "lëndët që janë gjendje",
+      "ambalazhet e perdorura",
+      "Lendet e perftuara"
+    ],
+    "correct": 2,
+    "explanation": "Ambalazhet e përdorura nuk regjistrohen."
+  },
+  {
+    "id": "farmaci-legjislacioni-118",
+    "question": "Inspektorët e farmacisë, si dhe organet e tjera të autorizuara, bejne inspektimin e zakonshëm të objekteve, ndërtesave, lëndëve gjendje te tabelave II dhe III si dhe regjistrave. Ky inspektim kryhet:",
+    "answers": [
+      "të paktën një herë në dy vjet",
+      "të paktën një herë në tre vjet",
+      "të paktën një herë në pese vjet",
+      "Nuk bejne nje inspektim te tille"
+    ],
+    "correct": 0,
+    "explanation": "Inspektimi bëhet të paktën një herë në dy vjet."
+  },
+  {
+    "id": "farmaci-legjislacioni-119",
+    "question": "Reklama për barnat e kategorise OTC:",
+    "answers": [
+      "lejohet vetëm me miratim paraprak nga QKKB (sot Agjensia)",
+      "lejohet vetëm me miratim paraprak nga DSHP-Ja",
+      "lejohet vetëm me miratim paraprak nga UFSH",
+      "Nuk ka nevoje per asnje lloj leje"
+    ],
+    "correct": 0,
+    "explanation": "Reklama miratohet paraprakisht nga Agjencia."
+  },
+  {
+    "id": "farmaci-legjislacioni-120",
+    "question": "Reklama për barnat e kategorise OTC:",
+    "answers": [
+      "nuk duhet t'u drejtohet asnjëherë fëmijëve",
+      "mund tu drejtohen edhe femijve per barnat qe jane me perdorim pediatrik",
+      "Nuk ka asnje kufizim lidhur me publikun te cilit i drejtohet reklama",
+      "Vetem per barnat analgjezike lejohet reklama drejtuar femijve"
+    ],
+    "correct": 0,
+    "explanation": "Reklama nuk u drejtohet fëmijëve."
+  },
+  {
+    "id": "farmaci-legjislacioni-121",
+    "question": "Gjeni alternativen e gabuar: Reklamat per barnat OTC:",
+    "answers": [
+      "mund të shprehin që një bar kuron, parandalon, ose lehtëson një simptomë vetëm nëse kjo është e provuar",
+      "Reklamat duhet të informojnë për limitet përkatëse të përdorimit të barit në rastet e nevojshme",
+      "nuk duhet t'u drejtohet asnjëherë fëmijëve",
+      "Reklamat nuk duhet të informojnë për limitet përkatëse të përdorimit të barit"
+    ],
+    "correct": 3,
+    "explanation": "Reklama duhet të informojë për kufizimet."
+  },
+  {
+    "id": "farmaci-legjislacioni-122",
+    "question": "Gjeni alternativen e gabuar:",
+    "answers": [
+      "Ndalohet reklama për barnat qe shiten me recete",
+      "Reklama me mjetet e informimit masiv eshte e lejuar per te gjitha barnat e rimbursueshem",
+      "Reklama lejohet vetëm për barnat OTC te regjistruara",
+      "Reklama per barnat OTC, lejohet vetëm me miratim paraprak nga QKKB (sot Agjensia)"
+    ],
+    "correct": 1,
+    "explanation": "Reklama nuk lejohet për barnat me recetë, pavarësisht rimbursimit."
+  },
+  {
+    "id": "farmaci-legjislacioni-123",
+    "question": "Cili eshte pohim jo i sakte lidhur me analizen kosto-efektivitet. Njesia matese e efektivitetit eshte:",
+    "answers": [
+      "vite jete te shpetuara,",
+      "ulja e kolesterolit ne gjak",
+      "ulja e presionit arterial (mm shtylleHg)",
+      "Vite jete te shpetuara X cilesine e jetes"
+    ],
+    "correct": 3,
+    "explanation": "QALY është njësi dobie, jo efektiviteti."
+  },
+  {
+    "id": "farmaci-legjislacioni-124",
+    "question": "Cili eshte pohim jo i sakte lidhur me analizen kosto-efektivitet. Njesia matese e efektivitetit eshte:",
+    "answers": [
+      "Raste te diagnostikuara",
+      "Vite jete te shpetuara X cilesine e jetes",
+      "Ulja e numrit te episodeve te astmes",
+      "Ulja e presionit arterial (mm shtylleHg)"
+    ],
+    "correct": 1,
+    "explanation": "QALY i përket analizës kosto-dobi."
+  },
+  {
+    "id": "farmaci-legjislacioni-125",
+    "question": "Cili eshte pohimi i sakte lidhur me analizen kosto-dobi. Rezultati matet si:",
+    "answers": [
+      "Raste te diagnostikuara",
+      "Ulje e numrit te episodeve te astmes",
+      "Vite jete te shpetuara X cilesine e jetes",
+      "Ulja e presionit arterial (mm shtylleHg)"
+    ],
+    "correct": 2,
+    "explanation": "Rezultati matet si vite jete të shpëtuara shumëzuar me cilësinë."
+  },
+  {
+    "id": "farmaci-legjislacioni-126",
+    "question": "Cili eshte pohim i sakte lidhur me analizen kosto-fitim. Rezultati matet si:",
+    "answers": [
+      "Raste te diagnostikuara",
+      "Vite jete te shpetuara X cilesine e jetes",
+      "Ulja e numrit te episodeve te astmes",
+      "Perfitimet ekonomike qe shkakton trajtimi"
+    ],
+    "correct": 3,
+    "explanation": "Rezultati matet si përfitim ekonomik."
+  },
+  {
+    "id": "farmaci-legjislacioni-127",
+    "question": "Cila eshte alternativa e gabuar: Farmakoekonomia eshte nje shkence nderdisiplinare qe ben:",
+    "answers": [
+      "përshkrimin dhe analizën e kostove dhe të përfitimeve të terapive farmakologjike si dhe ballafaqimin e midis alternativave te ndryshme te barnave",
+      "Gjykon mbi përshtatshmërinë ekonomike te një trajtimi farmakologjik, përkundrejt alternativave të mundshme",
+      "Kontribon ne vendimmarrje per rimbursimin e barnave",
+      "Ndihmon ne llogaritjen e iventarit dhe bilancit ne farmacine spitalore"
+    ],
+    "correct": 3,
+    "explanation": "Farmakoekonomia nuk merret me inventarin."
+  },
+  {
+    "id": "farmaci-legjislacioni-128",
+    "question": "Cila eshte alternativa e gabuar: Vleresimi farmakoekonomik eshte nje analize krahasuese ndermjet dy ose me shume alternativave qe aplikohet mbi:",
+    "answers": [
+      "Barnat",
+      "Programet mesimore te fakulteteve te ndryshme",
+      "Teknologjite biomjekesore",
+      "Programet sanitare e procedurat mediko-kirurgjikale"
+    ],
+    "correct": 1,
+    "explanation": "Programet mësimore nuk janë objekt i vlerësimit farmakoekonomik."
+  },
+  {
+    "id": "farmaci-legjislacioni-129",
+    "question": "Cila eshte alternativa e gabuar: Ne baze te tipeve te ndryshme te rezultateve klinike dhe te njesive relative te matjeve, njihen katër tipe analizash farmakoekonomike.",
+    "answers": [
+      "analiza kosto-menaxhim",
+      "analiza kosto-efikasitet",
+      "analiza kosto-dobi",
+      "analiza kosto-fitim"
+    ],
+    "correct": 0,
+    "explanation": "Nuk ekziston analiza kosto-menaxhim."
+  },
+  {
+    "id": "farmaci-legjislacioni-130",
+    "question": "Cila eshte alternativa e gabuar: Kriteri i vleresimit ne analizen kosto-dobi perfshin llogaritjen e:",
+    "answers": [
+      "kostos per vit mbijetese",
+      "Kosto per QALY",
+      "Kosto per dite te shendetit",
+      "Kosto per QOLXYOLS"
+    ],
+    "correct": 3,
+    "explanation": "Shkurtimi i fundit nuk është kriter i njohur."
+  },
+  {
+    "id": "farmaci-legjislacioni-131",
+    "question": "Cila eshte alternativa e gabuar: Njihen kater tipe analizash farmakoekonomike.",
+    "answers": [
+      "Analiza kosto-efikasitet",
+      "Analiza kosto-minimizim",
+      "Analiza kosto-marketingu",
+      "Analiza kosto-utilitet"
+    ],
+    "correct": 2,
+    "explanation": "Nuk ekziston analiza kosto-marketing."
+  },
+  {
+    "id": "farmaci-legjislacioni-132",
+    "question": "Cila eshte alternativa e gabuar: Njesia matese e efikasitetit ne analizen kosto-efikasitet mund te jete:",
+    "answers": [
+      "Rastet e trombozes ne venat e thella",
+      "Permiresimi i cilesise se jetes",
+      "Zvogelimi i mortalitetit prenatal",
+      "Ndryshimi dhe matja e treguesve ekokardiografike"
+    ],
+    "correct": 1,
+    "explanation": "Përmirësimi i cilësisë së jetës matet me dobinë."
+  },
+  {
+    "id": "farmaci-legjislacioni-133",
+    "question": "Analiza rritese (Inkrementale ICER) eshte nje tip i analizave farmakoekonomike. Ky tip analize studjon raportet:",
+    "answers": [
+      "Kosto/QALY",
+      "Kosto/fitim",
+      "kosto /per njesi shtese efikasiteti",
+      "kosto/efikasitet"
+    ],
+    "correct": 2,
+    "explanation": "ICER mat koston për njësi shtesë efikasiteti."
+  },
+  {
+    "id": "farmaci-legjislacioni-134",
+    "question": "Gjeni alternativen e pasakte: Në Republikën e Shqipërisë:",
+    "answers": [
+      "ndalohen kultivimi i hashashit (Papaver somniferum) për prodhimin e opiumit",
+      "lejohet kultivimi i hashashit (Papaver somniferum) për prodhimin e kashtës",
+      "ndalohen kultivimi i bimës së kokës (Erythroxylon coca) për prodhimin e alkaloideve e të lëndëve aromatike",
+      "ndalohen kultivimi i bimëve të gjinisë cannabis qe permbajne më shumë se 0,1 për qind tetrahidrokanabinol për prodhimin e kanabisit, të rrëshirës dhe vajit"
+    ],
+    "correct": 1,
+    "explanation": "Kultivimi i hashashit është i ndaluar edhe për kashtën."
+  }
+]

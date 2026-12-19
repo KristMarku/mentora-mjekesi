@@ -1,4 +1,4 @@
-.resultsDashboard { min-height:100svh; color:var(--ink); background:radial-gradient(ellipse at 50% 10%, rgba(93,133,195,.16), transparent 42%), linear-gradient(135deg,var(--page-bg),var(--surface)); }
+.resultsDashboard { min-height:100svh; color:var(--ink); background:var(--page-gradient); }
 .resultsHeader { min-height:76px; padding:0 clamp(20px,6vw,80px); display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid var(--border); }
 .resultsBrand { color:var(--ink); font-size:23px; font-weight:850; letter-spacing:-1px; text-decoration:none; }
 .resultsBrand span { color:var(--accent); }

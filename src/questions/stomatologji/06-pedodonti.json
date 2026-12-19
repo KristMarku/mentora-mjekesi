@@ -1,0 +1,2654 @@
+[
+  {
+    "id": "stomatologji-pedodonti-001",
+    "question": "Kariesi evolutiv në dhëmbët e qumështit lokalizohet:",
+    "answers": [
+      "Në sipërfaqet distal të molarit të parë",
+      "Shoqërohet me sindromin e septumit",
+      "Shtrihet në dentinë",
+      "Në sipërfaqen distale të molarit të dytë"
+    ],
+    "correct": 2,
+    "explanation": "Kariesi evolutiv te dhëmbët e qumështit shtrihet shpejt në dentinë, sepse smalti është i hollë."
+  },
+  {
+    "id": "stomatologji-pedodonti-002",
+    "question": "Kariesi i biberonit zhvillohet te fëmijët në moshën:",
+    "answers": [
+      "1-2 vjeç",
+      "4-5 vjeç",
+      "3-4 vjeç",
+      "2-3 vjeç"
+    ],
+    "correct": 3,
+    "explanation": "Kariesi i biberonit zhvillohet zakonisht në moshën 2–3 vjeç."
+  },
+  {
+    "id": "stomatologji-pedodonti-003",
+    "question": "Kariesi i biberonit shkakton:",
+    "answers": [
+      "Anomali kockore dhe okluzioni",
+      "Inklinim lingual të mandibulës",
+      "Anomali kockore",
+      "Inklinim vestibular të maxilës"
+    ],
+    "correct": 0,
+    "explanation": "Kariesi i biberonit shkatërron frontalët e sipërm dhe sjell anomali kockore e okluzale."
+  },
+  {
+    "id": "stomatologji-pedodonti-004",
+    "question": "Molari i parë permanent preket më shpesh nga kariesi për arësye se:",
+    "answers": [
+      "Ka fisura të thella",
+      "Të tre faktorët",
+      "Higjena jo e mirë sepse ka denticion të përzier",
+      "Ka smalt të pamaturuar"
+    ],
+    "correct": 1,
+    "explanation": "Molari i parë kariohet shpejt nga fisurat e thella, smalti i papjekur dhe higjiena e vështirë."
+  },
+  {
+    "id": "stomatologji-pedodonti-005",
+    "question": "Aplikimi i këllëfëvë të prefabrikuar aplikohen në dhëmbët e qumështit:",
+    "answers": [
+      "Në molar të kariuar",
+      "Në molar të devitalizuar dhe të destruktuar",
+      "Në dentinogenezis inperfecta",
+      "Në molar të devitalizuar"
+    ],
+    "correct": 1,
+    "explanation": "Këllëfët e prefabrikuar përdoren te molarët e devitalizuar dhe të shkatërruar."
+  },
+  {
+    "id": "stomatologji-pedodonti-006",
+    "question": "Përcaktimi i materialit për mbushje në dhëmbët e qumështit me karies bëhët sipas kritereve:",
+    "answers": [
+      "Kriteri biologjik",
+      "Kritere mekanike",
+      "Të tre kriteret",
+      "Mosha e fëmijës dhe risku i kariesit"
+    ],
+    "correct": 2,
+    "explanation": "Materiali zgjidhet sipas kritereve biologjike, mekanike dhe sipas moshës e rrezikut karioz."
+  },
+  {
+    "id": "stomatologji-pedodonti-007",
+    "question": "Sipas sistemit të numërimit të dhëmbëve 23 nënkupton:",
+    "answers": [
+      "Molarin e parë majtas poshtë",
+      "Kaninin majtas sipër",
+      "Premolarin e dytë djathtas sipër",
+      "Kaninin djathtas poshtë"
+    ],
+    "correct": 1,
+    "explanation": "23 = kanini i sipërm majtas."
+  },
+  {
+    "id": "stomatologji-pedodonti-008",
+    "question": "Indi i pamineralizuar i dhëmbit është:",
+    "answers": [
+      "Smalti",
+      "Pulpa",
+      "Dentina",
+      "Cementi"
+    ],
+    "correct": 1,
+    "explanation": "Pulpa është ind i pamineralizuar."
+  },
+  {
+    "id": "stomatologji-pedodonti-009",
+    "question": "PH i përshtymës në kushte normale është:",
+    "answers": [
+      "7",
+      "7.8",
+      "5.5",
+      "6.8"
+    ],
+    "correct": 3,
+    "explanation": "pH normal i pështymës është rreth 6.8."
+  },
+  {
+    "id": "stomatologji-pedodonti-010",
+    "question": "Sasia e përshtymë së prodhuar në 24 orë është:",
+    "answers": [
+      "600-800ml",
+      "500-1500ml",
+      "1000-1500ml",
+      "1500-2000ml"
+    ],
+    "correct": 1,
+    "explanation": "Prodhohen 500–1500 ml pështymë në ditë."
+  },
+  {
+    "id": "stomatologji-pedodonti-011",
+    "question": "Silantet si mjet profilaktik aplikohen në:",
+    "answers": [
+      "Dhëmbë të sapodalë me fisuara të thella",
+      "Dhëmbë të sapodalë në fisura të cekëta",
+      "Dhëmbë të sapodalë të dyshimte me karies",
+      "Dhëmbë në moshën e adoleshencës"
+    ],
+    "correct": 0,
+    "explanation": "Silantet aplikohen te dhëmbët e sapodalë me fisura të thella."
+  },
+  {
+    "id": "stomatologji-pedodonti-012",
+    "question": "Përshtyma e kryen funksionin baktericit nëpërmjet:",
+    "answers": [
+      "Lizozimës",
+      "Laktoferinës",
+      "Amilazës",
+      "Mucinës"
+    ],
+    "correct": 0,
+    "explanation": "Lizozima i jep pështymës veprim baktericid."
+  },
+  {
+    "id": "stomatologji-pedodonti-013",
+    "question": "Cila nga këto forma të periodontitit kronik nuk takohet në dhëmbët e qumështit:",
+    "answers": [
+      "Periodontit kronik granular",
+      "Periodontit kronik fibroz",
+      "Periodontit kronik gangrenoz",
+      "Periodontit kronik granulomatoz"
+    ],
+    "correct": 2,
+    "explanation": "Forma gangrenoze nuk është formë e periodontitit kronik."
+  },
+  {
+    "id": "stomatologji-pedodonti-014",
+    "question": "Mbulimi indirekt i pulpës në dhëmbët e qumështit ndikohet sipas stadeve fiziologjike:",
+    "answers": [
+      "Në stadin e dytë",
+      "Në stadin e parë",
+      "Në stadin e tretë",
+      "Kur dhëmbi do të qëndrojë për një kohë të gjatë"
+    ],
+    "correct": 1,
+    "explanation": "Mbulimi indirekt te dhëmbët e qumështit bëhet në stadin e parë fiziologjik."
+  },
+  {
+    "id": "stomatologji-pedodonti-015",
+    "question": "Cilat nga këto shënja klinike përcakton sindromën e septumit:",
+    "answers": [
+      "Prekja e molarëve nga kariesi në sipërfaqet aproximale",
+      "Të tre shenjat klinike",
+      "Inflamacion në bordin gingivar të dhëmbit",
+      "Infamacion të papilës ndërdhëmbore"
+    ],
+    "correct": 1,
+    "explanation": "Sindroma e septumit përfshin karies aproksimal, inflamacion të bordit gingival dhe të papilës."
+  },
+  {
+    "id": "stomatologji-pedodonti-016",
+    "question": "Në rastin e pulpiteve në dhëmbët e qumështit me nekrozë të pulpës me patologji pulpare në stadin e tretë kemi trajtim:",
+    "answers": [
+      "Pulpotomi",
+      "Extraksion",
+      "Mjekim Biologjik",
+      "Trajtim dhe mbushje kanalesh"
+    ],
+    "correct": 1,
+    "explanation": "Në stadin e tretë (rezorbim) me nekrozë, dhëmbi i qumështit hiqet."
+  },
+  {
+    "id": "stomatologji-pedodonti-017",
+    "question": "Cili nga materialet përdoret me sukses për mbulimin indirekt në dhëmbët e qumështit:",
+    "answers": [
+      "Ca (OH) 2",
+      "Oksid-Zink-Eugenol",
+      "E.B.A. Cement",
+      "Glassionomer"
+    ],
+    "correct": 0,
+    "explanation": "Hidroksidi i kalciumit përdoret me sukses për mbulimin indirekt."
+  },
+  {
+    "id": "stomatologji-pedodonti-018",
+    "question": "Materialet që përdoren për trajtimin e kariesit në dhëmbët e qumështit në klasën e dytë te Blakut janë:",
+    "answers": [
+      "Glassionomer",
+      "Rezin kompozite",
+      "Të tre materialet",
+      "Amalgam"
+    ],
+    "correct": 2,
+    "explanation": "Për klasën II te dhëmbët e qumështit përdoren glasjonomer, kompozit ose amalgam."
+  },
+  {
+    "id": "stomatologji-pedodonti-019",
+    "question": "Cili është disavantazhi i cement glassionomereve në Pedodonti:",
+    "answers": [
+      "Adeziv",
+      "Estetik",
+      "I prekshëm errozioni",
+      "Lëshon Fluor"
+    ],
+    "correct": 2,
+    "explanation": "Glasjonomeri është i prekshëm nga erozioni dhe ka rezistencë mekanike të ulët."
+  },
+  {
+    "id": "stomatologji-pedodonti-020",
+    "question": "Cili është disavantazhi i amalgamit në trajtimin e kariesit në pedodonti:",
+    "answers": [
+      "I thjeshtë në përdorim",
+      "Kërkon retension mekanik",
+      "Ekonomik",
+      "I fortë"
+    ],
+    "correct": 1,
+    "explanation": "Amalgami kërkon retencion mekanik, pra heqje më të madhe të indit."
+  },
+  {
+    "id": "stomatologji-pedodonti-021",
+    "question": "Cili nga medikamentet ka dhënë rezultate të shkëlqyera në pulpotominë pulpare në dhëmbët e qumështit:",
+    "answers": [
+      "Formokrezoli",
+      "Ca (OH)2",
+      "M.T.A",
+      "Glutarldehidi"
+    ],
+    "correct": 2,
+    "explanation": "MTA ka dhënë rezultate shumë të mira në pulpotominë e dhëmbëve të qumështit."
+  },
+  {
+    "id": "stomatologji-pedodonti-022",
+    "question": "Pulpektomia në dhëmbët e qumështit aplikohet:",
+    "answers": [
+      "Në stadin e dytë",
+      "Në stadin e parë fiziologjik",
+      "Në stadin e tretë",
+      "Në asnjerin prej stadeve të mësipërme"
+    ],
+    "correct": 1,
+    "explanation": "Pulpektomia aplikohet në stadin e parë fiziologjik, kur rrënja është e plotë."
+  },
+  {
+    "id": "stomatologji-pedodonti-023",
+    "question": "Cili nga materialet është i suksesshëm në trajtimin e mbulimit indirekt në dhëmbet permanent me rënjë të paformuar:",
+    "answers": [
+      "Oksid-Zink-Eugenol me forcim të shpejtë",
+      "Ca(OH)2",
+      "M.T.A",
+      "Dykal"
+    ],
+    "correct": 1,
+    "explanation": "Ca(OH)₂ përdoret me sukses te dhëmbët permanentë me rrënjë të paformuar."
+  },
+  {
+    "id": "stomatologji-pedodonti-024",
+    "question": "Kur realizohet mbyllja e rrënjës së kaninit maxilar permanent :",
+    "answers": [
+      "10-11 Vjeç",
+      "11-12 Vjeç",
+      "13-14 Vjeç",
+      "9-10 Vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Rrënja e kaninit maksilar mbyllet rreth 13–14 vjeç."
+  },
+  {
+    "id": "stomatologji-pedodonti-025",
+    "question": "Kur realizohet mbyllja e rrënjës së molarit të dytë permanent:",
+    "answers": [
+      "14-15 vjeç",
+      "11-13 vjeç",
+      "13-14 vjeç",
+      "10-11 vjeç"
+    ],
+    "correct": 0,
+    "explanation": "Rrënja e molarit të dytë mbyllet rreth 14–15 vjeç."
+  },
+  {
+    "id": "stomatologji-pedodonti-026",
+    "question": "Kur realizohet mbyllja e rrënjës së lateralit permanent:",
+    "answers": [
+      "10-11 vjeç",
+      "9-10 vjeç",
+      "11-12 vjeç",
+      "12-13 vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Rrënja e lateralit mbyllet rreth 11–12 vjeç."
+  },
+  {
+    "id": "stomatologji-pedodonti-027",
+    "question": "Në mjekimin indirekt në dhëmbët permanent me rrënjë të paformuar, kontrolli radiologjik do të bëhet:",
+    "answers": [
+      "Mbas 10 ditëve",
+      "Mbas 20 ditëve",
+      "Mbas 40 ditëve",
+      "Mbas 90 ditëve"
+    ],
+    "correct": 3,
+    "explanation": "Kontrolli radiologjik bëhet pas rreth 90 ditësh."
+  },
+  {
+    "id": "stomatologji-pedodonti-028",
+    "question": "Në cilën nga këto mosha traumat e dhëmbëve të qumështit japin dëmtim të rëndë të dhëmbit permanent:",
+    "answers": [
+      "2 vjeç",
+      "1 vjeç",
+      "3 vjeç",
+      "4 vjeç"
+    ],
+    "correct": 0,
+    "explanation": "Traumat në moshë shumë të vogël (rreth 2 vjeç) dëmtojnë më rëndë germin permanent në formim."
+  },
+  {
+    "id": "stomatologji-pedodonti-029",
+    "question": "Cila nga proteinat e poshtëshënuara është enzimë:",
+    "answers": [
+      "Hemoglobina",
+      "Tripsina",
+      "Insulina",
+      "Mioglobina"
+    ],
+    "correct": 1,
+    "explanation": "Tripsina është enzimë."
+  },
+  {
+    "id": "stomatologji-pedodonti-030",
+    "question": "Gingivo stomatiti Herpetik në fëmijë arrin pikun në paraqitjen klinike në moshat:",
+    "answers": [
+      "6 muaj",
+      "2-4 vjeç",
+      "10 muaj",
+      "5 vjeç"
+    ],
+    "correct": 1,
+    "explanation": "Gingivostomatiti herpetik arrin kulmin në 2–4 vjeç."
+  },
+  {
+    "id": "stomatologji-pedodonti-031",
+    "question": "Erozioni i smaltit në fëmijë shaktohet nga:",
+    "answers": [
+      "Flora bakteriale e kavitetit oral",
+      "Nga Bruksizmi",
+      "Nga dieta e pasur me produkte acide",
+      "Ekspozmi në një mjedis me acide"
+    ],
+    "correct": 2,
+    "explanation": "Erozioni shkaktohet nga dieta acide."
+  },
+  {
+    "id": "stomatologji-pedodonti-032",
+    "question": "Në amputimin vital në dhëmbët permanent cili nga këto medikamente përdoret:",
+    "answers": [
+      "Oksid-Zink-Eugenol",
+      "Kreozot-jodoformë",
+      "Trikrezol-formalinë",
+      "Ca(OH)2"
+    ],
+    "correct": 3,
+    "explanation": "Në amputimin vital te permanentët përdoret Ca(OH)₂."
+  },
+  {
+    "id": "stomatologji-pedodonti-033",
+    "question": "Osteklastet janë qeliza:",
+    "answers": [
+      "Embrionale",
+      "Të sistemit limfatik",
+      "Të sistemit retikulo-endotelial",
+      "Të sistemit Imunitar"
+    ],
+    "correct": 2,
+    "explanation": "Osteoklastet i përkasin sistemit retikulo-endotelial (monocit-makrofag)."
+  },
+  {
+    "id": "stomatologji-pedodonti-034",
+    "question": "Të gjitha qelizat janë me origjinë mezenkimale, me përjashtim:",
+    "answers": [
+      "Mast qelizat",
+      "Fibroblastet",
+      "Osteoklastet",
+      "Qeliza Malases"
+    ],
+    "correct": 3,
+    "explanation": "Mbetjet e Malassez-it janë me origjinë epiteliale."
+  },
+  {
+    "id": "stomatologji-pedodonti-035",
+    "question": "Përdorimi i fenildontonoinës në fëmijë shkakton:",
+    "answers": [
+      "Rezorbim koskor",
+      "Atrofi Gingivare",
+      "Ulceracione papilare",
+      "Hiperplazi Gingivare"
+    ],
+    "correct": 3,
+    "explanation": "Fenitoina shkakton hiperplazi gingivale."
+  },
+  {
+    "id": "stomatologji-pedodonti-036",
+    "question": "Kush e përcakton formimin e gurit dentar:",
+    "answers": [
+      "Prezenca e pllakës bakteriale",
+      "Duhani",
+      "Gingiviti",
+      "Parodontiti marginal"
+    ],
+    "correct": 0,
+    "explanation": "Guri dentar formohet nga mineralizimi i pllakës bakteriale."
+  },
+  {
+    "id": "stomatologji-pedodonti-037",
+    "question": "Lamina dura është:",
+    "answers": [
+      "Imazhi radiografik i kockes alveolare propium",
+      "Pareti i jashtëm i një kisti maxilar",
+      "Pareti i jashtëm i odontomës",
+      "Epiteli ku merr origjinë smalti dentar"
+    ],
+    "correct": 0,
+    "explanation": "Lamina dura është imazhi radiografik i kockës alveolare propria."
+  },
+  {
+    "id": "stomatologji-pedodonti-038",
+    "question": "Molari i parë permanent superior paraqet:",
+    "answers": [
+      "7 Kuspide",
+      "5 Kuspide",
+      "4 Kuspide",
+      "3 Kuspide"
+    ],
+    "correct": 2,
+    "explanation": "Molari i parë i sipërm ka 4 kuspide kryesore (plus Carabelli si tuberkul shtesë)."
+  },
+  {
+    "id": "stomatologji-pedodonti-039",
+    "question": "Doza optimal e përditëshme e fluorit në një fëmijë dy vjeç është:",
+    "answers": [
+      "1 mg",
+      "0,25 mg",
+      "0,75 mg",
+      "0,75 dc"
+    ],
+    "correct": 1,
+    "explanation": "Te fëmija 2 vjeç doza e fluorit është rreth 0.25 mg/ditë."
+  },
+  {
+    "id": "stomatologji-pedodonti-040",
+    "question": "Fluori në kripën e gjellës për përdorim duhet të jetë:",
+    "answers": [
+      "90 p.p.m.",
+      "300 p.p.m.",
+      "400 p.p.m.",
+      "250 p.p.m."
+    ],
+    "correct": 3,
+    "explanation": "Kripa e fluoruar përmban rreth 250 ppm fluor."
+  },
+  {
+    "id": "stomatologji-pedodonti-041",
+    "question": "Veprimi efikas i fluorit është në periudhën:",
+    "answers": [
+      "Embrionale",
+      "Në periudhën e formimit të koronës së dhëmbit",
+      "Periudha post eruptive",
+      "Në periudhën e formimit së rrënjës"
+    ],
+    "correct": 2,
+    "explanation": "Fluori vepron më efikasisht pas erupsionit, në mënyrë topike."
+  },
+  {
+    "id": "stomatologji-pedodonti-042",
+    "question": "Trajtimi i një periodontiti kronik i fisturizuar në dhëmbë qumështi mund të realizohet:",
+    "answers": [
+      "Në dy seanca",
+      "Tre seanca",
+      "Në një seancë",
+      "Katër seanca"
+    ],
+    "correct": 0,
+    "explanation": "Periodontiti kronik i fistulizuar trajtohet në dy seanca."
+  },
+  {
+    "id": "stomatologji-pedodonti-043",
+    "question": "Në Hipoplazinë e smaltit në pjesën bazale prizmat e tij i gjejmë në drejtim:",
+    "answers": [
+      "Tangencial",
+      "Horizontal",
+      "Radial",
+      "Pingul me bazën"
+    ],
+    "correct": 2,
+    "explanation": "Prizmat e smaltit kanë drejtim radial."
+  },
+  {
+    "id": "stomatologji-pedodonti-044",
+    "question": "Doza optimale e përditëshme e Fluorit për një fëmijë gjashtë vjeç është:",
+    "answers": [
+      "1dc",
+      "0,50mg",
+      "1gr",
+      "1mg"
+    ],
+    "correct": 1,
+    "explanation": "Te fëmija 6 vjeç doza e fluorit është rreth 0.5 mg/ditë."
+  },
+  {
+    "id": "stomatologji-pedodonti-045",
+    "question": "Ku gjendet pulpa e organit të smaltit:",
+    "answers": [
+      "Në sulkusin gingivar",
+      "Në pjesën koronare te embrionit dentar",
+      "Në kavitetin intern të dhëmbit",
+      "Në sipërfaqen e smaltit para se ai të dalë"
+    ],
+    "correct": 1,
+    "explanation": "Pulpa e organit të smaltit (retikuli stelat) ndodhet në pjesën koronare të embrionit dentar."
+  },
+  {
+    "id": "stomatologji-pedodonti-046",
+    "question": "Cili nga mikroelementët e mëposhtëm gjendet në indet e forta të dhëmbëve të qumështit më shumë se në dhëmbët permanent:",
+    "answers": [
+      "Magneziumi",
+      "Stronciumi",
+      "Vanadiumi",
+      "Molibdeni"
+    ],
+    "correct": 0,
+    "explanation": "Dhëmbët e qumështit kanë më shumë magnez se permanentët."
+  },
+  {
+    "id": "stomatologji-pedodonti-047",
+    "question": "Mikrobi përgjegjës për formimin e pllakës bakteriale është:",
+    "answers": [
+      "Streptokoku Mutans",
+      "Streptokoku Mitis",
+      "Streptokoku salivar",
+      "Laktobacili acidofilis"
+    ],
+    "correct": 0,
+    "explanation": "Streptococcus mutans nis formimin e pllakës kariogjene."
+  },
+  {
+    "id": "stomatologji-pedodonti-048",
+    "question": "Diagnoza e një pulpiti në dhëmbët e qumështit përcaktohet nga të dhënat:",
+    "answers": [
+      "Anamneza",
+      "Testi termik",
+      "Testi Klinik",
+      "Të treja së bashku"
+    ],
+    "correct": 3,
+    "explanation": "Diagnoza e pulpitit kërkon anamnezë, test termik dhe ekzaminim klinik."
+  },
+  {
+    "id": "stomatologji-pedodonti-049",
+    "question": "Ameloblastet qelizat formuese të smaltit janë:",
+    "answers": [
+      "Sferike",
+      "Cilindrike",
+      "Të sheshta",
+      "Në formë ylli"
+    ],
+    "correct": 1,
+    "explanation": "Ameloblastet janë qeliza cilindrike."
+  },
+  {
+    "id": "stomatologji-pedodonti-050",
+    "question": "Cili është funksioni primar i pulpës:",
+    "answers": [
+      "Prodhues i dentinës",
+      "Sensitiv",
+      "Mbrojtës",
+      "Ushqyes"
+    ],
+    "correct": 0,
+    "explanation": "Funksioni primar i pulpës është prodhimi i dentinës."
+  },
+  {
+    "id": "stomatologji-pedodonti-051",
+    "question": "Në pulpitin akut purulent dhimbja qetësohet nga:",
+    "answers": [
+      "Të nxehtat",
+      "Provokohet nga mastikacioni",
+      "Të ftohtat",
+      "Nuk ndikohet nga asnjë ngacmim termik"
+    ],
+    "correct": 2,
+    "explanation": "Në pulpitin purulent dhimbja qetësohet nga të ftohtit."
+  },
+  {
+    "id": "stomatologji-pedodonti-052",
+    "question": "Pllaka bakteriale është shkaktare e:",
+    "answers": [
+      "Sëmundjes Karioze",
+      "E Sëmundjes karioze dhe paradontale",
+      "Sëmundjeve Paradontale",
+      "Jep dëmtim të sulkusit gingivar"
+    ],
+    "correct": 1,
+    "explanation": "Pllaka shkakton kariesin dhe sëmundjen paradontale."
+  },
+  {
+    "id": "stomatologji-pedodonti-053",
+    "question": "Dhimbja në kariesin aproximal në dhëmbët e përhershëm karakterizohet:",
+    "answers": [
+      "Spontane",
+      "Pulsante",
+      "E Vazhdueshme",
+      "Provokuese"
+    ],
+    "correct": 3,
+    "explanation": "Dhimbja te kariesi aproksimal është e provokuar."
+  },
+  {
+    "id": "stomatologji-pedodonti-054",
+    "question": "Në matriksin organik të smaltit cila nga këto proteina nuk bën pjesë:",
+    "answers": [
+      "Enamelinhë",
+      "Dentinë SialoPHoproteina (DSPP)",
+      "Amelogenina",
+      "Ameloblastina"
+    ],
+    "correct": 1,
+    "explanation": "DSPP është proteinë e dentinës, jo e smaltit."
+  },
+  {
+    "id": "stomatologji-pedodonti-055",
+    "question": "Cila është periudha për monitorimin me kujdes të suplementeve të fluorit në fëmijë:",
+    "answers": [
+      "6-7 vjeç",
+      "4-6 vjeç",
+      "0-4 vjeç",
+      "7-9 vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Fluori monitorohet me kujdes në 0–4 vjeç për rrezikun e fluorozës."
+  },
+  {
+    "id": "stomatologji-pedodonti-056",
+    "question": "Cilët nga këta faktorë luajnë rol në etiologjinë e traumave dentare:",
+    "answers": [
+      "Të tre faktorët",
+      "Anatomik",
+      "Patologjik",
+      "Social"
+    ],
+    "correct": 0,
+    "explanation": "Traumat lidhen me faktorë anatomikë, patologjikë dhe socialë."
+  },
+  {
+    "id": "stomatologji-pedodonti-057",
+    "question": "Në pulpotominë parciale sipas CVEK në sensiviteti traumash sa milimetra është heqja e pulpës me frezë:",
+    "answers": [
+      "2mm",
+      "1mm",
+      "0,5mm",
+      "1,5mm"
+    ],
+    "correct": 0,
+    "explanation": "Pulpotomia parciale Cvek heq rreth 2 mm pulpë."
+  },
+  {
+    "id": "stomatologji-pedodonti-058",
+    "question": "Membrana e Nansmit derivon nga:",
+    "answers": [
+      "Nga guajana e Hertvingut",
+      "Nga indi kartilaginoz",
+      "Nga Osteoblasti",
+      "Nga organi i smaltit"
+    ],
+    "correct": 3,
+    "explanation": "Membrana Nasmyth vjen nga organi i smaltit."
+  },
+  {
+    "id": "stomatologji-pedodonti-059",
+    "question": "Në procesin karioz infiltrimi mikrobik takohet:",
+    "answers": [
+      "Në shtresën e parë",
+      "Në shtresën e dytë",
+      "Në shtresën e katërt",
+      "Në shtresën e tretë"
+    ],
+    "correct": 1,
+    "explanation": "Infiltrimi mikrobik takohet në shtresën e dytë të kariesit dentinal."
+  },
+  {
+    "id": "stomatologji-pedodonti-060",
+    "question": "Ekuilibri mineral në dhëmbë me karies realizohet:",
+    "answers": [
+      "Të treja së bashku",
+      "Remineralizim",
+      "Mineralizim",
+      "Demineralizim"
+    ],
+    "correct": 0,
+    "explanation": "Ekuilibri mineral përfshin demineralizim, remineralizim dhe mineralizim."
+  },
+  {
+    "id": "stomatologji-pedodonti-061",
+    "question": "Cili nga modifikimet e strukturave indore ndikon në rezorbimin fiziologjik të dhëmbëve të qumështit:",
+    "answers": [
+      "Modifikim të strukturës parodontale",
+      "Të tre modifikimet",
+      "Modifikim në zonën intraradikulare",
+      "Modifikim pulpar"
+    ],
+    "correct": 1,
+    "explanation": "Rezorbimi fiziologjik përfshin ndryshime paradontale, intraradikulare dhe pulpare."
+  },
+  {
+    "id": "stomatologji-pedodonti-062",
+    "question": "Kush është faktori etiologjik në parodontitin juvenil:",
+    "answers": [
+      "Hipertiroidizmi",
+      "Diabeti",
+      "Pllaka bakteriale",
+      "Mungesë e vitaminës C"
+    ],
+    "correct": 2,
+    "explanation": "Pllaka bakteriale (A. actinomycetemcomitans) është faktori etiologjik."
+  },
+  {
+    "id": "stomatologji-pedodonti-063",
+    "question": "Kalçifikimi i rrënjës së molarit të dytë poshtë të qumështit kryhet në moshën:",
+    "answers": [
+      "2-2.5",
+      "2.5-3",
+      "4-4.5",
+      "3-3.5"
+    ],
+    "correct": 1,
+    "explanation": "Rrënja e molarit të dytë të qumështit poshtë kalcifikohet rreth 2.5–3 vjeç."
+  },
+  {
+    "id": "stomatologji-pedodonti-064",
+    "question": "Kanini i qumështit del në muajt:",
+    "answers": [
+      "16-20",
+      "14-16",
+      "20-22",
+      "22-25"
+    ],
+    "correct": 0,
+    "explanation": "Kanini i qumështit del rreth 16–20 muaj."
+  },
+  {
+    "id": "stomatologji-pedodonti-065",
+    "question": "Në dhëmbët e qumështit amputimi mortal ka indikacion absolut në:",
+    "answers": [
+      "Pulpit purulent",
+      "Pulpit kronik ulceroz",
+      "Pulpit akut seroz",
+      "Kariesin e thellë"
+    ],
+    "correct": 0,
+    "explanation": "Pulpiti purulent te dhëmbi i qumështit ka indikacion për amputim mortal."
+  },
+  {
+    "id": "stomatologji-pedodonti-066",
+    "question": "PH kritik i pllakës bakteriale është:",
+    "answers": [
+      "5-4.5",
+      "5.5-5",
+      "6-6.5",
+      "6.5-6"
+    ],
+    "correct": 1,
+    "explanation": "pH kritik i pllakës është rreth 5.5."
+  },
+  {
+    "id": "stomatologji-pedodonti-067",
+    "question": "Në një dhëmb të traumatizuar permanent me rrënjë të pakalçifikuara kontrolli klinik do të kryhet:",
+    "answers": [
+      "21 ditë",
+      "18 ditë",
+      "8 ditë",
+      "90 ditë"
+    ],
+    "correct": 0,
+    "explanation": "Kontrolli klinik bëhet pas rreth 3 javësh (21 ditë)."
+  },
+  {
+    "id": "stomatologji-pedodonti-068",
+    "question": "Embrioni i kaninit të përhershëm fillon të zhvillohet në:",
+    "answers": [
+      "Javën e 25 të jetës intrauterine",
+      "Javën e 30 të jetës intrauterine",
+      "Javën e 32 të jetës intrauterine",
+      "Javën e 17 të jetës intrauterine"
+    ],
+    "correct": 0,
+    "explanation": "Germi i kaninit permanent fillon rreth javës së 25 intrauterine."
+  },
+  {
+    "id": "stomatologji-pedodonti-069",
+    "question": "Denticioni i përzjerë është përgjithësisht prezent në moshat:",
+    "answers": [
+      "6-18 vjeç",
+      "6-12 vjeç",
+      "9 -12 vjeç",
+      "12-18 vjeç"
+    ],
+    "correct": 1,
+    "explanation": "Dentacioni i përzier zgjat rreth 6–12 vjeç."
+  },
+  {
+    "id": "stomatologji-pedodonti-070",
+    "question": "Në pulpitin akut purulent dhimbja:",
+    "answers": [
+      "Qetësohet nga të nxehtët",
+      "Ulet nga të ftohtit",
+      "Qetësohet nga të ftohtit",
+      "Provokohet nga mastikacioni"
+    ],
+    "correct": 2,
+    "explanation": "Në pulpitin purulent dhimbja qetësohet nga të ftohtit."
+  },
+  {
+    "id": "stomatologji-pedodonti-071",
+    "question": "Në stomatitin primar superficial bëjnë pjesë të gjitha përveç:",
+    "answers": [
+      "Stomatitit kataral",
+      "Aftoz",
+      "Soor stomatitin",
+      "Hipertrofik"
+    ],
+    "correct": 3,
+    "explanation": "Stomatiti hipertrofik nuk është formë sipërfaqësore."
+  },
+  {
+    "id": "stomatologji-pedodonti-072",
+    "question": "Në Morbus Moller -Barlow nevoja ditore për vitaminë C është:",
+    "answers": [
+      "20-30 mg",
+      "30-50 mg",
+      "50-100 mg",
+      "60-80 mg"
+    ],
+    "correct": 1,
+    "explanation": "Nevoja ditore për vitaminë C te fëmija është rreth 30–50 mg."
+  },
+  {
+    "id": "stomatologji-pedodonti-073",
+    "question": "Faktori primar në etiologjinë e hypoplazisë së smaltit:",
+    "answers": [
+      "Çrregullimet gastrointenstinale",
+      "Çrregullimet e metabolizmit të kalçiumit dhe fosforit",
+      "Ushqime artificiale",
+      "Sëmundje endokrine"
+    ],
+    "correct": 1,
+    "explanation": "Hipoplazia lidhet kryesisht me çrregullime të metabolizmit të kalciumit dhe fosforit."
+  },
+  {
+    "id": "stomatologji-pedodonti-074",
+    "question": "Dhënia e tabletave të fluorit bëhet sipas:",
+    "answers": [
+      "Moshës",
+      "Peshës",
+      "Kombinimi i të gjithave",
+      "Përmbajtjes së fluorit në ujin e pijshëm"
+    ],
+    "correct": 2,
+    "explanation": "Fluori jepet sipas moshës, peshës dhe fluorit në ujë."
+  },
+  {
+    "id": "stomatologji-pedodonti-075",
+    "question": "Në Çfarë moshe fillon formimi i indeve të forta të molarit të parë permanent:",
+    "answers": [
+      "6 muaj të jetës intrauterine",
+      "6 muaj pas lindjes",
+      "1 vjeç",
+      "9 muaj të jetës intrauterine"
+    ],
+    "correct": 3,
+    "explanation": "Molari i parë fillon kalcifikimin rreth lindjes (muaji 9 intrauterin)."
+  },
+  {
+    "id": "stomatologji-pedodonti-076",
+    "question": "Doza optimale e përditshme e fluorit në fëmijët mbi 6 vjeç është:",
+    "answers": [
+      "0.5 decigram",
+      "1 decigram",
+      "1 gram",
+      "1 miligram"
+    ],
+    "correct": 3,
+    "explanation": "Mbi 6 vjeç doza është rreth 1 mg/ditë."
+  },
+  {
+    "id": "stomatologji-pedodonti-077",
+    "question": "Përdorimi i ksilitolit kontraindikohet në moshat:",
+    "answers": [
+      "1-2 vjeç",
+      "4 vjeç",
+      "3 vjeç",
+      "5 vjeç"
+    ],
+    "correct": 0,
+    "explanation": "Ksilitoli shmanget te fëmijët shumë të vegjël (1–2 vjeç)."
+  },
+  {
+    "id": "stomatologji-pedodonti-078",
+    "question": "Cili nga këta irrigues në trajtimin e pulpektomisë të dhëmbëve të qumështit dëmton folikulin e dhëmbit permanent:",
+    "answers": [
+      "EDTA 17%",
+      "Na OCl 10%",
+      "NaOCl 5%",
+      "Uji Steril"
+    ],
+    "correct": 1,
+    "explanation": "NaOCl 10% është shumë i përqendruar dhe dëmton folikulin."
+  },
+  {
+    "id": "stomatologji-pedodonti-079",
+    "question": "Sa është doza toksike mg për kg peshë trupore:",
+    "answers": [
+      "6 mg/Kg peshë trupore",
+      "1 mg/Kg peshë trupore",
+      "2 mg/Kg peshë trupore",
+      "5 mg/Kg peshë trupore"
+    ],
+    "correct": 3,
+    "explanation": "Doza toksike e fluorit është rreth 5 mg/kg."
+  },
+  {
+    "id": "stomatologji-pedodonti-080",
+    "question": "Për të përcaktuar molarin e dytë të qumështit inferior të majtë formula është:",
+    "answers": [
+      "57",
+      "75",
+      "77",
+      "35"
+    ],
+    "correct": 1,
+    "explanation": "75 = molari i dytë i qumështit poshtë majtas."
+  },
+  {
+    "id": "stomatologji-pedodonti-081",
+    "question": "Mbeturinat Malasess gjenden në:",
+    "answers": [
+      "Gjuhë",
+      "Në glandulat Salivare",
+      "Në hapësirën periodontal",
+      "Në pulpën dentare"
+    ],
+    "correct": 2,
+    "explanation": "Mbetjet e Malassez-it ndodhen në ligamentin periodontal."
+  },
+  {
+    "id": "stomatologji-pedodonti-082",
+    "question": "Në rastin e një luksasioni të komplikuar me dëmtim shkëputës të indit periodontal cilat janë komlikacionet:",
+    "answers": [
+      "Rezorbim zëvendësues",
+      "Ankilozë",
+      "Të tre dëmtimet janë të mundëshme",
+      "Rezorbim inflamator"
+    ],
+    "correct": 2,
+    "explanation": "Luksacioni i komplikuar mund të japë rezorbim zëvendësues, ankilozë ose rezorbim inflamator."
+  },
+  {
+    "id": "stomatologji-pedodonti-083",
+    "question": "Nga cilat fibra është i përbërë ligament alveolo-dentar:",
+    "answers": [
+      "Elastike",
+      "Muskulare",
+      "Kolagene",
+      "Epiteliale"
+    ],
+    "correct": 2,
+    "explanation": "Ligamenti përbëhet kryesisht nga fibra kolagjene."
+  },
+  {
+    "id": "stomatologji-pedodonti-084",
+    "question": "Përqindja e malokluzionit si rezultat i humbjes së dhëmbëve të qumështit konsiderohet:",
+    "answers": [
+      "60%",
+      "40%",
+      "20%",
+      "90%"
+    ],
+    "correct": 2,
+    "explanation": "Rreth 20% e malokluzioneve lidhen me humbjen e dhëmbëve të qumështit."
+  },
+  {
+    "id": "stomatologji-pedodonti-085",
+    "question": "Korona e molarit të parë të qumështit superior paraqet:",
+    "answers": [
+      "4 kuspide",
+      "3 kuspide",
+      "5 kuspide",
+      "2 kuspide"
+    ],
+    "correct": 1,
+    "explanation": "Molari i parë i qumështit sipër ka 3 kuspide."
+  },
+  {
+    "id": "stomatologji-pedodonti-086",
+    "question": "Prania e cipave jeshile tek dhëmbët e qumështit është nga:",
+    "answers": [
+      "Dieta jo korekte",
+      "Flora orale jo normale",
+      "Higjena orale jo e mirë",
+      "Anemi hipokromike"
+    ],
+    "correct": 1,
+    "explanation": "Cipat jeshile vijnë nga bakteret kromogjene."
+  },
+  {
+    "id": "stomatologji-pedodonti-087",
+    "question": "Në fëmijë, gingivostomatiti herpetik nga një gingivostomatit nekrotik nga çfarë dallohet:",
+    "answers": [
+      "Temperatura",
+      "Dhimbje te gingives marginale",
+      "Nekrozë të papilës interdentale",
+      "Prezenca e ulçerës të dhimbshme të mukozëz dhe gjuhës"
+    ],
+    "correct": 2,
+    "explanation": "Gingiviti nekrotik dallohet nga nekroza e papilës interdentale."
+  },
+  {
+    "id": "stomatologji-pedodonti-088",
+    "question": "Kush është dhëmbi më voluminoz në dhëmbët e përhershëm:",
+    "answers": [
+      "Molari i parë superior",
+      "Molari i parë inferior",
+      "Molari i dytë superior",
+      "Molari i dytë inferior"
+    ],
+    "correct": 0,
+    "explanation": "Molari i parë i sipërm është dhëmbi më voluminoz."
+  },
+  {
+    "id": "stomatologji-pedodonti-089",
+    "question": "Kërkesa për vitaminë D (ergosteron) për fëmijë është:",
+    "answers": [
+      "100 UI",
+      "400 UI",
+      "750 UI",
+      "250 UI"
+    ],
+    "correct": 1,
+    "explanation": "Nevoja ditore për vitaminë D te fëmijët është 400 UI."
+  },
+  {
+    "id": "stomatologji-pedodonti-090",
+    "question": "Ku gjenden qelizat e retikulo-steliate:",
+    "answers": [
+      "Në sarkomë",
+      "Në organin e smaltit",
+      "Në odontomë",
+      "Në Epulit"
+    ],
+    "correct": 1,
+    "explanation": "Qelizat stelate gjenden në organin e smaltit."
+  },
+  {
+    "id": "stomatologji-pedodonti-091",
+    "question": "Shenjat e para të zhvillimit të dhëmbit duken në:",
+    "answers": [
+      "Në javën 8-9 embrionale",
+      "Në javën 6-7 embrionale",
+      "Në javën 7-8 embrionale",
+      "Në javën 4-5 embrionale"
+    ],
+    "correct": 1,
+    "explanation": "Shenjat e para të zhvillimit dentar duken në javën 6–7 embrionale."
+  },
+  {
+    "id": "stomatologji-pedodonti-092",
+    "question": "Nga sakusi dentar do të zhvillohet:",
+    "answers": [
+      "Cementi",
+      "Të tre indet e mësipërme",
+      "Ligamenti paradontal",
+      "Kocka alveolare"
+    ],
+    "correct": 1,
+    "explanation": "Folikuli dentar formon cementin, ligamentin dhe kockën alveolare."
+  },
+  {
+    "id": "stomatologji-pedodonti-093",
+    "question": "Rezorbimi i kaninit maksilar të qumështit fillon:",
+    "answers": [
+      "Në moshën 5 vjeç",
+      "Ne moshen 8vjeç",
+      "Në moshën 7 vjeç",
+      "Në moshën 9 vjeç"
+    ],
+    "correct": 1,
+    "explanation": "Rezorbimi i kaninit maksilar të qumështit fillon rreth 8 vjeç."
+  },
+  {
+    "id": "stomatologji-pedodonti-094",
+    "question": "Në anomalitë e dhëmbëve makro dhe mikrodoncia hyjnë në procesin e:",
+    "answers": [
+      "Morfodiferencimit të dhëmbit",
+      "Histodiferencimit të dhëmbit",
+      "Formimit të dhëmbit",
+      "Anomali pozicioni"
+    ],
+    "correct": 0,
+    "explanation": "Makro- dhe mikrodoncia janë anomali të morfodiferencimit."
+  },
+  {
+    "id": "stomatologji-pedodonti-095",
+    "question": "Amelogenezis imperfekta paraqitet në formën:",
+    "answers": [
+      "Hypoplazike",
+      "Në të tri format",
+      "Hypomaturuar",
+      "Hypokalcifikuar"
+    ],
+    "correct": 1,
+    "explanation": "Amelogeneza imperfekta ka formë hipoplazike, hipomaturuar dhe hipokalcifikuar."
+  },
+  {
+    "id": "stomatologji-pedodonti-096",
+    "question": "Përfundimi i formimit të rrënjës së një laterali maksilar të përhershëm është mosha:",
+    "answers": [
+      "9 vjeç",
+      "10 vjeç",
+      "11 vjeç",
+      "12 vje"
+    ],
+    "correct": 2,
+    "explanation": "Rrënja e lateralit maksilar përfundon rreth 11 vjeç."
+  },
+  {
+    "id": "stomatologji-pedodonti-097",
+    "question": "Rizaliza patologjike takohet në:",
+    "answers": [
+      "Kista",
+      "Në të tri format",
+      "Osteomelit",
+      "Neoplazma"
+    ],
+    "correct": 1,
+    "explanation": "Rizaliza patologjike haset në kiste, osteomielit dhe neoplazi."
+  },
+  {
+    "id": "stomatologji-pedodonti-098",
+    "question": "Sindromi Turner është i shkaktuar nga:",
+    "answers": [
+      "Patologjitë kronike të molarëve të qumështit",
+      "Dëmtimet traumatike të dhëmbëve të qumështit",
+      "Nga përdorimi i antibiotikeve në moshë të vogël",
+      "Nga mungesa e Ca"
+    ],
+    "correct": 0,
+    "explanation": "Dhëmbi Turner vjen nga infeksionet kronike të dhëmbit të qumështit mbi germin."
+  },
+  {
+    "id": "stomatologji-pedodonti-099",
+    "question": "Hidroksi apatite paraqitet në formën:",
+    "answers": [
+      "Ca8(Po4)6(OH)2",
+      "Ca10(PO4)6(OH)2",
+      "Ca2(PO4)6(OH)2",
+      "Ca(PO4)6(OH)2"
+    ],
+    "correct": 1,
+    "explanation": "Hidroksiapatiti është Ca₁₀(PO₄)₆(OH)₂."
+  },
+  {
+    "id": "stomatologji-pedodonti-100",
+    "question": "Rreziku i moderuar i kariesit është:",
+    "answers": [
+      "2 lezione të reja në vit",
+      "1 lezion i ri në vit",
+      "3 lezione të reja në vit",
+      "4 lezione të reja në vit"
+    ],
+    "correct": 1,
+    "explanation": "Rrezik i moderuar: rreth 1 lezion i ri në vit."
+  },
+  {
+    "id": "stomatologji-pedodonti-101",
+    "question": "Indikacionet për ruajtjen e dhëmbëve të qumështit janë:",
+    "answers": [
+      "Të treja në konsideratë",
+      "Pranimi i terapise nga prindërit",
+      "Agenezi e dhëmbëve permanent",
+      "Pacienti bashkëpunues"
+    ],
+    "correct": 0,
+    "explanation": "Ruajtja e dhëmbëve të qumështit varet nga bashkëpunimi i prindërve dhe pacientit dhe nga ageneza e pasardhësit."
+  },
+  {
+    "id": "stomatologji-pedodonti-102",
+    "question": "Koha e daljes së molarit të parë të qumështit është:",
+    "answers": [
+      "0-16muajsh",
+      "2vjeç",
+      "3-10 muajsh",
+      "12-18muajsh"
+    ],
+    "correct": 3,
+    "explanation": "Molari i parë i qumështit del rreth 12–18 muaj."
+  },
+  {
+    "id": "stomatologji-pedodonti-103",
+    "question": "Sasi të dhëmbëve supernumerat takohen në:",
+    "answers": [
+      "Në distosi cleido-cranica",
+      "Në sindromin Melkerson Rosental",
+      "Në sindromin Pierr Robin",
+      "Në sindromin Jegers"
+    ],
+    "correct": 0,
+    "explanation": "Disostoza kleidokraniale shoqërohet me dhëmbë supernumerarë."
+  },
+  {
+    "id": "stomatologji-pedodonti-104",
+    "question": "Rreziku i lartë i kariesit është:",
+    "answers": [
+      "2 lezione të reja në vit",
+      "3 lezione të reja në vit",
+      "> se 4 në vit",
+      "> se 3 në vit"
+    ],
+    "correct": 0,
+    "explanation": "Rrezik i lartë: 2 ose më shumë lezione të reja në vit."
+  },
+  {
+    "id": "stomatologji-pedodonti-105",
+    "question": "Cili nga këta dhëmbë paraqet 2 rrënjë dhe 3 kanale:",
+    "answers": [
+      "Molari superior",
+      "Premolari superior",
+      "Molari inferior",
+      "Premolari inferior"
+    ],
+    "correct": 2,
+    "explanation": "Molari i poshtëm ka 2 rrënjë dhe 3 kanale."
+  },
+  {
+    "id": "stomatologji-pedodonti-106",
+    "question": "Në dhëmbët e trumatizuar të përhershëm të pakalcifikuar me ekspozim të gjerë pulpë do të përdorim:",
+    "answers": [
+      "Pulpotomi (parcial ose total)",
+      "Mbulim direkt",
+      "Pulpektomi",
+      "Të gjitha kanë mundësi"
+    ],
+    "correct": 0,
+    "explanation": "Ekspozimi i gjerë te dhëmbi i paformuar trajtohet me pulpotomi parciale ose totale."
+  },
+  {
+    "id": "stomatologji-pedodonti-107",
+    "question": "Në pulpitin kronik hiperplazik ka dhimbje:",
+    "answers": [
+      "Të gjitha të gabuara",
+      "Të vazhdueshme pulsante",
+      "Dhimbje pas stimulit termik",
+      "Spontane"
+    ],
+    "correct": 0,
+    "explanation": "Pulpiti kronik hiperplazik zakonisht nuk dhemb."
+  },
+  {
+    "id": "stomatologji-pedodonti-108",
+    "question": "Në paradont nuk përfshihet:",
+    "answers": [
+      "Dentina",
+      "Cementi",
+      "Gingiva",
+      "Ligament para dontal"
+    ],
+    "correct": 0,
+    "explanation": "Dentina nuk bën pjesë në paradont."
+  },
+  {
+    "id": "stomatologji-pedodonti-109",
+    "question": "Kariesi shume i shpejte(akutisima) është karakteristike për :",
+    "answers": [
+      "Në dhëmbët e sistemit dentar mikst",
+      "Dhëmbët e qumështit të moshës 3-5 vjeç",
+      "Në dhëmbët e përhershëm të moshës 15-1 8vjeç",
+      "Në moshat mbi 50 vjeç"
+    ],
+    "correct": 1,
+    "explanation": "Kariesi akutisim haset te dhëmbët e qumështit në 3–5 vjeç."
+  },
+  {
+    "id": "stomatologji-pedodonti-110",
+    "question": "Në dhëmbët e qumështit me nekroze pulpare të shoqëruar me patologji paradontale dhimbja është:",
+    "answers": [
+      "Nga të nxehtit",
+      "Nga të ftohtit",
+      "Gjatë mastikacionit",
+      "Reagon nga testi elektrik"
+    ],
+    "correct": 2,
+    "explanation": "Me nekrozë dhe patologji periapikale dhimbja shfaqet gjatë përtypjes."
+  },
+  {
+    "id": "stomatologji-pedodonti-111",
+    "question": "Në mjekimin biologjik të pulpës në dhëmbë të përhershëm cila nga pastat ka sukses të lartë mjekimi:",
+    "answers": [
+      "Ca(OH)2",
+      "Euzhenat",
+      "Cement karboksilat",
+      "MTA"
+    ],
+    "correct": 3,
+    "explanation": "MTA ka sukses të lartë në mjekimin biologjik të pulpës."
+  },
+  {
+    "id": "stomatologji-pedodonti-112",
+    "question": "Dhëmbi i parë i qumështit që del në arkadën dentare në normë është:",
+    "answers": [
+      "Incizivi central superiore",
+      "Incizivi lateral inferior",
+      "Kanini inferior",
+      "Incizivi central inferior"
+    ],
+    "correct": 3,
+    "explanation": "Incizivi qendror poshtë del i pari."
+  },
+  {
+    "id": "stomatologji-pedodonti-113",
+    "question": "Dhoma pulpare e dhëmbëve të qumështit përkundrejt dhëmbëve permanent është:",
+    "answers": [
+      "Është më vogël në të gjithë diametrin e saj",
+      "Është më e gjerë vetëm në proksimitetin e siperfaqes okluzale",
+      "Është më gjerë në të gjithë diametrin e saj",
+      "Është më vogël vetëm në diametrin mezio-distal"
+    ],
+    "correct": 2,
+    "explanation": "Dhoma pulpare e dhëmbëve të qumështit është relativisht më e gjerë."
+  },
+  {
+    "id": "stomatologji-pedodonti-114",
+    "question": "Në rastin e një frakture dentare ekstraksioni është i indikuar në:",
+    "answers": [
+      "Frakturë të tretës apikale të rrënjës",
+      "Frakture trasversale të rrënjës",
+      "Frakturë të tretës së mesme të rrënjës",
+      "Frakturë komplet të koronës"
+    ],
+    "correct": 2,
+    "explanation": "Fraktura në të tretën e mesme të rrënjës ka prognozë të keqe dhe shpesh kërkon ekstraksion."
+  },
+  {
+    "id": "stomatologji-pedodonti-115",
+    "question": "Agenezia e një dhëmbi permanent më frekuent është:",
+    "answers": [
+      "Premolari superior",
+      "Kanini superior",
+      "Incizivi inferior",
+      "Premolari inferior"
+    ],
+    "correct": 3,
+    "explanation": "Premolari i dytë i poshtëm është agjeneza më e shpeshtë (pas molarëve të tretë)."
+  },
+  {
+    "id": "stomatologji-pedodonti-116",
+    "question": "Për të përcaktuar me numurim me 2 shifra kaninin e qumështit sipër në të djathtë formulimi i drejtë është:",
+    "answers": [
+      "35",
+      "23",
+      "53",
+      "31"
+    ],
+    "correct": 2,
+    "explanation": "53 = kanini i qumështit sipër djathtas."
+  },
+  {
+    "id": "stomatologji-pedodonti-117",
+    "question": "Dhëmbi i parë permanent që del në arkadën dentare është në normë:",
+    "answers": [
+      "Molari i parë inferior",
+      "Incizivi central inferior",
+      "Molari i parë superior",
+      "Incizivi parë superior"
+    ],
+    "correct": 0,
+    "explanation": "Molari i parë poshtë del i pari nga permanentët."
+  },
+  {
+    "id": "stomatologji-pedodonti-118",
+    "question": "Për një diagnozë radiologjike të kariesit aproksimal në molarët e qumështit janë përcaktuese :",
+    "answers": [
+      "Rx ortopanoramike të arkadave dentare",
+      "2 Rx endorale - okluzale",
+      "2 Rx endorale peri-apikale",
+      "2 Rx endorale bite-wing"
+    ],
+    "correct": 3,
+    "explanation": "Kariesi aproksimal diagnostikohet me dy radiografi bite-wing."
+  },
+  {
+    "id": "stomatologji-pedodonti-119",
+    "question": "Qëndra e rrotullimit të një dhëmbi ndodhet:",
+    "answers": [
+      "Nuk është një pikë fikse, varet nga distanca e forcës nga qëndra e rezistencës",
+      "Në 1/2 të rrënjës",
+      "Në qëndër të koronës klinike",
+      "Në apeks të rrënjës"
+    ],
+    "correct": 0,
+    "explanation": "Qendra e rrotullimit nuk është fikse; varet nga sistemi i forcave."
+  },
+  {
+    "id": "stomatologji-pedodonti-120",
+    "question": "Kush është shkaku i një ekstraksioni dentar të një dhëmbi permanent?",
+    "answers": [
+      "Kariesi destruktues me shkatërrim të koronës me rezorbim kockor periradikular",
+      "Kariesi i grades se dyte",
+      "Pulpit akut",
+      "Cimentoma apikale"
+    ],
+    "correct": 0,
+    "explanation": "Shkatërrimi i koronës me rezorbim periradikular indikon ekstraksion."
+  },
+  {
+    "id": "stomatologji-pedodonti-121",
+    "question": "Kush është percaktimi më i përshtatshëm i \"epulis\":",
+    "answers": [
+      "Një kist me lokalizim sopra gingival",
+      "Një proçes inflamator perikoronar",
+      "Një tumor malinj konjuktival",
+      "Një tumor beninjë i paradontit"
+    ],
+    "correct": 3,
+    "explanation": "Epulisi është tumor beninj i paradontit."
+  },
+  {
+    "id": "stomatologji-pedodonti-122",
+    "question": "Dentinoma është një ind patologjik që instalohet në ngarkim të:",
+    "answers": [
+      "Të indit kockor",
+      "Të indit dentar",
+      "Të indit epithelial",
+      "Të indit konjuktivar"
+    ],
+    "correct": 1,
+    "explanation": "Dentinoma formohet nga indi dentar."
+  },
+  {
+    "id": "stomatologji-pedodonti-123",
+    "question": "Ngjyra gri e errët në dhëmbët me gangrenë pulpare është shkak nga:",
+    "answers": [
+      "Nga pigmente të absorbuara nga smalti",
+      "Nga trasparenca e dentinës së zbutur",
+      "Nga trasformimi i hemoglobines",
+      "Produkt i degradimit të metabolizmit bakterial"
+    ],
+    "correct": 2,
+    "explanation": "Ngjyra gri vjen nga transformimi i hemoglobinës."
+  },
+  {
+    "id": "stomatologji-pedodonti-124",
+    "question": "Në granulomën apikale nuk janë present:",
+    "answers": [
+      "Odontoblastet",
+      "Limfocitet",
+      "Fibroblastet",
+      "Leukucitet polimorfo nukleare"
+    ],
+    "correct": 0,
+    "explanation": "Në granulomën apikale nuk ka odontoblaste."
+  },
+  {
+    "id": "stomatologji-pedodonti-125",
+    "question": "Prishja e pikave të kontaktit ndërmjet dhëmbëve ndodh në sensivitetit:",
+    "answers": [
+      "Bruksizmi",
+      "Atrofi gingivale",
+      "Kontakt okluzal i parakohshëm",
+      "Kariesi interproksimal"
+    ],
+    "correct": 3,
+    "explanation": "Kariesi interproksimal prish pikat e kontaktit."
+  },
+  {
+    "id": "stomatologji-pedodonti-126",
+    "question": "Periodontiti apikal kronik purulent karakterizohet me:",
+    "answers": [
+      "Tumefaksion i lokalizuar",
+      "Fistul",
+      "Hemoragji gingivale",
+      "Dhimbje spontane"
+    ],
+    "correct": 1,
+    "explanation": "Periodontiti kronik purulent karakterizohet nga fistula."
+  },
+  {
+    "id": "stomatologji-pedodonti-127",
+    "question": "Klasifikimi i Blakut paraqet:",
+    "answers": [
+      "Histopatologjine e kariesit",
+      "Faza të ndryshme të evolucionit të kariesit",
+      "Kavitete te kariesit",
+      "Lokalizimin e kariesit"
+    ],
+    "correct": 2,
+    "explanation": "Klasifikimi Black përshkruan kavitetet e kariesit sipas lokalizimit."
+  },
+  {
+    "id": "stomatologji-pedodonti-128",
+    "question": "Prizmat e smaltit janë:",
+    "answers": [
+      "Paralel me sipërfaqen e koronës",
+      "Koncentrike me aksin qëndror të koronës",
+      "Të inklinuar 45 gradë kundrejt sipërfaqes së koronës",
+      "Perpendikular me sipërfaqen e koronës"
+    ],
+    "correct": 3,
+    "explanation": "Prizmat e smaltit janë pingul me sipërfaqen."
+  },
+  {
+    "id": "stomatologji-pedodonti-129",
+    "question": "Në cilat sensiviteti nuk është i indikuar përdorimi i vazokonstuktoreve në anastezinë lokale:",
+    "answers": [
+      "Hipertiroidizmi",
+      "Gravidanca",
+      "Glomerulonefrit",
+      "Ulçera duodenale"
+    ],
+    "correct": 0,
+    "explanation": "Vazokonstriktorët shmangen në hipertiroidizëm."
+  },
+  {
+    "id": "stomatologji-pedodonti-130",
+    "question": "Fagocitoza është një aftësi e:",
+    "answers": [
+      "Leukocitet neutrofile",
+      "Linfociteve",
+      "Eritrociteve",
+      "Fibroblastet"
+    ],
+    "correct": 0,
+    "explanation": "Neutrofilet kanë aftësi fagocitare."
+  },
+  {
+    "id": "stomatologji-pedodonti-131",
+    "question": "Për veprim të cilës substancë ndodh trasformimi i fibrinogjenit në fibrin:",
+    "answers": [
+      "Trombina",
+      "Protrombina",
+      "Ca",
+      "Serotonina"
+    ],
+    "correct": 0,
+    "explanation": "Trombina e kthen fibrinogjenin në fibrinë."
+  },
+  {
+    "id": "stomatologji-pedodonti-132",
+    "question": "Dekstrani që ka një rol primar në formimin e pllakës bakteriale është:",
+    "answers": [
+      "Një polisaharid i sintetizuar nga disa streptokok në prezencë të saharozës",
+      "Një polisaharid i sintetizuar nga disa bakterie sporogjene",
+      "Një polisaharid i sintetizuar nga disa stafilokok",
+      "Një polisaharid i sintetizuar nga disa laktobacile"
+    ],
+    "correct": 0,
+    "explanation": "Dekstrani sintetizohet nga streptokokët në prani të saharozës."
+  },
+  {
+    "id": "stomatologji-pedodonti-133",
+    "question": "Në kariesin e gradës së 3-të takojmë:",
+    "answers": [
+      "Kariesi që i intereson vetëm smaltit",
+      "Pulpa ka humbur vitalitetin",
+      "Dhoma e pulpës e hapur dhe pulpa e inflamuar",
+      "Kariesi prek smaltin dhe dentinën"
+    ],
+    "correct": 2,
+    "explanation": "Në gradën e tretë pulpa ekspozohet dhe inflamohet."
+  },
+  {
+    "id": "stomatologji-pedodonti-134",
+    "question": "Formula dentare në vazhdim 55, 54, 53, 52, 51 përfaqëson:",
+    "answers": [
+      "Denticionin e qumështit në harkadën superiore të majtë",
+      "Denticion i qumështit në harkadën inferiore djathtas",
+      "Denticionin e qumështit në harkadën superiore të djathtë",
+      "Dedenticion permanent në harkadën superiore djathtas"
+    ],
+    "correct": 2,
+    "explanation": "55–51 janë dhëmbët e qumështit sipër djathtas."
+  },
+  {
+    "id": "stomatologji-pedodonti-135",
+    "question": "Amelogenezis imperfekta është një anomali:",
+    "answers": [
+      "Pozicioni",
+      "Strukturë",
+      "Formë",
+      "Kromatike"
+    ],
+    "correct": 1,
+    "explanation": "Amelogeneza imperfekta është anomali strukture."
+  },
+  {
+    "id": "stomatologji-pedodonti-136",
+    "question": "Me numrin 32 kë dhëmb nënkuptojmë:",
+    "answers": [
+      "Kaninin inferior të djathte permanent",
+      "Kaninin inferior të djathtë të qumështit",
+      "Kaninin lateral inferior të djathtë të qumështit",
+      "Incizivin lateral inferior të majtë permanent"
+    ],
+    "correct": 3,
+    "explanation": "32 = incizivi lateral i poshtëm majtas permanent."
+  },
+  {
+    "id": "stomatologji-pedodonti-137",
+    "question": "Membrana e Nasmyth vjen:",
+    "answers": [
+      "Nga epiteli i brëndshëm i organit të smaltit",
+      "Nga qelizat odontoplastike",
+      "Nga epiteli i jashtëm i organit të smaltit",
+      "Nga fibrat e Tomsit"
+    ],
+    "correct": 0,
+    "explanation": "Membrana Nasmyth vjen nga epiteli i reduktuar i smaltit."
+  },
+  {
+    "id": "stomatologji-pedodonti-138",
+    "question": "Kur fillon rezorbimi fiziologjik i dhëmbëve të qumështit:",
+    "answers": [
+      "2 vjet përpara rënies së dhëmbëve",
+      "1 vit përpara rënies së dhëmbëve",
+      "6 muaj përpara rënies së dhëmbëve",
+      "1 vit mbas daljes"
+    ],
+    "correct": 0,
+    "explanation": "Rezorbimi fiziologjik fillon rreth 2–3 vjet para rënies."
+  },
+  {
+    "id": "stomatologji-pedodonti-139",
+    "question": "Frekuenca më e lartë në traumat e dhëmbëve permanentë është:",
+    "answers": [
+      "3-6 vjeç",
+      "8-11 vjeç",
+      "6-8 vjeç",
+      "11-13 vjeç"
+    ],
+    "correct": 1,
+    "explanation": "Traumat e permanentëve janë më të shpeshta në 8–11 vjeç."
+  },
+  {
+    "id": "stomatologji-pedodonti-140",
+    "question": "Kalçifikimi anterior i dhëmbëve të qumështit fillon:",
+    "answers": [
+      "Në javën e 8 intrauterine",
+      "Në javën e 14 intrauterine",
+      "Në javën e 10 intrauterine",
+      "Në javën e 18 intrauterine"
+    ],
+    "correct": 1,
+    "explanation": "Kalcifikimi i dhëmbëve të qumështit fillon rreth javës së 14 intrauterine."
+  },
+  {
+    "id": "stomatologji-pedodonti-141",
+    "question": "Gjatë amelogenezës trashësia e dhëmbit shtohet në 24 orë:",
+    "answers": [
+      "10 mikron",
+      "7 mikron",
+      "3 mikron",
+      "4 mikron"
+    ],
+    "correct": 3,
+    "explanation": "Smalti shtohet rreth 4 mikron në 24 orë."
+  },
+  {
+    "id": "stomatologji-pedodonti-142",
+    "question": "Në cilën nga këto struktura dentare endotoksina bakteriale nuk mund të absorbohet?",
+    "answers": [
+      "Smalti",
+      "Dentina",
+      "Cementi acelular",
+      "Cementi cellular"
+    ],
+    "correct": 0,
+    "explanation": "Endotoksinat nuk absorbohen nga smalti."
+  },
+  {
+    "id": "stomatologji-pedodonti-143",
+    "question": "Alteracionet prezente në dhëmbët me fluorozë janë nga një:",
+    "answers": [
+      "Hiperkalçifikim i smaltit",
+      "Hypokalçifikim i smaltit",
+      "Disendokrinopati",
+      "Hipoplazi e smaltit"
+    ],
+    "correct": 1,
+    "explanation": "Fluoroza jep hipokalcifikim të smaltit."
+  },
+  {
+    "id": "stomatologji-pedodonti-144",
+    "question": "Në çfarë moshe fillon formimi i indeve të forta të molarit të parë permanent:",
+    "answers": [
+      "Në muajin e 9 të jetës intrauterine",
+      "Në muajin e 6 të jetës intrauterine",
+      "Në muajin e 6 të jetës",
+      "Në vitin e pare të jetës"
+    ],
+    "correct": 0,
+    "explanation": "Molari i parë fillon kalcifikimin rreth muajit të 9 intrauterin (lindjes)."
+  },
+  {
+    "id": "stomatologji-pedodonti-145",
+    "question": "Në melanodonci kariesi shtrihet:",
+    "answers": [
+      "Aproksimale",
+      "Në sipërfaqen vestibulare",
+      "Okluzale",
+      "Prek gjithë sistemin dentar"
+    ],
+    "correct": 3,
+    "explanation": "Melanodoncia prek gjithë sistemin dentar."
+  },
+  {
+    "id": "stomatologji-pedodonti-146",
+    "question": "Në pulpotominë e dhëmbëve të qumështit cila nga teknikat ka më sukses në ruajtjen e integritetit të pulpës:",
+    "answers": [
+      "Teknika me MTA",
+      "Teknika me sulfat hekuri",
+      "Teknika me formokrezol",
+      "Teknika me (Ca OH)2"
+    ],
+    "correct": 0,
+    "explanation": "MTA ruan më mirë integritetin e pulpës në pulpotomi."
+  },
+  {
+    "id": "stomatologji-pedodonti-147",
+    "question": "Kiste folikulare janë:",
+    "answers": [
+      "Kiste nga inkluzioni epithelial",
+      "Kiste odontogjene derivues nga indet formuese të dhëmbit",
+      "Kiste fallco",
+      "Kiste marginale"
+    ],
+    "correct": 1,
+    "explanation": "Kistet folikulare janë odontogjene, nga indet formuese të dhëmbit."
+  },
+  {
+    "id": "stomatologji-pedodonti-148",
+    "question": "Streptokoket e florës bakteriale të kavitetit oral paraqiten:",
+    "answers": [
+      "Në përqindje më të vogël përkundrejt stafilokokeve",
+      "Në përqindje të njëjtë me laktobacilet",
+      "Në përqindje të njëjtë me stafilokoket",
+      "Në përqindje më të madhe përkundrejt stafilokokeve"
+    ],
+    "correct": 3,
+    "explanation": "Streptokokët janë më të shumtë se stafilokokët në gojë."
+  },
+  {
+    "id": "stomatologji-pedodonti-149",
+    "question": "Abrazioni kuneiform vjen nga:",
+    "answers": [
+      "Hipoplazia e smaltit",
+      "Hipokalçifikimi i smaltit",
+      "Faktor hereditary",
+      "Veprimi mekanik"
+    ],
+    "correct": 3,
+    "explanation": "Abrazioni kuneiform vjen nga veprimi mekanik."
+  },
+  {
+    "id": "stomatologji-pedodonti-150",
+    "question": "Cilët janë elementët fiziologjikë të dhëmbit të paformuar për të formuar rrënjët dhe apeksin:",
+    "answers": [
+      "Indi pular",
+      "Indi cementoid",
+      "Indi epithelial",
+      "Indi pulpar dhe indi konjuktiv"
+    ],
+    "correct": 3,
+    "explanation": "Pulpa dhe indi lidhor (papila) formojnë rrënjën dhe apeksin."
+  },
+  {
+    "id": "stomatologji-pedodonti-151",
+    "question": "Në mbulimin indirekt në dhëmbët e paformuar kontrolli klinik dhe radiologjik bëhet pas:",
+    "answers": [
+      "1 muaji",
+      "8 muajsh",
+      "6 muajsh",
+      "3 muajsh"
+    ],
+    "correct": 3,
+    "explanation": "Kontrolli bëhet pas rreth 3 muajsh."
+  },
+  {
+    "id": "stomatologji-pedodonti-152",
+    "question": "Përdorimi i silanteve ndikon në:",
+    "answers": [
+      "Parandalimi i thyerjeve (frakturës) së kurorës:",
+      "Parandalimin e kariesit në kolet",
+      "Parandalimin e kariesit në fisurat e premolarëve dhe molarëve",
+      "Parandalimin e kariesit në sipërfaqet aproksimale"
+    ],
+    "correct": 2,
+    "explanation": "Silantet parandalojnë kariesin e fisurave të premolarëve e molarëve."
+  },
+  {
+    "id": "stomatologji-pedodonti-153",
+    "question": "Cili nga faktorët e virulencës së streptokokut mutans shkakton demineralizim të indeve dentare:",
+    "answers": [
+      "Sinteza e polimereve extracelular",
+      "Sinteza e polimerëve intracelular",
+      "Acidotolerancë",
+      "Faktori acidogenik"
+    ],
+    "correct": 3,
+    "explanation": "Faktori acidogjen demineralizon indet dentare."
+  },
+  {
+    "id": "stomatologji-pedodonti-154",
+    "question": "Në dhëmbët permanentë me rrënjë të paformuar në mbulimin indirekt formohet:",
+    "answers": [
+      "Dentinë primare",
+      "Dentinë terciare",
+      "Dentinë sekondare",
+      "Dentinë sklerotike"
+    ],
+    "correct": 1,
+    "explanation": "Në mbulimin indirekt formohet dentinë terciare (reparative)."
+  },
+  {
+    "id": "stomatologji-pedodonti-155",
+    "question": "Në dhëmbët permanent me rrënjë të paformuara cili medikament është më i suksesshëm:",
+    "answers": [
+      "M.T.A",
+      "Glutardehida",
+      "Formokrezol",
+      "Ca(OH)2"
+    ],
+    "correct": 0,
+    "explanation": "MTA është më i suksesshëm te dhëmbët me rrënjë të paformuar."
+  },
+  {
+    "id": "stomatologji-pedodonti-156",
+    "question": "Apeksogeneza realizohet me:",
+    "answers": [
+      "Mbulimin direkt të pulpës",
+      "Pulpotomia",
+      "Të 3 opsionet",
+      "Pulpotomi parciale dhe e thellë"
+    ],
+    "correct": 2,
+    "explanation": "Apeksogjeneza realizohet me mbulim direkt, pulpotomi ose pulpotomi parciale."
+  },
+  {
+    "id": "stomatologji-pedodonti-157",
+    "question": "Dhëmbët permanent dalin në arkadën dentare pasi rrënjët e tyre janë formuar:",
+    "answers": [
+      "2/3 e rrënjës",
+      "1/2 e rrënjës",
+      "1/3 e rrënjës",
+      "Kur është formuar vetëm korona"
+    ],
+    "correct": 0,
+    "explanation": "Dhëmbët permanentë dalin kur janë formuar rreth 2/3 e rrënjës."
+  },
+  {
+    "id": "stomatologji-pedodonti-158",
+    "question": "Dentina e zbutur në një proçes karioz të thellë në molar permanent hiqet:",
+    "answers": [
+      "Me freze turbine",
+      "Eskavator",
+      "Me frezë çeliku në formë konike",
+      "Me frezë cilindrike"
+    ],
+    "correct": 1,
+    "explanation": "Dentina e zbutur e thellë hiqet me eskavator."
+  },
+  {
+    "id": "stomatologji-pedodonti-159",
+    "question": "Vendosja e varnisheve ndërmjet kavitetit dhe mbushjes shërben për:",
+    "answers": [
+      "Mbron pulpën nga stimujt fizikë dhe kimikë",
+      "Bën hermetike mbushjen",
+      "Lejon një kavitet të ç'rregullt",
+      "E bën mbushjen më të qëndrueshme"
+    ],
+    "correct": 0,
+    "explanation": "Llaku mbron pulpën nga stimujt fizikë dhe kimikë."
+  },
+  {
+    "id": "stomatologji-pedodonti-160",
+    "question": "Kanini superior ka një gjatësi:",
+    "answers": [
+      "18-20mm",
+      "25-30mm",
+      "20-23mm",
+      "30-35mm"
+    ],
+    "correct": 1,
+    "explanation": "Kanini i sipërm është rreth 25–30 mm i gjatë."
+  },
+  {
+    "id": "stomatologji-pedodonti-161",
+    "question": "Mungesa e cilës vitaminë shkakton hipoplazi të smaltit:",
+    "answers": [
+      "Vitamina E",
+      "Niacina",
+      "Vitamina B6",
+      "Vitamina A"
+    ],
+    "correct": 3,
+    "explanation": "Mungesa e vitaminës A shkakton hipoplazi të smaltit."
+  },
+  {
+    "id": "stomatologji-pedodonti-162",
+    "question": "Prizmat e smaltit janë me diametër:",
+    "answers": [
+      "7 mikron",
+      "10 mikron",
+      "12 mikron",
+      "2-6 mikron"
+    ],
+    "correct": 3,
+    "explanation": "Prizmat e smaltit kanë diametër rreth 2–6 mikron."
+  },
+  {
+    "id": "stomatologji-pedodonti-163",
+    "question": "Koronat e incizizëve central permanent janë komplet të mineralizuara:",
+    "answers": [
+      "1-2 vjeç",
+      "2-3 vjeç",
+      "6-7 vjeç",
+      "3-4 vjeç"
+    ],
+    "correct": 3,
+    "explanation": "Kurorat e centralëve mineralizohen plotësisht rreth 4 vjeç."
+  },
+  {
+    "id": "stomatologji-pedodonti-164",
+    "question": "Në cilën moshë fillon rezorbimi i molarëve të qumështit:",
+    "answers": [
+      "3-4 vjeç",
+      "6-7 vjeç",
+      "5-6 vjeç",
+      "4-5 vjeç"
+    ],
+    "correct": 3,
+    "explanation": "Rezorbimi i molarëve të qumështit fillon rreth 4–5 vjeç."
+  },
+  {
+    "id": "stomatologji-pedodonti-165",
+    "question": "Mbas traumave prova e vitalitetit do të bëhet:",
+    "answers": [
+      "Mbas 24 orëve",
+      "Mbas 10 ditëve",
+      "Mbas 30 ditëve",
+      "Mbas 3 muajsh"
+    ],
+    "correct": 2,
+    "explanation": "Pas traumës testi i vitalitetit përsëritet pas rreth 30 ditësh."
+  },
+  {
+    "id": "stomatologji-pedodonti-166",
+    "question": "Gjuha në formën e manaferrave paraqitet ne fëmije:",
+    "answers": [
+      "Variçel",
+      "Fruthi",
+      "Difteria",
+      "Skarlatine"
+    ],
+    "correct": 3,
+    "explanation": "Gjuha si manaferrë është tipike e skarlatinës."
+  },
+  {
+    "id": "stomatologji-pedodonti-167",
+    "question": "Sistemi dentar i qumështit kompletoht në:",
+    "answers": [
+      "30 muaj",
+      "20 muaj",
+      "40 muaj",
+      "50 muaj"
+    ],
+    "correct": 0,
+    "explanation": "Dentacioni i qumështit kompletohet rreth 30 muaj."
+  },
+  {
+    "id": "stomatologji-pedodonti-168",
+    "question": "Embrioni i kaninit të përhershëm fillon të zhvillohet në:",
+    "answers": [
+      "Në javën e 25 të jetës intrauterine",
+      "Në javën e 20 të jetës intrauterine",
+      "Në javen e 22 të jetës intrauterine",
+      "Në javën e 15 të jetës intrauterine"
+    ],
+    "correct": 1,
+    "explanation": "Germi i kaninit permanent fillon rreth javës së 20–25 intrauterine."
+  },
+  {
+    "id": "stomatologji-pedodonti-169",
+    "question": "Mbeturinat Malasses mund të derivojnë:",
+    "answers": [
+      "Nga Guajana Herving",
+      "Të gjitha apcionet janë të mundshme",
+      "Nga lamina dentare",
+      "Gjenden në granulomën apikale"
+    ],
+    "correct": 1,
+    "explanation": "Mbetjet Malassez vijnë nga guaina Hertwig dhe gjenden në granuloma."
+  },
+  {
+    "id": "stomatologji-pedodonti-170",
+    "question": "Lënda inorganike në dhëmbë ka më shumë:",
+    "answers": [
+      "Fluorapatit",
+      "Carbonatapatit",
+      "Hidroksiapatit",
+      "Oktacalçiumfosfat"
+    ],
+    "correct": 2,
+    "explanation": "Pjesa inorganike përbëhet kryesisht nga hidroksiapatiti."
+  },
+  {
+    "id": "stomatologji-pedodonti-171",
+    "question": "Një fëmjë 11 vjeç me periodontit kronik të fistulizuar te dhëmbit 85 trajtimi do të jetë:",
+    "answers": [
+      "Amputim vital",
+      "Ekstraksion",
+      "Perpunim kanalesh dhe mbushje kanalesh",
+      "Amputim mortal"
+    ],
+    "correct": 1,
+    "explanation": "Në 11 vjeç me periodontit të fistulizuar të 85, dhëmbi hiqet."
+  },
+  {
+    "id": "stomatologji-pedodonti-172",
+    "question": "Reinplantimi në avulsion të një dhëmbi permanent ka sukses nga koha e qëndrimit të dhëmbit jashtë alveolës:",
+    "answers": [
+      "> 3 orë",
+      "< 3orë",
+      "< 4 orë",
+      "< 1-2 orë"
+    ],
+    "correct": 3,
+    "explanation": "Riimplantimi ka sukses kur dhëmbi qëndron jashtë më pak se 1–2 orë."
+  },
+  {
+    "id": "stomatologji-pedodonti-173",
+    "question": "Cili është mjeti më i saktë në përcaktimin e vitalitetit në rastin e traumave të dhëmbëve:",
+    "answers": [
+      "Aplikimi I gutaperkes se nxehtë",
+      "Copë akulli",
+      "Kloretili",
+      "Testi elektrodiagnostik"
+    ],
+    "correct": 3,
+    "explanation": "Testi elektrik është më i saktë pas traumave."
+  },
+  {
+    "id": "stomatologji-pedodonti-174",
+    "question": "Në plotësimin e kartelës në pacient me trauma është e rëndësishme:",
+    "answers": [
+      "Anamneza",
+      "Egzaminimi klinik",
+      "Matja e vitalitetit dhe Radiografia",
+      "Të tri opsionet"
+    ],
+    "correct": 3,
+    "explanation": "Kartela përfshin anamnezë, ekzaminim klinik, vitalitet dhe radiografi."
+  },
+  {
+    "id": "stomatologji-pedodonti-175",
+    "question": "Në cilën nga linjat e frakturës radikulare kryhet ekstraksioni:",
+    "answers": [
+      "Linja horizontale",
+      "Korono-radikulare",
+      "Sagitale",
+      "Longitudinale"
+    ],
+    "correct": 3,
+    "explanation": "Fraktura longitudinale e rrënjës kërkon ekstraksion."
+  },
+  {
+    "id": "stomatologji-pedodonti-176",
+    "question": "Rezorbimi i rrënjës të një dhëmbi qumështi quhet:",
+    "answers": [
+      "Apektomi",
+      "Rizaliza",
+      "Pulpotomi",
+      "Rezektomi"
+    ],
+    "correct": 1,
+    "explanation": "Rezorbimi i rrënjës quhet rizalizë."
+  },
+  {
+    "id": "stomatologji-pedodonti-177",
+    "question": "Dalja me vonesë e premolarëve si shkak më i shpeshtë është:",
+    "answers": [
+      "Hereditar",
+      "Sëmundje sistemike",
+      "Ankiloza",
+      "Ekstraksion I molarëve të qumështit në moshën 4-5 vjeç"
+    ],
+    "correct": 3,
+    "explanation": "Ekstraksioni i hershëm i molarëve të qumështit vonon daljen e premolarëve."
+  },
+  {
+    "id": "stomatologji-pedodonti-178",
+    "question": "Me cilën nga metodat arrihet mjekimi dentar maximal në fëmijë:",
+    "answers": [
+      "Aneztezi lokale",
+      "Maska nazale me Protozit Azoti",
+      "Pa anestezi lokale",
+      "Anestezi të përgjithshme"
+    ],
+    "correct": 3,
+    "explanation": "Anestezia e përgjithshme lejon trajtim maksimal në një seancë."
+  },
+  {
+    "id": "stomatologji-pedodonti-179",
+    "question": "Modeli në formë pyke karakteristike është:",
+    "answers": [
+      "Në kariesin aproksimal",
+      "Kariesin radikualar",
+      "Kariesin cervical",
+      "Kariesin e fisurave"
+    ],
+    "correct": 2,
+    "explanation": "Forma në pykë është tipike e kariesit cervikal."
+  },
+  {
+    "id": "stomatologji-pedodonti-180",
+    "question": "Në nekrozën e pulpës me patologji paradontale kronike shënja kryesore klinike është:",
+    "answers": [
+      "Parulis në distance nga bordi gingivar",
+      "Papila interdentare hipreplazike",
+      "Shkatërim të koronës së dhëmbit",
+      "Lëvizje e dhëmbit jo konstante"
+    ],
+    "correct": 0,
+    "explanation": "Parulisi larg bordit gingival tregon patologji periapikale kronike."
+  },
+  {
+    "id": "stomatologji-pedodonti-181",
+    "question": "Cila nga opsionet realizon matjen e kariesit dentar:",
+    "answers": [
+      "Prevalenca",
+      "Të tre opsionet së bashku",
+      "Indekset",
+      "Incidenca"
+    ],
+    "correct": 1,
+    "explanation": "Kariesi matet me prevalencë, incidencë dhe indekse."
+  },
+  {
+    "id": "stomatologji-pedodonti-182",
+    "question": "Në faktorët riskant demografikë në epidemiologjinë e kariesit cili është më përcaktuesi:",
+    "answers": [
+      "Statusi social ekonomik",
+      "Gjinia",
+      "Mosha",
+      "Raca dhe etnia"
+    ],
+    "correct": 0,
+    "explanation": "Statusi social-ekonomik është faktori demografik më përcaktues."
+  },
+  {
+    "id": "stomatologji-pedodonti-183",
+    "question": "Në indekset për përcaktimin e kariesit cili është indeksi për dhëmbët e qumështit:",
+    "answers": [
+      "DMFT",
+      "DMFS",
+      "DFT",
+      "DEFS"
+    ],
+    "correct": 3,
+    "explanation": "Për dhëmbët e qumështit përdoret indeksi defs."
+  },
+  {
+    "id": "stomatologji-pedodonti-184",
+    "question": "Traumat në dhëmbët e qumështit takohen më shpesh:",
+    "answers": [
+      "2 vjeç",
+      "3 vjeç",
+      "5 vjeç",
+      "4 vjeç"
+    ],
+    "correct": 0,
+    "explanation": "Traumat e dhëmbëve të qumështit janë më të shpeshta rreth 2 vjeç."
+  },
+  {
+    "id": "stomatologji-pedodonti-185",
+    "question": "Identifikimi për nje risk të ulët karioz tek fëmija përcaktohet nga:",
+    "answers": [
+      "Historia familjare",
+      "Gjëndja e mirë shëndetësore",
+      "Të tre opsionet së bashku",
+      "Përdorimi i rregullt I fluorureve"
+    ],
+    "correct": 2,
+    "explanation": "Rreziku i ulët karioz përcaktohet nga historia, shëndeti dhe përdorimi i fluorit."
+  },
+  {
+    "id": "stomatologji-pedodonti-186",
+    "question": "Terapia e zgjedhjes për një shok anafilaktik parashikon përdorim të:",
+    "answers": [
+      "Kortikosteroideve",
+      "Plazma",
+      "Adrenalinen",
+      "Izoprenalina"
+    ],
+    "correct": 2,
+    "explanation": "Adrenalina është terapia e zgjedhur në shokun anafilaktik."
+  },
+  {
+    "id": "stomatologji-pedodonti-187",
+    "question": "Në cilat kushte të mëposhtme mungon fluidi gingivar në:",
+    "answers": [
+      "Gingiva inflamatore",
+      "Trauma okluzale",
+      "Në respiracion oral",
+      "Gingiva e shëndoshë"
+    ],
+    "correct": 3,
+    "explanation": "Gingiva e shëndoshë ka shumë pak ose aspak fluid gingival."
+  },
+  {
+    "id": "stomatologji-pedodonti-188",
+    "question": "Vaskularizimi i indeve paradontale shtohet në:",
+    "answers": [
+      "Shtohet në rastin e bruksizmit",
+      "Shtohet në rastin e kerkesave funksionale",
+      "Nuk është i kushtëzuar nga kërkesat funksionale",
+      "Pakësohet në rastin e kërkesave funksionale"
+    ],
+    "correct": 1,
+    "explanation": "Vaskularizimi shtohet me kërkesat funksionale."
+  },
+  {
+    "id": "stomatologji-pedodonti-189",
+    "question": "Metoda interceptive e trajtimit të kariesit në fëmijë realizohet:",
+    "answers": [
+      "Silante",
+      "Aplikim i verniceve të fluorit",
+      "Të tre opsionet janë të sakta",
+      "Pastrimi i pllakës bakteriale"
+    ],
+    "correct": 2,
+    "explanation": "Metodat interceptive përfshijnë silantet, llaqet e fluorit dhe heqjen e pllakës."
+  },
+  {
+    "id": "stomatologji-pedodonti-190",
+    "question": "Testi më i mire për screening për hemofilinë është koha:",
+    "answers": [
+      "Koha parciale e Tromboplastinës",
+      "Koha e protrombinës",
+      "Koha e kogulacionit",
+      "Koha e gjakosjes"
+    ],
+    "correct": 0,
+    "explanation": "Koha e tromboplastinës parciale është test depistues për hemofilinë."
+  },
+  {
+    "id": "stomatologji-pedodonti-191",
+    "question": "Duke përjashtuar molarin e tretë cili dhëmb ka frekuencën të qëndrojë në nofull :",
+    "answers": [
+      "Kanini inferior permanent",
+      "Molari superior i qumeshtit",
+      "Kanini superior permanent",
+      "Molari inferior permanent"
+    ],
+    "correct": 2,
+    "explanation": "Kanini i sipërm permanent mbetet më shpesh i retinuar pas molarit të tretë."
+  },
+  {
+    "id": "stomatologji-pedodonti-192",
+    "question": "Në cilën nga këto kushte përcaktohet shtim të fluidit gingivar:",
+    "answers": [
+      "Trauma nga okluzioni",
+      "Inflamacioni gingival",
+      "Ekstraksioni i një dhëmbi",
+      "Kariesi dentar"
+    ],
+    "correct": 1,
+    "explanation": "Inflamacioni gingival rrit fluidin gingival."
+  },
+  {
+    "id": "stomatologji-pedodonti-193",
+    "question": "Çfarë përfaqëson bruksizmi në fëmijë:",
+    "answers": [
+      "Një intoksikim farmaceutik",
+      "Një lezion të koletit të dhëbit",
+      "Hipertrofi gingivare",
+      "Kërcitje të dhëmbëve"
+    ],
+    "correct": 3,
+    "explanation": "Bruksizmi është kërcitje e dhëmbëve."
+  },
+  {
+    "id": "stomatologji-pedodonti-194",
+    "question": "Me termin agenezi nënkuptojmë:",
+    "answers": [
+      "Anomali të dhëmbëve",
+      "Mungesë te formimit të rrënjës",
+      "Mungesë te formimit të smaltit",
+      "Mungesë te formimit te embrionit te dhëmbit"
+    ],
+    "correct": 3,
+    "explanation": "Ageneza është mungesa e formimit të germit dentar."
+  },
+  {
+    "id": "stomatologji-pedodonti-195",
+    "question": "Epiteli i mbetur Malasses proliferon në:",
+    "answers": [
+      "Karcinom të gjuhës",
+      "Nuk proliferon",
+      "Ostosarkomë",
+      "Kist odontogen"
+    ],
+    "correct": 3,
+    "explanation": "Mbetjet Malassez proliferojnë në kiste odontogjene."
+  },
+  {
+    "id": "stomatologji-pedodonti-196",
+    "question": "Ekzaminimi radiologjik i dorës është i dobishëm për të përshkruar:",
+    "answers": [
+      "Moshën skeletike",
+      "Moshën dentare",
+      "Agenezi",
+      "Gradën e rezorbimit të rrënjëve"
+    ],
+    "correct": 0,
+    "explanation": "Radiografia e dorës përshkruan moshën skeletike."
+  },
+  {
+    "id": "stomatologji-pedodonti-197",
+    "question": "Cili është inklinimi i dhëmbëve posterior inferior:",
+    "answers": [
+      "Vestibular",
+      "Mezio-vestibular",
+      "Distal",
+      "Oral"
+    ],
+    "correct": 3,
+    "explanation": "Dhëmbët posteriorë poshtë janë të pjerrët oralisht (lingualisht)."
+  },
+  {
+    "id": "stomatologji-pedodonti-198",
+    "question": "Në trajtimin e kariesit në dhëmbët e qumështit, cili nga materialet ka mundësi më të pakët për karies sekondar:",
+    "answers": [
+      "Amalgami",
+      "Kompomeri",
+      "Kompozoti",
+      "Glassionomeri"
+    ],
+    "correct": 3,
+    "explanation": "Glasjonomeri çliron fluor dhe ka më pak karies sekondar."
+  },
+  {
+    "id": "stomatologji-pedodonti-199",
+    "question": "Kur përdoret Ca(OH)2 në pulpektomi në trajtimin e dhëmbëve të përhershëm me rrënjë të paformuar :",
+    "answers": [
+      "Kur kanali është boshatisur nga Ca(OH)2",
+      "Kur niveli i Ca(OH)2 është në mes të kanalit",
+      "Kur ka pastë Ca(OH)2 në të gjitha kanalet",
+      "Kur niveli i Ca(OH)2 është zvogluar me 1/3 apikale"
+    ],
+    "correct": 0,
+    "explanation": "Ca(OH)₂ ndërrohet kur kanali boshatiset."
+  },
+  {
+    "id": "stomatologji-pedodonti-200",
+    "question": "Cilët dhëmbë preken më shumë nga forma e lokalizuar e parodontit tek të rinjtë:",
+    "answers": [
+      "Molarët e dytë poshtë",
+      "Lateralët",
+      "Premolarët siper",
+      "Molarët e parë dhe incizivët permanent"
+    ],
+    "correct": 3,
+    "explanation": "Forma e lokalizuar prek molarët e parë dhe incizivët."
+  },
+  {
+    "id": "stomatologji-pedodonti-201",
+    "question": "Në çfarë moshe fillon rezorbimi i rrënjëve të dhëmbëve të qumështit:",
+    "answers": [
+      "5vjeç",
+      "6 vjeç",
+      "4 vjeç",
+      "3 vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Rezorbimi i dhëmbëve të qumështit fillon rreth 4 vjeç."
+  },
+  {
+    "id": "stomatologji-pedodonti-202",
+    "question": "Hiperemia pulpare është e karakterizuar nga:",
+    "answers": [
+      "Fluks i madh i gjakut arterial",
+      "Një dilatim aktiv të enëve të gjakut",
+      "Një rritje të presionit sistolik",
+      "Qëndrim të gjakut venoz në pulpë"
+    ],
+    "correct": 1,
+    "explanation": "Hiperemia aktive është dilatim aktiv i enëve."
+  },
+  {
+    "id": "stomatologji-pedodonti-203",
+    "question": "Amelogenezis imperfekta është një anomali:",
+    "answers": [
+      "Pozicioni",
+      "Strukturë",
+      "Formë",
+      "Hereditare"
+    ],
+    "correct": 1,
+    "explanation": "Amelogeneza imperfekta është anomali strukture."
+  },
+  {
+    "id": "stomatologji-pedodonti-204",
+    "question": "Me numrin 42 kë dhëmb nënkuptojmë:",
+    "answers": [
+      "Kaninin inferior të djathtë permanent",
+      "Kaninin inferior të majtë permanent",
+      "Kaninin inferior të djathtë të qumështit",
+      "Incizivin lateral inferior të djathtë permanent"
+    ],
+    "correct": 3,
+    "explanation": "42 = incizivi lateral poshtë djathtas permanent."
+  },
+  {
+    "id": "stomatologji-pedodonti-205",
+    "question": "Frekuenca më e larte në traumat e dhëmbëve të përhershëm është:",
+    "answers": [
+      "8-10 vjeç",
+      "8-11 vjeç",
+      "8-14 vjeç",
+      "7-16 vjeç"
+    ],
+    "correct": 1,
+    "explanation": "Traumat e permanentëve janë më të shpeshta në 8–11 vjeç."
+  },
+  {
+    "id": "stomatologji-pedodonti-206",
+    "question": "Kanini i qumështit del në muajt:",
+    "answers": [
+      "12-15",
+      "17-19",
+      "16-20",
+      "20-25"
+    ],
+    "correct": 2,
+    "explanation": "Kanini i qumështit del rreth 16–20 muaj."
+  },
+  {
+    "id": "stomatologji-pedodonti-207",
+    "question": "Cilit sindrom patologjik i bashkëngjitet dentinogenezis imperfekta:",
+    "answers": [
+      "Osteogeneza imperfekta",
+      "Sindromi i Dawn-it",
+      "Dizostoza kleidokraniale",
+      "Labiopalatoskiza"
+    ],
+    "correct": 0,
+    "explanation": "Dentinogeneza imperfekta shoqërohet me osteogjenezën imperfekte."
+  },
+  {
+    "id": "stomatologji-pedodonti-208",
+    "question": "Nga se përbëhet guaina Hetëingut:",
+    "answers": [
+      "Nga ligamentet fibrilare",
+      "Nga lënda odontogjene",
+      "Nga qelizat stelate",
+      "Nga qelizat epiteliare"
+    ],
+    "correct": 3,
+    "explanation": "Guaina Hertwig përbëhet nga qeliza epiteliale."
+  },
+  {
+    "id": "stomatologji-pedodonti-209",
+    "question": "Kush nga këto mënyra nuk është e vlefshme për diagnostifikimin e hiperemisë pulpare:",
+    "answers": [
+      "Testi elektrik",
+      "Testi termik",
+      "Ekzaminimi klinik",
+      "Ekzaminimi radiologjik"
+    ],
+    "correct": 3,
+    "explanation": "Radiografia nuk ndihmon në diagnozën e hiperemisë pulpare."
+  },
+  {
+    "id": "stomatologji-pedodonti-210",
+    "question": "Në çfarë moshe fillon rezorbimi i rrënjëve të dhëmbëve të qumështit:",
+    "answers": [
+      "5 vjeç",
+      "2 vjeç",
+      "3 vjeç",
+      "4 vjeç"
+    ],
+    "correct": 3,
+    "explanation": "Rezorbimi i rrënjëve fillon rreth 4 vjeç."
+  },
+  {
+    "id": "stomatologji-pedodonti-211",
+    "question": "Ankiloza e një dhëmbi të qumështit ndodh më shpesh në prezencë të:",
+    "answers": [
+      "Mungesë të dhëmbit zëvëndësues",
+      "Mungesë të antagonistit",
+      "Rezorbimit radikular normal",
+      "Hypotiroidizëm latent"
+    ],
+    "correct": 0,
+    "explanation": "Ankiloza ndodh më shpesh kur mungon dhëmbi zëvendësues."
+  },
+  {
+    "id": "stomatologji-pedodonti-212",
+    "question": "Dentinogenezis imperfekta është e karakterizuar nga:",
+    "answers": [
+      "Mungesë dhëmbësh",
+      "Alterimet e metabolizmit lipidik",
+      "Difekt të formimit të fibrave të kolagjenit",
+      "Rritje të përqëndrimit të kalciumit"
+    ],
+    "correct": 2,
+    "explanation": "Dentinogeneza imperfekta lidhet me defekt të fibrave të kolagjenit."
+  },
+  {
+    "id": "stomatologji-pedodonti-213",
+    "question": "Në çfarë periudhe një çrregullim i rëndë i metabolizmit të Ca mund të përcaktojë alterime të smaltit të premolarëve:",
+    "answers": [
+      "Gjatë 3 mujorit të fundit të shtatëzanisë",
+      "Nga lindja në 10 muajt e parë të jetës",
+      "2 vjeç-5 vjeç",
+      "Nga 10 muaj-2 vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Smalti i premolarëve formohet rreth 2–5 vjeç."
+  },
+  {
+    "id": "stomatologji-pedodonti-214",
+    "question": "Të gjitha qelizat e ligamentit periodontal janë me origjine mezenkimale përveç:",
+    "answers": [
+      "Osteoklasteve",
+      "Qelizave Mast",
+      "Qelizave Malassez",
+      "Fibroplasteve"
+    ],
+    "correct": 2,
+    "explanation": "Mbetjet Malassez janë me origjinë epiteliale."
+  },
+  {
+    "id": "stomatologji-pedodonti-215",
+    "question": "Nga indet dentare mature, indi i vetëm nga i cili qelizat humbasin është:",
+    "answers": [
+      "Cementi",
+      "Dentina",
+      "Smalti",
+      "Pulpa"
+    ],
+    "correct": 2,
+    "explanation": "Smalti i pjekur humbet qelizat formuese."
+  },
+  {
+    "id": "stomatologji-pedodonti-216",
+    "question": "Kolorimi dhe pigmentimi i dhëmbëve është një problem frekuent në fëmijët e trajtuar me :",
+    "answers": [
+      "Tetraciklinë",
+      "Penicilinë",
+      "Aplikime topike të fluorit",
+      "Sulfamide"
+    ],
+    "correct": 0,
+    "explanation": "Tetraciklina shkakton kolorim të dhëmbëve."
+  },
+  {
+    "id": "stomatologji-pedodonti-217",
+    "question": "Hiperemia pasive e pulpës është e karakterizuar nga:",
+    "answers": [
+      "Qëndrim të gjakut venoz në pulpë",
+      "Një dilatim aktiv të enëve të gjakut",
+      "Fluks i madh i gjakut arterial",
+      "Një rritje të presionit sistolik"
+    ],
+    "correct": 0,
+    "explanation": "Hiperemia pasive është stazë venoze në pulpë."
+  },
+  {
+    "id": "stomatologji-pedodonti-218",
+    "question": "Fraktura e 1/3 apikale të rrënjës të nje centrali qumështi kërkon:",
+    "answers": [
+      "Pulpotomi",
+      "Spilintim të dhëmbëve",
+      "Ekstraksion",
+      "Prova të shpeshta të vitalitetit dhe ekzaminime radiologjike"
+    ],
+    "correct": 3,
+    "explanation": "Fraktura apikale e centralit të qumështit ndiqet me prova vitaliteti dhe radiografi."
+  },
+  {
+    "id": "stomatologji-pedodonti-219",
+    "question": "Hipoplazia e smaltit të 1/3 okluzale të koronës të centralit dhe të molarit të parë permanent janë të shkaktuara nga dismetabolismi (çrregullimet e metabolizmit) në moshën:",
+    "answers": [
+      "9-15 muajsh",
+      "0-9 muajsh",
+      "15-30 muajsh",
+      "30-40 muajsh"
+    ],
+    "correct": 1,
+    "explanation": "Hipoplazia e 1/3 okluzale të centralëve dhe molarit të parë lidhet me 0–9 muajt e parë."
+  },
+  {
+    "id": "stomatologji-pedodonti-220",
+    "question": "Shkëmbimi jonik i mineraleve mbi siperfaqen e smaltit vjen nëpërmjet:",
+    "answers": [
+      "Pështymës",
+      "Uji i pijshëm",
+      "Gjakut",
+      "Ushqimit"
+    ],
+    "correct": 0,
+    "explanation": "Shkëmbimi jonik mbi smalt bëhet përmes pështymës."
+  },
+  {
+    "id": "stomatologji-pedodonti-221",
+    "question": "Granuloma interne e pulpes është:",
+    "answers": [
+      "Një proces karioz",
+      "Një proces inflamator",
+      "Një proces metaplazik",
+      "Një kalkul poplar"
+    ],
+    "correct": 1,
+    "explanation": "Granuloma interne e pulpës është proces inflamator."
+  }
+]

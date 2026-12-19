@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-001",
+    "question": "Në rastin e identifikimit të BSE në thertore kë do të konsideronit materiale me rrezik specifik:",
+    "answers": [
+      "Kokën, palcën shpinore dhe shpretkën,.",
+      "Mëlcinë dhe parastomaqet",
+      "Zorrët",
+      "Lëngun sinovial"
+    ],
+    "correct": 0,
+    "explanation": "Materiale me rrezik specifik për BSE janë indet nervore dhe limfoide: koka (truri, sytë, bajamet), palca shpinore dhe shpretka."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-002",
+    "question": "Në rastin e zbulimit të Dermatitit Pustular Kontagioz të shkaktuar nga Parapox virus i familjes Poxyviridae, vlerësimi që duhet të japë veterineri është:",
+    "answers": [
+      "Karkasa dhe organet jepen për konsum, ndërsa koka konfiskohet.",
+      "Karkasa dhe organet konfiskohen",
+      "Karkasa, organet dhe koka jepen për konsum",
+      "Karkasa, organet dhe koka jepen për konsum me kusht"
+    ],
+    "correct": 0,
+    "explanation": "Lezionet e ektimës kontagioze janë të lokalizuara në buzë dhe turi; prandaj konfiskohet vetëm koka, ndërsa karkasa dhe organet jepen për konsum."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-003",
+    "question": "Për karkasat që rezultojnë me leukozë të gjeneralizuar cili opsion i vlerësimit të tyre është i vërtetë:",
+    "answers": [
+      "Karkasa dhe organet konfiskohen .",
+      "Organet konfiskohen, kurse karkasa konsumohet",
+      "Karkasa konfiskohet kurse organet konsumohen",
+      "Karkasa dhe organet konsumohen me kusht"
+    ],
+    "correct": 0,
+    "explanation": "Leukoza e gjeneralizuar prek të gjithë sistemin limfatik, prandaj karkasa dhe organet konfiskohen tërësisht."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-004",
+    "question": "Për cilën nga sëmundjet virale të derrave ju do të dyshonit kur konstatoni veshka të ngjashme si “veza e pulës së detit“ si dhe “butonet ulçerozë“ në bashkimin e ileumit me cekumin:",
+    "answers": [
+      "Murtajën klasike të derrave",
+      "Murtajën afrikane të derrave",
+      "Sëmundjen Aujeszky",
+      "Sëmundjen e Listeriozës"
+    ],
+    "correct": 0,
+    "explanation": "Veshkat \"si veza e pulës së detit\" (hemorragji pikante) dhe butonat ulçerozë ileocekalë janë lezione patognomonike të murtajës klasike të derrave."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-005",
+    "question": "Në rast se karkasa që ju po inspektoni ka lezione patologjike si: çarje të venave sipërfaqësore të trupit, gjak me ngjyrë të errët që nuk koagulon në kavitetet e trupit, për cilën nga sëmundjet do të dyshonit:",
+    "answers": [
+      "Salmonelozë",
+      "Kolibakteriozë",
+      "Anthrax",
+      "Brucelozë"
+    ],
+    "correct": 2,
+    "explanation": "Gjaku i errët që nuk koagulon dhe çarja e venave sipërfaqësore janë shenja klasike të plasjes (anthrax)."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-006",
+    "question": "Tek karkasat që vërtetohet egzistenca e sëmundjes së Anthrax-it si kryhet vlerësimi veterinar:",
+    "answers": [
+      "Karkasat konfiskohen",
+      "Karkasat trajtohen me kusht zierje",
+      "Karkasat trajtohen me kusht ngrirje",
+      "Karkasat lejohen të shiten me çmim të ulët"
+    ],
+    "correct": 0,
+    "explanation": "Plasja është zoonozë e rëndë dhe formon spore rezistente; karkasat konfiskohen dhe asgjësohen pa u hapur."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-007",
+    "question": "Karkasat me lezione të tilla si: placentë me kotiledone edematoze, në ngjyrë të errët ose me zona nekrotike, granulare, mund të dyshohen se vijnë nga kafshë të sëmura me:",
+    "answers": [
+      "Tuberkuloz",
+      "Brucelozë",
+      "Leukozë",
+      "Ethja Q"
+    ],
+    "correct": 1,
+    "explanation": "Placentiti me kotiledone edematoze dhe zona nekrotike granulare është lezion tipik i brucelozës."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-008",
+    "question": "Cilat nga masat e mëposhtëme konsiderohen të nevojshme se duhet të ndërmerren nga shërbimi veterinar, në rast të konfirmimit të sëmundjes së brucelozës në karkasat që gjenden në thertore:",
+    "answers": [
+      "Heqja e kujdeshme e lëkurës dhe largimit të uterusit dhe gjirit nga thertorja",
+      "Largimi i tavave të cilat janë përdorur gjatë aktit të therjes",
+      "Ndërrimi i veterinerit i cili ndodhet në të njëjtin turn",
+      "Shtimi i ventilimit në thertore"
+    ],
+    "correct": 0,
+    "explanation": "Brucella përqendrohet në uterus dhe në gji; largimi i tyre nga thertorja dhe heqja e kujdesshme e lëkurës e ulin ndjeshëm rrezikun profesional."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-009",
+    "question": "Si do ta bënit vlerësimin e karkasave të derrave në rast se do të konfirmonit diagnozën për formën akute të fruthit:",
+    "answers": [
+      "Vlerësim të mishit me kusht zierje",
+      "Konfiskim",
+      "Konsum i lirë i mishit",
+      "Konsum me çmim të ulët të mishit"
+    ],
+    "correct": 1,
+    "explanation": "Forma akute (septicemike) e fruthit nënkupton përhapje të përgjithshme të bakterit, prandaj karkasa konfiskohet."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-010",
+    "question": "Në një karkasë gjedhi me shfaqjen e lezioneve si: trashje të murit dhe formim të brazdave të ngjashme me ato të trurit tek zorrët e trasha, limfonodet mezenterialë dhe ileocekalë të edematizuara, ju do të konfirmonit diagnozën për:",
+    "answers": [
+      "Tuberkuloz",
+      "Paratuberkuloz",
+      "Leukozë",
+      "LSD"
+    ],
+    "correct": 1,
+    "explanation": "Trashja e murit të zorrës me brazda si ato të trurit dhe limfonodet mezenterikë të edematizuar janë lezione patognomonike të paratuberkulozit."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-011",
+    "question": "Në karkasat e derrave për cilën nga sëmundjet e mëposhtme ju do të jepnit konfirmimin tuaj nëse konstatoni: hiperemi, edemë me mukus, gjak dhe fibrinë të zorrës së trashë, enjtje të limfonodeve mezenterialë",
+    "answers": [
+      "Disanteria hemoragjike e derrave",
+      "Fruthi i derrave",
+      "Murtaja klasike e derrave",
+      "Murtaja afrikane e derrave"
+    ],
+    "correct": 0,
+    "explanation": "Hiperemia, mukusi, gjaku dhe fibrina në zorrën e trashë me limfonode mezenterikë të fryrë janë tipike për dizanterinë hemorragjike."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-012",
+    "question": "Paraqitja e një numri tuberkulash me ngjyrë gri që në prerje kanë qendër kazeoze apo të kalcifikuar dhe që rrethohen me ind fibroz të trashë, ju ndihmon që të konfirmoni cilën nga diagnozat:",
+    "answers": [
+      "Tuberkuloz të një stadi akut",
+      "Tuberkuloz miliar",
+      "Tuberkuloz kronik",
+      "Tuberkuloz të lokalizuar"
+    ],
+    "correct": 2,
+    "explanation": "Tuberkulat me qendër kazeoze ose të kalcifikuar dhe me kapsulë fibroze të trashë tregojnë proces kronik me kufizim të infeksionit."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-013",
+    "question": "Në cilët pjesë të karkasës së derrave do të merrnit mostrat për të kryer vlerësimin trikineloskopik",
+    "answers": [
+      "Në këmbët e diafragmës dhe muskujt e gjuhës",
+      "Në muskulaturën e gjymtyrëve të para",
+      "Në muskulaturën e gjymtyrve të pasme",
+      "Në muskujt e stomakut"
+    ],
+    "correct": 0,
+    "explanation": "Mostrat merren nga këmbët e diafragmës dhe muskujt e gjuhës, vendet me përqendrimin më të lartë të larvave të Trichinella-s."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-014",
+    "question": "Kur dyshoni për cisticerkozë, në karkasat e derrave apo gjedhit në cilat inde, ju duhet të kryeni kontrollin veterinar:",
+    "answers": [
+      "Në mm.masseter, zemër, gjuhë, diafragmë,",
+      "Në muskulaturën e gjymtyrve të para",
+      "Në muskulaturën e gjymtyrve të pasme",
+      "Në muskulaturën e zorrëve"
+    ],
+    "correct": 0,
+    "explanation": "Cisticerkët kërkohen në muskujt me qarkullim intensiv: masseterët, zemra, gjuha dhe diafragma."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-015",
+    "question": "Lezionet e shkaktuara nga forma akute e fasciolozës në mëlcinë e gjedhit ju detyron të jepni cilin nga vlerësimet e mëposhtëme:",
+    "answers": [
+      "Konfiskim tërësor i organit",
+      "Konfskim i pjesshëm i organit",
+      "Konsum me kusht zierje i organit",
+      "Shitje me çmim të ulët të mëlcisë"
+    ],
+    "correct": 0,
+    "explanation": "Në fasciolozën akute parenkima hepatike është e shkatërruar nga migrimi i larvave, prandaj mëlçia konfiskohet tërësisht."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-016",
+    "question": "Kush nga indet e mëposhtëme paraqet interes të vecantë gjatë kontrollit veterinar të karkasave që dyshohen për ihter",
+    "answers": [
+      "Kërci i shpatullës",
+      "Limfonodet mandibulare",
+      "Limfonodet brakiale",
+      "Muskulatura e gjymtyrëve"
+    ],
+    "correct": 0,
+    "explanation": "Në karkasat ihterike ngjyrimi i verdhë vlerësohet në indet pa qarkullim gjaku, sidomos te kërci i shpatullës, ku pigmenti bilirubinë nuk zhduket."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-017",
+    "question": "Në karkasat ihterike, ku shfaqja e ngjyrës së verdhë është intensive dhe nuk zhduket edhe pas 24 orëve, ato duhet të:",
+    "answers": [
+      "Konfiskohen",
+      "Vlerësohen me kusht zierje",
+      "Jepen për konsum të lirë",
+      "Jepen për konsum në një territor të kufizuar"
+    ],
+    "correct": 0,
+    "explanation": "Ngjyra e verdhë intensive që nuk zhduket pas 24 orësh tregon ihter patologjik, prandaj karkasa konfiskohet."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-018",
+    "question": "A mendoni se dallimi midis mishit të maturuar dhe atij të pamaturuar bazohet në:",
+    "answers": [
+      "Pamjen e muskulaturës dhe dhjamit",
+      "Pamjen e syve",
+      "Pamjen e zemrës",
+      "Pamjen e zorrëve"
+    ],
+    "correct": 0,
+    "explanation": "Mishi i maturuar dallohet nga pamja, ngjyra dhe konsistenca e muskulaturës dhe e dhjamit, si dhe nga shtresa tharëse sipërfaqësore."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-019",
+    "question": "Cila është pamja që marrin karkasat e një kafshe të therur me pireksi:",
+    "answers": [
+      "Pamje ihterike.",
+      "Mëlçi, veshka dhe zemër me degjenerim yndyror",
+      "Gjymtyrë të edematizuara",
+      "Çarje të zorrëve"
+    ],
+    "correct": 1,
+    "explanation": "Pireksia e zgjatur çon në degjenerim yndyror të mëlçisë, veshkave dhe zemrës, lezion tipik i kafshëve të therura me temperaturë."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-020",
+    "question": "Në cilat forma të mastiteve karkasat e kafshëve femra konfiskohen?",
+    "answers": [
+      "Mastite gangrenoze",
+      "Mastitet Subklinike",
+      "Mastitet klinike",
+      "Mastite fibrinoze"
+    ],
+    "correct": 0,
+    "explanation": "Mastiti gangrenoz shoqërohet me toksemi dhe bakteremi, prandaj karkasa konfiskohet; format e tjera lejojnë konfiskim vetëm të gjirit."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-021",
+    "question": "Në cilat raste veterineri duhet të kërkojë egzaminimin bakterologjik të karkasave?",
+    "answers": [
+      "Kur është kryer një therje emergjente",
+      "Kur kafshët kanë vuajtur nga vertigo",
+      "Kur kafshët janë goditur nga rufeja",
+      "Kur kane shfaqur dëmtime të gjymtyrëve"
+    ],
+    "correct": 0,
+    "explanation": "Therja emergjente kryhet mbi kafshë me gjendje të dyshimtë shëndetësore, prandaj kërkohet detyrimisht ekzaminim bakteriologjik i karkasës."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-022",
+    "question": "Vlerësimi veteriner në karkasat e shpendëve që janë konfirmuar me sëmundjen Gumbaro është:",
+    "answers": [
+      "Konfiskim",
+      "Konsum i lirë",
+      "Konsum me kusht ngrirje",
+      "Konsum me kusht zierje"
+    ],
+    "correct": 0,
+    "explanation": "Lezionet e Gumboros prekin bursën e Fabricius-it dhe shoqërohen me imunosupresion e infeksione dytësore, prandaj karkasat konfiskohen."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-023",
+    "question": "Karkasat e shpendëve që paraqesin lezionet në vijim: zmadhim i mëlçisë ose ”sëmundja e mëlçisë së madhe” dhe tumore me ngjyrë gri si dhe tumore në shpretkë, bursën e Fabricit, mushkëri, zemër, proventrikulat dhe palcën e kockave, dyshohen për:",
+    "answers": [
+      "Leukozë",
+      "Tuberkuloz",
+      "Sëmundjen e Marekut",
+      "Salmonelozë"
+    ],
+    "correct": 0,
+    "explanation": "Mëlçia e madhe me tumore gri dhe tumore në bursë, shpretkë, mushkëri e palcë kockash është tabllo e leukozës limfoide."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-024",
+    "question": "Karkasat e shpendëve me sëmundjet e Newcastle vlerësohen me:",
+    "answers": [
+      "Konsum i lirë",
+      "Konfiskim",
+      "Konsum me kusht zierje",
+      "Konsum me kusht ngrirje"
+    ],
+    "correct": 1,
+    "explanation": "Sëmundja e Newcastle-it është sëmundje e listuar me përhapje shumë të shpejtë, prandaj karkasat konfiskohen dhe asgjësohen."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-025",
+    "question": "Në karkasat e shpendëve të infektuara me S. pullorum dhe S. gallinarum vlerësimi veterinar do të jetë:",
+    "answers": [
+      "Konfiskim",
+      "Konfiskim vetëm i organeve të prekura dhe pjesa tjetër për konsum",
+      "Konsum i karkasave dhe organeve",
+      "Trajtim me kusht zierje i karkasave"
+    ],
+    "correct": 0,
+    "explanation": "Infeksioni me S. pullorum dhe S. gallinarum është sistemik dhe me rrezik zoonotik, prandaj karkasat konfiskohen."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-026",
+    "question": "Aspektet humanitare të transportit të kafshëve për në thertore janë të lidhura me:",
+    "answers": [
+      "shkaqe të reputacionit të kompanive të transportit",
+      "mënyrën e trajtimit të kafshëve gjatë transportit",
+      "distancën që duhet të përshkruhet deri në destinacion",
+      "llojin e transportit të kafshëve"
+    ],
+    "correct": 1,
+    "explanation": "Aspekti humanitar lidhet me mënyrën e trajtimit të kafshëve: ngarkimin, dendësinë, ujin, pushimet dhe shmangien e dhunës."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-027",
+    "question": "Cilat përfshihen në kategorinë e kafshëve problematike gjatë transportit për në thertore?",
+    "answers": [
+      "Kafshët adulte",
+      "Kafshët barsa të rënda",
+      "Kafshët me brirë të prera",
+      "Kafshët me bisht të amputuar"
+    ],
+    "correct": 1,
+    "explanation": "Kafshët në barrsmëri të avancuar konsiderohen të papërshtatshme për transport, sepse rrezikojnë dështim, rrëzim dhe dëmtime të rënda."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-028",
+    "question": "Cila nga kategoritë e kafshëve mund të udhëtojë 24 orë pa ndërprerje nëse kushtet e transportit janë të mira:",
+    "answers": [
+      "Gjedhi",
+      "Delet",
+      "Derrat",
+      "Dhitë"
+    ],
+    "correct": 2,
+    "explanation": "Derrat, kur kanë ujë në dispozicion dhe kushte të mira, mund të transportohen deri në 24 orë pa ndërprerje."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-029",
+    "question": "Kur kafshët ngordhin gjatë transportit, cilat janë ndryshimet anatomo-patologjike që mund të konstatoni:",
+    "answers": [
+      "Gjakderdhje në kavitetet e trupit",
+      "Hiperemi në zorrë",
+      "Hiperemi akute pulmonare",
+      "Infarkte në zemër"
+    ],
+    "correct": 2,
+    "explanation": "Stresi, dendësia dhe ventilimi i pamjaftueshëm çojnë në hiperemi akute pulmonare dhe edemë, lezioni më i shpeshtë te kafshët e ngordhura gjatë transportit."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-030",
+    "question": "Tetania e transportit është një sëmundje që shfaqet tek:",
+    "answers": [
+      "Gjedhi në moshë të re",
+      "Gjedhi barsë",
+      "Të gjitha kategoritë e gjedhit",
+      "Gjedhi që vuan nga aparati tretës"
+    ],
+    "correct": 1,
+    "explanation": "Tetania e transportit prek lopët barsa dhe ato me prodhim të lartë, për shkak të rënies së kalciumit e magnezit gjatë stresit dhe urisë."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-031",
+    "question": "Konsumimi i ujit nga kafshët deri pak orë para therjes është i nevojshëm sepse:",
+    "answers": [
+      "I lehtëson punonjësit që ta kryejnë më mirë aktin e therjes",
+      "Pakëson ngarkesën bakteriale në zorrët e kafshëve që theren",
+      "Kryhet më mirë akti i çgjakësimit",
+      "Kryhet më mirë akti i largimit të organeve"
+    ],
+    "correct": 1,
+    "explanation": "Uji deri pak orë para therjes e mban hidratimin, lehtëson zbrazjen e zorrëve dhe ul ngarkesën bakteriale e rrezikun e kontaminimit të karkasës."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-032",
+    "question": "Për egzaminimin e kafshëve përpara therjes, cili është afati kohor i përcaktuar në rregullore:",
+    "answers": [
+      "10 orë para therjes",
+      "16 orë para therjes",
+      "24 orë para therjes",
+      "36 orë para therjes"
+    ],
+    "correct": 2,
+    "explanation": "Inspektimi para therjes duhet të kryhet brenda 24 orëve nga mbërritja dhe jo më shumë se 24 orë para therjes."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-033",
+    "question": "A mendoni se gjatë egzaminimit klinik të kafshëve para therjes mund të quajmë anormalitet në sjellje nëse kafsha:",
+    "answers": [
+      "Bën lëvizje të shpeshta rethore",
+      "Pi ujë vazhdimisht",
+      "Konsumom pak ushqim",
+      "Tund bishtin"
+    ],
+    "correct": 0,
+    "explanation": "Lëvizjet e shpeshta rrethore janë shenjë nervore anormale dhe kërkojnë ndalimin e kafshës nga therja normale."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-034",
+    "question": "Veterineri kur nuk konstaton probleme në kafshën para therjes vendos që:",
+    "answers": [
+      "Kafsha të shkojë për therje normale",
+      "Kafsha të riegzaminohet pas dy orëve të egzaminimit të parë",
+      "Kafsha të theret në thertore sanitare edhe pse nuk paraqet shenja të dukshme të sëmundjes",
+      "Kafsha duhet të ushqehet"
+    ],
+    "correct": 0,
+    "explanation": "Nëse kafsha nuk paraqet asnjë problem në inspektimin ante-mortem, ajo lejohet të kalojë në linjën normale të therjes."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-035",
+    "question": "Cili është veprimi që duhet të kryejë operatori i biznesit për të garantuar një therje të sigurtë?",
+    "answers": [
+      "Fiksimi i kujdesshëm i kafshëve me qëllim trullosjen ose therjen e tyre",
+      "Fiksimi dhe renditja e kafshëve sipas madhësisë së tyre trupore",
+      "Fiksimi dhe renditja e kafshëve sipas të njëjtës racë",
+      "Fiksimi i kafshëve, mbështetur në kërkesat e pronarëve të kafshëve"
+    ],
+    "correct": 0,
+    "explanation": "Operatori duhet të sigurojë fiksim të kujdesshëm, që trullosja të jetë efikase dhe kafsha të mos vuajë e të mos dëmtohet."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-036",
+    "question": "Tek speciet dhen, dhi dhe derra tullosja me rrymë elektrike në kokë dhe në trup kërkohet të kryhet përmes respektimit të parametrave të mëposhtëm:",
+    "answers": [
+      "1 A për dele dhe dhi dhe 1.30A për derra",
+      "1.30 A për dele dhe dhi dhe 1A për derra",
+      "1.30 A për dele, dhi dhe derra",
+      "1 A per dele dhe dhi dhe 1 A për derra"
+    ],
+    "correct": 0,
+    "explanation": "Parametrat minimalë të rrymës janë 1 A për dhentë e dhitë dhe 1,30 A për derrat, për të garantuar humbje të menjëhershme të ndjeshmërisë."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-037",
+    "question": "Pajisjet dhe objektet për fiksimin e kafshëve në momentin e therjes modelohen për të:",
+    "answers": [
+      "Parandaluar dëmtimet në kafshë",
+      "Minimizuar lëvizjen e kasapëve",
+      "Lehtësuar lëvizjen e mjeteve që transportojnë kafshët",
+      "Për të lehtësuar punën e menaxherëve të thertores"
+    ],
+    "correct": 0,
+    "explanation": "Pajisjet e fiksimit projektohen që të parandalojnë dëmtimet, dhimbjen dhe agjitimin e kafshës gjatë trullosjes."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-038",
+    "question": "Kafshët të cilat nuk do të theren brenda 12 orëve pas mbërritjes së tyre në thertore duhet:",
+    "answers": [
+      "Të lihen pa ushqyer deri sa të kryhet akti i therjes",
+      "Të ushqehen në sasi dhe në intervale të përshtatshme",
+      "T’ju jepet vetëm ujë",
+      "T’ju kryhen vetëm shërbimet e pastrimit"
+    ],
+    "correct": 1,
+    "explanation": "Kafshët që qëndrojnë mbi 12 orë në thertore duhet të ushqehen me sasi të moderuar dhe në intervale të përshtatshme, përveç ujit të vazhdueshëm."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-039",
+    "question": "Cili nga parametrat e mëposhtëm ka vlerë në suksesin e trullosjes me gaz karbonik?",
+    "answers": [
+      "Koha e ekspozimit të gazit",
+      "Mënyra e qëndrimit të kafshëve në dhomën e gazit",
+      "Mënyra e trajtimit të kafshëve brenda në dhomën e gazit",
+      "Shpejtësia e futjes së kafshëve në dhomën e gazit"
+    ],
+    "correct": 0,
+    "explanation": "Suksesi i trullosjes me CO2 varet nga përqendrimi i gazit dhe mbi të gjitha nga koha e ekspozimit të kafshës në dhomë."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-040",
+    "question": "Çfarë të dhënash duhet të mbajë ne veçanti operatori i biznesit ushqimor që prodhon produkte primare me origjinë shtazore?",
+    "answers": [
+      "Vendin se ku janë mbarështuar kafshët;",
+      "Produktet mjekësore veterinare (PMV ) ose trajtime të tjera që i kryhen kafshës, datat e kryerjes dhe periudhat e ndërprerjes së tyre;",
+      "Sasinë e ushqimit që kanë përdorur kafshët;",
+      "Llojet e ushqimeve të ndryshme që kanë përdorur kafshët."
+    ],
+    "correct": 1,
+    "explanation": "Regjistri i produkteve mjekësore veterinare, datave të trajtimit dhe periudhave të pezullimit është e dhëna thelbësore për sigurinë ushqimore dhe gjurmueshmërinë."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-041",
+    "question": "Operatori i biznesit ushqimor që zbaton Praktikat e Mira të Higjenës (PMH) për shmangien e rreziqeve që mund të lindin gjatë prodhimit primar ndërmerr masa si:",
+    "answers": [
+      "Përgatitja, depozitimi, përdorimi dhe gjurmueshmeria e ushqimit për kafshë",
+      "Sigurimi i rrugëve dytësore për lëvizjen e mjeteve me kafshë",
+      "Sigurimi i çative të stallave me tjegulla",
+      "Sigurimi i dyerve të stallave me mbyllje automatike"
+    ],
+    "correct": 0,
+    "explanation": "Praktikat e Mira të Higjenës në prodhimin primar përfshijnë përgatitjen, depozitimin, përdorimin dhe gjurmueshmërinë e ushqimit për kafshë."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-042",
+    "question": "Mishi i gjedhit i ruajtur në ngrirje në temperaturën -18 0 C mund të qëndrojë në këto kushte deri në:",
+    "answers": [
+      "8 javë",
+      "8 muaj",
+      "15 muaj",
+      "2 vjet"
+    ],
+    "correct": 2,
+    "explanation": "Mishi i gjedhit i ngrirë në -18°C ruhet deri rreth 15 muaj pa humbje të ndjeshme të cilësisë."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-043",
+    "question": "Diegia nga ngrirja në karkasa ndodh për arsye të:",
+    "answers": [
+      "oshilacioneve që pëson temperatura brenda në tynelet e ngrirjes",
+      "ventilimit të pamjaftueshëm në tunel",
+      "lagështisë së tepërt në tunel",
+      "karkasave që nuk janë të ambalazhuara"
+    ],
+    "correct": 3,
+    "explanation": "Djegia nga ngrirja (freezer burn) ndodh nga sublimimi i ujit në sipërfaqe, prandaj prek karkasat e paambalazhuara."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-044",
+    "question": "Ngrirja si metodologji e shëndetsimit të mishit me probleme higjienike këshillohet të përdoret në rastin e sëmundjeve me shkaktarë:",
+    "answers": [
+      "Bakteriale",
+      "Parazitarë",
+      "Viralë",
+      "Protozoarë"
+    ],
+    "correct": 1,
+    "explanation": "Ngrirja e thellë i shkatërron larvat e parazitëve (Trichinella, cisticerkë, anisakis), ndërsa nuk e garanton shkatërrimin e baktereve dhe viruseve."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-045",
+    "question": "Arsyeja e përdorimit të nitritit të Na, në mishin e përpunuar, lidhet me:",
+    "answers": [
+      "Pengimin e zhvillimit te mikroorganizmave të dëmshme",
+      "Ritjen e peshës se produktit",
+      "Përmirësimin e konsistencës së produktit",
+      "Homogjenizimin e përbërësve në produkt"
+    ],
+    "correct": 0,
+    "explanation": "Nitriti i natriumit pengon zhvillimin e Clostridium botulinum dhe mikroorganizmave të tjerë, përveç stabilizimit të ngjyrës."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-046",
+    "question": "Arsyeja e identifikimit të sallameve me ngarkesë mikrobike përtej standardit është e lidhur me:",
+    "answers": [
+      "Trajtimin e kafshëve me antibiotikë",
+      "Mungesën e kushteve higjienike në stabilimentin e sallameve",
+      "Përdorimin e nitritit të Na",
+      "Përdorimin e miellit të sojës"
+    ],
+    "correct": 1,
+    "explanation": "Ngarkesa mikrobike mbi standard tregon mangësi higjienike në stabiliment: pastrim, dezinfektim, higjienë personale dhe kontroll temperaturash."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-047",
+    "question": "Çfarë temperature duhet të jetë uji i ngrohtë që përdoret në thertore?",
+    "answers": [
+      "750C",
+      "820C",
+      "900C",
+      "1000C"
+    ],
+    "correct": 1,
+    "explanation": "Uji i ngrohtë për pastrimin e pajisjeve dhe veglave në thertore duhet të jetë të paktën 82°C."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-048",
+    "question": "Në impiantin për therjen e derrave, cilin nga faktorët e mëposhtëm duhet të marrim në konsideratë për garantimin e produktit?",
+    "answers": [
+      "Racën e derrave,",
+      "Korrozionin e paisjeve",
+      "Eksperiencën e kasapëve",
+      "Menaxhimin e therjeve"
+    ],
+    "correct": 1,
+    "explanation": "Korrozioni i pajisjeve krijon sipërfaqe të vrazhda ku mbahen mbetje dhe biofilme, duke kontaminuar karkasat dhe duke lëshuar metale në produkt."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-049",
+    "question": "Cila është temperatura që rekomandohet për mbajtjen e organeve në regjim ftohje?",
+    "answers": [
+      "00C",
+      "30C",
+      "70C",
+      "100C"
+    ],
+    "correct": 1,
+    "explanation": "Organet, si inde me ngarkesë mikrobike më të lartë, ruhen në maksimumi +3°C."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-050",
+    "question": "Dizinfektantët që përdorim në thertore janë më efektiv kur:",
+    "answers": [
+      "Zgjedhim përqëndrimin korrekt të tyre",
+      "I përdorim në fillim të procesit të punës",
+      "I përdorim me dritare të mbyllura",
+      "I përdorim në mbyllje të procesit të punës"
+    ],
+    "correct": 0,
+    "explanation": "Efikasiteti i dezinfektantit varet para së gjithash nga përqendrimi korrekt dhe koha e kontaktit, mbi sipërfaqe të pastruara paraprakisht."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-051",
+    "question": "Gjatë kryerjes së aktit të therjes së kafshëve në thertore duhet të kujdesemi për:",
+    "answers": [
+      "Respektimin e mirëqënies së kafshëve",
+      "Kostot ekonomike",
+      "Shpejtësinë e lëvizjes së kasapëve në thertore",
+      "Mënyrën se si i varim karkasat"
+    ],
+    "correct": 0,
+    "explanation": "Gjatë therjes duhet garantuar mirëqenia e kafshës: fiksim i përshtatshëm, trullosje efikase dhe çgjakësim i menjëhershëm."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-052",
+    "question": "Cili është objektivi më i rëndësishëm i humbjes së ndjeshmërisë tek kafsha gjatë trullosjes:",
+    "answers": [
+      "Arritja e bllokimit të aktivitetit respirator",
+      "Arritja e bllokimit të shikimit",
+      "Mosfunksionimi i gjymtyrëve",
+      "Ndërprerja e dëgjimit"
+    ],
+    "correct": 0,
+    "explanation": "Shenja kryesore e trullosjes efektive është ndërprerja e frymëmarrjes ritmike, që dëshmon humbjen e ndjeshmërisë dhe të ndërgjegjes."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-053",
+    "question": "Trullosja me voltazh të lartë rezulton problematike sespe ajo shoqërohet me:",
+    "answers": [
+      "hemorragji petekiale dhe fraktura",
+      "lëvizje të gjymtyrëve",
+      "lëvizje të kokës",
+      "dridhje muskulare"
+    ],
+    "correct": 0,
+    "explanation": "Voltazhi i lartë shkakton tkurrje shumë të forta muskulore, që çojnë në fraktura të kolonës dhe hemorragji petekiale në muskulaturë."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-054",
+    "question": "Në inspektimin para therjes shkaku i konfiskimit të gjedhit adult është:",
+    "answers": [
+      "Aspergiloza",
+      "Mastiti",
+      "Fotosensibilizimi",
+      "Ngordhja para kryerjes së egzaminimit"
+    ],
+    "correct": 3,
+    "explanation": "Kafsha që ngordh para ekzaminimit ante-mortem nuk mund të vlerësohet, prandaj karkasa e saj konfiskohet detyrimisht."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-055",
+    "question": "Në inspektimin pas therjes, shkaku i konfiskimit të karkasave të derrave është:",
+    "answers": [
+      "Fruthi me formë kronike",
+      "Peritoniti",
+      "Artriti",
+      "Pneumonia"
+    ],
+    "correct": 1,
+    "explanation": "Peritoniti tregon përhapje të infeksionit në kavitetin abdominal me toksemi, prandaj karkasa konfiskohet; artriti e pneumonia lejojnë konfiskim të pjesshëm."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-056",
+    "question": "Në rast të zbulimit të karkasave të gjedhit me leptospirozë, diagnoza diferenciale bëhet për sëmundjen:",
+    "answers": [
+      "Babeziozë",
+      "Helmim me plumb",
+      "Aspergilozë",
+      "Tuberkuloz"
+    ],
+    "correct": 0,
+    "explanation": "Leptospiroza dhe babezioza japin të dyja ikter dhe hemoglobinuri, prandaj kërkojnë diagnozë diferenciale në thertore."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-057",
+    "question": "Gjatë kryerjes së procesit të mjeljes mekanike, cilën nga rregullat e mëposhtme do ta konsideronit korrekte:",
+    "answers": [
+      "Të përdoren detergjentë pa praninë e ujit",
+      "Të bëhet dizinfektimi me lëndë kimike (acide, halogjene ) si dhe shplarja e impiantit me ujë të rrjedhshëm.",
+      "Të përdoret ujë i ngrohtë për larje",
+      "Të përdoret ujë i ftohtë për larje"
+    ],
+    "correct": 1,
+    "explanation": "Pas çdo mjeljeje impianti shpëlahet, pastrohet me detergjent dhe dezinfektohet me acide/halogjene, pastaj shpëlahet me ujë të rrjedhshëm."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-058",
+    "question": "Në rastin e vjetërimit të qumështit të freskët, cilin nga opsionet e mëposhtme do ta konsideronit të pavërtetë:",
+    "answers": [
+      "Qumështi ka parametra normal",
+      "Qumështi ndryshon pH në drejtim të vlerave më bazike",
+      "Qumështi pëson ndryshime në ngjyrë",
+      "Qumështi bëhet më transparent"
+    ],
+    "correct": 0,
+    "explanation": "Pohimi i pavërtetë: qumështi i vjetëruar nuk ka parametra normalë - ndryshon pH, ngjyrë, aromë dhe konsistencë."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-059",
+    "question": "Cili nga regjimet e shëndetsimit të qumështit të infektuar me Brucella spp do të garantonte një produkt të sigurtë?",
+    "answers": [
+      "Pasterizimi",
+      "Sterilizimi",
+      "Qumështi i pa përpunuar termikisht",
+      "Qumështi i termizuar"
+    ],
+    "correct": 0,
+    "explanation": "Pasterizimi (72°C për 15 sekonda) e shkatërron Brucella spp., e cila nuk është sporogjene dhe nuk e përballon këtë regjim."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-060",
+    "question": "Qumështi me mbetje të antibiotikëve, gjatë konsumimit shoqërohet me problematikën e mëposhtme:",
+    "answers": [
+      "Antibiotikorezistencën,",
+      "Largimin e CO nga qumështi 2",
+      "Shtimin e qelizave somatike në qumësht",
+      "Zvogëlimin e peshës specifike të qumështit"
+    ],
+    "correct": 0,
+    "explanation": "Mbetjet e antibiotikëve në qumësht nxisin përzgjedhjen e baktereve rezistente te konsumatori dhe mund të japin reaksione alergjike."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-061",
+    "question": "Qëllimi i trajtimit të qumështit me nxehtësi lidhet me ndikimin që ka temperatura e lartë",
+    "answers": [
+      "Për homogjenizimin e mirë të qumështit",
+      "Mbingarkesën mikrobike të pranishme në qumështin e freskët",
+      "Ndryshimin e pH të qumështit",
+      "Përmirësimin e viskozitetit të qumështit"
+    ],
+    "correct": 1,
+    "explanation": "Trajtimi termik synon uljen e ngarkesës mikrobike dhe shkatërrimin e patogjenëve të pranishëm në qumështin e freskët."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-062",
+    "question": "Përdorimi i metodes Delvotest për të testuar qumështin e tankeve ka si synim zbulimin e:",
+    "answers": [
+      "aciditetit në qumësht",
+      "antibiotikëve",
+      "ngarkesës mikrobike totale në qumësht",
+      "qelizave somatike në qumësht"
+    ],
+    "correct": 1,
+    "explanation": "Delvotest-i është test mikrobiologjik frenimi që zbulon mbetjet e antibiotikëve në qumësht."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-063",
+    "question": "Nëse në stallë ka lopë me mastit ato duhen mjelë:",
+    "answers": [
+      "Në fillim të aktit të mjeljes",
+      "Në fund të aktit të mjeljes",
+      "Në mes të aktit të mjeljes",
+      "Sipas dëshirës së mjelsit"
+    ],
+    "correct": 1,
+    "explanation": "Lopët me mastit mjelen të fundit, që makineria dhe duart të mos bartin infeksionin te lopët e shëndosha."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-064",
+    "question": "Cili është emërtimi i saktë që përdorim për qelizat e bardha dhe ato epiteliale të gjendura në qumësht:",
+    "answers": [
+      "Euzinofilë",
+      "Neutrofile",
+      "Monocite",
+      "Qeliza somatike"
+    ],
+    "correct": 3,
+    "explanation": "Qelizat somatike janë tërësia e leukociteve dhe qelizave epiteliale në qumësht; numri i tyre është treguesi kryesor i shëndetit të gjirit."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-065",
+    "question": "Cili është opsioni i saktë për Campylobacter jejuni?",
+    "answers": [
+      "Campylobacter është zbuluar më shpesh në shpërthimet me origjinë ushqimore nga konsumi i qumështit",
+      "Campylobacter është zbuluar më shpesh nga konsumi i mishit të shpendëve",
+      "Campylobacter është i kudo gjendur në ushqimet me origjinë shtazore",
+      "Campylobacter tek konsumatorët bëhet shkak për shqetsime të sistemit nervor qëndror"
+    ],
+    "correct": 1,
+    "explanation": "Campylobacter jejuni koloniz on zorrët e shpendëve dhe burimi kryesor i infeksionit njerëzor është mishi i shpendëve i papjekur mirë."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-066",
+    "question": "Cilin nga faktorët e mëposhtëm do të konsideronit si pjesë të teknologjive penguese në përgatitjen e sallameve:",
+    "answers": [
+      "Acidetin e përmbajtjes së brumit",
+      "Mbajtjen e sallameve në temperaturën e mjedisit",
+      "Përdorimin e miellit të sojës",
+      "Përdorimin e lëndëve pikante"
+    ],
+    "correct": 0,
+    "explanation": "Aciditeti i brumit (ulja e pH nga fermentimi) është një nga pengesat kryesore (hurdle technology) që ndalon zhvillimin e patogjenëve."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-067",
+    "question": "Difekti i hidhërimit të brumit të sallameve të forta e detyron inspektorin të marrë një nga vendimet e mëposhtme:",
+    "answers": [
+      "Të konfiskojë sallamin",
+      "Të konfiskojë pjesërisht sallamin",
+      "Të lejojë konsumin e sallamit",
+      "Të lejojë të shitet me çmim të ulët"
+    ],
+    "correct": 0,
+    "explanation": "Hidhërimi është shenjë e prishjes nga proteoliza dhe rancidimi; produkti bëhet i papërshtatshëm për konsum dhe konfiskohet."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-068",
+    "question": "Cili nga opsionet e mëposhtme është i vërtetë për mishin që konservohet në temperatura të ftohta?",
+    "answers": [
+      "Mundësohet parandalimi i shumëfishimit të mikroorganizmave të dëmshme përmes krijimit të shtresës tharëse në sipërfaqe të mishit",
+      "Mundësohet parandalimi i shumëfishimit të mikroorganizmave të dëmshme përmes zvogëlimit të mundësisë së shfrytëzimit të ujit të lirë në ushqim.",
+      "Mundësohet parandalimi i shumëfishimit të mikroorganizmave të dëmshme përmes uljes së pH.",
+      "Mundësohet parandalimi i shumëfishimit të mikroorganizmave të dëmshme përmes rritjes së pH."
+    ],
+    "correct": 1,
+    "explanation": "Temperaturat e ulëta e bëjnë ujin të padisponueshëm (ulin aktivitetin ujor) dhe ngadalësojnë metabolizmin mikrobik, duke ndaluar shumëzimin."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-069",
+    "question": "Me cilin nga faktorët e mëposhtëm lidhet prania e formave vegjetative të mikrobeve në konservat e mishit?",
+    "answers": [
+      "ruajtjen e konservave të mishit pas përpunimit në temperaturën e mjedisit",
+      "përdorimin e mishit i cili para përpunimit ka pasur ngarkesë mikrobike",
+      "përdorimin e trajtimit termik të pamjaftueshëm",
+      "qëndrimin e konservave për një kohë tepër të gjatë në magazinat e ruajtjes"
+    ],
+    "correct": 2,
+    "explanation": "Prania e formave vegjetative në konserva tregon se trajtimi termik ka qenë i pamjaftueshëm për t'i shkatërruar ato."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-070",
+    "question": "Cili është vendimi që do të merrni nëse përmbajtja e konservës që po inspektoni ka erë të keqe seksuale?",
+    "answers": [
+      "Konfiskim",
+      "Konsum me çmim më të lirë",
+      "Konsum i lirë",
+      "Riambalazhim në një kuti tjetër konserve"
+    ],
+    "correct": 0,
+    "explanation": "Era seksuale (e derrit të pakastruar) është defekt organoleptik i papranueshëm, prandaj produkti konfiskohet."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-071",
+    "question": "Cilën nga karakteristikat organoleptike do ta konsideronit si shumë të rëndësishme në vlerësimin e freskisë së peshkut sardele?",
+    "answers": [
+      "Erën karakteristike që ka peshku në nivelin e branshive",
+      "Largimin me lehtësi të luspave të peshkut",
+      "Pozicionin e gojës së hapur",
+      "Konsistencën e barkut"
+    ],
+    "correct": 0,
+    "explanation": "Era karakteristike e freskët në nivel të branshive është treguesi organoleptik më i besueshëm i freskisë së peshkut."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-072",
+    "question": "Tek peshku, pamja e syrit të veshur me mukus intensiv dhe të futur në orbitë tregon që ai është:",
+    "answers": [
+      "I freskët",
+      "Bajat",
+      "Për t’u konfiskuar",
+      "Për t’u shitur me çmim të ulët"
+    ],
+    "correct": 1,
+    "explanation": "Syri i futur në orbitë, i mbuluar me mukus të trashë dhe i turbullt, tregon peshk bajat."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-073",
+    "question": "Cila nga teknologjitë e përmendura më poshtë është e vlefshme për ruajtjen gjatë të peshkut?",
+    "answers": [
+      "Konservimi në ngrirje",
+      "Konservimi në temperaturën e mjedisit",
+      "Konservimi në ftohje",
+      "Konservimi me acid laktik"
+    ],
+    "correct": 0,
+    "explanation": "Ngrirja e thellë është e vetmja teknologji që garanton ruajtje afatgjatë të peshkut, i cili prishet shumë shpejt në ftohje."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-074",
+    "question": "Shfaqja e kolerës tek konsumatorët e shkaktuar nga Vibrio cholera, mund të ndodhë kur ata konsumojnë:",
+    "answers": [
+      "Peshk të papërpunuar",
+      "Qumësht të pa pasterizuar",
+      "Vezë pa përpunim termik",
+      "Sallam të fermentuar"
+    ],
+    "correct": 0,
+    "explanation": "Vibrio cholerae gjendet në mjedise ujore dhe te prodhimet e detit të konsumuara të papërpunuara."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-075",
+    "question": "Vezët me erë kashte, mund të shfaqen nga:",
+    "answers": [
+      "Aktiviteti ezimatik i mikrobeve të pranishme në përmbajtjen e tyre",
+      "Qëndrimi i vezëve gjatë në kushte frigoriferike",
+      "Qëndrimi i vezëve në frigorifer së bashku me fruta",
+      "Qëndrimi i vezëve në bikerina plastike"
+    ],
+    "correct": 0,
+    "explanation": "Aktiviteti enzimatik i mikroorganizmave që depërtojnë nëpër poret e lëvozhgës e ndryshon aromën e përmbajtjes së vezës."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-076",
+    "question": "Vezët tek të cilat zbulohen trupa të huaj në përmbajtje, vlerësohen",
+    "answers": [
+      "Për konsum të lirë",
+      "Konfiskohen",
+      "Përdoren në industrinë ushqimore",
+      "Përdoren në mensat"
+    ],
+    "correct": 1,
+    "explanation": "Vezët me trupa të huaj në përmbajtje janë të papërshtatshme për çdo përdorim ushqimor dhe konfiskohen."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-077",
+    "question": "Cila nga teknologjitë e përpunimit të vezëve konsiderohet e përshtatshme për shkatërrimin e salmonelave në përmbajtjen e tyre?",
+    "answers": [
+      "Pasterizimi i vezëve",
+      "Larja në lëvozhgën e vezëve me ujë të ngrohtë",
+      "Mbajtja e vezëve në regjim ftohje",
+      "Lyerja e lëvozhgës së vezëve me vaj"
+    ],
+    "correct": 0,
+    "explanation": "Pasterizimi i masës së vezës (rreth 64°C) shkatërron salmonelat pa e koaguluar proteinën."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-078",
+    "question": "Cili nga shkaktarët bakteriale të mëposhtëm trasmetohet përmes vezëve?",
+    "answers": [
+      "Bac. anthrax",
+      "Brucella spp",
+      "Salmonella spp",
+      "Vibrio parahaemolyticu"
+    ],
+    "correct": 2,
+    "explanation": "Salmonella spp. transmetohet transovarialisht dhe përmes lëvozhgës së kontaminuar, duke e bërë vezën burimin kryesor të toksinfeksioneve."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-079",
+    "question": "Procedura e marrjes rastësore e mostrave të vezëve mbështetet në:",
+    "answers": [
+      "Analizën e riskut",
+      "Madhësinë e ndërmarrjes",
+      "Eksperiencën e ndërmarjes prodhuese",
+      "Faktin që ndërmarrja është eksportuese e vezëve"
+    ],
+    "correct": 0,
+    "explanation": "Plani i marrjes së mostrave bazohet në analizën e riskut: historiku, prodhimi dhe rezultatet e mëparshme përcaktojnë frekuencën."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-080",
+    "question": "Vezët industriale duhet të tregtohen në kontenierë paketimi me informacionin:",
+    "answers": [
+      "Të përshtatshme për konsum njerëzor me shkronja të paktën 8 mm lartësi",
+      "Të përshtatshme për konsum njerëzor me shkronja të paktën 10 mm lartësi",
+      "Të përshtatshme për konsum njerëzor me shkronja të paktën 12 mm lartësi",
+      "Të përshtatshme për konsum njerëzor me shkronja të paktën 14 mm lartësi"
+    ],
+    "correct": 1,
+    "explanation": "Kontejnerët e vezëve industriale duhet të mbajnë shënimin përkatës me shkronja të paktën 10 mm të larta, të dukshme qartë."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-081",
+    "question": "Vezët duhet të klasifikohen, shënohen dhe paketohen të paktën brenda:",
+    "answers": [
+      "3 ditëve nga çelja e tyre",
+      "5 ditëve nga çelja e tyre",
+      "7 ditëve nga çelja e tyre",
+      "10 ditëve nga çelja e tyre"
+    ],
+    "correct": 3,
+    "explanation": "Vezët duhet të klasifikohen, shënohen dhe paketohen brenda 10 ditësh nga pjellja."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-082",
+    "question": "Për vezët e klasës A ekstra sa kërkohet të jetë lartësia e dhomës së ajrit:",
+    "answers": [
+      "deri 1 mm",
+      "deri 2 mm",
+      "deri 4 mm",
+      "deri 5 mm"
+    ],
+    "correct": 2,
+    "explanation": "Te vezët e klasës A \"ekstra\" dhoma e ajrit nuk duhet të kalojë 4 mm, tregues i freskisë maksimale."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-083",
+    "question": "Vezët me lëvozhgë kafe në krahasim me ato me lëvozhge të bardhë shquhen për :",
+    "answers": [
+      "Lëvozhgë më të fortë",
+      "Cilësi më të mirë",
+      "Vlerë ushqyese më të lartë",
+      "Peshë më të madhe"
+    ],
+    "correct": 0,
+    "explanation": "Vezët me lëvozhgë kafe kanë lëvozhgë më të trashë e më rezistente; vlera ushqyese është e njëjtë me të bardhat."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-084",
+    "question": "Specifikimet e klasave të vezëve janë të vleshme për:",
+    "answers": [
+      "Efekte estetike",
+      "Të eliminuar vezët e pavlefshme dhe difektoze",
+      "Më shumë të ardhura për tregtarët e vezëve",
+      "Punë më komode të inspektorëve të ushqimit"
+    ],
+    "correct": 1,
+    "explanation": "Klasifikimi shërben për të ndarë vezët sipas cilësisë dhe për të eliminuar nga tregu ato të papërshtatshme e me defekte."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-085",
+    "question": "Cili nga shënimet është i detyrueshëm të vendoset në ambalazhet e vezëve:",
+    "answers": [
+      "Vezë në ngjyrë kafe",
+      "Të kryhet ruajtja në tempëraturën deri 100C",
+      "Vezë me dy të verdha",
+      "Vezë ngjyrë të bardhë"
+    ],
+    "correct": 1,
+    "explanation": "Në ambalazh është i detyrueshëm shënimi i kushteve të ruajtjes, pra temperatura deri 10°C."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-086",
+    "question": "Shpërthimet e salmonelozës në njerëz mund të vihen më mirë nën kontroll nëse:",
+    "answers": [
+      "Shmangim konsumin e mishit të shpendëve",
+      "Konsumojmë vezë të cilat janë përpunuar mirë termikisht",
+      "Edukojmë më mirë konsumatorët",
+      "Shmangim konsumin e mishit të peshkut"
+    ],
+    "correct": 1,
+    "explanation": "Vezët janë burimi kryesor i salmonelozës njerëzore; përpunimi i plotë termik është masa më efikase e kontrollit."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-087",
+    "question": "Cilat janë shërbimet që i duhen kryer kafshës në vendin e therjes kur ajo është therur jashtë thertores?",
+    "answers": [
+      "T’i largohet lëkura dhe më tej ajo të transportohet drejt thertores në mënyrë higjienike",
+      "T’i hiqen mëlcia dhe mushkritë jashtë thertores në praninë e veterinerit",
+      "T’i hiqen të gjitha organet e brendëshme jashtë thertores në praninë e veterinerit",
+      "Të kryhet çgjakësimi si dhe të hiqen stomaqet dhe zorrët jashtë thertores në praninë e veterinerit"
+    ],
+    "correct": 3,
+    "explanation": "Kur therja kryhet jashtë thertores, atje bëhet çgjakësimi dhe heqja e stomaqeve e zorrëve në praninë e veterinerit, ndërsa pjesa tjetër transportohet brenda kohës së lejuar."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-088",
+    "question": "A është detyrim i veterinerit zyrtar, të kontrollojë nëse proçedurat e brendshme të operatorit të biznesit ushqimor garantojnë, që mishi është i çliruar nga:",
+    "answers": [
+      "faciet dhe ligamentet",
+      "koagulat e gjakut",
+      "përmbajtje fekale apo ndotje të tjera",
+      "përmbajtja e indit dhjamor"
+    ],
+    "correct": 2,
+    "explanation": "Veterineri zyrtar verifikon që procedurat e operatorit garantojnë mish të çliruar nga përmbajtje fekale dhe ndotje të tjera të dukshme."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-089",
+    "question": "Tek karkasat e gjedhit nëse zbulojmë lezionet e tuberkulozit, ato duhet t’i konfiskojmë në rastet kur:",
+    "answers": [
+      "Lezionet janë të lokalizuara",
+      "Kemi dyshuar për tuberkuloz në kontrollin para therjes",
+      "Karkasa demostron se rezervat e indit dhjamor janë të pakta",
+      "Lezionet janë të përhapura në kavitetin torakal dhe abdominal"
+    ],
+    "correct": 3,
+    "explanation": "Kur lezionet tuberkuloze janë të përhapura në të dy kavitetet, infeksioni është i gjeneralizuar dhe karkasa konfiskohet tërësisht."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-090",
+    "question": "Fermentimi dhe maturimi natyral prej jo më pak se nëntë muaj për mishin pa kocka, që përfundon me karakteristikat (aw jo më shumë se 0.93 dhe pH jo më shumë se 6.0), kryhet në rastet e prekjes nga sëmundja:",
+    "answers": [
+      "Afta Epizotike",
+      "Newcastle",
+      "Influenza Aviare",
+      "Murtaja e Dhenve dhe Dhive"
+    ],
+    "correct": 0,
+    "explanation": "Maturimi natyror mbi nëntë muaj me aw nën 0,93 dhe pH nën 6,0 është trajtimi i njohur për inaktivizimin e virusit të aftës epizootike në mishin pa kocka."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-091",
+    "question": "Kontrollet zyrtare në fermat e prodhimit të qumështit kryhen për të verifikuar nëse:",
+    "answers": [
+      "respektohen kërkesat shëndetësore për prodhimin e qumështit si lëndë e parë",
+      "respektohet vendosja e kafshëve në stallë sipas prodhimit mesatar të tyre",
+      "kafshët ushqehen me racione ushqimore të kombinuara",
+      "kafshët prodhuese dalin në padoqe për çdo ditë"
+    ],
+    "correct": 0,
+    "explanation": "Kontrollet zyrtare në fermë verifikojnë përmbushjen e kërkesave shëndetësore e higjienike për prodhimin e qumështit si lëndë e parë."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-092",
+    "question": "Cili është detyrimi i Autoriteti Kompetent për të kryer kontrolle zyrtare:",
+    "answers": [
+      "Të paktën dy herë në vit në çdo fermë të prodhimit të qumështit për të kontrolluar se mjelja grumbullimi dhe transporti i qumështit në pikën e grumbullimit përmbush kërkesat legjislative",
+      "Të paktën një herë në vit në çdo fermë të prodhimit të qumështit për të kontrolluar se mjelja grumbullimi dhe transporti i qumështit në pikën e grumbullimit përmbush kërkesat legjislative",
+      "Të paktën tre herë në vit në çdo fermë të prodhimit të qumështit për të kontrolluar se mjelja grumbullimi dhe transporti i qumështit në pikën e grumbullimit përmbush kërkesat legjislative",
+      "Se mjelja, grumbullimi dhe transporti i qumështit në pikën e grumbullimit përmbush kërkesat legjislative mbështetur në situatën e paraqitur një vit më parë, në çdo fermë të prodhimit të qumështit"
+    ],
+    "correct": 0,
+    "explanation": "Autoriteti kompetent duhet të kryejë të paktën dy kontrolle në vit në çdo fermë qumështi."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-093",
+    "question": "Cilin nga treguesit duhet të testojmë për analizimin dhe testimin e qumështit të papërpunuar?",
+    "answers": [
+      "Përcaktimin e antibiotikëve dhe sulfonamidëve",
+      "Përcaktimin e lëndës së thatë",
+      "Përcaktimin e Yndyrës",
+      "Përcaktimin e proteinave"
+    ],
+    "correct": 0,
+    "explanation": "Qumështi i papërpunuar testohet detyrimisht për mbetje antibiotikësh dhe sulfonamidesh, përveç ngarkesës mikrobike dhe qelizave somatike."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-094",
+    "question": "Cilat nga të dhënat e mëposhtme ka detyrim t’i mbajë me kujdes operatori i biznesit ushqimor që mbarështon kafshë prodhuese të qumështit:",
+    "answers": [
+      "Produktet mjekësore veterinare ose trajtime të tjera që i kryhen kafshës, datat e kryerjes dhe periudhat e ndërprerjes së tyre",
+      "Prodhimin ditor të qumështit",
+      "Konsumin ditor të ushqimit",
+      "Shpeshtinë e lëvizjes së kafshëve nga stalla në padoqe"
+    ],
+    "correct": 0,
+    "explanation": "Fermeri duhet të mbajë regjistrin e trajtimeve me PMV, datat dhe periudhat e pezullimit, për të garantuar mungesën e mbetjeve në qumësht."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-095",
+    "question": "Praktikat e Mira të Higjenës sigurojnë veprime për kontrollin e rreziqeve si:",
+    "answers": [
+      "Përdorimin e duhur dhe të përshtatshëm të produkteve mjekësore veterinere dhe aditivëve të ushqimeve për kafshë dhe gjurmimin e tyre",
+      "Transportin komod të ushqimit për kafshë",
+      "Asgjesimin e duhur të insekteve në stallë",
+      "Masat për të mos lejuar hyrjen e punonjësve të paautorizuar në stallë"
+    ],
+    "correct": 0,
+    "explanation": "PMH përfshijnë përdorimin korrekt dhe të gjurmueshëm të produkteve mjekësore veterinare dhe aditivëve në ushqimin e kafshëve."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-096",
+    "question": "Ushqimet e gatshme për konsum janë të kontaminuara me Staphylococcus aureus nga:",
+    "answers": [
+      "Përbërës me qumësht të kontaminuar",
+      "Përbërës me vezë të kontaminuara",
+      "Nga ajri i kontaminuar i mjedisit të punës",
+      "Nga punëtorë që kanë manipuluar ushqimet"
+    ],
+    "correct": 3,
+    "explanation": "Staphylococcus aureus vjen kryesisht nga personeli (hundë, duar, plagë) që manipulon ushqimet e gatshme për konsum."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-097",
+    "question": "Ushqimet e konservuara në mënyrë jo korrekte janë shkak i shpërthimit të:",
+    "answers": [
+      "Brucelozës",
+      "Botulizmit",
+      "Tuberkulozit",
+      "Tularemisë"
+    ],
+    "correct": 1,
+    "explanation": "Konservimi i gabuar krijon kushte anaerobe ku Clostridium botulinum prodhon neurotoksinën, duke shkaktuar botulizëm."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-098",
+    "question": "Konsumi i produkteve krudo të peshkut mund të bëhet shkas për rritjen e rasteve të shpërthimit të:",
+    "answers": [
+      "Infeksioneve të Diphyllobotrium latum dhe Anisakis marina",
+      "Tularemisë",
+      "Trikinosis",
+      "Helmimit me trematol"
+    ],
+    "correct": 0,
+    "explanation": "Produktet krudo të peshkut bartin larva të gjalla të Diphyllobothrium latum dhe Anisakis, që infektojnë drejtpërdrejt njeriun."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-099",
+    "question": "Në ndërmarjen e përpunimit të ushqimeve me origjinë shtazore, HACCP zbatohet sipas:",
+    "answers": [
+      "3 parimeve",
+      "5 parimeve",
+      "7 parimeve",
+      "9 parimeve"
+    ],
+    "correct": 2,
+    "explanation": "Sistemi HACCP ndërtohet mbi shtatë parime, nga analiza e rrezikut deri te dokumentimi."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-100",
+    "question": "Nga cilat mjedise duhet të vijnë molusqet e gjalla bivalvore:",
+    "answers": [
+      "Nga një zonë prodhimi e klasës A",
+      "Nga një zonë prodhimi e klasës B",
+      "Nga një zonë prodhimi e klasës C",
+      "Nga një territor i paklasifikuar"
+    ],
+    "correct": 0,
+    "explanation": "Molusqet bivalvorë të gjallë për konsum direkt duhet të vijnë vetëm nga zonat e klasifikuara A; klasat B e C kërkojnë pastrim ose përpunim."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-101",
+    "question": "Nëse ka përfunduar zhveshja e lëkurës së karkasës së diagnostikuar me plasje dhe pranë saj ka karkasa të tjera, cilin vendim duhet të marrim:",
+    "answers": [
+      "Karkasa e diagnostikuar me plasje konfiskohet",
+      "Karkasat në të dy krahët e karkasës me plasje konfiskohen gjithashtu sikurse karkasa me plasje",
+      "Të gjitha karkasat që janë në këtë moment në sallën e therjes konfiskohen",
+      "Konfiskohet karkasa me plasje, ndërsa karkasat e tjera trajtohen me kusht zierje"
+    ],
+    "correct": 1,
+    "explanation": "Spori i plasjes kontaminon mjedisin dhe karkasat ngjitur; prandaj konfiskohen edhe karkasat në të dy anët e asaj të prekur."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-102",
+    "question": "Cistet e Trichinella spp , në cilat nga indet e poshtëshënuara duhet t’i kërkojmë:",
+    "answers": [
+      "Laring",
+      "Muskujt e gjymtyrëve të pasme",
+      "Mushkri",
+      "Zorrë"
+    ],
+    "correct": 0,
+    "explanation": "Trichinella ka tropizëm për muskujt me aktivitet dhe qarkullim intensiv: diafragmë, gjuhë, masseterë dhe muskujt e laringut."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-103",
+    "question": "Si bëhet vlerësimi i karkasave kashektike në rast të pranisë së cisteve hydatidë, në muskuj?",
+    "answers": [
+      "Karkasa lejohet për konsum",
+      "Karkasa lejohet për konsum pas trajtimit me nxehtësi",
+      "Karkasa lejohet për konsum pas trajtimit me ngrirje",
+      "Karkasa konfiskohet"
+    ],
+    "correct": 3,
+    "explanation": "Karkasa kashektike me ciste hidatide në muskuj tregon përhapje të përgjithshme mbi një organizëm të rraskapitur, prandaj konfiskohet."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-104",
+    "question": "Vlerësimi me konfiskim i karkasave të cilat nuk arrijnë të çgjakësohen mirë në therjet emergjente, kryhet për shkak të :",
+    "answers": [
+      "Mundësisë së situatës febrile",
+      "Përdorimit të trullosjes me mjete mekanike",
+      "Zhveshjes me shpejtësi të karkasës",
+      "Përdorimit të trullosjes me elektroshok"
+    ],
+    "correct": 0,
+    "explanation": "Çgjakësimi i keq lidhet me gjendje febrile dhe septicemike të kafshës, ku mishi mbetet i ngarkuar me gjak e mikroorganizma."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-105",
+    "question": "Cili nga vendimet e mëposhtme është korrekt, për karkasat e kafshëve që ju kryhet akti formal i therjes menjëherë pas ngordhjes:",
+    "answers": [
+      "Karkasa konfiskohet",
+      "Karkasa shitet si mish me cilësi të ulët, me kusht që të jetë e lirë nga aroma dhe shija jonormale",
+      "Karkasa jepet për konsum me kusht zierje",
+      "Karkasa tregtohet në një territor të limituar."
+    ],
+    "correct": 0,
+    "explanation": "Kafsha që ngordh dhe therret formalisht pas ngordhjes nuk çgjakësohet, prandaj karkasa konfiskohet pa përjashtim."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-106",
+    "question": "Karkasat e kafshëve që kanë vuajtur nga ihteri dhe demostrojnë ngjyrë të verdhë të theksuar edhe pas qëndrimit 24 orë, kanë destinacionin:",
+    "answers": [
+      "Lejohen të përdoren për konsum pas testeve laboratorike",
+      "Konfiskohen",
+      "Lejohen për konsum me çmim të ulët",
+      "Përdoren për ushqim për kafshët"
+    ],
+    "correct": 1,
+    "explanation": "Ikteri që nuk zhduket pas 24 orësh është me origjinë patologjike, prandaj karkasa konfiskohet."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-107",
+    "question": "Për ruajtjen e ushqimeve me origjinë shtazore cila nga opsionet e temperaturave të mëposhtme konsiderohet si zona më e rrezikshme:",
+    "answers": [
+      "-150C deri 150C",
+      "-150C deri 600C",
+      "40C deri 150C",
+      "40C deri 600C"
+    ],
+    "correct": 3,
+    "explanation": "Zona e rrezikshme e temperaturave është 4-60°C, ku mikroorganizmat patogjenë shumëzohen me shpejtësi."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-108",
+    "question": "Për cilën arsye bëhet kontrolli i temperaturës gjatë manipulimit dhe ruajtjes së produkteve të mishit?",
+    "answers": [
+      "Për të ruajtur ngjyrën normale të tyre",
+      "Për të përmirësuar konsistencën e tyre",
+      "Për të minimizuar prishjen e produkteve",
+      "Për të përmirësuar aromën e tyre"
+    ],
+    "correct": 2,
+    "explanation": "Kontrolli i temperaturës gjatë manipulimit dhe ruajtjes synon minimizimin e prishjes dhe të shumëzimit mikrobik."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-109",
+    "question": "Për analizat mikrobiologjike të mishit të grirë, mishit të përpunuar, mishit të ndarë mekanikisht apo mishit të pulës së freskët, Operatorët e Biznesit Ushqimor duhet të marrin:",
+    "answers": [
+      "2 mostra",
+      "3 mostra",
+      "5 mostra",
+      "7 mostra"
+    ],
+    "correct": 2,
+    "explanation": "Plani i kampionimit për këto kategori mishi parashikon marrjen e 5 mostrave për seri."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-110",
+    "question": "Menaxherët e riskut për të interpretuar rezultatet e vlerësimit të riskut duhet:",
+    "answers": [
+      "Të kenë informim pjesor rreth pikave të forta dhe të dobëta të vlerësimit të riskut, përfshirë edhe limitimet",
+      "Të jenë të familjarizuar me protokollin e vlerësimit të riskut",
+      "Të kenë informim të pjesshëm për natyrën, burimet dhe variabilitetin në karakterizimin e riskut",
+      "Të vlerësojnë pjesërisht kuptimin dhe limitimet e vlerësimit relativ dhe absolut të riskut"
+    ],
+    "correct": 1,
+    "explanation": "Menaxheri i riskut duhet të jetë i familjarizuar me protokollin e vlerësimit të riskut, për ta interpretuar saktë dhe për të marrë vendime proporcionale."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-111",
+    "question": "Për menaxhimin e riskut mikrobiologjik tek ushqimet, cili nga opsionet është i saktë:",
+    "answers": [
+      "Shkatërroni patogjenët /parazitët përmes ngrirjes së ushqimeve",
+      "Shkatërroni patogjenët /parazitët përmes vendosjes së ushqimeve në temperaturën e mjedisit",
+      "Shkatërroni patogjenët /parazitët përmes vendosjes së ushqimit në ambalazhe",
+      "Shkatërroni patogjenët /parazitët përmes hedhjes në ushqim të acidit acetik"
+    ],
+    "correct": 0,
+    "explanation": "Ngrirja e thellë shkatërron format larvore të parazitëve në mish dhe peshk, prandaj përdoret si masë e menaxhimit të riskut."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-112",
+    "question": "A është e vërtetë që rruga e saktë e vlerësimit të riskut varet nga:",
+    "answers": [
+      "Lloji i riskut dhe konteksti ku ndodh",
+      "Eksperienca e vlerësuesve të riskut",
+      "Koha e shfaqjes së riskut",
+      "Pasoja e riskut"
+    ],
+    "correct": 0,
+    "explanation": "Rruga e vlerësimit të riskut përcaktohet nga natyra e rrezikut dhe konteksti konkret ku ai shfaqet."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-113",
+    "question": "A është e vërtetë që risku mikrobiologjik në ushqime karakterizohet nga:",
+    "answers": [
+      "Hyrja e shkaktarit mikrobiologjik në disa hallka të zinxhirit ushqimor",
+      "Shpërndarja homogjene e shkaktarit mikrobiologjik në ushqim",
+      "Njëtrajtshmëria e konsumatorëve (sipas moshës) që bëhen viktima të konsumit të ushqimit të përlyer",
+      "Njëtrajtshmëria e shenjave që shfaqin konsumatorët pas konsumit të ushqimit të përlyer"
+    ],
+    "correct": 0,
+    "explanation": "Risku mikrobiologjik karakterizohet nga mundësia e hyrjes së agjentit në disa hallka të ndryshme të zinxhirit ushqimor."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-114",
+    "question": "A mendoni që komunikimi i riskut ndihmon në:",
+    "answers": [
+      "Inkurajimin e besimit të publikut për sigurinë ushqimore",
+      "Punën e prodhuesve të ushqimeve për rritjen e fitimeve",
+      "Përmirësimin e shijes së produkteve ushqimore",
+      "Përmirësimin e kushteve të tregtimit të produkteve ushqimore"
+    ],
+    "correct": 0,
+    "explanation": "Komunikimi i riskut ndërton transparencë dhe besim të publikut ndaj sistemit të sigurisë ushqimore."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-115",
+    "question": "Në cilën nga rastet e mëposhtme është i nevojshëm egzaminimi bakterologjik i karkasave:",
+    "answers": [
+      "Është kryer një therje normale;",
+      "Janë therur kafshë pa kryer aktin e trullosjes",
+      "Është kryer eviscerimi i karkasave mbasi ka kaluar një orë nga akti i çgjakësimit",
+      "Janë kryer në sallën e therjes njëkohësisht therje të specieve të ndryshme"
+    ],
+    "correct": 2,
+    "explanation": "Vonesa e eviscerimit mbi një orë lejon kalimin e baktereve nga zorrët në muskulaturë, prandaj kërkohet ekzaminim bakteriologjik."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-116",
+    "question": "Nga cilët faktorë varet gjendja bakteriale e mishit?",
+    "answers": [
+      "Kontaminimi i karkasës, gjatë aktit të therjes",
+      "Vendosja e karkasës në dhomat e magazinimit në ftohje",
+      "Transporti i karkasave në kushte frigoriferike",
+      "Vendosja e mishit na banakët frigoriferikë të dyqanit"
+    ],
+    "correct": 0,
+    "explanation": "Gjendja bakteriale e mishit përcaktohet para së gjithash nga kontaminimi gjatë therjes dhe zhveshjes, kur karkasa sterile ndotet nga jashtë."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-117",
+    "question": "Në cilin prej pozicioneve anatomike, kryhet marrja e mostrave për testim bakterologjik të karkasave të gjedhit:",
+    "answers": [
+      "Qafë,",
+      "Gjymtyrën e parë",
+      "Kokë",
+      "Kurriz"
+    ],
+    "correct": 0,
+    "explanation": "Mostrat sipërfaqësore për kontrollin bakteriologjik të karkasave të gjedhit merren në qafë, si një nga katër pozicionet standarde."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-118",
+    "question": "Cila nga shenjat e mëposhtme tregon se në karkasë ka gjeneralizim të sëmundjes:",
+    "answers": [
+      "Prezencë e abseseve në pozicione të ndryshme anatomike të karkasës",
+      "Prezencë e inflamimit në limfonodet e kokës",
+      "Prezencë e lezioneve në zemër",
+      "Prezencë e inflamimit të limfonodeve të gjymtyrës së parë"
+    ],
+    "correct": 0,
+    "explanation": "Abscese në pozicione të ndryshme anatomike tregojnë përhapje hematogjene të infeksionit, pra gjeneralizim."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-119",
+    "question": "Cila nga shenjat e mëposhtme është bindëse për të vendosur që lezionet në karkasë i përkasin një stadi akut të sëmundjes?",
+    "answers": [
+      "Prani aderencash në organe",
+      "Hemoragji petekiale ne organe të ndryshme",
+      "Prani të abseseve në zorrë",
+      "Prani të indit fibroz në zorrë"
+    ],
+    "correct": 1,
+    "explanation": "Hemorragjitë petekiale në organe të ndryshme janë shenjë e procesit akut septicemik; aderencat dhe indi fibroz tregojnë proces kronik."
+  },
+  {
+    "id": "veterineri-inspektimi-produkteve-origjine-shtazore-120",
+    "question": "Karkasa e një kafshe, e cila në kontrollin para therjes, është diagnostikuar me LSD (Lympho skin disease) dhe ka demostruar ethe, duhet të:",
+    "answers": [
+      "Konfiskohet",
+      "Trajtohet me kusht zierje",
+      "Shitet me çmim të ulët",
+      "Trajtohet në regjim ngrirje"
+    ],
+    "correct": 0,
+    "explanation": "LSD-ja (dermatoza nodulare) me ethe nënkupton viremi të përgjithshme, prandaj karkasa konfiskohet."
+  }
+]

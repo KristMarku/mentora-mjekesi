@@ -1,0 +1,2810 @@
+[
+  {
+    "id": "stomatologji-endodonti-001",
+    "question": "Cila nga vetitë e materialeve të mbushjes se kanalit ka vlere për ritrajtimet:",
+    "answers": [
+      "Të mos tkurret kur futet në kanal",
+      "Të hiqet me lehtësi kur është nevoja",
+      "Të jete steril",
+      "Të mos ngjyrose indet e dhëmbit"
+    ],
+    "correct": 1,
+    "explanation": "Për ritrajtim materiali duhet të hiqet lehtë nga kanali."
+  },
+  {
+    "id": "stomatologji-endodonti-002",
+    "question": "Cila nga vetitë e materialeve të mbushjes se kanalit ka vlerë për estetikën:",
+    "answers": [
+      "Të hiqet me lehtësi kur është nevoja",
+      "Të mos tkurret kur futet në kanal",
+      "Të mos ngjyrose indet e dhëmbit",
+      "Të jete steril"
+    ],
+    "correct": 2,
+    "explanation": "Për estetikë materiali nuk duhet të ngjyrosë indet e dhëmbit."
+  },
+  {
+    "id": "stomatologji-endodonti-003",
+    "question": "Në cilët pacientë kërkohet konsultë me mjekun specialist:",
+    "answers": [
+      "Në pacientë të moshuar",
+      "Në asnjë nga këto sensiviteti",
+      "Në pacientë që kanë kaluar hepatit",
+      "Në pacientë që marrin steroide"
+    ],
+    "correct": 3,
+    "explanation": "Pacientët në terapi me steroide kërkojnë konsultë me specialistin (rrezik insuficience adrenale)."
+  },
+  {
+    "id": "stomatologji-endodonti-004",
+    "question": "Cilët pacientë janë me të predispozuar për ekzacerbime midis seancave të trajtimeve endodontike:",
+    "answers": [
+      "Gratë shtatzëna",
+      "Pacientët alergjike",
+      "Pacientët me sëmundje gjaku",
+      "Pacientët me hypertension"
+    ],
+    "correct": 1,
+    "explanation": "Pacientët alergjikë janë më të prirur për ekzacerbime mes seancave."
+  },
+  {
+    "id": "stomatologji-endodonti-005",
+    "question": "Cilat nga këto mikroorganizma të gojës mund të jenë shkaktare të endokarditit infeksioz:",
+    "answers": [
+      "Neiseriet",
+      "Fusobakterium",
+      "Aktinomyces",
+      "Streptokoket"
+    ],
+    "correct": 3,
+    "explanation": "Streptokokët viridans janë shkaktarët kryesorë oralë të endokarditit infektiv."
+  },
+  {
+    "id": "stomatologji-endodonti-006",
+    "question": "Cilat nga këto procedura dentare mund të shkaktojë një endokardit infeksioz:",
+    "answers": [
+      "Vetëm pastrimi i gurëzave",
+      "Çdo procedurë që shoqërohet me hemoragji",
+      "Vetëm ekstraksionet",
+      "Vetëm procedura endodontike"
+    ],
+    "correct": 1,
+    "explanation": "Çdo procedurë që shkakton gjakderdhje mund të japë bakteriemi."
+  },
+  {
+    "id": "stomatologji-endodonti-007",
+    "question": "Terapia profilaktike me antibiotikë para trajtimeve endodontike rekomandohet:",
+    "answers": [
+      "Në pacientë që përdorin aspirine",
+      "Në pacientë alergjike",
+      "Në gratë shtatzëna",
+      "Në pacientë me imunitet të komprometuar"
+    ],
+    "correct": 3,
+    "explanation": "Profilaksia antibiotike rekomandohet te pacientët imunokompromentuar."
+  },
+  {
+    "id": "stomatologji-endodonti-008",
+    "question": "Cila nga këto procedura lejohet të bëhen në semestrin e parë të shtatzënisë:",
+    "answers": [
+      "Trajtimet endodontike të vështira",
+      "Trajtimet emergjente",
+      "Rezeksioni apikal",
+      "Ekstraksione"
+    ],
+    "correct": 1,
+    "explanation": "Në tremujorin e parë kryhen vetëm trajtimet emergjente."
+  },
+  {
+    "id": "stomatologji-endodonti-009",
+    "question": "Në cilët pacientë rekomandohet marrja e sedativëve para trajtimit endodontik:",
+    "answers": [
+      "Në pacientët anksioze",
+      "Në pacientë me AIDS",
+      "Në pacientë me çrregullime të hemorragjisë",
+      "Në pacientë me transplant organesh"
+    ],
+    "correct": 0,
+    "explanation": "Sedativët rekomandohen te pacientët ankshiozë."
+  },
+  {
+    "id": "stomatologji-endodonti-010",
+    "question": "Cila nga këto situata kërkon trajtim imediat:",
+    "answers": [
+      "Hipersensibiliteti dentinar",
+      "Frakturat e kurorës se dhëmbëve me zbulim të pulpës",
+      "Kariesi profund",
+      "Abrazioni"
+    ],
+    "correct": 1,
+    "explanation": "Fraktura e kurorës me ekspozim pulpe kërkon trajtim të menjëhershëm."
+  },
+  {
+    "id": "stomatologji-endodonti-011",
+    "question": "Në cilat sensiviteti kërkohet konsulta me kirurgun oromaksilofacial:",
+    "answers": [
+      "Kur trauma koronare kombinohet me frakturë të kockës alveolare",
+      "Kur trauma koronare shoqërohet me zbulim të pulpës",
+      "Kur trauma koronare prek dy dhëmbë",
+      "Asnjëra nga këto"
+    ],
+    "correct": 0,
+    "explanation": "Trauma me frakturë të kockës alveolare kërkon konsultë me kirurgun OMF."
+  },
+  {
+    "id": "stomatologji-endodonti-012",
+    "question": "Në cilat nga këto procedura mund të ndodhë zbulimi aksidental i pulpës:",
+    "answers": [
+      "Gjatë acidifikimit",
+      "Gjatë bizotimit të mureve",
+      "Gjatë dezinfektimit të kavitetit",
+      "Gjatë përgatitjes se kavitetit në një karies të thellë"
+    ],
+    "correct": 3,
+    "explanation": "Ekspozimi aksidental ndodh gjatë preparimit të kariesit të thellë."
+  },
+  {
+    "id": "stomatologji-endodonti-013",
+    "question": "Në cilën patologji dhimbja dentare bëhet shkak që të zgjojë pacientin nga gjumi:",
+    "answers": [
+      "Pulpit akut",
+      "Periodontit kronik granular",
+      "Karies profund",
+      "Pulpit kronik ulçeroz"
+    ],
+    "correct": 0,
+    "explanation": "Pulpiti akut zgjon pacientin nga gjumi."
+  },
+  {
+    "id": "stomatologji-endodonti-014",
+    "question": "Cila është arsyeja që pyesim pacientin se me çfarë medikamenti qetësohet dhimbja:",
+    "answers": [
+      "Për të përcaktuar thellësinë e kavitetit",
+      "Për të përcaktuar llojin e mikroorganizmave",
+      "Për të përcaktuar intensitetin e dhimbjes",
+      "Për të përcaktuar origjinën e dhimbjes"
+    ],
+    "correct": 2,
+    "explanation": "Barnat që e qetësojnë dhimbjen tregojnë intensitetin e saj."
+  },
+  {
+    "id": "stomatologji-endodonti-015",
+    "question": "Në cilën nga këto patologji pacienti ankon ndjeshmëri të gjeneralizuar nga të ftohtat dhe të nxehtat:",
+    "answers": [
+      "Erozionet cervikale",
+      "Periodontit kronik i riakutizuar",
+      "Karies profund",
+      "Absces apikal"
+    ],
+    "correct": 0,
+    "explanation": "Erozionet cervikale japin ndjeshmëri të gjeneralizuar ndaj të ftohtit e të nxehtit."
+  },
+  {
+    "id": "stomatologji-endodonti-016",
+    "question": "Pacienti pyetet nëse ka pasur ndonjë traum kohë me parë kur:",
+    "answers": [
+      "Gjatë përgatitjes se kavitetit në një karies të thelle",
+      "Gjatë bizotimit të mureve",
+      "Në ekzaminimin objektiv vërejmë një dhëmb me ngjyrë të errët",
+      "Gjatë dezinfektimit të kavitetit"
+    ],
+    "correct": 2,
+    "explanation": "Ngjyra e errët e dhëmbit sugjeron traumë të mëparshme."
+  },
+  {
+    "id": "stomatologji-endodonti-017",
+    "question": "Dhimbjet e forta të dhëmbit janë treguese të:",
+    "answers": [
+      "Një patologjie akute pulpare",
+      "Një patologjie kronike pulpare",
+      "Abrazionit dentar",
+      "Një patologjie kronike periodontale"
+    ],
+    "correct": 0,
+    "explanation": "Dhimbjet e forta tregojnë patologji akute pulpare."
+  },
+  {
+    "id": "stomatologji-endodonti-018",
+    "question": "Në cilat nga këto situata rekomandohet heqja e dhëmbit:",
+    "answers": [
+      "Frakturë e dhëmbit me zbulim të pulpës",
+      "Pamjaftueshmëri të strukturave të dhëmbit për tu restauruar",
+      "Patologji periapikale e fistulizuar",
+      "Dhimbje të forta pulpare"
+    ],
+    "correct": 1,
+    "explanation": "Dhëmbi pa strukturë të mjaftueshme për restaurim hiqet."
+  },
+  {
+    "id": "stomatologji-endodonti-019",
+    "question": "Sa kohë i duhet pulpës për të rikuperuar dëmet nga trauma procedurale:",
+    "answers": [
+      "2-4 javë",
+      "Një javë",
+      "4 deri 6 javë",
+      "3 muaj"
+    ],
+    "correct": 0,
+    "explanation": "Pulpa rikuperohet nga trauma procedurale brenda 2–4 javësh."
+  },
+  {
+    "id": "stomatologji-endodonti-020",
+    "question": "Në një dhëmb të mbushur me kompozite dhimbja e provokuar nga të nxehtit vjen:",
+    "answers": [
+      "Nga nekroza e pulpës",
+      "Pulpit purulent",
+      "Hipersensibilitet pulpar",
+      "Periodontiti purulent"
+    ],
+    "correct": 2,
+    "explanation": "Dhimbja nga të nxehtit pas mbushjes me kompozit vjen nga hipersensibiliteti pulpar."
+  },
+  {
+    "id": "stomatologji-endodonti-021",
+    "question": "Dhimbjet e lehta në kafshim pas procedurës së mbushjes vijnë nga:",
+    "answers": [
+      "Mbushje e lartë në okluzion",
+      "Hipersensibiliteti dentinar",
+      "Pulpiti total",
+      "Peridontiti apikal"
+    ],
+    "correct": 0,
+    "explanation": "Dhimbja e lehtë në kafshim pas mbushjes vjen nga mbushja e lartë."
+  },
+  {
+    "id": "stomatologji-endodonti-022",
+    "question": "Dhimbja pulsante me intermisione është karakteristike për:",
+    "answers": [
+      "Pulpitet purulente",
+      "Perikoronaritet",
+      "Nekrobiozën e pulpës",
+      "Periodontitet purulente"
+    ],
+    "correct": 0,
+    "explanation": "Dhimbja pulsante me intermisione është tipike e pulpitit purulent."
+  },
+  {
+    "id": "stomatologji-endodonti-023",
+    "question": "Prezenca e fistulës në forniks është karakteristike për:",
+    "answers": [
+      "Periodontitin marginal",
+      "Perforacionin furkal",
+      "Peridontitin apikal",
+      "Kanal i pambushur"
+    ],
+    "correct": 2,
+    "explanation": "Fistula në forniks është tipike e periodontitit apikal."
+  },
+  {
+    "id": "stomatologji-endodonti-024",
+    "question": "Përhapja e dhimbjes drejt orbitës vjen:",
+    "answers": [
+      "Pulpiti purulent në molarë",
+      "Periodontiti purulent",
+      "Nga sinuziti maksilar",
+      "Aberacioni i kanalit nazolakrimal"
+    ],
+    "correct": 0,
+    "explanation": "Pulpiti purulent i molarëve të sipërm rrezaton drejt orbitës."
+  },
+  {
+    "id": "stomatologji-endodonti-025",
+    "question": "Hemorragjia e provokuar nga thithja e dhëmbit është shenjë e:",
+    "answers": [
+      "Pulpitit hipertrofik",
+      "Periodontit apikal",
+      "Perikoronariti",
+      "Pulpiti ulceroz"
+    ],
+    "correct": 0,
+    "explanation": "Gjakderdhja nga thithja e dhëmbit është shenjë e pulpitit hipertrofik."
+  },
+  {
+    "id": "stomatologji-endodonti-026",
+    "question": "Persistenca e dhimbjeve pulpare pas trajtimit endodontik ndodh:",
+    "answers": [
+      "Pas një amputimi mortal,",
+      "Pas një mbushje tej apeksit,",
+      "Pas një amputimi vital,",
+      "Pas një mbushje që nuk arrin apeksin"
+    ],
+    "correct": 2,
+    "explanation": "Pas amputimit vital mbetja e pulpës së inflamuar shkakton dhimbje të vazhdueshme."
+  },
+  {
+    "id": "stomatologji-endodonti-027",
+    "question": "Dressing me Hidroksid Kalciumi është i efektshëm në trajtimin e flare-up se:",
+    "answers": [
+      "Redukton bakteret dhe nivelin e produkteve toksike të metabolizmit bakterial",
+      "Të gjitha të mësipërmet",
+      "Alkaliniteti i tij ndihmon në neutralizimin e toksinave",
+      "Ka efekt antibakterial"
+    ],
+    "correct": 1,
+    "explanation": "Ca(OH)₂ ul bakteret dhe toksinat, neutralizon me alkalinitet dhe ka efekt antibakterial."
+  },
+  {
+    "id": "stomatologji-endodonti-028",
+    "question": "Ritrajtimi endodontik është imediat në:",
+    "answers": [
+      "Dhëmbë me mbushje kanali jo adekuate dhe periodont normal",
+      "Dhëmbë me mbushje kanali të rregullt por sqarimi nuk është reduktuar edhe pas një viti",
+      "Dhëmbë me instrument të thyer në kanal pa shenja subjektive dhe objektive",
+      "Dhëmbë me mbushje kanali të rregullt dhe me fistul"
+    ],
+    "correct": 3,
+    "explanation": "Mbushja e rregullt me fistul tregon dështim dhe kërkon ritrajtim."
+  },
+  {
+    "id": "stomatologji-endodonti-029",
+    "question": "Cila është arsyeja me e shpeshtë për ritrajtim endodontik:",
+    "answers": [
+      "Thyerja e instrumenteve",
+      "Gabimi në diagnozë",
+      "Kariesi recidivans",
+      "Rënia e mbushjes koronare"
+    ],
+    "correct": 1,
+    "explanation": "Gabimi në diagnozë është arsye e shpeshtë për ritrajtim."
+  },
+  {
+    "id": "stomatologji-endodonti-030",
+    "question": "Fraktura vertikale e rrënjës është më e shpeshtë gjatë :",
+    "answers": [
+      "Shplarjes së kanaleve",
+      "Teknikës me shumë kone",
+      "Teknikës me një kon",
+      "Kondensimit lateral"
+    ],
+    "correct": 3,
+    "explanation": "Fraktura vertikale ndodh më shpesh gjatë kondensimit lateral."
+  },
+  {
+    "id": "stomatologji-endodonti-031",
+    "question": "Cili nga këto nuk hyn në grupin e faktorëve jatrogene:",
+    "answers": [
+      "Kunjat parapulpare",
+      "Bruksizmi",
+      "Presioni gjatë marrjes së masës",
+      "Cementimi"
+    ],
+    "correct": 1,
+    "explanation": "Bruksizmi nuk është faktor jatrogjen."
+  },
+  {
+    "id": "stomatologji-endodonti-032",
+    "question": "Kush hyn në grupin e mediatorëve jo specifike të inflamacionit:",
+    "answers": [
+      "Kalcitonina",
+      "Histamina",
+      "Katepsina G",
+      "Elastaza"
+    ],
+    "correct": 1,
+    "explanation": "Histamina është mediator jospecifik i inflamacionit."
+  },
+  {
+    "id": "stomatologji-endodonti-033",
+    "question": "Kur dhimbjet janë të shkurtra, të mprehta dhe qetësohen menjëherë pas largimit të shkakut:",
+    "answers": [
+      "Mbahet në observacion",
+      "Bëhet trajtim endodontik",
+      "Bëhet trajtim konservativ i pulpës",
+      "Rekomandohen antibiotike"
+    ],
+    "correct": 2,
+    "explanation": "Dhimbjet e shkurtra që qetësohen tregojnë pulpit reverzibël: trajtim konservativ i pulpës."
+  },
+  {
+    "id": "stomatologji-endodonti-034",
+    "question": "Nëse edhe pas trajtimit konservativ të pulpës dhimbjet persistojnë ose rikthehen duhet:",
+    "answers": [
+      "Përsëritur mjekimi",
+      "Dhënë antibiotike",
+      "Bërë trajtim endodontik",
+      "Mbajtur në observacion 1 muaj"
+    ],
+    "correct": 2,
+    "explanation": "Nëse dhimbjet vazhdojnë pas trajtimit konservativ, bëhet trajtim endodontik."
+  },
+  {
+    "id": "stomatologji-endodonti-035",
+    "question": "Në cilat sensiviteti rekomandohet ekstraksioni në një pulpit ireversibel:",
+    "answers": [
+      "Kur ka dhimbje edhe në perkusion vertikal",
+      "Kur kaviteti është shumë i thelle nën gingivë",
+      "Kur ka dentikla pulpare",
+      "Kur pacienti ka më shumë se një javë me dhimbje"
+    ],
+    "correct": 1,
+    "explanation": "Kaviteti shumë i thellë nën gingivë e bën dhëmbin të parestaurueshëm."
+  },
+  {
+    "id": "stomatologji-endodonti-036",
+    "question": "Cili nga këto gabime shkaktohet nga hyrja e ngushtë endodontike:",
+    "answers": [
+      "Mbizgjerim i kanalit",
+      "Thyerje e mureve laterale të kurorës",
+      "Mbinstrumentim",
+      "Lënie e mbeturinave pulpare"
+    ],
+    "correct": 3,
+    "explanation": "Hyrja e ngushtë lë mbetje pulpare."
+  },
+  {
+    "id": "stomatologji-endodonti-037",
+    "question": "Mbihapja e kavitetit endodontik:",
+    "answers": [
+      "Vështirëson instrumentimin",
+      "Rrit riskun për frakturë të kurorës",
+      "Rrit mundësinë e thyerjes së instrumenteve",
+      "Bëhet shkak për pragje"
+    ],
+    "correct": 1,
+    "explanation": "Mbihapja e kavitetit rrit rrezikun e frakturës së kurorës."
+  },
+  {
+    "id": "stomatologji-endodonti-038",
+    "question": "Perforimi i mureve laterale të kurorës evitohet:",
+    "answers": [
+      "Duke u orientuar nga dhëmbët fqinjë",
+      "Duke u orientuar nga dhëmbët antagonistë",
+      "Duke punuar me turbinë",
+      "Duke punuar paralel me aksin gjatësor të dhëmbit"
+    ],
+    "correct": 3,
+    "explanation": "Perforimi evitohet duke punuar paralel me boshtin e dhëmbit."
+  },
+  {
+    "id": "stomatologji-endodonti-039",
+    "question": "Faktori kryesor përgjegjës për inflamacionin pulpar është:",
+    "answers": [
+      "Faktori nervor",
+      "Të dyja të mësipërmet",
+      "Faktori indor",
+      "Asnjëra e vërtetë"
+    ],
+    "correct": 1,
+    "explanation": "Inflamacioni pulpar varet nga faktorët nervorë dhe indorë."
+  },
+  {
+    "id": "stomatologji-endodonti-040",
+    "question": "Periodontiti kronik apikal diferencohet nga periodontiti apikal akut përmes:",
+    "answers": [
+      "Testit pulpar dhe radiografisë",
+      "Radiografisë dhe shenjave klinike",
+      "Testit pulpar dhe shenjave klinike",
+      "Testit pulpar, radiografise dhe shënjave klinike"
+    ],
+    "correct": 3,
+    "explanation": "Diferencimi bëhet me test pulpar, radiografi dhe shenja klinike."
+  },
+  {
+    "id": "stomatologji-endodonti-041",
+    "question": "Shumica e pacientëve që kanë dhimbje të forta të dhëmbit diagnostikohen me:",
+    "answers": [
+      "Absces periodontal",
+      "Periodontit apikal akut",
+      "Pulpit ireversibël",
+      "Absces apikal akut"
+    ],
+    "correct": 2,
+    "explanation": "Shumica e dhimbjeve të forta janë pulpit ireversibël."
+  },
+  {
+    "id": "stomatologji-endodonti-042",
+    "question": "Një pacient ankon për dhimbje konstante prej tre ditësh në anën e majtë të fytyrës, e cila shtohet kur pacienti ndëron pozicion apo vrapon. Në këtë rast diagnoza mund të jetë:",
+    "answers": [
+      "Infarkt miokardi",
+      "Pulpit ireversibel",
+      "Dhimbje atipike faciale",
+      "Sinuzit maksillar"
+    ],
+    "correct": 3,
+    "explanation": "Dhimbja që shtohet me ndryshimin e pozicionit ose vrapimin sugjeron sinuzit maksilar."
+  },
+  {
+    "id": "stomatologji-endodonti-043",
+    "question": "Flare -ups (ekzacerbimet) gjatë një trajtimi endodontik:",
+    "answers": [
+      "Janë më të shpeshta në dhëmbet me pulpë vitale se në ato me pulpë nekrotike",
+      "Janë më të shpeshta në dhëmbet me lezione akute periapikale se ato me inde periapikale normale",
+      "Janë më të shpeshta në dhëmbet simptomatikë me pulpë nekrotike",
+      "Janë më të shpeshta në trajtimet endodontike me një seancë"
+    ],
+    "correct": 2,
+    "explanation": "Flare-ups janë më të shpeshta te dhëmbët simptomatikë me pulpë nekrotike."
+  },
+  {
+    "id": "stomatologji-endodonti-044",
+    "question": "Dhimbja nuk pushon pas largimit të ngacmuesit në:",
+    "answers": [
+      "Hipereminë pulpare",
+      "Kariesin profund",
+      "Rezorbimin intern",
+      "Pulpitin ireversibël"
+    ],
+    "correct": 3,
+    "explanation": "Në pulpitin ireversibël dhimbja vazhdon pas largimit të ngacmuesit."
+  },
+  {
+    "id": "stomatologji-endodonti-045",
+    "question": "Apeks-lokatoret elektronikë nuk rekomandohen:",
+    "answers": [
+      "Mbulim direkt të pulpës",
+      "Kur strukturat anatomike mbivendosen mbi apeksin e rrënjës",
+      "Një grua shtatzanë nuk dëshiron të bëjë radiografi",
+      "Në paciente fizikisht të sëmurë"
+    ],
+    "correct": 0,
+    "explanation": "Apeks-lokatori nuk ka vend në mbulimin direkt të pulpës."
+  },
+  {
+    "id": "stomatologji-endodonti-046",
+    "question": "Në sensivitetit e inflamacioneve reversibile të pulpës trajtimi është:",
+    "answers": [
+      "Vendosja e hidroksidit të kalciumit +cement ZnOE",
+      "Trajtim endodontik",
+      "Mbajtja në observacion e dhëmbit pa trajtim",
+      "Pulpotomia"
+    ],
+    "correct": 0,
+    "explanation": "Pulpiti reverzibël trajtohet me Ca(OH)₂ dhe cement ZOE."
+  },
+  {
+    "id": "stomatologji-endodonti-047",
+    "question": "Cila nga këto shenja është karakteristikë për periodontitin simptomatik apikal:",
+    "answers": [
+      "Dhimbja nga të ëmblat",
+      "Ndryshimi i ngjyrës",
+      "Dhëmbi duket si i zgjatur",
+      "Dhimbja e vazhdueshme"
+    ],
+    "correct": 2,
+    "explanation": "Në periodontitin apikal simptomatik dhëmbi duket si i zgjatur."
+  },
+  {
+    "id": "stomatologji-endodonti-048",
+    "question": "Në trajtimin e abscesit akut apikal dhënia e antibiotikëve rekomandohet:",
+    "answers": [
+      "Në varësi nga përmasat e lezionit",
+      "Në varësi nga gjendja e pacientit",
+      "Në varësi nga mosha",
+      "Nëse ka ose jo dhimbje"
+    ],
+    "correct": 1,
+    "explanation": "Antibiotikët jepen sipas gjendjes së pacientit (shenja sistemike)."
+  },
+  {
+    "id": "stomatologji-endodonti-049",
+    "question": "Cila nga këto është e vërtetë : Në një pacient që ka kaluar infarkt miokardi:",
+    "answers": [
+      "Të gjitha të mësipërmet",
+      "Mund të kryhet trajtim endodontik menjeherë pas infarktit",
+      "Gjatë trajtimeve endodontike në këta pacientë nuk është e nevojshme të shoqërohen me terapi me antibiotikë",
+      "Nuk duhet të kryhet trajtim endodontik deri në 6 muaj pas infarktit"
+    ],
+    "correct": 3,
+    "explanation": "Trajtimi elektiv shtyhet zakonisht 6 muaj pas infarktit."
+  },
+  {
+    "id": "stomatologji-endodonti-050",
+    "question": "Efekti i sterilizimit në instrumentat endodontike është :",
+    "answers": [
+      "Neutral, asnjë efekt në vetitë fizike të tyre",
+      "Negativ dhe proporcional me numrin e sterilizimeve",
+      "Pozitiv, ai përmirëson fleksibilitetin e humbur gjatë përdorimeve",
+      "Rrit fortësinë dhe qëndrueshmërinë"
+    ],
+    "correct": 0,
+    "explanation": "Sterilizimi nuk ndikon në vetitë fizike të instrumenteve."
+  },
+  {
+    "id": "stomatologji-endodonti-051",
+    "question": "Cilat elemente të pulpës reagojnë ndaj temperaturës mbi 43 gradë:",
+    "answers": [
+      "Zgjatimet odontoblastike",
+      "Fibrat A",
+      "Fibrat C",
+      "Odontoblastet"
+    ],
+    "correct": 2,
+    "explanation": "Fibrat C reagojnë ndaj temperaturës mbi 43 °C."
+  },
+  {
+    "id": "stomatologji-endodonti-052",
+    "question": "Cila nga këto veti i përket pastave të kanalit:",
+    "answers": [
+      "Të jetë opake ndaj rrezeve Roentgen",
+      "Të jetë estetike",
+      "Të ketë fortësi",
+      "Të ketë veti bactericide"
+    ],
+    "correct": 0,
+    "explanation": "Pasta e kanalit duhet të jetë radioopake."
+  },
+  {
+    "id": "stomatologji-endodonti-053",
+    "question": "Funksioni më i rëndësishëm i pastave të kanalit është:",
+    "answers": [
+      "Lubrifikues",
+      "Antinflamator",
+      "Restaurues",
+      "Sterilizues"
+    ],
+    "correct": 0,
+    "explanation": "Pasta e kanalit lubrifikon dhe mbush boshllëqet mes konit dhe murit."
+  },
+  {
+    "id": "stomatologji-endodonti-054",
+    "question": "Cili nga elementet e mëposhtme përdoret me shpesh për të vendosur për një trajtim endodontik:",
+    "answers": [
+      "Dhëmb pranë një proteze ekzistuese",
+      "Thellësia e zgavrës",
+      "Rëndësia e dhëmbit në harkun dentar",
+      "Lëvizshmëria e dhëmbit"
+    ],
+    "correct": 2,
+    "explanation": "Rëndësia e dhëmbit në hark ndikon më shumë në vendimin për trajtim endodontik."
+  },
+  {
+    "id": "stomatologji-endodonti-055",
+    "question": "Hapja e kavitetit endodontik paraqet vështirësi në:",
+    "answers": [
+      "Dhëmbët monoradikularë",
+      "Në kavitetet vestibulare",
+      "Në frontalët mandibularë",
+      "Në dhëmbët e abraduar"
+    ],
+    "correct": 3,
+    "explanation": "Hapja është e vështirë te dhëmbët e abraduar."
+  },
+  {
+    "id": "stomatologji-endodonti-056",
+    "question": "Reduktimi i tuberkulit meziobukal rekomandohet:",
+    "answers": [
+      "Në kavitete të thella",
+      "Për të lehtësuar pamjen",
+      "Kur mungojnë dhëmbët antagonistë",
+      "Kur ka dentikla radikulare"
+    ],
+    "correct": 1,
+    "explanation": "Reduktimi i tuberkulit mezio-bukal lehtëson pamjen e kanaleve."
+  },
+  {
+    "id": "stomatologji-endodonti-057",
+    "question": "Kanali duhet përpunuar në kushte lagështie:",
+    "answers": [
+      "Për të qetësuar dhimbjet",
+      "Për të kursyer kohë",
+      "Për të reduktuar mundësinë e thyerjes se instrumenteve",
+      "Për eksplorimin e kanaleve laterale"
+    ],
+    "correct": 2,
+    "explanation": "Lagështia ul rrezikun e thyerjes së instrumenteve."
+  },
+  {
+    "id": "stomatologji-endodonti-058",
+    "question": "Dalja e pastës se kanalit me bazë ZnOE tej apeksit ndikon në:",
+    "answers": [
+      "Shërimin e shpejtë",
+      "Uljen e edemës",
+      "Nuk ka asnjë efekt",
+      "Dhimbje pasoperatore të madhe"
+    ],
+    "correct": 3,
+    "explanation": "Pasta ZOE jashtë apeksit jep dhimbje të mëdha pasoperatore."
+  },
+  {
+    "id": "stomatologji-endodonti-059",
+    "question": "Cili nga këto është përbërësi kryesor i pastës Sealapeks:",
+    "answers": [
+      "Dexamethasone",
+      "Eugenoli",
+      "Stearat siliciumi",
+      "Hidroksid kalciumi"
+    ],
+    "correct": 3,
+    "explanation": "Sealapex ka bazë hidroksid kalciumi."
+  },
+  {
+    "id": "stomatologji-endodonti-060",
+    "question": "Në cilin vit janë zbuluar rrezet X:",
+    "answers": [
+      "1879",
+      "1890",
+      "1899",
+      "1895"
+    ],
+    "correct": 3,
+    "explanation": "Rrezet X u zbuluan më 1895."
+  },
+  {
+    "id": "stomatologji-endodonti-061",
+    "question": "Në vitin 1905 u fut në përdorim:",
+    "answers": [
+      "Gazi gazmor",
+      "Mikroskopi",
+      "Novokaina",
+      "Guttaperka"
+    ],
+    "correct": 2,
+    "explanation": "Novokaina u fut në përdorim më 1905."
+  },
+  {
+    "id": "stomatologji-endodonti-062",
+    "question": "Proceset e odontoblasteve janë në:",
+    "answers": [
+      "Pulpë",
+      "Smalt",
+      "Dentinë",
+      "Cement"
+    ],
+    "correct": 2,
+    "explanation": "Zgjatimet e odontoblasteve ndodhen në dentinë."
+  },
+  {
+    "id": "stomatologji-endodonti-063",
+    "question": "Endodonti përbëhet nga:",
+    "answers": [
+      "Pulpa",
+      "Dentina dhe pulpa",
+      "Dentina",
+      "Pulpa dhe periodonti"
+    ],
+    "correct": 1,
+    "explanation": "Endodonti përbëhet nga dentina dhe pulpa."
+  },
+  {
+    "id": "stomatologji-endodonti-064",
+    "question": "Dentina sekondare fiziologjike modifikon:",
+    "answers": [
+      "Përbërjen e pulpës",
+      "Vetëm përmasat dhe formën e kanalit të rrënjës",
+      "Përmasat dhe formën e dhomës pulpare dhe kanaleve",
+      "Përbërjen e dentinës primare"
+    ],
+    "correct": 2,
+    "explanation": "Dentina sekondare ngushton dhomën pulpare dhe kanalet."
+  },
+  {
+    "id": "stomatologji-endodonti-065",
+    "question": "Formimi i dentinës intertubulare fillon:",
+    "answers": [
+      "Në apeksin e dhëmbit",
+      "Në brendësi të kanalit",
+      "Në kurorë",
+      "Në dhomën pulpare"
+    ],
+    "correct": 2,
+    "explanation": "Dentina intertubulare formohet fillimisht në kurorë."
+  },
+  {
+    "id": "stomatologji-endodonti-066",
+    "question": "Fibrat elastike të pulpës janë të vendosura:",
+    "answers": [
+      "Në matriksin interqelizor",
+      "Pranë mureve të vazave të mëdha të gjakut",
+      "Pranë kapilareve",
+      "Në dentinë"
+    ],
+    "correct": 1,
+    "explanation": "Fibrat elastike janë pranë mureve të enëve të mëdha."
+  },
+  {
+    "id": "stomatologji-endodonti-067",
+    "question": "Fibroza e pulpës ka të bëjë me:",
+    "answers": [
+      "Procesin e plakjes",
+      "Praninë e inflamacioneve periapikale",
+      "Formimin e dentinës sekondare",
+      "Formimin e dentinës primare"
+    ],
+    "correct": 0,
+    "explanation": "Fibroza e pulpës lidhet me plakjen."
+  },
+  {
+    "id": "stomatologji-endodonti-068",
+    "question": "Cementi është i ngjashëm me:",
+    "answers": [
+      "Indin kockor",
+      "Indin lidhor",
+      "Indin dhjamor",
+      "Asnjëra"
+    ],
+    "correct": 0,
+    "explanation": "Cementi i ngjan indit kockor."
+  },
+  {
+    "id": "stomatologji-endodonti-069",
+    "question": "Lënda inorganike në cementin e rrënjës përbën:",
+    "answers": [
+      "60%",
+      "65%",
+      "70%",
+      "75%"
+    ],
+    "correct": 0,
+    "explanation": "Pjesa inorganike e cementit është rreth 45–60%."
+  },
+  {
+    "id": "stomatologji-endodonti-070",
+    "question": "Periodonti ka inervim:",
+    "answers": [
+      "Autonom dhe sensor",
+      "Motor",
+      "Sensitiv dhe motor",
+      "Sensitiv"
+    ],
+    "correct": 0,
+    "explanation": "Periodonti ka inervim autonom dhe sensor."
+  },
+  {
+    "id": "stomatologji-endodonti-071",
+    "question": "Fibrat e ligamentit periodontal janë kryesisht me natyrë:",
+    "answers": [
+      "Elastike",
+      "Fibroze",
+      "Kolagjenike",
+      "Elasike dhe fibroze"
+    ],
+    "correct": 2,
+    "explanation": "Fibrat e ligamentit janë kryesisht kolagjene."
+  },
+  {
+    "id": "stomatologji-endodonti-072",
+    "question": "Kontinuiteti i lamina dura në një radiografi tregon:",
+    "answers": [
+      "Shtim të cementogenezes",
+      "Për sëmundje të tij",
+      "Për gjendje të shëndoshë të periodontit",
+      "Formim të kockës se re"
+    ],
+    "correct": 2,
+    "explanation": "Lamina dura e vazhduar tregon periodont të shëndoshë."
+  },
+  {
+    "id": "stomatologji-endodonti-073",
+    "question": "Kufiri limit i shpejtësisë së frezës gjatë pastrimit të masës karioze është:",
+    "answers": [
+      "4000rpm",
+      "4500rpm",
+      "5000rpm",
+      "3000rpm"
+    ],
+    "correct": 3,
+    "explanation": "Gjatë pastrimit të kariesit shpejtësia nuk duhet të kalojë rreth 3000 rpm."
+  },
+  {
+    "id": "stomatologji-endodonti-074",
+    "question": "Në një kanal të infektuar prania e baktereve anaerobe është më e shtuar në:",
+    "answers": [
+      "Në brirët pulpare",
+      "Në dhomën pulpare",
+      "Në pjesën apikale të kanalit",
+      "Në hyrje të kanaleve"
+    ],
+    "correct": 2,
+    "explanation": "Anaerobët mbizotërojnë në pjesën apikale."
+  },
+  {
+    "id": "stomatologji-endodonti-075",
+    "question": "Cila nga këto substanca bën pjesë në hormonet e inflamacionit:",
+    "answers": [
+      "Leukotoksina",
+      "Lipopolisaharidet",
+      "Histamina",
+      "Asnjëra"
+    ],
+    "correct": 2,
+    "explanation": "Histamina është hormon/mediator i inflamacionit."
+  },
+  {
+    "id": "stomatologji-endodonti-076",
+    "question": "Mbinstrumentimi ndodh:",
+    "answers": [
+      "Kur nuk kemi matur ekzakt gjatësinë e kanalit",
+      "Kur kanali është i kthyer",
+      "Kur nuk punojmë në kushte lagështie",
+      "Kur nuk kemi hapur sa duhet dhomën pulpare"
+    ],
+    "correct": 0,
+    "explanation": "Mbiinstrumentimi ndodh kur gjatësia nuk është matur saktë."
+  },
+  {
+    "id": "stomatologji-endodonti-077",
+    "question": "Cili nga këto fenomene shkakton zbulimin e tubulave dentinare:",
+    "answers": [
+      "Pastrimi i gurëzave",
+      "Erozioni cervikal",
+      "Frakturat e smaltit",
+      "Të treja të mësipërmet"
+    ],
+    "correct": 3,
+    "explanation": "Tubulat ekspozohen nga pastrimi i gurëzave, erozioni dhe frakturat e smaltit."
+  },
+  {
+    "id": "stomatologji-endodonti-078",
+    "question": "Nerv-heqësit nuk duhen përdorur:",
+    "answers": [
+      "Në një kanal të gjerë",
+      "Në një kanal të ngushtë",
+      "Në një kanal të obliteruar",
+      "Në dhëmbët me shumë rrënjë"
+    ],
+    "correct": 2,
+    "explanation": "Nervheqësit nuk përdoren në kanale të obliteruara."
+  },
+  {
+    "id": "stomatologji-endodonti-079",
+    "question": "Gutapercha ka strukturë kristaline:",
+    "answers": [
+      "40%",
+      "30%",
+      "60%",
+      "80%"
+    ],
+    "correct": 2,
+    "explanation": "Gutaperka ka rreth 60% fazë kristaline."
+  },
+  {
+    "id": "stomatologji-endodonti-080",
+    "question": "Cila nga këto veti të gutaperkës ndikon në një mbushje tredimensionale:",
+    "answers": [
+      "Bëhet plastike kur ngrohet",
+      "Ka shkrirës",
+      "Nuk ngacmon indet",
+      "Nuk ngjyros indet e dhëmbit"
+    ],
+    "correct": 0,
+    "explanation": "Gutaperka bëhet plastike kur ngrohet, gjë që lejon mbushje tredimensionale."
+  },
+  {
+    "id": "stomatologji-endodonti-081",
+    "question": "Pulpotomia në një dhëmb permanent të paformuar është e suksesshme kur:",
+    "answers": [
+      "Pacienti është asimptomatik",
+      "Zhvillimi i rrënjës vazhdon normal",
+      "Dhëmbi është pozitiv në testet pulpare",
+      "Të gjitha të mësipërmet"
+    ],
+    "correct": 3,
+    "explanation": "Pulpotomia ka sukses kur pacienti është asimptomatik, rrënja vazhdon dhe dhëmbi është vital."
+  },
+  {
+    "id": "stomatologji-endodonti-082",
+    "question": "Cementet e kanalit janë toksike në:",
+    "answers": [
+      "Pas forcimit",
+      "Pas 24 orësh",
+      "Pas 48 orësh",
+      "Momentin e përzierjes"
+    ],
+    "correct": 3,
+    "explanation": "Cementet janë më toksikë në momentin e përzierjes."
+  },
+  {
+    "id": "stomatologji-endodonti-083",
+    "question": "Kanali i lateralit maksilar është zakonisht i kthyer në drejtim:",
+    "answers": [
+      "Distal",
+      "Bukal",
+      "Mezial",
+      "Palatinal"
+    ],
+    "correct": 0,
+    "explanation": "Kanali i lateralit maksilar kthehet zakonisht distalisht."
+  },
+  {
+    "id": "stomatologji-endodonti-084",
+    "question": "Kanalet laterale në premolarët maksilarë janë:",
+    "answers": [
+      "Rutinë",
+      "Me sensiviteti",
+      "Të shpeshta",
+      "Të pazakonta"
+    ],
+    "correct": 2,
+    "explanation": "Kanalet laterale te premolarët maksilarë janë të shpeshta."
+  },
+  {
+    "id": "stomatologji-endodonti-085",
+    "question": "Cili nga këto dhëmbë maksilarë perforohen me shpesh:",
+    "answers": [
+      "Premolarët",
+      "Lateralet",
+      "Kaninët",
+      "Molarët"
+    ],
+    "correct": 1,
+    "explanation": "Lateralët maksilarë perforohen më shpesh nga kthesa distale."
+  },
+  {
+    "id": "stomatologji-endodonti-086",
+    "question": "Molari i parë maksilar mund të ketë 4 kanale në:",
+    "answers": [
+      "60% të sensivitetive",
+      "20 % të sensivitetive",
+      "40% të sensivitetive",
+      "10% të sensivitetive"
+    ],
+    "correct": 0,
+    "explanation": "Molari i parë maksilar ka 4 kanale (MB2) në rreth 60% të rasteve."
+  },
+  {
+    "id": "stomatologji-endodonti-087",
+    "question": "Cila nga rrënjët e molarit të parë maksilar mund të ketë dy kanale:",
+    "answers": [
+      "Meziobukale",
+      "Palatinale",
+      "Distobukale",
+      "Të treja"
+    ],
+    "correct": 0,
+    "explanation": "Rrënja mezio-bukale mund të ketë dy kanale."
+  },
+  {
+    "id": "stomatologji-endodonti-088",
+    "question": "Perforacioni i rrënjës palatinale tek molarët maksilarë ndodh për shkak të:",
+    "answers": [
+      "Drejtimit të instrumentit",
+      "Hapjes se pamjaftueshme",
+      "Inklinimit bukolingual",
+      "Mbihapjes se kavitetit endodontik"
+    ],
+    "correct": 2,
+    "explanation": "Rrënja palatinale perforohet nga pjerrësia buko-linguale."
+  },
+  {
+    "id": "stomatologji-endodonti-089",
+    "question": "Cilat elemente të pulpës reagojnë ndaj ngacmimeve mekanike:",
+    "answers": [
+      "Fibrat A",
+      "Fibrat C",
+      "Zgjatimet odontoblastike",
+      "Odontoblastet"
+    ],
+    "correct": 0,
+    "explanation": "Fibrat A reagojnë ndaj ngacmimeve mekanike."
+  },
+  {
+    "id": "stomatologji-endodonti-090",
+    "question": "Cilat elemente të pulpës reagojnë ndaj ngacmimeve osmotike:",
+    "answers": [
+      "Fibrat A",
+      "Odontoblastet",
+      "Qelizat e padiferencuara pulpare",
+      "Fibrat C"
+    ],
+    "correct": 0,
+    "explanation": "Fibrat A reagojnë ndaj ngacmimeve osmotike (lëvizja e lëngut në tubula)."
+  },
+  {
+    "id": "stomatologji-endodonti-091",
+    "question": "Shtyrja e mbeturinave të pulpës tej apeksit është minimale:",
+    "answers": [
+      "Në kanale shumë të kthyer",
+      "Në kanale të gjerë me teknikat manuale",
+      "Në kanale të gjerë me teknikat rotatore",
+      "Me teknikat ultrasonike"
+    ],
+    "correct": 2,
+    "explanation": "Teknikat rotatore në kanale të gjera shtyjnë më pak mbetje tej apeksit."
+  },
+  {
+    "id": "stomatologji-endodonti-092",
+    "question": "Cila nga këto është vërtetë:",
+    "answers": [
+      "Dhimbja pas mbushjes se kanalit ka lidhje me nivelin e mbushjes",
+      "Dhimbja pas mbushjes se kanalit ka lidhje me moshën e pacientit",
+      "Dhimbja pas mbushjes se kanalit nuk ka lidhje me largimin e masave putride",
+      "Dhimbja pas mbushjes se kanalit nuk ka lidhje me nivelin e mbushjes"
+    ],
+    "correct": 0,
+    "explanation": "Dhimbja pas mbushjes lidhet me nivelin e mbushjes."
+  },
+  {
+    "id": "stomatologji-endodonti-093",
+    "question": "Indikacionet për vida në kanal varen nga:",
+    "answers": [
+      "Numri i rrënjëve",
+      "Sasia e strukturës se mbetur në dhëmb",
+      "Lloji i retensionit",
+      "Diagnoza paraprake"
+    ],
+    "correct": 1,
+    "explanation": "Indikacioni për kunj varet nga struktura e mbetur."
+  },
+  {
+    "id": "stomatologji-endodonti-094",
+    "question": "Ngjyrosja në gri e dhëmbëve është pasojë e:",
+    "answers": [
+      "Mbetjes së pastës në dhomë pulpare",
+      "Hiperkalcifikimit dentinar",
+      "Hemorragjisë intrapulpare",
+      "Marrjes së tetraciklinës gjatë shtatzënisë"
+    ],
+    "correct": 2,
+    "explanation": "Ngjyra gri vjen nga hemorragjia intrapulpare."
+  },
+  {
+    "id": "stomatologji-endodonti-095",
+    "question": "Në cilat nga këto sensiviteti indikohet zbardhja e dhëmbëve:",
+    "answers": [
+      "Në pacientë me humbje të smaltit",
+      "Në pacientë me mbushje të mëdha",
+      "Në pacientë me dhëmbë të shëndetshëm",
+      "Në pacientë alergjikë"
+    ],
+    "correct": 2,
+    "explanation": "Zbardhja indikohet te dhëmbët e shëndoshë."
+  },
+  {
+    "id": "stomatologji-endodonti-096",
+    "question": "Objektivat e përpunimit të kanalit janë:",
+    "answers": [
+      "Biologjike dhe mekanike",
+      "Mekanike",
+      "Biologjike",
+      "Retentive"
+    ],
+    "correct": 0,
+    "explanation": "Përpunimi ka objektiva biologjike dhe mekanike."
+  },
+  {
+    "id": "stomatologji-endodonti-097",
+    "question": "Cila nga këto rregulla nuk vlen për përpunimin e kanalit:",
+    "answers": [
+      "Kanali duhet përpunuar në disa seanca",
+      "Kanali duhet përpunuar duke ruajtur formën",
+      "Nuk duhet të kalohet apeksi gjatë përpunimit",
+      "Kanali duhet përpunuar në kushte lagështie"
+    ],
+    "correct": 0,
+    "explanation": "Kanali nuk duhet patjetër përpunuar në disa seanca."
+  },
+  {
+    "id": "stomatologji-endodonti-098",
+    "question": "Cila nga këto është e pavërtetë:",
+    "answers": [
+      "Mbushja provizore e kanalit ka qellim të eliminojë bakteret e",
+      "Mbushja provizore e kanalit ka qellim të parandalojë rikolonizimin",
+      "Mbushja provizore e kanalit ka qellim të shkrijë mbeturinat indore",
+      "Mbushja provizore ka qëllim zgjerimin e kanalit"
+    ],
+    "correct": 3,
+    "explanation": "Mbushja provizore nuk zgjeron kanalin."
+  },
+  {
+    "id": "stomatologji-endodonti-099",
+    "question": "PH i Hipokloritit të natriumit varion nga:",
+    "answers": [
+      "12-14",
+      "7.5-8.9",
+      "10.7-12.2",
+      "5.7-7.8"
+    ],
+    "correct": 2,
+    "explanation": "pH i hipokloritit është rreth 10.7–12.2."
+  },
+  {
+    "id": "stomatologji-endodonti-100",
+    "question": "Solucioni 15% i EDTA është mjaft efektiv ndaj:",
+    "answers": [
+      "Florës aerobe",
+      "Florës anaerobe",
+      "Sporeve",
+      "Kërpudhave"
+    ],
+    "correct": 1,
+    "explanation": "EDTA 15% ka efekt kundër florës anaerobe."
+  },
+  {
+    "id": "stomatologji-endodonti-101",
+    "question": "EDTA 10% përdoret në:",
+    "answers": [
+      "Kanalet e gjerë",
+      "Kanalet sklerotike",
+      "Dhëmbët me pulpë vitale",
+      "Dhëmbët me rrënjë të paformuar"
+    ],
+    "correct": 1,
+    "explanation": "EDTA përdoret në kanalet sklerotike."
+  },
+  {
+    "id": "stomatologji-endodonti-102",
+    "question": "Trashësia e periodontit në dhëmbët e të rinjve është:",
+    "answers": [
+      "0.40mm",
+      "0.10-0.15mm",
+      "0.20-0.25mm",
+      "0.30-0.35mm"
+    ],
+    "correct": 2,
+    "explanation": "Periodonti te të rinjtë është rreth 0.20–0.25 mm."
+  },
+  {
+    "id": "stomatologji-endodonti-103",
+    "question": "Kur dentiklat pulpare janë evidente në radiografi kjo tregon:",
+    "answers": [
+      "Që duhet të bëhet pulpektomia vitale",
+      "Që pacienti do të ketë dhimbje pulpare në të ardhmen",
+      "Një pulpë normale",
+      "Që pulpa ka qene dëmtuar në të kaluarën dhe është mbrojtur"
+    ],
+    "correct": 3,
+    "explanation": "Dentiklat tregojnë dëmtim të mëparshëm të pulpës."
+  },
+  {
+    "id": "stomatologji-endodonti-104",
+    "question": "Në një dhimbje dentare cili nga ekzaminimet e mëposhtme vlen me shumë për përcaktimin e diagnozës:",
+    "answers": [
+      "Ekzaminimi radiologjik",
+      "Perkusioni",
+      "Një ekzaminim i plotë hap pas hapi",
+      "Ekzaminimi subjektiv"
+    ],
+    "correct": 2,
+    "explanation": "Diagnoza vendoset me ekzaminim të plotë hap pas hapi."
+  },
+  {
+    "id": "stomatologji-endodonti-105",
+    "question": "Zona sqarimi janë evidente në një ekzaminim radiologjik kur:",
+    "answers": [
+      "Dhëmbi është sensibël nga të ftohtat",
+      "Zona kortikale e kockës është shkatërruar",
+      "Dhëmbi është sensibël ndaj perkusionit",
+      "Është identifikuar një frakturë"
+    ],
+    "correct": 1,
+    "explanation": "Sqarimi radiologjik shfaqet kur kocka kortikale është shkatërruar."
+  },
+  {
+    "id": "stomatologji-endodonti-106",
+    "question": "Trajtimi endodontik kundraindikohet kur:",
+    "answers": [
+      "Ka një lezion periapikal të gjerë",
+      "Kanali është i kalcifikuar",
+      "Pacienti nuk është i motivuar",
+      "Dhëmbi ka nevojë për zgjatje periodontale të kurorës"
+    ],
+    "correct": 2,
+    "explanation": "Trajtimi kundërindikohet kur pacienti nuk është i motivuar."
+  },
+  {
+    "id": "stomatologji-endodonti-107",
+    "question": "Në një incisor mandibular cila është sipërfaqja që perforohet me shpesh:",
+    "answers": [
+      "Linguale",
+      "Distale",
+      "Meziale",
+      "Labiale"
+    ],
+    "correct": 3,
+    "explanation": "Te incizivët mandibularë perforohet më shpesh sipërfaqja labiale."
+  },
+  {
+    "id": "stomatologji-endodonti-108",
+    "question": "Rrënja që ka më rrallë dy kanale është:",
+    "answers": [
+      "Rrënja distobukale në molarin maksilar",
+      "Rrënja e centralit mandibular",
+      "Rrënjët e premolarit të dytë maksilar",
+      "Rrënja distale e molarit të parë mandibular"
+    ],
+    "correct": 0,
+    "explanation": "Rrënja disto-bukale e molarit maksilar rrallë ka dy kanale."
+  },
+  {
+    "id": "stomatologji-endodonti-109",
+    "question": "Pasta e kanalit nuk preferohet të dalë jashtë apeksit sepse:",
+    "answers": [
+      "Rrezorbohet",
+      "Nxit rritjen bakteriale",
+      "Ngjyros indet e buta",
+      "Është irrituese dhe vonon shërimin"
+    ],
+    "correct": 3,
+    "explanation": "Pasta jashtë apeksit irriton indet dhe vonon shërimin."
+  },
+  {
+    "id": "stomatologji-endodonti-110",
+    "question": "Hiperemia e pulpës është:",
+    "answers": [
+      "Proces kronik",
+      "Proces kronik i riakutizuar",
+      "Proces akut",
+      "Asnjë e vërtetë"
+    ],
+    "correct": 2,
+    "explanation": "Hiperemia pulpare është proces akut."
+  },
+  {
+    "id": "stomatologji-endodonti-111",
+    "question": "Ne pulpitin akut purulent dhimbja:",
+    "answers": [
+      "Qetësohet nga të nxehtat",
+      "Provokohet nga mastikacioni",
+      "Qetësohet nga të ftohtat",
+      "Asnjë e vërtetë"
+    ],
+    "correct": 2,
+    "explanation": "Në pulpitin purulent dhimbja qetësohet nga të ftohtat."
+  },
+  {
+    "id": "stomatologji-endodonti-112",
+    "question": "Në pulpitin kronik hipertrofik ka:",
+    "answers": [
+      "Dhimbje gjatë ngrënies",
+      "Dhimbje të vazhdueshme pulsante",
+      "Dhimbje pas stimulit termik",
+      "Dhimbje spontane"
+    ],
+    "correct": 0,
+    "explanation": "Pulpiti kronik hipertrofik dhemb gjatë ngrënies."
+  },
+  {
+    "id": "stomatologji-endodonti-113",
+    "question": "Rolin kryesor në vendosjen e diagnozës së pulpiteve e ka:",
+    "answers": [
+      "Radiografia",
+      "Anamneza",
+      "Perkusioni",
+      "Testi elektrik"
+    ],
+    "correct": 1,
+    "explanation": "Anamneza ka rolin kryesor në diagnozën e pulpiteve."
+  },
+  {
+    "id": "stomatologji-endodonti-114",
+    "question": "Niveli i mbushjes së kanalit në patologjitë pulpare duhet të jetë deri:",
+    "answers": [
+      "Në majën e rrënjës",
+      "1 mm afër majës së rrënjës",
+      "4 mm nga maja e rrënjës",
+      "Tej majës së rrënjës"
+    ],
+    "correct": 1,
+    "explanation": "Kanali mbushet deri rreth 1 mm nga apeksi."
+  },
+  {
+    "id": "stomatologji-endodonti-115",
+    "question": "Cili nga testet e mëposhtme nuk është i vlefshëm për diagnozën e hiperemisë pulpare:",
+    "answers": [
+      "Testi klinik",
+      "Testi termik",
+      "Testi elektrik",
+      "Testi radiologjik"
+    ],
+    "correct": 3,
+    "explanation": "Radiografia nuk diagnostikon hipereminë pulpare."
+  },
+  {
+    "id": "stomatologji-endodonti-116",
+    "question": "Në cilat patologji ka më shumë vlerë elektrotesti pulpar:",
+    "answers": [
+      "Hipereminë pulpare",
+      "Pas nje traume akute",
+      "Kariesin aproksimal",
+      "Erozionin dentar"
+    ],
+    "correct": 2,
+    "explanation": "Elektrotesti ka vlerë në kariesin aproksimal."
+  },
+  {
+    "id": "stomatologji-endodonti-117",
+    "question": "Në pulpitet kronike proceset proliferative janë:",
+    "answers": [
+      "Nuk luajnë asnjë rol",
+      "Më hipoaktive",
+      "Më hiperaktive",
+      "Më akute"
+    ],
+    "correct": 2,
+    "explanation": "Në pulpitet kronike proceset proliferative janë më aktive."
+  },
+  {
+    "id": "stomatologji-endodonti-118",
+    "question": "Dhimbja spontane që zakonisht fillon natën është:",
+    "answers": [
+      "Në pulpitin akut purulent",
+      "Në pulpitin kronik gangrenoz",
+      "Në pulpitin akut seroz total",
+      "Në nekrozën pulpare"
+    ],
+    "correct": 2,
+    "explanation": "Pulpiti akut seroz total jep dhimbje spontane që fillon natën."
+  },
+  {
+    "id": "stomatologji-endodonti-119",
+    "question": "Në cilat nga këto patologji përhapet dhimbja:",
+    "answers": [
+      "Në pulpit kronik ulceroz",
+      "Në pulpit akut purulent",
+      "Në periodontit kronik fibroz",
+      "Në hiperemi pulpare"
+    ],
+    "correct": 1,
+    "explanation": "Në pulpitin akut purulent dhimbja përhapet."
+  },
+  {
+    "id": "stomatologji-endodonti-120",
+    "question": "Teknika e amputimit vital përdoret kryesisht në:",
+    "answers": [
+      "Kur nuk ka përfunduar formimi i rrënjevë",
+      "Pulpitin traumatik",
+      "Pulpitin akut seroz parcial",
+      "Pulpit kronik"
+    ],
+    "correct": 0,
+    "explanation": "Amputimi vital përdoret kur rrënja nuk është formuar."
+  },
+  {
+    "id": "stomatologji-endodonti-121",
+    "question": "Cila nga këto janë simptoma të pulpitit akut serozë total:",
+    "answers": [
+      "Zgavër e madhe karioze ku dhoma e pulpës është e hapur",
+      "Dhimbje pulsante",
+      "Qetësohet nga të ftohtat",
+      "Kriza dhimbje të shpeshta e të gjata, me periudha qetësie të shkurtra"
+    ],
+    "correct": 3,
+    "explanation": "Pulpiti seroz total ka kriza të shpeshta e të gjata me qetësi të shkurtra."
+  },
+  {
+    "id": "stomatologji-endodonti-122",
+    "question": "Numri i tubulave dentinarë është më i madh:",
+    "answers": [
+      "Në afërsi me smaltin",
+      "Në afërsi me cementin",
+      "Në afërsi me pulpën",
+      "Në të gjitha të mësipërmet"
+    ],
+    "correct": 2,
+    "explanation": "Tubulat dentinarë janë më të shumtë pranë pulpës."
+  },
+  {
+    "id": "stomatologji-endodonti-123",
+    "question": "Fibroblastet janë qeliza të pulpës përgjegjëse për:",
+    "answers": [
+      "Multifunksionale",
+      "Inflamacionin",
+      "Prodhimin e lëndës bazale dhe kolagjenit",
+      "Dentinogenezën"
+    ],
+    "correct": 2,
+    "explanation": "Fibroblastet prodhojnë lëndën bazale dhe kolagjenin."
+  },
+  {
+    "id": "stomatologji-endodonti-124",
+    "question": "Cila nga këto janë veti të faktorit të nekrozës tumorale (TNF):",
+    "answers": [
+      "TNF përmirëson rrigjenerimin kockor",
+      "TNF shton formimin e kolagjenit",
+      "TNF është një stimulues i fuqishëm i rezorbimit kockor",
+      "TNF nxit proliferimin qelizor"
+    ],
+    "correct": 2,
+    "explanation": "TNF nxit fuqishëm rezorbimin kockor."
+  },
+  {
+    "id": "stomatologji-endodonti-125",
+    "question": "Shqetësimet pas procedurave terapeutike parandalohen nëse:",
+    "answers": [
+      "Rruhen principet bazë biologjike",
+      "Zbatohet parimi mekanik",
+      "Rruhet asepsia",
+      "Asnjë e vërtetë"
+    ],
+    "correct": 0,
+    "explanation": "Shqetësimet parandalohen duke respektuar parimet biologjike."
+  },
+  {
+    "id": "stomatologji-endodonti-126",
+    "question": "Solucioni 2.5% i hipokloritit te natriumit:",
+    "answers": [
+      "Nuk ka efekt antibakterial të mirë",
+      "Ka efekt antibakterial të mirë por jo shkrirës",
+      "Ka efekt antibakterial të mire dhe shkrirës",
+      "Ka efekt asnjëanësues"
+    ],
+    "correct": 2,
+    "explanation": "NaOCl 2.5% ka efekt antibakterial dhe shkrirës."
+  },
+  {
+    "id": "stomatologji-endodonti-127",
+    "question": "Në lezionet periapikale që dominohen me vështirësi nga trajtimi endodontik flora bakteriale përbëhet nga:",
+    "answers": [
+      "Mikroorganizma gram-",
+      "Mikroorganizma virusale",
+      "Mikroorganizma gram+ dhe -",
+      "Mikroorganizma aerobe"
+    ],
+    "correct": 2,
+    "explanation": "Lezionet rezistente kanë florë gram+ dhe gram−."
+  },
+  {
+    "id": "stomatologji-endodonti-128",
+    "question": "Reflektimi i verdhë në kafe në një dhëmb intakt është pasojë:",
+    "answers": [
+      "Maturimit të zmaltit",
+      "E erozionit cervikal",
+      "E një traume kohë më parë",
+      "Demineralizimit"
+    ],
+    "correct": 2,
+    "explanation": "Reflektimi i verdhë-kafe në dhëmb intakt vjen nga trauma e mëparshme."
+  },
+  {
+    "id": "stomatologji-endodonti-129",
+    "question": "Cili nga këto materiale rekomandohet për testin me të nxehtë:",
+    "answers": [
+      "Llampa e polimerizimit",
+      "Ujë i nxehtë",
+      "Instrument i nxehtë",
+      "Shkop gutaperke e ngrohur"
+    ],
+    "correct": 3,
+    "explanation": "Testi me të nxehtë bëhet me gutaperkë të ngrohur."
+  },
+  {
+    "id": "stomatologji-endodonti-130",
+    "question": "Në cilat situata rekomandohet anestezia selektive:",
+    "answers": [
+      "Kur pacienti nuk përcakton dot dhëmbin shkaktar",
+      "Kur pacienti ka dhimbje në perkusion vertikal",
+      "Kur pacienti është pa dhimbje dhe ka fistul intraorale",
+      "Kur pacienti është me dhimbje dhe nuk e përcakton dot dhëmbin shkaktar"
+    ],
+    "correct": 3,
+    "explanation": "Anestezia selektive përdoret kur pacienti ka dhimbje dhe nuk e gjen dhëmbin."
+  },
+  {
+    "id": "stomatologji-endodonti-131",
+    "question": "Cila nga këto substanca i bën radiopake materialet e mbushjes se kanalit:",
+    "answers": [
+      "Sulfat bariumi",
+      "Thymoli",
+      "Dexamethazoni",
+      "Oksid zinku"
+    ],
+    "correct": 0,
+    "explanation": "Sulfati i bariumit i bën materialet radioopake."
+  },
+  {
+    "id": "stomatologji-endodonti-132",
+    "question": "Si identifikohet një perforacion i rrënjës në radiografi:",
+    "answers": [
+      "Kur kemi trashje të ligamentit periodontal",
+      "Kur kemi zgjerim të ligamentit periodontal apikal",
+      "Kur kemi ndërprerje të dentinës se rrënjës",
+      "Kur kemi rezorbim ekstern"
+    ],
+    "correct": 2,
+    "explanation": "Perforimi shfaqet si ndërprerje e dentinës së rrënjës."
+  },
+  {
+    "id": "stomatologji-endodonti-133",
+    "question": "Mbushja e kanalit në pulpitet ireversibile nuk duhet jete më e shkurtër se:",
+    "answers": [
+      "4mm nga apeksi i rrënjës",
+      "2mm nga apeksi i rrënjës",
+      "3mm nga apeksi i rrënjës",
+      "5mm nga apeksi i rrënjës"
+    ],
+    "correct": 1,
+    "explanation": "Në pulpitet ireversibile mbushja nuk duhet të jetë më e shkurtër se 2 mm."
+  },
+  {
+    "id": "stomatologji-endodonti-134",
+    "question": "Mbushja e kanalit në patologjitë periapikale nuk duhet jete më e shkurtër se:",
+    "answers": [
+      "0.5mm nga apeksi i rrënjës",
+      "2 mm nga apeksi i rrënjës",
+      "2.5 mm nga apeksi i rrënjës",
+      "1.5 mm nga apeksi i rrënjës"
+    ],
+    "correct": 0,
+    "explanation": "Në patologjitë periapikale mbushja arrin deri 0.5 mm nga apeksi."
+  },
+  {
+    "id": "stomatologji-endodonti-135",
+    "question": "Medikamentet në kanal bëhen inaktive pas:",
+    "answers": [
+      "Dy javësh",
+      "Një jave",
+      "Një muaji",
+      "24 orëve"
+    ],
+    "correct": 3,
+    "explanation": "Medikamentet në kanal inaktivizohen pas rreth 24 orësh."
+  },
+  {
+    "id": "stomatologji-endodonti-136",
+    "question": "Efekti i zgjatur antibakterial i pastës se hidroksidit të kalciumit varet nga:",
+    "answers": [
+      "Koha e përzierjes",
+      "Sasia e pastës",
+      "PH alkalin i lartë e konstant",
+      "Solucioni me të cilin përzihet"
+    ],
+    "correct": 2,
+    "explanation": "Efekti i Ca(OH)₂ varet nga pH alkalin i lartë dhe i qëndrueshëm."
+  },
+  {
+    "id": "stomatologji-endodonti-137",
+    "question": "Për cilën nga këto arsye pacienti ankon dhimbje dhe pas anestezisë:",
+    "answers": [
+      "Mosha e pacientit",
+      "Diagnoza e pasaktëë",
+      "Trauma okluzale",
+      "Sasia e pamjaftueshme e anestetikut"
+    ],
+    "correct": 1,
+    "explanation": "Dhimbja pas anestezisë lidhet me diagnozë të pasaktë."
+  },
+  {
+    "id": "stomatologji-endodonti-138",
+    "question": "Aliazhi nikel-titanium në instrumentet e kanalit rrit:",
+    "answers": [
+      "Tendencën për pragje",
+      "Kohën e manipulimit",
+      "Vështirësitë operatore",
+      "Fleksibilitetin"
+    ],
+    "correct": 3,
+    "explanation": "NiTi rrit fleksibilitetin e instrumenteve."
+  },
+  {
+    "id": "stomatologji-endodonti-139",
+    "question": "Kanalet laterale dhe furkale krijohen:",
+    "answers": [
+      "Gjatë formimit të dhëmbit",
+      "Pas formimit të dhëmbit",
+      "Gjatë formimit të kurorës",
+      "Pas daljes së dhëmbëve"
+    ],
+    "correct": 0,
+    "explanation": "Kanalet laterale formohen gjatë formimit të dhëmbit."
+  },
+  {
+    "id": "stomatologji-endodonti-140",
+    "question": "Sa % e kanaleve janë të kthyera:",
+    "answers": [
+      "Afërsisht 75%",
+      "80%",
+      "Mbi 90%",
+      "65%"
+    ],
+    "correct": 2,
+    "explanation": "Mbi 90% e kanaleve janë të kthyera."
+  },
+  {
+    "id": "stomatologji-endodonti-141",
+    "question": "Cilat nga këto rrënjë nuk ka asnjëherë dy kanale:",
+    "answers": [
+      "Kaninët mandibulare",
+      "Rrënja palatinale tek molarët maksilarë",
+      "Rrënja distale e molareve mandibulare",
+      "Premolarët maksilarë me një rrënjë"
+    ],
+    "correct": 1,
+    "explanation": "Rrënja palatinale e molarit maksilar ka zakonisht një kanal."
+  },
+  {
+    "id": "stomatologji-endodonti-142",
+    "question": "Cila nga këto është e vërtetë:",
+    "answers": [
+      "Brirët pulpare janë më larg kuspideve tek të rinjtë",
+      "Brirët pulpare janë më afër kuspideve tek të moshuarit",
+      "Brirët pulpare janë më afër kuspideve tek të rinjtë",
+      "Lokalizimi i brirëve pulpare nuk varet nga mosha"
+    ],
+    "correct": 2,
+    "explanation": "Te të rinjtë brirët pulpare janë më afër kuspideve."
+  },
+  {
+    "id": "stomatologji-endodonti-143",
+    "question": "Cila nga këto është e vërtetë:",
+    "answers": [
+      "Në dhëmbët e të moshuarve dhoma pulpare ndodhet në mesin e kurorës",
+      "Në dhëmbët e të moshuarve dhoma pulpare ndodhet në afërsi të kufirit smalt-cement",
+      "Në dhëmbët e të moshuarve dhoma pulpare ndodhet në afërsi të kufirit smalt-dentinë",
+      "Në dhëmbët e të moshuarve dhoma pulpare nuk ndryshon lokalizimin në të rinjtë"
+    ],
+    "correct": 1,
+    "explanation": "Te të moshuarit dhoma pulpare zhvendoset drejt kufirit smalt–cement."
+  },
+  {
+    "id": "stomatologji-endodonti-144",
+    "question": "Kanalet laterale gjenden më shpesh në:",
+    "answers": [
+      "Regjionin koronar të rrënjëve të dhëmbëve frontale mandibulare",
+      "Regjionin koronar të rrënjëve të dhëmbëve frontale maksilarë",
+      "Regjionin e mesëm të rrënjëve të premolarëve maksilarë",
+      "Regjionin e të tretës apikale të dhëmbëve posteriore"
+    ],
+    "correct": 3,
+    "explanation": "Kanalet laterale gjenden më shpesh në të tretën apikale të dhëmbëve posteriorë."
+  },
+  {
+    "id": "stomatologji-endodonti-145",
+    "question": "Gjatësia mesatare e centralit maksilar është:",
+    "answers": [
+      "28mm",
+      "31mm",
+      "20.0mm",
+      "22.5mm"
+    ],
+    "correct": 3,
+    "explanation": "Centrali maksilar është mesatarisht rreth 22.5–23.5 mm."
+  },
+  {
+    "id": "stomatologji-endodonti-146",
+    "question": "Gjatësia mesatare e molarit të parë mandibular:",
+    "answers": [
+      "21.0mm",
+      "22.5 mm",
+      "18.0 mm",
+      "25mm"
+    ],
+    "correct": 0,
+    "explanation": "Molari i parë mandibular është mesatarisht rreth 21 mm."
+  },
+  {
+    "id": "stomatologji-endodonti-147",
+    "question": "Reduktimi i kuspideve në trajtimet endodontike:",
+    "answers": [
+      "Ul mundësinë e thyerjes së mureve",
+      "Lehtëson manipulimet",
+      "Ndihmon në fazën e mbushjes se kanalit",
+      "Ndihmon në përcaktimin e gjatësisë se dhëmbit"
+    ],
+    "correct": 0,
+    "explanation": "Reduktimi i kuspideve ul rrezikun e thyerjes së mureve."
+  },
+  {
+    "id": "stomatologji-endodonti-148",
+    "question": "Përbërësit aktivë të iriganteve duhet të kenë:",
+    "answers": [
+      "Toksicitet të lartë indor",
+      "Veti të larta antibakteriale",
+      "Tension sipërfaqësor të lartë",
+      "Veti remineralizuese"
+    ],
+    "correct": 1,
+    "explanation": "Irigantët duhet të kenë veti të larta antibakteriale."
+  },
+  {
+    "id": "stomatologji-endodonti-149",
+    "question": "Radiografia në kafshim jep informacion:",
+    "answers": [
+      "Për strukturën e 16 dhëmbëve",
+      "Për strukturën e gjithë dhëmbëve",
+      "Për strukturën e 2 dhëmbëve",
+      "Për strukturën e 4 dhëmbëve"
+    ],
+    "correct": 3,
+    "explanation": "Radiografia bite-wing jep informacion për rreth 4 dhëmbë."
+  },
+  {
+    "id": "stomatologji-endodonti-150",
+    "question": "Nëse një dhëmb është sensitiv ndaj perkusionit dhe shtypjes, ka lëvizshmëri dhe duket si i zgjatur diagnoza është:",
+    "answers": [
+      "Patologji pulpare akute",
+      "Patologji pulpare kronike",
+      "Rezorbim intern",
+      "Patologji periapikale akute"
+    ],
+    "correct": 3,
+    "explanation": "Ndjeshmëria në perkusion, lëvizshmëria dhe \"zgjatja\" tregojnë patologji periapikale akute."
+  },
+  {
+    "id": "stomatologji-endodonti-151",
+    "question": "Hidroksidi i kalciumit për të arritur efektin antibakterial maksimal duhet të rrije:",
+    "answers": [
+      "Dy ditë në kanal",
+      "Një javë në kanal",
+      "Katër ditë në kanal",
+      "Tre ditë në kanal"
+    ],
+    "correct": 1,
+    "explanation": "Ca(OH)₂ arrin efektin maksimal pas rreth një jave."
+  },
+  {
+    "id": "stomatologji-endodonti-152",
+    "question": "Cila nga këto veti nuk i realizon irrigimi me hipoklorit natriumi:",
+    "answers": [
+      "Hemostazë",
+      "Shkatërron mikrobet",
+      "Shkrirje të debris",
+      "Lubrifikim të instrumenteve"
+    ],
+    "correct": 0,
+    "explanation": "NaOCl nuk është hemostatik i mirëfilltë."
+  },
+  {
+    "id": "stomatologji-endodonti-153",
+    "question": "Faktori më efektiv për largimin e mbeturinave në kanal është:",
+    "answers": [
+      "Instrumentet me numër të vogël",
+      "Solucionet gërryese",
+      "Shpeshtësia dhe sasia e iriguesit",
+      "Majat ultrasonike"
+    ],
+    "correct": 2,
+    "explanation": "Sasia dhe shpeshtësia e irigimit janë faktori kryesor."
+  },
+  {
+    "id": "stomatologji-endodonti-154",
+    "question": "Gutaperka në kontakt me indet është:",
+    "answers": [
+      "Biokompatibël",
+      "Relativisht inerte",
+      "E paqëndrueshme",
+      "Karcinogene"
+    ],
+    "correct": 1,
+    "explanation": "Gutaperka është relativisht inerte."
+  },
+  {
+    "id": "stomatologji-endodonti-155",
+    "question": "Nuk duhet që pasta të dalë jashtë apeksit sepse:",
+    "answers": [
+      "Zakonisht nuk rezorbohet",
+      "Ngjyros indet",
+      "Ngacmon indet dhe vonon shërimin",
+      "Nxit rritjen bakteriale"
+    ],
+    "correct": 2,
+    "explanation": "Pasta jashtë apeksit irriton indet dhe vonon shërimin."
+  },
+  {
+    "id": "stomatologji-endodonti-156",
+    "question": "Trajtimi endodontik në një seancë rekomandohet:",
+    "answers": [
+      "Kur pulpa është vitale asimptomatike",
+      "Kur pulpa është gangrenoze",
+      "Kur pulpa është nekrotike dhe simptomatike",
+      "Kur pulpa është vitale dhe simptomatike"
+    ],
+    "correct": 0,
+    "explanation": "Trajtimi në një seancë rekomandohet te pulpa vitale asimptomatike."
+  },
+  {
+    "id": "stomatologji-endodonti-157",
+    "question": "Cili është shkaku më i shpeshtë për dhimbjet kronike dentare:",
+    "answers": [
+      "Erozioni dentar",
+      "Abrazioni",
+      "Kariesi recidivans nën një mbushje apo inlej",
+      "Mbushjet massive"
+    ],
+    "correct": 2,
+    "explanation": "Kariesi recidivant nën mbushje është shkak i shpeshtë i dhimbjes kronike."
+  },
+  {
+    "id": "stomatologji-endodonti-158",
+    "question": "Në cilat sensiviteti shfaqet më shpesh pulpiti hiperplastik:",
+    "answers": [
+      "Kavitetet vestibulare",
+      "Kavitete aproksimale në të rritur",
+      "Kavitete aproksimale tek dhëmbët frontalet",
+      "Kavitete okluzale tek të rinjtë"
+    ],
+    "correct": 3,
+    "explanation": "Pulpiti hiperplastik shfaqet te të rinjtë me kavitete okluzale të mëdha."
+  },
+  {
+    "id": "stomatologji-endodonti-159",
+    "question": "Cila nga këto formacione mund të keqinterpretohet si patologji periapikale në një radiografi:",
+    "answers": [
+      "Kanali mandibular",
+      "Sinusi maksillar",
+      "Forameni incizival",
+      "Foramen mentale"
+    ],
+    "correct": 3,
+    "explanation": "Foramen mentale mund të ngatërrohet me lezion periapikal."
+  },
+  {
+    "id": "stomatologji-endodonti-160",
+    "question": "Cila dentinë zvogëlon madhësinë e hapësirës pulpare koronare dhe radikulare me kalimin e moshës:",
+    "answers": [
+      "Intertubulare",
+      "Terciare",
+      "Primare",
+      "Sekondare"
+    ],
+    "correct": 3,
+    "explanation": "Dentina sekondare ngushton hapësirën pulpare me moshën."
+  },
+  {
+    "id": "stomatologji-endodonti-161",
+    "question": "Cila nga këto aparatura është e domosdoshme për diagnostikimin në traumat dentare:",
+    "answers": [
+      "Pulp testeri",
+      "Apeks lokatori",
+      "Radiografia",
+      "Aparatet ultrasonike"
+    ],
+    "correct": 2,
+    "explanation": "Radiografia është e domosdoshme në traumat dentare."
+  },
+  {
+    "id": "stomatologji-endodonti-162",
+    "question": "Cili nga këto faktorë etiologjike të patologjive periapikale nuk është kimik:",
+    "answers": [
+      "Përbërës të materialeve të mbushjes",
+      "Solucionet iriguese",
+      "Toksinat bakteriale",
+      "Medikamentet kanalare"
+    ],
+    "correct": 2,
+    "explanation": "Toksinat bakteriale janë faktor biologjik."
+  },
+  {
+    "id": "stomatologji-endodonti-163",
+    "question": "Në fazën e parë të inflamacionit kush drejton ndryshimet vaskulare:",
+    "answers": [
+      "Fibrinogjeni",
+      "Qelizat e padiferencuara",
+      "Histamina",
+      "Bradikinina"
+    ],
+    "correct": 2,
+    "explanation": "Histamina drejton ndryshimet vaskulare fillestare."
+  },
+  {
+    "id": "stomatologji-endodonti-164",
+    "question": "Era e keqe në gangrenën e dhëmbit vjen nga:",
+    "answers": [
+      "Putrescina dhe kadaverina",
+      "Proteinat bakteriale",
+      "Acidet yndyrore",
+      "Ekzotoksinat bakteriale"
+    ],
+    "correct": 0,
+    "explanation": "Era e keqe vjen nga putreshina dhe kadaverina."
+  },
+  {
+    "id": "stomatologji-endodonti-165",
+    "question": "Gangrena e mbyllur vjen zakonisht pas një:",
+    "answers": [
+      "Mbulimi direkt të pulpës",
+      "Traume",
+      "Kariesi profund",
+      "Pastrimi gurëzash"
+    ],
+    "correct": 1,
+    "explanation": "Gangrena e mbyllur vjen zakonisht pas traumës."
+  },
+  {
+    "id": "stomatologji-endodonti-166",
+    "question": "Për të parandaluar shtyrjen e masave putride drejt apeksit:",
+    "answers": [
+      "Duhet të bëhet përpunimi mekanik në të thatë",
+      "Duhet të evitohet vibracioni i shtuar",
+      "Duhet të bëhen lëvizjet lart e poshtë në kanal",
+      "Duhet të jepen antibiotike"
+    ],
+    "correct": 1,
+    "explanation": "Vibracionet e tepërta shtyjnë mbetjet drejt apeksit."
+  },
+  {
+    "id": "stomatologji-endodonti-167",
+    "question": "Shenja kryesore e perforacionit është:",
+    "answers": [
+      "Gjakrrjedhja",
+      "Dhimbja e fortë",
+      "Edema pasoperatore",
+      "Dhimbja në palpacion"
+    ],
+    "correct": 0,
+    "explanation": "Shenja kryesore e perforimit është gjakrrjedhja."
+  },
+  {
+    "id": "stomatologji-endodonti-168",
+    "question": "Cili nga këta faktorë ndikon për daljen e mbushjes jashtë apeksit:",
+    "answers": [
+      "Përdorimi i konit më të vogël se zgjeruesi i fundit",
+      "Përdorimi i iriganteve",
+      "Kthesat apikale",
+      "Lloji i pastës"
+    ],
+    "correct": 0,
+    "explanation": "Koni më i vogël se instrumenti i fundit del lehtë përtej apeksit."
+  },
+  {
+    "id": "stomatologji-endodonti-169",
+    "question": "Kur pas një trajtimi endodontik lezioni periapikal zmadhohet rekomandohet:",
+    "answers": [
+      "Ekstraksion",
+      "Antibiotikoterapi",
+      "Ritrajtim endodontik",
+      "Konstruksion protetik"
+    ],
+    "correct": 2,
+    "explanation": "Kur lezioni zmadhohet rekomandohet ritrajtim."
+  },
+  {
+    "id": "stomatologji-endodonti-170",
+    "question": "Pulpa e ekspozuar gjatë pastrimit të masës karioze konsiderohet:",
+    "answers": [
+      "E infektuar",
+      "Normale",
+      "E inflamuar dhe infektuar",
+      "Sklerotike"
+    ],
+    "correct": 0,
+    "explanation": "Pulpa e ekspozuar përmes kariesit konsiderohet e infektuar."
+  },
+  {
+    "id": "stomatologji-endodonti-171",
+    "question": "Cili nga këto kritere nuk vlerësohet në mbulimin direkt të pulpës:",
+    "answers": [
+      "Mungesa e ndryshimeve radiologjike",
+      "Mungesa e dhimbjes spontane",
+      "Madhësia e kavitetit",
+      "Mungesa e dhimbjes në perkusion"
+    ],
+    "correct": 2,
+    "explanation": "Madhësia e kavitetit nuk vlerësohet për mbulimin direkt."
+  },
+  {
+    "id": "stomatologji-endodonti-172",
+    "question": "Cili nga këto faktorë është determinues për indikacionin e një mbulimi direkt të pulpës:",
+    "answers": [
+      "Përmasat e ekspozimit",
+      "Pozicioni i ekspozimit",
+      "Materiali për mbulim",
+      "Mosha e pacientit"
+    ],
+    "correct": 0,
+    "explanation": "Përmasat e ekspozimit përcaktojnë indikacionin."
+  },
+  {
+    "id": "stomatologji-endodonti-173",
+    "question": "Pulpotomia konsiderohet metodë trajtimi e përkohshme në:",
+    "answers": [
+      "Dhëmbët e frakturuar",
+      "Dhëmbët me pulpit kronik ulceroz",
+      "Dhëmbët me rrënjë të paformuar",
+      "Dhëmbët nekrotike"
+    ],
+    "correct": 2,
+    "explanation": "Te dhëmbët me rrënjë të paformuar pulpotomia është e përkohshme."
+  },
+  {
+    "id": "stomatologji-endodonti-174",
+    "question": "Pulpektomia duhet të pasojë një pulpotomi kur:",
+    "answers": [
+      "Ka përfunduar formimi i rrënjës",
+      "Qetësohen simptomat",
+      "Zhduket fistula",
+      "Ulet edema"
+    ],
+    "correct": 0,
+    "explanation": "Pulpektomia pason pulpotominë pasi rrënja formohet."
+  },
+  {
+    "id": "stomatologji-endodonti-175",
+    "question": "Likuidi seroz në kanal mund të vijë nga:",
+    "answers": [
+      "Veprimi i solucioneve anestetike",
+      "Irritimi kalimtar i indeve periapikale",
+      "Trauma okluzale",
+      "Orania e baktereve anaerobe"
+    ],
+    "correct": 1,
+    "explanation": "Lëngu seroz vjen nga irritimi kalimtar periapikal."
+  },
+  {
+    "id": "stomatologji-endodonti-176",
+    "question": "Cila nga këto nuk është kriter për mbushjen e kanalit:",
+    "answers": [
+      "Mungesa e eksudatit",
+      "Era e keqe nga kanali",
+      "Gjakrrjedhja nga gingiva",
+      "Dhimbja në perkusion"
+    ],
+    "correct": 2,
+    "explanation": "Gjakderdhja gingivale nuk lidhet me kriterin e mbushjes."
+  },
+  {
+    "id": "stomatologji-endodonti-177",
+    "question": "Cila nga këto nuk është kriter vlerësues për cilësinë e mbushjes se kanalit:",
+    "answers": [
+      "Hapësira midis mbushjes dhe mureve të kanalit në RO",
+      "Materiali duhet të jete uniform që nga pjesa koronare e kanalit deri në majën e rrënjës në RO",
+      "Gutaperka duhet të ketë formën e kanalit në RO",
+      "Prezenca e simptomave pas mbushjes"
+    ],
+    "correct": 3,
+    "explanation": "Simptomat nuk janë kriter radiologjik i cilësisë së mbushjes."
+  },
+  {
+    "id": "stomatologji-endodonti-178",
+    "question": "Në cilat nga këto sensiviteti nuk rekomandohet mbushja e kanalit me Hidroksid kalciumi:",
+    "answers": [
+      "Në perforacionet",
+      "Për apeksifikimin e rrënjës",
+      "Në lezionet periapikale",
+      "Pulpektomi vitale për arsye protetike"
+    ],
+    "correct": 3,
+    "explanation": "Ca(OH)₂ nuk përdoret si mbushje definitive pas pulpektomisë për arsye protetike."
+  },
+  {
+    "id": "stomatologji-endodonti-179",
+    "question": "Cili nga këto avantazhe i përket teknikes se kondensimit vertikal:",
+    "answers": [
+      "Manipulohet lehtë",
+      "Kontrollon nivelin e mbushjes",
+      "Mbush të gjitha parregullsitë e sistemit të kanalit",
+      "Nuk kërkon pajisje të veçanta"
+    ],
+    "correct": 2,
+    "explanation": "Kondensimi vertikal mbush të gjitha parregullsitë e sistemit."
+  },
+  {
+    "id": "stomatologji-endodonti-180",
+    "question": "Pragu formohet gjatë:",
+    "answers": [
+      "Në kanalet e gjerë",
+      "Në kanalet e drejte",
+      "Përpunimit me instrumente fleksibel",
+      "Nga një hyrje jo e mjaftueshme"
+    ],
+    "correct": 3,
+    "explanation": "Pragu formohet nga hyrja e pamjaftueshme."
+  },
+  {
+    "id": "stomatologji-endodonti-181",
+    "question": "Cili është materiali më i zgjedhur për trajtimin e perforacionit:",
+    "answers": [
+      "Amalgami",
+      "Dycal",
+      "Oksifosfat cementi",
+      "MTA"
+    ],
+    "correct": 3,
+    "explanation": "MTA është materiali i zgjedhur për perforimet."
+  },
+  {
+    "id": "stomatologji-endodonti-182",
+    "question": "Kufiri maksimal për mbushjen e kanalit është:",
+    "answers": [
+      "2 mm nën apeks",
+      "Maja e rrënjës",
+      "4mm nën apeks",
+      "Kufiri midis dentinës dhe cementit"
+    ],
+    "correct": 3,
+    "explanation": "Kufiri maksimal është bashkimi dentinë–cement."
+  },
+  {
+    "id": "stomatologji-endodonti-183",
+    "question": "Fraktura vertikale e rrënjës ndodh më shpesh gjatë:",
+    "answers": [
+      "Teknikes me një kon",
+      "Kondensimit lateral",
+      "Teknikes me shume kone",
+      "Kondensimit vertikal"
+    ],
+    "correct": 1,
+    "explanation": "Fraktura vertikale ndodh më shpesh gjatë kondensimit lateral."
+  },
+  {
+    "id": "stomatologji-endodonti-184",
+    "question": "Cila nga këto faza favorizon frakturën vertikale:",
+    "answers": [
+      "Mbushja e kanalit me një dressing",
+      "Përcaktimi i gjatësisë se instrumentimit",
+      "Vendosja e vidave në kanal",
+      "Irrigimi me ultrasonic"
+    ],
+    "correct": 2,
+    "explanation": "Vendosja e kunjave favorizon frakturën vertikale."
+  },
+  {
+    "id": "stomatologji-endodonti-185",
+    "question": "Cili është mjeti më efikas për parandalimin e inspirimit të instrumenteve të imët:",
+    "answers": [
+      "vendosja e rubberdamit",
+      "Informimi i pacientit",
+      "Përvoja profesionale",
+      "Pozicioni i pacientit"
+    ],
+    "correct": 0,
+    "explanation": "Diga e gomës parandalon aspirimin e instrumenteve."
+  },
+  {
+    "id": "stomatologji-endodonti-186",
+    "question": "Ndjeshmëria pas pulpektomisë është normale deri:",
+    "answers": [
+      "Në një muaj",
+      "Në një javë",
+      "Në 3-4 ditë",
+      "Në tre muaj"
+    ],
+    "correct": 2,
+    "explanation": "Ndjeshmëria pas pulpektomisë është normale për 3–4 ditë."
+  },
+  {
+    "id": "stomatologji-endodonti-187",
+    "question": "Neuralgia pas pulpektomise ndodh më shpesh tek:",
+    "answers": [
+      "Lateralët maksilarë",
+      "Molarët e tretë maksilarë",
+      "Premolarët mandibularë",
+      "Dhëmbët e qumështit"
+    ],
+    "correct": 2,
+    "explanation": "Neuralgjia pas pulpektomisë ndodh më shpesh te premolarët mandibularë."
+  },
+  {
+    "id": "stomatologji-endodonti-188",
+    "question": "Në cilat nga këto sensiviteti nuk indikohet kirurgjia endodontike:",
+    "answers": [
+      "Frakturë radikulare në një të treten apikale",
+      "Rrënjë të shkurtra",
+      "Hapje e madhe e foramenit apikal",
+      "Kalcifikim i plotë i kanalit"
+    ],
+    "correct": 1,
+    "explanation": "Rrënjët e shkurtra kundërindikojnë kirurgjinë endodontike."
+  },
+  {
+    "id": "stomatologji-endodonti-189",
+    "question": "Në cilat sensiviteti indikohet rezeksioni apikal:",
+    "answers": [
+      "Rrezik për infeksion fokal",
+      "Thyerja e instrumenteve në një të treten apikale",
+      "Rezorbim intern me perforim",
+      "Shtatzënia"
+    ],
+    "correct": 1,
+    "explanation": "Instrumenti i thyer në 1/3 apikale indikon rezeksion apikal."
+  },
+  {
+    "id": "stomatologji-endodonti-190",
+    "question": "Cila nga këto është e vërtetë:",
+    "answers": [
+      "Jonoforeza shkurton numrin e seancave",
+      "Jonoforeza ndikon në gjithë gjatësinë kanalit",
+      "Jonoforeza nuk kërkon aparatura speciale",
+      "Ndikon në shërimin e shpejtë të vatrave inflamatore"
+    ],
+    "correct": 3,
+    "explanation": "Jonoforeza nxit shërimin e vatrave inflamatore."
+  },
+  {
+    "id": "stomatologji-endodonti-191",
+    "question": "Jonoforeza me klorur zinku përdoret:",
+    "answers": [
+      "Në një pulpit kronik ulceroz",
+      "Në perforacionin lateral të rrënjës",
+      "Në kanale të infektuar",
+      "Kur kemi instrumente të thyer në kanal"
+    ],
+    "correct": 2,
+    "explanation": "Jonoforeza me klorur zinku përdoret në kanale të infektuar."
+  },
+  {
+    "id": "stomatologji-endodonti-192",
+    "question": "Cila nga këto nuk është e vërtetë:",
+    "answers": [
+      "Në jonoforezën hidroksile joni OH nuk ndikon fermentet",
+      "Në jonoforezën hidroksile joni OH ul virulencën e mikrobeve",
+      "Në jonoforezën hidroksile joni OH kthen PH nga acid në alkalin",
+      "Në jonoforezën hidroksile joni OH ndihmon veprimtarinë e leukociteve"
+    ],
+    "correct": 0,
+    "explanation": "Joni OH⁻ ndikon fermentet, ndaj pohimi që nuk i ndikon nuk qëndron."
+  },
+  {
+    "id": "stomatologji-endodonti-193",
+    "question": "Cila nga këto sensiviteti ndikon në mbushjen jo të plotë të kanalit:",
+    "answers": [
+      "Formimi i pragut",
+      "Shtyrja e mbeturinave drejt apeksit",
+      "Kthesat e forta",
+      "Kalcifikimet në kanal"
+    ],
+    "correct": 0,
+    "explanation": "Formimi i pragut pengon mbushjen e plotë."
+  },
+  {
+    "id": "stomatologji-endodonti-194",
+    "question": "Kur odontoblastet shkatërrohen ato zëvendësohen nga diferencimi i:",
+    "answers": [
+      "Fibroblastet",
+      "Qelizave mezenkimale të padiferencuara",
+      "Odontoblasteve të padiferencuara",
+      "Preodontoblastet"
+    ],
+    "correct": 1,
+    "explanation": "Odontoblastet zëvendësohen nga qelizat mezenkimale të padiferencuara."
+  },
+  {
+    "id": "stomatologji-endodonti-195",
+    "question": "Sistemi limfatik në pulpën dentare:",
+    "answers": [
+      "Transporton limfocitet në regjionin e inflamuar",
+      "Nuk luan rol për shkak të daljes se tyre nga enët e gjakut",
+      "Ndihmon në reduktimin e eksudatit",
+      "Nuk mund të demonstrohet se janë të njëjta me venulat"
+    ],
+    "correct": 2,
+    "explanation": "Sistemi limfatik ndihmon në uljen e eksudatit."
+  },
+  {
+    "id": "stomatologji-endodonti-196",
+    "question": "Pas trajtimit endodontik prognoza mund të jetë e keqe kur pacienti:",
+    "answers": [
+      "Kur lëvizshmëria e dhëmbit është klasa III dhe e shoqëruar me humbje të kockes alveolare",
+      "Ka kaluar një flare-up midis seancave",
+      "Ka dhimbje si ankesen kryesore",
+      "Ka një sqarim periradikular të vogël"
+    ],
+    "correct": 0,
+    "explanation": "Lëvizshmëria e klasës III me humbje kockore jep prognozë të keqe."
+  },
+  {
+    "id": "stomatologji-endodonti-197",
+    "question": "Në kundraindikacionet për një trajtim endodontik hyjnë:",
+    "answers": [
+      "Historia mjekësore",
+      "Kanale të kthyera",
+      "Vështirësi në përpunimin e kanaleve",
+      "Mosdëshira e pacientit për trajtim"
+    ],
+    "correct": 3,
+    "explanation": "Mosdëshira e pacientit kundërindikon trajtimin."
+  },
+  {
+    "id": "stomatologji-endodonti-198",
+    "question": "Pulpotomia është metodë që përdoret :",
+    "answers": [
+      "Në dhëmbët e qumështit",
+      "Në dhëmbët me patologji periapikale",
+      "Në dhëmbët me pulpit total",
+      "Në dhëmbët permanentë tek të rinjtë"
+    ],
+    "correct": 3,
+    "explanation": "Pulpotomia përdoret te dhëmbët permanentë të të rinjve."
+  },
+  {
+    "id": "stomatologji-endodonti-199",
+    "question": "Fibrat elastike të pulpës vendosen:",
+    "answers": [
+      "Pranë mureve të vazave të mëdha të gjakut",
+      "Në matriksin intraqelizor",
+      "Në odontoblastet",
+      "Në dentinë"
+    ],
+    "correct": 0,
+    "explanation": "Fibrat elastike janë pranë mureve të enëve të mëdha."
+  },
+  {
+    "id": "stomatologji-endodonti-200",
+    "question": "Irrigimi me hipoklorit natriumi ka vetitë e mëposhtme përveç njërës. Cila është?",
+    "answers": [
+      "Shplarje mekanike",
+      "Lubrifikim të instrumentave",
+      "Hemostazë",
+      "Shpërbërje të indeve nekrotike"
+    ],
+    "correct": 2,
+    "explanation": "NaOCl nuk jep hemostazë të mirëfilltë."
+  },
+  {
+    "id": "stomatologji-endodonti-201",
+    "question": "Periodontiti apikal asimptomatik zbulohet zakonisht:",
+    "answers": [
+      "Gjatë vizitës me sondë eksplorative",
+      "Testi termik",
+      "Nga anamneza",
+      "Gjatë kontrolleve radiologjike rutinë"
+    ],
+    "correct": 3,
+    "explanation": "Periodontiti asimptomatik zbulohet në radiografi rutinë."
+  },
+  {
+    "id": "stomatologji-endodonti-202",
+    "question": "Cila nga këto nuk është e vërtetë:",
+    "answers": [
+      "Ngacmimi gjatë elektrotestit nuk mund të dozohet me saktësi",
+      "Reaksionet fizike dhe kimike gjatë elektrotestit janë të kthyeshme",
+      "Rryma elektrike gjatë elektrotestit vepron menjëherë",
+      "Ngacmimi gjatë elektrotestit mund të përsëritet pa dëmtuar indet."
+    ],
+    "correct": 0,
+    "explanation": "Ngacmimi gjatë elektrotestit mund të dozohet me saktësi."
+  },
+  {
+    "id": "stomatologji-endodonti-203",
+    "question": "Për cilat nga këto arsye e referojmë te një koleg specialist një trajtim endodontik:",
+    "answers": [
+      "Rasti studiohet dhe vlerësohet i vështirë",
+      "Një lezion që shërohet në kohë",
+      "Thyerje të lentylosë",
+      "Pulpit akut"
+    ],
+    "correct": 0,
+    "explanation": "Rastet e vështira referohen te specialisti."
+  },
+  {
+    "id": "stomatologji-endodonti-204",
+    "question": "Hyrja e kavitetit endodontik në molarët maksilarë lokalizohet:",
+    "answers": [
+      "Në pjesën distale të faqes okluzale",
+      "Në pjesën meziale të faqes okluzale",
+      "Në qendër të faqes okluzale",
+      "Vetëm në tuberkulim më të madh"
+    ],
+    "correct": 1,
+    "explanation": "Hyrja te molarët maksilarë është në pjesën meziale të faqes okluzale."
+  },
+  {
+    "id": "stomatologji-endodonti-205",
+    "question": "Një kanal i katërt zakonisht gjendet në:",
+    "answers": [
+      "Rrënjën distobukale të molarit të parë maksilar",
+      "Rrënjën meziale të premolarit të parë maksilar",
+      "Rrënjën palatinale të molarit të parë maksilar",
+      "Rrënjën meziobukale të molarit të parë maksilar"
+    ],
+    "correct": 3,
+    "explanation": "Kanali i katërt gjendet zakonisht në rrënjën mezio-bukale (MB2)."
+  },
+  {
+    "id": "stomatologji-endodonti-206",
+    "question": "Ritrajtimi i kanaleve të mbushura rekomandohet kur ato kanë qenë të ekspozuar në ambientin e gojës për një periudhë:",
+    "answers": [
+      "Një muaj",
+      "Dy javë",
+      "Tre muaj",
+      "Pesë javë"
+    ],
+    "correct": 2,
+    "explanation": "Kanalet e ekspozuar për rreth 3 muaj kërkojnë ritrajtim."
+  },
+  {
+    "id": "stomatologji-endodonti-207",
+    "question": "Aktiviteti antimikrobial i pastës se hidroksidit të kalciumit varet nga:",
+    "answers": [
+      "Koncentrimi i joneve OH-",
+      "Konsistenca",
+      "Raporti pluhur-lëng",
+      "Përqëndrimi i likidit"
+    ],
+    "correct": 0,
+    "explanation": "Aktiviteti antimikrobial varet nga përqendrimi i joneve OH⁻."
+  },
+  {
+    "id": "stomatologji-endodonti-208",
+    "question": "Në pulpitet aretro flora mikrobiale është:",
+    "answers": [
+      "E njëjtë me atë të xhepave paradontale",
+      "Gram-negative",
+      "A dhe B",
+      "Gram-pozitive"
+    ],
+    "correct": 2,
+    "explanation": "Në pulpitet retrograde flora është gram-negative, si në xhepat paradontalë."
+  },
+  {
+    "id": "stomatologji-endodonti-209",
+    "question": "Cila nga këto simptoma i përket pulpitit akut seroz parcial:",
+    "answers": [
+      "Kriza dhimbje të shpeshta dhe të gjata",
+      "Dhimbje pulsante",
+      "Pacienti nuk përcakton dot dhëmbin shkaktar",
+      "Dhimbje spontane, natën në formë krize me ndërprerje të gjata"
+    ],
+    "correct": 3,
+    "explanation": "Pulpiti seroz parcial jep kriza të shkurtra nate me ndërprerje të gjata."
+  },
+  {
+    "id": "stomatologji-endodonti-210",
+    "question": "Në cilën nga këto patologji i sëmuri mban ujë të ftohtë në gojë për tu qetësuar:",
+    "answers": [
+      "Në pulpitin kronik ulceroz",
+      "Në pulpitin akut purulent",
+      "Në hipereminë pulpare",
+      "Në pulpitin akut seroz parcial"
+    ],
+    "correct": 1,
+    "explanation": "Në pulpitin purulent pacienti mban ujë të ftohtë në gojë."
+  },
+  {
+    "id": "stomatologji-endodonti-211",
+    "question": "Cila është diagnoza më e mundshme kur dhëmbi përgjigjet negativisht në testin elektrik dhe termik:",
+    "answers": [
+      "Hiperemi pulpare",
+      "Karies profound",
+      "Nekrozë pulpare",
+      "Pulpit akut total"
+    ],
+    "correct": 2,
+    "explanation": "Testi negativ termik dhe elektrik tregon nekrozë pulpare."
+  },
+  {
+    "id": "stomatologji-endodonti-212",
+    "question": "Formimi i periodontit përfundon:",
+    "answers": [
+      "Në një kohë me majën e rrënjës",
+      "Një vit pas formimit të majës së rrënjës",
+      "6 muaj pas formimit të majës së rrënjës",
+      "Një vit e gjysmë pas formimit të majës së rrënjës"
+    ],
+    "correct": 1,
+    "explanation": "Periodonti formohet plotësisht rreth një vit pas mbylljes së apeksit."
+  },
+  {
+    "id": "stomatologji-endodonti-213",
+    "question": "Në cilën fazë të periodontitit akut qelbëzues ka më shumë dhimbje pacienti:",
+    "answers": [
+      "Subperiostale",
+      "Kockore",
+      "Periodontale",
+      "Mukozale"
+    ],
+    "correct": 0,
+    "explanation": "Dhimbja është maksimale në fazën subperiostale."
+  },
+  {
+    "id": "stomatologji-endodonti-214",
+    "question": "Në cilat forma të periodontiteve nuk kemi ndryshime radiologjike:",
+    "answers": [
+      "Kronike",
+      "Kronike granulare",
+      "Kronike të riakutizuara",
+      "Akute"
+    ],
+    "correct": 3,
+    "explanation": "Në periodontitet akute nuk ka ndryshime radiologjike."
+  },
+  {
+    "id": "stomatologji-endodonti-215",
+    "question": "Cila është shenja kryesore në një periodontit kronik granular:",
+    "answers": [
+      "Temperatura e lartë",
+      "Dhimbja në perkusion",
+      "Fistula",
+      "Dhimbja pulsante"
+    ],
+    "correct": 2,
+    "explanation": "Periodontiti kronik granular karakterizohet nga fistula."
+  },
+  {
+    "id": "stomatologji-endodonti-216",
+    "question": "Medikamentet në kanal vendosen për të:",
+    "answers": [
+      "Zgjeruar kanalin",
+      "Lehtësuar fazën e mbushjes se kanalit",
+      "Eliminuar florën bakteriale",
+      "Ulur edemën"
+    ],
+    "correct": 2,
+    "explanation": "Medikamentet në kanal eliminojnë florën bakteriale."
+  },
+  {
+    "id": "stomatologji-endodonti-217",
+    "question": "Në sensibilitetin dentinar dhimbja:",
+    "answers": [
+      "Zgjat disa orë",
+      "Fillon menjëherë pas stimulimit nga disa faktorë",
+      "Pushon nga të nxehtat",
+      "Shfaqet natën"
+    ],
+    "correct": 1,
+    "explanation": "Dhimbja dentinare fillon menjëherë pas stimulit."
+  },
+  {
+    "id": "stomatologji-endodonti-218",
+    "question": "Dhimbja që nuk pushon pas largimit të ngacmuesit ndodh në:",
+    "answers": [
+      "Peridontitet kronike",
+      "Kistën apikale",
+      "Hiperemine pulpare",
+      "Pulpitet ireversibile"
+    ],
+    "correct": 3,
+    "explanation": "Dhimbja që vazhdon pas ngacmuesit tregon pulpit ireversibël."
+  },
+  {
+    "id": "stomatologji-endodonti-219",
+    "question": "Cila është arsyeja që pacienti vjen me dhimbje të forta pas daljes se anestezisë pas trajtimit endodontik në një pulpit ireversibel:",
+    "answers": [
+      "Hemorragjia gjatë ekstirpimit",
+      "Heqja jo e plotë e pulpës",
+      "Përdorimi i instrumenteve rotary",
+      "Përdorimi i ujit të oksigjenuar"
+    ],
+    "correct": 1,
+    "explanation": "Heqja jo e plotë e pulpës shkakton dhimbje pas daljes së anestezisë."
+  },
+  {
+    "id": "stomatologji-endodonti-220",
+    "question": "Polipi pulpar zhvillohet:",
+    "answers": [
+      "Në kariesin okluzal në pacientë të rinj",
+      "Në pacientë të moshuar",
+      "Në pacientë diabetike",
+      "Në pacientë që konsumojnë shumë karbohidrate"
+    ],
+    "correct": 0,
+    "explanation": "Polipi pulpar zhvillohet te kariesi okluzal te të rinjtë."
+  },
+  {
+    "id": "stomatologji-endodonti-221",
+    "question": "Në periodontitin apikal simptomatik rekomandohet:",
+    "answers": [
+      "Vazhdimi i manipulimeve të trajtimit endodontik",
+      "Perforimi i foramenit apikal",
+      "Dhënia e antibiotikeve",
+      "Lënia pa mjekim"
+    ],
+    "correct": 0,
+    "explanation": "Në periodontitin simptomatik vazhdohet trajtimi endodontik."
+  },
+  {
+    "id": "stomatologji-endodonti-222",
+    "question": "Ndërhyrja kirurgjikale në periodontitin apikal asimptomatik rekomandohet:",
+    "answers": [
+      "Në pacientë të moshuar",
+      "Në dhëmbë multiradikular",
+      "Kur është me natyrë nga kariesi i pamjekuar",
+      "Për të shpejtuar shërimin"
+    ],
+    "correct": 1,
+    "explanation": "Kirurgjia indikohet më shpesh te dhëmbët shumërrënjësh ku ritrajtimi është i vështirë."
+  },
+  {
+    "id": "stomatologji-endodonti-223",
+    "question": "Abscesi kronik apikal është rezultat:",
+    "answers": [
+      "I një infeksioni virusal",
+      "I një infeksioni bakterial me virulencë të ulët",
+      "I një infeksioni bakterial me virulencë të lartë",
+      "Vetëm i një infeksioni mykotik"
+    ],
+    "correct": 1,
+    "explanation": "Abscesi kronik vjen nga infeksion me virulencë të ulët."
+  },
+  {
+    "id": "stomatologji-endodonti-224",
+    "question": "Kolesteroli gjendet:",
+    "answers": [
+      "Në kavitetin kistoz",
+      "Në kanalin e rrënjës në peridontitin akut apikal",
+      "Në kanalin e rrënjës në pulpitin kronik fibroz",
+      "Në kanalin e rrënjës në pulpitin akut seroz"
+    ],
+    "correct": 0,
+    "explanation": "Kristalet e kolesterolit gjenden në kavitetin kistik."
+  },
+  {
+    "id": "stomatologji-endodonti-225",
+    "question": "Analiza dhe vlerësimi i të dhënave për të përcaktuar diagnozën bëhet:",
+    "answers": [
+      "Para marrjes se anamnezës shëndetësore",
+      "Pas informimit të pacientit mbi trajtimin",
+      "S'ka rëndësi se kur",
+      "Pas ekzaminimeve radiologjike"
+    ],
+    "correct": 3,
+    "explanation": "Analiza dhe diagnoza bëhen pas ekzaminimeve radiologjike."
+  },
+  {
+    "id": "stomatologji-endodonti-226",
+    "question": "Për cilat nga këto sëmundje nuk është i domosdoshëm informacioni gjatë anamnezës:",
+    "answers": [
+      "Sëmundjet kardiake",
+      "Diabeti",
+      "Sëmundjet e traktit respirator",
+      "Sëmundjet e gjakut"
+    ],
+    "correct": 2,
+    "explanation": "Sëmundjet respiratore kanë rëndësi më të vogël për trajtimin endodontik."
+  },
+  {
+    "id": "stomatologji-endodonti-227",
+    "question": "Cili nga këto teste ka vlere më të madhe në përcaktimin e periodontitit apikal:",
+    "answers": [
+      "Testi termik",
+      "Testi elektrik",
+      "Testi i palpacionit",
+      "Testi i perkusionit"
+    ],
+    "correct": 3,
+    "explanation": "Testi i perkusionit ka vlerë më të madhe për periodontitin apikal."
+  },
+  {
+    "id": "stomatologji-endodonti-228",
+    "question": "Thellime të kufizuara të xhepit paradontal mund të jenë:",
+    "answers": [
+      "Periodontitit akut apikal",
+      "Indikacion i një frakture të rrënjës",
+      "Gangrena e dhëmbit",
+      "Pulpit kronik gangrenoz"
+    ],
+    "correct": 1,
+    "explanation": "Xhepi i thellë dhe i ngushtë tregon frakturë të rrënjës."
+  },
+  {
+    "id": "stomatologji-endodonti-229",
+    "question": "Qëllimi kryesor i pulpotomisë në dhëmbët me rrënjë të paformuar është:",
+    "answers": [
+      "Të formohet plotësisht rrënja",
+      "Të ulë shenjat e inflamacionit",
+      "Të mbetet sa më shumë ind pulpar",
+      "Të qetësojë dhimbjen"
+    ],
+    "correct": 0,
+    "explanation": "Pulpotomia synon formimin e plotë të rrënjës."
+  },
+  {
+    "id": "stomatologji-endodonti-230",
+    "question": "Cila nga këto shenja përbën kundraindikacion për pulpotominë:",
+    "answers": [
+      "Dhimbja nga të ftohtat",
+      "Sensibiliteti në perkusion",
+      "Dhimbja që pushon me largimin e shkakut",
+      "Dhimbja që zgjat disa minuta"
+    ],
+    "correct": 1,
+    "explanation": "Ndjeshmëria në perkusion kundërindikon pulpotominë."
+  },
+  {
+    "id": "stomatologji-endodonti-231",
+    "question": "Cila është metoda më e preferuar e trajtimit të pulpalgisë akute:",
+    "answers": [
+      "Pulpektomia",
+      "Pulpotomia",
+      "Mbulimi indirekt i pulpës",
+      "Mbulimi direkt i pulpës"
+    ],
+    "correct": 0,
+    "explanation": "Pulpalgjia akute trajtohet me pulpektomi."
+  },
+  {
+    "id": "stomatologji-endodonti-232",
+    "question": "Shkaku kryesor i reaksioneve indore persistente është:",
+    "answers": [
+      "Trajtimi endodontik me një seancë",
+      "Trajtimi endodontik me shumë seanca",
+      "Instrumentimi i pamjaftueshëm",
+      "Diagnoza paraprake"
+    ],
+    "correct": 2,
+    "explanation": "Instrumentimi i pamjaftueshëm shkakton reaksione persistente."
+  },
+  {
+    "id": "stomatologji-endodonti-233",
+    "question": "Antibiotikët gjatë trajtimit të dhëmbëve jo vitalë në disa pacientë jepen:",
+    "answers": [
+      "Doza minimale",
+      "Në doza sulmi",
+      "Në doza të zakonshme",
+      "Në doza profilaktike"
+    ],
+    "correct": 2,
+    "explanation": "Antibiotikët jepen në doza të zakonshme terapeutike."
+  },
+  {
+    "id": "stomatologji-endodonti-234",
+    "question": "Dalja e materialeve të mbushjes tej apeksit shkakton:",
+    "answers": [
+      "Shërim të shpejtë të proceseve periapikale",
+      "Irritim të indeve periapikale",
+      "Bllokim të majës se rrënjës",
+      "Rrit përqindjen e suksesit"
+    ],
+    "correct": 1,
+    "explanation": "Materiali tej apeksit irriton indet periapikale."
+  }
+]

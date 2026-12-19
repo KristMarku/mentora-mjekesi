@@ -1,0 +1,5114 @@
+[
+  {
+    "id": "stomatologji-kirurgji-001",
+    "question": "Të gjitha shenjat klinike te mëposhtme i gjejmë në luksacionin bilateral te ATM, përveç njërës, cila është?",
+    "answers": [
+      "Pamundësi për të mbyllur gojën",
+      "Dhimbje pre-trageale",
+      "Asimetri faciale me laterodevijim të mentumit",
+      "Zhytje pre-trageale"
+    ],
+    "correct": 2,
+    "explanation": "Në luksacionin bilateral mandibula del përpara simetrikisht, pa asimetri dhe laterodevijim."
+  },
+  {
+    "id": "stomatologji-kirurgji-002",
+    "question": "Të gjitha pohimet e mëposhtme janë të sakta, përveç njërës cila është?",
+    "answers": [
+      "Sialolitiaza submandibulare është më e rrallë se ajo parotidiene",
+      "Sialolitet shpesh gjenden rastesisht në radiografi",
+      "Sialoadeniti mund të haset tek pacientë me sialolitiazë të vjetër",
+      "Sialodohiti është një inflamacion i duktusit salivar"
+    ],
+    "correct": 0,
+    "explanation": "Sialolitiaza submandibulare është më e shpeshtë se ajo parotidiene."
+  },
+  {
+    "id": "stomatologji-kirurgji-003",
+    "question": "Sindromi disfunksional i ATM:",
+    "answers": [
+      "Shpesh kërkon trajtim kirurgjikal",
+      "Gjithnjë pason një traumë",
+      "Gjithnjë radiologjikisht paraqet ndryshime të strukturave kockore të artikulacionit",
+      "Prek më shpesh seksin femër"
+    ],
+    "correct": 3,
+    "explanation": "Sindroma disfunksionale e ATM prek më shpesh femrat."
+  },
+  {
+    "id": "stomatologji-kirurgji-004",
+    "question": "Inflamacioni i mukozës që lidhet direkt me erupsionin e një dhëmballe pjekurie quhet:",
+    "answers": [
+      "Perikoronarit",
+      "Kist gingivar",
+      "Periostit",
+      "Stomatit i lokalizuar"
+    ],
+    "correct": 0,
+    "explanation": "Inflamacioni rreth kurorës së dhëmballës që del quhet perikoronarit."
+  },
+  {
+    "id": "stomatologji-kirurgji-005",
+    "question": "Në një frakturë unilaterale të dislokuar të kondilit:",
+    "answers": [
+      "Ka devijim në anën e prekur gjatë hapjes së gojës",
+      "Nuk ka latero-devijim gjatë hapjes së gojës",
+      "Ka devijim në anën e kundërt gjatë hapjes së gojës",
+      "Nuk ka prishje te okluzionit"
+    ],
+    "correct": 0,
+    "explanation": "Në frakturën e dislokuar të kondilit mandibula devijon nga ana e prekur gjatë hapjes."
+  },
+  {
+    "id": "stomatologji-kirurgji-006",
+    "question": "Një ulcer e mukozës bukale mund të jetë pasojë e:",
+    "answers": [
+      "Sindromit Sjogren",
+      "Sifilizit primar",
+      "Herpes",
+      "Kist i Stafne"
+    ],
+    "correct": 1,
+    "explanation": "Shankri i sifilizit primar mund të shfaqet si ulçer në mukozën bukale."
+  },
+  {
+    "id": "stomatologji-kirurgji-007",
+    "question": "Nga frakturat e mëposhtme, cilat japin prishje të okluzionit dentar?",
+    "answers": [
+      "Apofiza koronoide mandibulare",
+      "Kondilare unilaterale",
+      "Zygomatiko-malare",
+      "Etmoidale"
+    ],
+    "correct": 1,
+    "explanation": "Fraktura unilaterale kondilare prish okluzionin (kontakt i parakohshëm në anën e prekur)."
+  },
+  {
+    "id": "stomatologji-kirurgji-008",
+    "question": "Dhëmbet që mbeten më shpesh të përmbajtur janë:",
+    "answers": [
+      "Dhëmballet e pjekurisë poshtë",
+      "Kaninët inferiorë",
+      "Molarët e qumështit",
+      "Incizivët centralë lart"
+    ],
+    "correct": 0,
+    "explanation": "Dhëmballët e pjekurisë poshtë janë më shpesh të përmbajtur."
+  },
+  {
+    "id": "stomatologji-kirurgji-009",
+    "question": "Erozionet ose ulceracionet e mukozës janë të dhimbshme, përveç njërës cila është?",
+    "answers": [
+      "Lichen",
+      "Herpes",
+      "Sifilizi",
+      "Pemfigus"
+    ],
+    "correct": 2,
+    "explanation": "Ulçerat sifilitike janë zakonisht pa dhimbje."
+  },
+  {
+    "id": "stomatologji-kirurgji-010",
+    "question": "Fraktura Le Fort i paraqitet me:",
+    "answers": [
+      "Levizshmëri të nofullës se sipërme",
+      "Levizshmëri të piramidës nazale dhe të katit të mesëm të fytyrës",
+      "Simptomin e syzeve",
+      "Rrjedhje të likidit cerebro-spinal"
+    ],
+    "correct": 0,
+    "explanation": "Le Fort I jep lëvizshmëri të procesit alveolar dhe qiellzës (nofullës së sipërme)."
+  },
+  {
+    "id": "stomatologji-kirurgji-011",
+    "question": "Etiologjia e trizmusit mund të jetë:",
+    "answers": [
+      "Abscesi infraorbital",
+      "Abscesi bukal",
+      "Perikoronariti i molarit të pjekurisë poshtë",
+      "Abscesi i fosës kanine"
+    ],
+    "correct": 2,
+    "explanation": "Perikoronariti i molarit të pjekurisë poshtë shkakton trizmus."
+  },
+  {
+    "id": "stomatologji-kirurgji-012",
+    "question": "Në një pacient me luksacion të dy dhëmbëve inciziv central maksilar, cilin trajtim propozoni ju?",
+    "answers": [
+      "Fiksimin bimaksilar",
+      "Osteosintezën me pllaka",
+      "Fiksimin me splint unimaksilar",
+      "Të pritet cikatrizimi i mukozës"
+    ],
+    "correct": 2,
+    "explanation": "Luksacioni i incizivëve trajtohet me reponim dhe splint unimaksilar."
+  },
+  {
+    "id": "stomatologji-kirurgji-013",
+    "question": "Cili është rreziku më i madh imediat i një frakture të katit të mesëm të fytyrës (nazo- etmoidale)?",
+    "answers": [
+      "Meningjiti",
+      "Diplopia",
+      "Kontuzioni i nervit optik",
+      "Ankiloza e ATM"
+    ],
+    "correct": 0,
+    "explanation": "Fraktura nazo-etmoidale rrezikon rrjedhje likuori dhe meningit."
+  },
+  {
+    "id": "stomatologji-kirurgji-014",
+    "question": "Radiografia më e mirë për evidentimin e një sialoliti submandibular është:",
+    "answers": [
+      "Panorameksi",
+      "Okluzale",
+      "Laterale",
+      "Projeksioni postero-anterior i kokës"
+    ],
+    "correct": 1,
+    "explanation": "Radiografia okluzale tregon më mirë gurin submandibular."
+  },
+  {
+    "id": "stomatologji-kirurgji-015",
+    "question": "Cila nga shenjat klinike të mëposhtme na bën të mendojmë për një flegmon perimandibular veçanërisht të rrezikshëm?",
+    "answers": [
+      "Dhimbja e vazhdueshme",
+      "Temperatura e lartë",
+      "Krepitacioni",
+      "Trizmusi"
+    ],
+    "correct": 2,
+    "explanation": "Krepitacioni tregon infeksion me anaerobë gazformues."
+  },
+  {
+    "id": "stomatologji-kirurgji-016",
+    "question": "Indikacion për trajtim kirurgjikal ka vetëm në:",
+    "answers": [
+      "Agenezia dentare",
+      "Prognati mandibulare tek moshat 12-16 vjeçare",
+      "Prognati mandibulare tek adultet",
+      "Dizharmoni dento-maksilare"
+    ],
+    "correct": 2,
+    "explanation": "Prognatia mandibulare te të rriturit trajtohet kirurgjikalisht."
+  },
+  {
+    "id": "stomatologji-kirurgji-017",
+    "question": "Cila nga patologjitë e mëposhtme jep bllokim të përhershëm të nofullave?",
+    "answers": [
+      "Tetanozi",
+      "Hematoma e muskulit maseter",
+      "Ankiloza kockore e ATM",
+      "Artriti kronik i ATM"
+    ],
+    "correct": 2,
+    "explanation": "Ankiloza kockore e ATM jep bllokim të përhershëm."
+  },
+  {
+    "id": "stomatologji-kirurgji-018",
+    "question": "Tumefaksioni i gjëndrës së pështymës që ndodh gjatë ngrënies flet për:",
+    "answers": [
+      "Adenit inflamator",
+      "Parotit kronik",
+      "Adenoma pleomorfe",
+      "Litiazë të gjendrës"
+    ],
+    "correct": 3,
+    "explanation": "Fryrja e gjëndrës gjatë ngrënies tregon litiazë."
+  },
+  {
+    "id": "stomatologji-kirurgji-019",
+    "question": "Cila nga linjat e frakturave të mëposhtme kalon nëpër suturën sfeno-maksilare?",
+    "answers": [
+      "Le Fort II",
+      "Le Fort III",
+      "Le Fort I",
+      "Ombredanne"
+    ],
+    "correct": 2,
+    "explanation": "Linja Le Fort I kalon nëpër bashkimin pterigo-maksilar në pjesën e poshtme."
+  },
+  {
+    "id": "stomatologji-kirurgji-020",
+    "question": "Në ekzaminimin e pacientit në klinikë përdoren më shpesh:",
+    "answers": [
+      "Incizioni",
+      "Punksioni",
+      "Inspeksioni, palpacioni, perkursioni",
+      "Diafanoskopia"
+    ],
+    "correct": 2,
+    "explanation": "Ekzaminimi klinik bazohet në inspeksion, palpacion dhe perkusion."
+  },
+  {
+    "id": "stomatologji-kirurgji-021",
+    "question": "Diagnoza e saktë në kirurgjinë OMF ka rëndësi për:",
+    "answers": [
+      "Përgjegjësinë mjeko ligjore të personelit ndihmës",
+      "Përdorimin e të dhënave për statistikë",
+      "Mënyrën e mjekimit",
+      "Aspektin social"
+    ],
+    "correct": 2,
+    "explanation": "Diagnoza e saktë përcakton mënyrën e mjekimit."
+  },
+  {
+    "id": "stomatologji-kirurgji-022",
+    "question": "Reagim alergjik ndaj anestetikëve lokalë do të thotë:",
+    "answers": [
+      "Rritje e presionit arterial",
+      "Rritje e temperaturës",
+      "Prurit dhe skuqje të lëkurës",
+      "Humbje e ndjenjave"
+    ],
+    "correct": 2,
+    "explanation": "Alergjia ndaj anestetikut shfaqet me prurit dhe skuqje të lëkurës."
+  },
+  {
+    "id": "stomatologji-kirurgji-023",
+    "question": "Në trajtimin e shokut anafilaktik përdoret :",
+    "answers": [
+      "Adrenalina",
+      "Kofeina",
+      "Amoxicilina",
+      "Lidokaina"
+    ],
+    "correct": 0,
+    "explanation": "Shoku anafilaktik trajtohet me adrenalinë."
+  },
+  {
+    "id": "stomatologji-kirurgji-024",
+    "question": "Përqëndrimi më i përdorshëm i anestetikëve lokale në kirurgjinë OMF është :",
+    "answers": [
+      "12%",
+      "5%",
+      "0.55%",
+      "2%"
+    ],
+    "correct": 3,
+    "explanation": "Përqendrimi më i përdorur është 2% (lidokaina)."
+  },
+  {
+    "id": "stomatologji-kirurgji-025",
+    "question": "Anestezia e nervit alveolar inferior aplikohet në ndërhyrjet tek:",
+    "answers": [
+      "Incizivët e poshtëm",
+      "Kaninët e poshtëm",
+      "Molarët e sipërm",
+      "Molarët e poshtëm"
+    ],
+    "correct": 3,
+    "explanation": "Anestezia e nervit alveolar inferior përdoret për molarët e poshtëm."
+  },
+  {
+    "id": "stomatologji-kirurgji-026",
+    "question": "Perforacioni i sinusit maksilar ndodh gjatë:",
+    "answers": [
+      "Heqjes së dhëmbeve frontalë",
+      "Proceseve infeksioze të mukozës orale",
+      "Heqjes së molarëve të poshtërm",
+      "Heqjes së molarëve të sipërm"
+    ],
+    "correct": 3,
+    "explanation": "Perforacioni i sinusit ndodh gjatë heqjes së molarëve të sipërm."
+  },
+  {
+    "id": "stomatologji-kirurgji-027",
+    "question": "Trajtimi i alveolitit bëhet me:",
+    "answers": [
+      "Te gjitha se bashku",
+      "Vetëm me analgjezike",
+      "Vetëm me kyretazh",
+      "Vetëm me antibiotikë"
+    ],
+    "correct": 0,
+    "explanation": "Alveoliti trajtohet me kyretazh të butë, analgjezikë dhe antibiotikë kur nevojitet."
+  },
+  {
+    "id": "stomatologji-kirurgji-028",
+    "question": "Reimplantimi aplikohet në:",
+    "answers": [
+      "Dhëmbet e infektuar",
+      "Dhëmbet e traumatizuar (ekspulsio dentis)",
+      "Dhëmbet e qumështit të rezorbuar",
+      "Dhëmbet e transpozicionuar"
+    ],
+    "correct": 1,
+    "explanation": "Riimplantimi bëhet te dhëmbët e avulsionuar (ekspulsio dentis)."
+  },
+  {
+    "id": "stomatologji-kirurgji-029",
+    "question": "Në kirugjinë preprotetike përfshihet:",
+    "answers": [
+      "Asnjë e vërtetë",
+      "Reimplantim i dhëmbëve",
+      "Transplanti kutan",
+      "Thellimi i sulkuseve"
+    ],
+    "correct": 3,
+    "explanation": "Thellimi i sulkuseve është kirurgji preprotetike."
+  },
+  {
+    "id": "stomatologji-kirurgji-030",
+    "question": "Cila nga frakturat e mëposhtme të mandibulës mund të japë parestezi të buzës së poshtme?",
+    "answers": [
+      "Kondilare",
+      "Koronoide",
+      "Pre-angulare",
+      "E simfizës"
+    ],
+    "correct": 2,
+    "explanation": "Frakturat preangulare dëmtojnë nervin alveolar inferior dhe japin parestezi të buzës."
+  },
+  {
+    "id": "stomatologji-kirurgji-031",
+    "question": "Shenja patognomike e një shkëputjeje cranio-faciale është:",
+    "answers": [
+      "Prishja e okluzionit dentar",
+      "Ekimoza subkonjuktivale",
+      "Edema faciale",
+      "Lëvizshmëri e masivit facial"
+    ],
+    "correct": 3,
+    "explanation": "Lëvizshmëria e masivit facial është patognomonike për shkëputjen kranio-faciale."
+  },
+  {
+    "id": "stomatologji-kirurgji-032",
+    "question": "Cilët nga dhëmbët e përmendur, më shpesh mund të jenë shkaktarë të sinuzitit maksilar odontogjen?",
+    "answers": [
+      "Premolarët e parë",
+      "Dhëmballët e pjekurisë",
+      "Molarët e parë",
+      "Kanini"
+    ],
+    "correct": 2,
+    "explanation": "Molarët e parë janë shkaku më i shpeshtë i sinuzitit odontogjen."
+  },
+  {
+    "id": "stomatologji-kirurgji-033",
+    "question": "Një ulcer e mukozës bukale duhet konsideruar malinje derisa të konfirmohet nga biopsia nëse:",
+    "answers": [
+      "Ka bazë të fortë",
+      "Ka ngjyrë të bardhë",
+      "Ka ngjyrë të verdhë",
+      "Jep dhimbje spontane"
+    ],
+    "correct": 0,
+    "explanation": "Ulçeri me bazë të fortë (të induruar) duhet konsideruar malinj deri në biopsi."
+  },
+  {
+    "id": "stomatologji-kirurgji-034",
+    "question": "Cila nga shënjat e mëposhtme na orienton pa dyshim drejt diagnozës së sialolitiazës submandibulare?",
+    "answers": [
+      "Tumefaksion dhe dhimbje gjatë ushqyerjes",
+      "Rrjedhje purulente nga duktus Wharton",
+      "Tumefaksion sub-anguar",
+      "Tumefaksion i dyshemesë së gojës"
+    ],
+    "correct": 0,
+    "explanation": "Fryrja dhe dhimbja gjatë ushqyerjes orientojnë drejt sialolitiazës."
+  },
+  {
+    "id": "stomatologji-kirurgji-035",
+    "question": "Nje sinuzit maksilar kronik odontogjen është:",
+    "answers": [
+      "Unilateral",
+      "Hemorragjik",
+      "Bilateral",
+      "I trajtueshëm vetëm me medikamente"
+    ],
+    "correct": 0,
+    "explanation": "Sinuziti odontogjen është zakonisht unilateral."
+  },
+  {
+    "id": "stomatologji-kirurgji-036",
+    "question": "Nje tumefaksion parotid mund të jetë:",
+    "answers": [
+      "Kist i sinusit cervikal",
+      "Neurinome e nervit vagus",
+      "Adenopati",
+      "Kalkul e duktusit Wharton"
+    ],
+    "correct": 2,
+    "explanation": "Një fryrje parotide mund të jetë adenopati intraparotide."
+  },
+  {
+    "id": "stomatologji-kirurgji-037",
+    "question": "Otalgjia mund të shkaktohet nga:",
+    "answers": [
+      "Kist radikular nga molari i I",
+      "Probleme të ATM",
+      "Kista e duktusit tyro-glos",
+      "Kancer i dyshemesë së gojës"
+    ],
+    "correct": 1,
+    "explanation": "Problemet e ATM shkaktojnë otalgji."
+  },
+  {
+    "id": "stomatologji-kirurgji-038",
+    "question": "Parakontakti në zonën e molarëve është shenjë klinike e cilës frakture?",
+    "answers": [
+      "Paramediane",
+      "Koronoide",
+      "Ramus ascendens",
+      "Zygomatike"
+    ],
+    "correct": 2,
+    "explanation": "Frakturat e ramusit japin parakontakt në zonën e molarëve."
+  },
+  {
+    "id": "stomatologji-kirurgji-039",
+    "question": "Lokalizimi më tipik i ameloblastomës është:",
+    "answers": [
+      "Regioni premolar poshtë",
+      "Regioni mental",
+      "Regioni frontal sipër",
+      "Regioni angular"
+    ],
+    "correct": 3,
+    "explanation": "Ameloblastoma lokalizohet më shpesh në regjionin angular të mandibulës."
+  },
+  {
+    "id": "stomatologji-kirurgji-040",
+    "question": "Cilat nga kistat e mëposhtme janë me origjinë dentare?",
+    "answers": [
+      "Aneurizmal",
+      "Globulo-maksilar",
+      "Folikular",
+      "Kisti i Stafnes"
+    ],
+    "correct": 2,
+    "explanation": "Kisti folikular ka origjinë dentare."
+  },
+  {
+    "id": "stomatologji-kirurgji-041",
+    "question": "Cilat nga kistat e mëposhtme kanë lidhje me kockën hyoide?",
+    "answers": [
+      "Brankial",
+      "I duktusit tyrogloss",
+      "Ameloblastoma kistike",
+      "Kisti i erupsionit"
+    ],
+    "correct": 1,
+    "explanation": "Kisti i duktusit tireoglos lidhet me kockën hioide."
+  },
+  {
+    "id": "stomatologji-kirurgji-042",
+    "question": "Në cilat prej kistave të mëposhtme nuk mund të kemi të ruajtur vitalitetin e dhëmbëve?",
+    "answers": [
+      "Lateral",
+      "Periapikal",
+      "Incizival",
+      "Folikular"
+    ],
+    "correct": 1,
+    "explanation": "Kisti periapikal lidhet me dhëmb të devitalizuar."
+  },
+  {
+    "id": "stomatologji-kirurgji-043",
+    "question": "Osteomieliti akut odontogjen mund të trajtohet me antibioterapi për një periudhe kohore prej:",
+    "answers": [
+      "2 javore",
+      "5-7 ditore",
+      "30 ditore",
+      "6 mujor"
+    ],
+    "correct": 0,
+    "explanation": "Osteomieliti akut trajtohet me antibiotikë rreth 2 javë."
+  },
+  {
+    "id": "stomatologji-kirurgji-044",
+    "question": "Në cilin nga këto syndrome të mëposhtme pacientet kanë vështirësi në frymëmarrje që në lindje:",
+    "answers": [
+      "Sindromi Pierre-Robin",
+      "Sindromi Sjogren",
+      "Sindromi Eagle",
+      "Sindromi Kosten"
+    ],
+    "correct": 0,
+    "explanation": "Pierre-Robin jep vështirësi në frymëmarrje që në lindje (glosoptozë)."
+  },
+  {
+    "id": "stomatologji-kirurgji-045",
+    "question": "Karcinomat janë tumore malinje me origjinë:",
+    "answers": [
+      "Indi lidhor",
+      "Indi kockore",
+      "Indi kërcor",
+      "Epiteliale"
+    ],
+    "correct": 3,
+    "explanation": "Karcinomat janë tumore malinje me origjinë epiteliale."
+  },
+  {
+    "id": "stomatologji-kirurgji-046",
+    "question": "Në cilin nga sensivitetit e mëposhtme kemi të bëjme me nje kundrindikacion absolut për vendosjen e implantit dentarë:",
+    "answers": [
+      "Pacientë pa dhembë",
+      "Pacientë me sëmundje periodontal",
+      "Të sëmurë me insufiçece renale",
+      "Përdorues duhani"
+    ],
+    "correct": 2,
+    "explanation": "Insuficienca renale e rëndë është kundërindikacion i rëndësishëm për implantin."
+  },
+  {
+    "id": "stomatologji-kirurgji-047",
+    "question": "Sindromi aurikulo-temporal njihet ndryshe si:",
+    "answers": [
+      "Sindromi Maffuci",
+      "Sindromi Frey",
+      "Sindromi Kosten",
+      "Sindromi Apert"
+    ],
+    "correct": 1,
+    "explanation": "Sindroma aurikulo-temporale quhet sindroma Frey."
+  },
+  {
+    "id": "stomatologji-kirurgji-048",
+    "question": "Cila nga patologjitë e mëposhtme nuk është nje patologji inflamatore e A.T.M.-së:",
+    "answers": [
+      "Artriti reumatoid",
+      "Osteoartroza primare",
+      "Artriti reumatoid juvenil",
+      "Spondiliti ankilozant"
+    ],
+    "correct": 1,
+    "explanation": "Osteoartroza primare është degjenerative, jo inflamatore."
+  },
+  {
+    "id": "stomatologji-kirurgji-049",
+    "question": "Kur një dhëmb ka indikacion për heqje:",
+    "answers": [
+      "Pacienti ka dëshirë që ta heqë",
+      "Ndodhet në vijën e frakturës",
+      "Është i kariuar",
+      "Ka frakturë të apeksit"
+    ],
+    "correct": 1,
+    "explanation": "Dhëmbi në vijën e frakturës mund të ketë indikacion për heqje."
+  },
+  {
+    "id": "stomatologji-kirurgji-050",
+    "question": "Pas sa kohësh vihet re në radiografi formimi i kockës së re në alveolën pas ekstraksionit.",
+    "answers": [
+      "Pas 2 javësh",
+      "6-8 javë",
+      "Pas 1 muaj",
+      "Pas 10 ditësh"
+    ],
+    "correct": 1,
+    "explanation": "Kocka e re duket në radiografi pas rreth 6–8 javësh."
+  },
+  {
+    "id": "stomatologji-kirurgji-051",
+    "question": "Një tumor i klasifikuar si T2N1M0 përfshin:",
+    "answers": [
+      "Lezione me pak se 1cm, pa limfonodula dhe pa metastaza në distancë",
+      "Lezione mbi 4cm,nje limfonodul të palpueshme dhe me metastaza në distancë",
+      "Lezione1-3cm pa infiltrim ne thellësi, nje limfonodul të lëvizshme pa metastaza në distancë",
+      "Lezion mbi 3cm i infilturuar,me limfonodula bilateral te levizshme dhe pa metastaza në distancë"
+    ],
+    "correct": 2,
+    "explanation": "T2N1M0: tumor 2–4 cm, një nyje e lëvizshme, pa metastaza në distancë."
+  },
+  {
+    "id": "stomatologji-kirurgji-052",
+    "question": "Roli i adrenalinës në solucionin anestike:",
+    "answers": [
+      "Ul kohën e qëndrimit te anestetikut në inde",
+      "Vasodilatator",
+      "Hollues",
+      "Vazokonstruktor"
+    ],
+    "correct": 3,
+    "explanation": "Adrenalina është vazokonstriktor."
+  },
+  {
+    "id": "stomatologji-kirurgji-053",
+    "question": "Nëse nje pacient me indikacion per ekstraksion dentare referon per alergji nga lidokaina si veprohet:",
+    "answers": [
+      "administrohet tetrakaina",
+      "nuk kryhet interventi",
+      "administrohet mepivakaina",
+      "administrohet lidokaine pa adrenaline"
+    ],
+    "correct": 2,
+    "explanation": "Me alergji ndaj lidokainës mund të përdoret mepivakaina, pas vlerësimit."
+  },
+  {
+    "id": "stomatologji-kirurgji-054",
+    "question": "Nëse një ampule 2% sol lidokaine pa adrenaline permban 40mg lidocaine të paster, sa është numri maksimal i ampulave qe mund ti administrohet nje njeriu me peshe 80 kg kur doza maksimale e lejuar e anestetikut është 5mg/kg peshe.",
+    "answers": [
+      "10 ampula",
+      "7 ampula",
+      "5 ampula",
+      "12 ampula"
+    ],
+    "correct": 0,
+    "explanation": "80 kg × 5 mg = 400 mg; 400/40 = 10 ampula."
+  },
+  {
+    "id": "stomatologji-kirurgji-055",
+    "question": "Cila nga anestezitë e mëposhtme nuk kap nervin lingual:",
+    "answers": [
+      "anestezia mentale",
+      "anestezia Goë Gates",
+      "anestezia e nervit bucinator",
+      "anestezia mandibulare"
+    ],
+    "correct": 2,
+    "explanation": "Anestezia e nervit bukal nuk kap nervin lingual."
+  },
+  {
+    "id": "stomatologji-kirurgji-056",
+    "question": "Nje pacienti qe referon per nje angine pectoris te qendrueshme pas konsultes me kardiologun nuk duhet ti jepet:",
+    "answers": [
+      "nitroglicerine",
+      "anksiolitike",
+      "O2",
+      "anestetike locale me adrenaline mbi 1:100000"
+    ],
+    "correct": 3,
+    "explanation": "Te angina pectoris shmangen anestetikët me adrenalinë mbi 1:100000."
+  },
+  {
+    "id": "stomatologji-kirurgji-057",
+    "question": "Cila nga patologjitë e meposhtme nuk vjen si pasojë e një traume të ATM-së:",
+    "answers": [
+      "Kontuzioni",
+      "Artriti Reumatoid",
+      "Luksacioni",
+      "Ankiloza"
+    ],
+    "correct": 1,
+    "explanation": "Artriti reumatoid nuk vjen nga trauma."
+  },
+  {
+    "id": "stomatologji-kirurgji-058",
+    "question": "Cila nga këto sindroma shoqerohet me afte recidivante ne goje:",
+    "answers": [
+      "Sindromi Apert",
+      "Sindromi Sjogren",
+      "Sindromi Behcet",
+      "Sindromi Kosten"
+    ],
+    "correct": 2,
+    "explanation": "Sindroma Behçet shoqërohet me afte recidivante."
+  },
+  {
+    "id": "stomatologji-kirurgji-059",
+    "question": "Sindromi Maffuci karakterizohet nga:",
+    "answers": [
+      "hiperhidroze",
+      "zgjatje e procesit stiloid",
+      "hemangioma kavernoze ne koke dhe qafe",
+      "kserostomi"
+    ],
+    "correct": 2,
+    "explanation": "Sindroma Maffucci ka hemangioma (dhe enkondroma)."
+  },
+  {
+    "id": "stomatologji-kirurgji-060",
+    "question": "Shkaku kryesor i submaksilitit është:",
+    "answers": [
+      "Kalkula salivare",
+      "Perikoronariti",
+      "Periodontiti i molareve",
+      "Periodontit i premolarëve"
+    ],
+    "correct": 0,
+    "explanation": "Shkaku kryesor i submaksilitit është guri salivar."
+  },
+  {
+    "id": "stomatologji-kirurgji-061",
+    "question": "Sialoadenitet kronike prekin më shpesh:",
+    "answers": [
+      "Gjëndrën submandibulare",
+      "Gjëndrat aksesore",
+      "Gjëndrën sublinguale",
+      "Gjëndrën parotis"
+    ],
+    "correct": 3,
+    "explanation": "Sialoadenitet kronike prekin më shpesh parotidën."
+  },
+  {
+    "id": "stomatologji-kirurgji-062",
+    "question": "Kush nga patologjitë e mëposhtme mund të ketë krepitacion në prekje:",
+    "answers": [
+      "Kistat e nofullave",
+      "Ranula",
+      "Mukocelja",
+      "Kista koli media"
+    ],
+    "correct": 0,
+    "explanation": "Kistet e nofullave mund të japin krepitacion (\"fletë pergamene\") në prekje."
+  },
+  {
+    "id": "stomatologji-kirurgji-063",
+    "question": "Hemangioma intrakockore mund të trajtohet me:",
+    "answers": [
+      "Lipoidol",
+      "Vitamino-terapi",
+      "Jod-lipol",
+      "Ro-terapi"
+    ],
+    "correct": 0,
+    "explanation": "Hemangioma intrakockore mund të trajtohet me lipiodol (embolizim/sklerozim)."
+  },
+  {
+    "id": "stomatologji-kirurgji-064",
+    "question": "T1N1M0 sipas sistemit TNM përfshin:",
+    "answers": [
+      "Stadin e parë",
+      "Stadin e tretë",
+      "Stadin e dytë",
+      "Stadin e katërt"
+    ],
+    "correct": 1,
+    "explanation": "T1N1M0 përbën stadin III."
+  },
+  {
+    "id": "stomatologji-kirurgji-065",
+    "question": "T2N2M0 sipas sistemit TNM përfshin:",
+    "answers": [
+      "Stadin e katërt",
+      "Stadin e dytë",
+      "Stadin e tretë",
+      "Stadin e parë"
+    ],
+    "correct": 0,
+    "explanation": "T2N2M0 përbën stadin IV."
+  },
+  {
+    "id": "stomatologji-kirurgji-066",
+    "question": "Sarkomat e nofullave metastazojnë më shumë:",
+    "answers": [
+      "Me rrugë hematogjene",
+      "Me rrugë limfatike",
+      "Perkontinuitatem",
+      "Nëpërmjet lëngut cerebrospinal"
+    ],
+    "correct": 0,
+    "explanation": "Sarkomat metastazojnë kryesisht me rrugë hematogjene."
+  },
+  {
+    "id": "stomatologji-kirurgji-067",
+    "question": "Në luksacionin unilateral të ATM nofulla spostohet:",
+    "answers": [
+      "Në drejtim lateral",
+      "Në anën e semurë",
+      "Në drejtim medial",
+      "Në anën e shëndoshë"
+    ],
+    "correct": 3,
+    "explanation": "Në luksacionin unilateral mandibula zhvendoset drejt anës së shëndoshë."
+  },
+  {
+    "id": "stomatologji-kirurgji-068",
+    "question": "Ombredami jep klasifikim të frakturave në:",
+    "answers": [
+      "Mandibul",
+      "Os frontale",
+      "Os temporal",
+      "Maksilë"
+    ],
+    "correct": 3,
+    "explanation": "Ombredanne klasifikon frakturat e maksilës."
+  },
+  {
+    "id": "stomatologji-kirurgji-069",
+    "question": "Vulnus Combustum është plagë nga:",
+    "answers": [
+      "Traumat",
+      "Djegia",
+      "Armët e zjarrit",
+      "Kafshimi nga gjarpëri"
+    ],
+    "correct": 1,
+    "explanation": "Vulnus combustum është plagë nga djegia."
+  },
+  {
+    "id": "stomatologji-kirurgji-070",
+    "question": "Vulnus Sclopetarum është plagë nga:",
+    "answers": [
+      "Jatrogjene",
+      "Kafshimi nga qeni",
+      "Djegia",
+      "Armët e zjarrit"
+    ],
+    "correct": 3,
+    "explanation": "Vulnus sclopetarum është plagë nga armë zjarri."
+  },
+  {
+    "id": "stomatologji-kirurgji-071",
+    "question": "Tesuto-terapia përdoret në mjekimin e:",
+    "answers": [
+      "Proceseve infeksioze",
+      "Trajtimin e kalkulave salivare",
+      "Traumave",
+      "Dhimbjeve neuralgjike"
+    ],
+    "correct": 3,
+    "explanation": "Tesutoterapia (sipas Filatov) është përdorur në dhimbjet neuralgjike."
+  },
+  {
+    "id": "stomatologji-kirurgji-072",
+    "question": "Kalkulat salivare duken në Ro\"grafi kur janë:",
+    "answers": [
+      "Rontgenotransparent",
+      "Imazherik",
+      "Radiologjik",
+      "Rontgenoopak"
+    ],
+    "correct": 3,
+    "explanation": "Gurët shihen në radiografi kur janë radioopakë."
+  },
+  {
+    "id": "stomatologji-kirurgji-073",
+    "question": "Cistadenolimfoma prek më shumë:",
+    "answers": [
+      "Gjëndrën parotis",
+      "Gjëndrën e pështymës sublinguale",
+      "Gjëndrat aksesore të pështymës",
+      "Gjëndrën e pështymës submandibulare"
+    ],
+    "correct": 0,
+    "explanation": "Cistadenolimfoma (Warthin) prek më shumë parotidën."
+  },
+  {
+    "id": "stomatologji-kirurgji-074",
+    "question": "Sarkoidoza është një sëmundje:",
+    "answers": [
+      "Traumatike",
+      "Sistemike",
+      "Tumorale",
+      "E zhvillimit"
+    ],
+    "correct": 1,
+    "explanation": "Sarkoidoza është sëmundje sistemike."
+  },
+  {
+    "id": "stomatologji-kirurgji-075",
+    "question": "Adamantinoma preferon më shumë:",
+    "answers": [
+      "Os zygomatikum",
+      "Mandibulën",
+      "Maksilën",
+      "Os nazale"
+    ],
+    "correct": 1,
+    "explanation": "Adamantinoma (ameloblastoma) preferon mandibulën."
+  },
+  {
+    "id": "stomatologji-kirurgji-076",
+    "question": "Kerubizmi është një sëmundje:",
+    "answers": [
+      "Gjenetike",
+      "Malinje",
+      "Traumatike",
+      "E fituar"
+    ],
+    "correct": 0,
+    "explanation": "Kerubizmi është sëmundje gjenetike."
+  },
+  {
+    "id": "stomatologji-kirurgji-077",
+    "question": "Kuriterapia përdoret në mjekimin e:",
+    "answers": [
+      "Tumoreve beninj",
+      "Tumoreve malinj",
+      "Proceseve infeksioze",
+      "Hemangiomave"
+    ],
+    "correct": 1,
+    "explanation": "Kuriterapia (brakiterapia) përdoret për tumoret malinje."
+  },
+  {
+    "id": "stomatologji-kirurgji-078",
+    "question": "Elektromyografia përdoret për egzaminimin e:",
+    "answers": [
+      "Gjuhës",
+      "Qafës",
+      "Veshit",
+      "ATM"
+    ],
+    "correct": 3,
+    "explanation": "Elektromiografia përdoret për ekzaminimin e ATM dhe muskujve përtypës."
+  },
+  {
+    "id": "stomatologji-kirurgji-079",
+    "question": "Kush nga frakturat e mëposhtme të mandibulës mund të japë asfiksi:",
+    "answers": [
+      "Fraktura bilaterale mentale",
+      "Fraktura bilaterale angulare",
+      "Fraktura bilateral e ramus ascendant",
+      "Fraktura bilaterale e procesit articular"
+    ],
+    "correct": 0,
+    "explanation": "Fraktura bilaterale mentale lejon rënien e gjuhës prapa dhe asfiksi."
+  },
+  {
+    "id": "stomatologji-kirurgji-080",
+    "question": "Mjekimi ortopedik i frakturave të nofullave është i preferuar në:",
+    "answers": [
+      "Fëmijë",
+      "Në fraktura multiple",
+      "Të sëmurë psiqikë",
+      "Të rritur"
+    ],
+    "correct": 0,
+    "explanation": "Mjekimi ortopedik preferohet te fëmijët."
+  },
+  {
+    "id": "stomatologji-kirurgji-081",
+    "question": "Neuralgjia e nervit glosofaringeus trajtohet me:",
+    "answers": [
+      "Mjekim kirurgjikal",
+      "Tekretol",
+      "Mjekim paliativ",
+      "Me laser"
+    ],
+    "correct": 1,
+    "explanation": "Neuralgjia e glosofaringeut trajtohet me karbamazepinë (Tegretol)."
+  },
+  {
+    "id": "stomatologji-kirurgji-082",
+    "question": "Fistulat e lindura në buzën e poshtme janë:",
+    "answers": [
+      "Traumatike",
+      "Infeksione",
+      "Defekte",
+      "Të fituara"
+    ],
+    "correct": 2,
+    "explanation": "Fistulat e lindura të buzës janë defekte zhvillimore."
+  },
+  {
+    "id": "stomatologji-kirurgji-083",
+    "question": "Kush nga trekëndëshat e mëposhtëm të qafës nuk bën pjesë në trekëndëshin anterior të qafës:",
+    "answers": [
+      "Digastrik",
+      "Karotid",
+      "Muskular",
+      "Supraklavikular"
+    ],
+    "correct": 3,
+    "explanation": "Trekëndëshi supraklavikular i përket trekëndëshit posterior."
+  },
+  {
+    "id": "stomatologji-kirurgji-084",
+    "question": "Kush nga formacionet anatomike nuk bën pjesë në trekëndëshin submandibular:",
+    "answers": [
+      "Arteria faciale",
+      "Vena jugulare eksterna",
+      "Glandula submandibulare",
+      "Vena faciale"
+    ],
+    "correct": 1,
+    "explanation": "Vena jugulare e jashtme nuk ndodhet në trekëndëshin submandibular."
+  },
+  {
+    "id": "stomatologji-kirurgji-085",
+    "question": "Ro-grafite okluzale nuk përdoren për ekzaminimin e:",
+    "answers": [
+      "Palatumit",
+      "Sinuseve maksilar",
+      "Trupit të mandibulës",
+      "Dyshemesë së gojës"
+    ],
+    "correct": 1,
+    "explanation": "Radiografitë okluzale nuk përdoren për sinuset maksilare."
+  },
+  {
+    "id": "stomatologji-kirurgji-086",
+    "question": "Ekografia jep të dhëna të mira për:",
+    "answers": [
+      "Kockën",
+      "Sinusin maksilar",
+      "Indet e buta",
+      "Os nazale"
+    ],
+    "correct": 2,
+    "explanation": "Ekografia jep të dhëna të mira për indet e buta."
+  },
+  {
+    "id": "stomatologji-kirurgji-087",
+    "question": "Procedurat endoskopike nuk përdoren në:",
+    "answers": [
+      "ATM",
+      "Tumoret malinj të gjuhës",
+      "Traumatologji",
+      "Sinusin maksilar"
+    ],
+    "correct": 1,
+    "explanation": "Endoskopia nuk përdoret në tumoret malinje të gjuhës."
+  },
+  {
+    "id": "stomatologji-kirurgji-088",
+    "question": "Në të sëmuret me shok hemoragjik duhet patjetër tu jepet gjak kur hematokriti është:",
+    "answers": [
+      "40",
+      "Nën 25",
+      "30",
+      "35"
+    ],
+    "correct": 1,
+    "explanation": "Transfuzioni nevojitet kur hematokriti bie nën 25%."
+  },
+  {
+    "id": "stomatologji-kirurgji-089",
+    "question": "Matja e vitalitetit të dhëmbit nuk ka vlerë në:",
+    "answers": [
+      "Traumatologji",
+      "Kirurgjinë ortognatike",
+      "Tumoret malinj të nofullave",
+      "Korrigjimin e defekteve të qiellzës"
+    ],
+    "correct": 3,
+    "explanation": "Vitaliteti i dhëmbëve nuk ka vlerë në korrigjimin e defekteve të qiellzës."
+  },
+  {
+    "id": "stomatologji-kirurgji-090",
+    "question": "Kush nga fazat e mëposhtme nuk merr pjesë në shërimin e plagës:",
+    "answers": [
+      "Faza rimodeluese",
+      "Faza rezorbuese",
+      "Faza inflamatore",
+      "Faza proliferative"
+    ],
+    "correct": 1,
+    "explanation": "\"Faza rezorbuese\" nuk është fazë e shërimit të plagës."
+  },
+  {
+    "id": "stomatologji-kirurgji-091",
+    "question": "Kush nga lëndët e mëposhtme nuk bën pjesë në anestetikët inhalatorë:",
+    "answers": [
+      "Sevoflurani",
+      "Halotani",
+      "Isoflurani",
+      "Tiopentali"
+    ],
+    "correct": 3,
+    "explanation": "Tiopentali është anestetik intravenoz."
+  },
+  {
+    "id": "stomatologji-kirurgji-092",
+    "question": "Kush nga fazat në anestezinë e përgjithshme nuk ekziston:",
+    "answers": [
+      "Induksioni",
+      "Mbajtja",
+      "Suksioni",
+      "Zgjimi"
+    ],
+    "correct": 2,
+    "explanation": "\"Suksioni\" nuk është fazë e anestezisë."
+  },
+  {
+    "id": "stomatologji-kirurgji-093",
+    "question": "Kush nga sindromet është komplikacion i anestezisë gjenerale:",
+    "answers": [
+      "Mendelsonit",
+      "Melkersonit",
+      "Paget",
+      "Rosental"
+    ],
+    "correct": 0,
+    "explanation": "Sindroma Mendelson (aspirimi) është komplikacion i anestezisë së përgjithshme."
+  },
+  {
+    "id": "stomatologji-kirurgji-094",
+    "question": "Kush nga qëllimet e anestezisë lokale nuk qëndron:",
+    "answers": [
+      "Diagnostik",
+      "Analgjezik",
+      "Terapeutik",
+      "Patognomonik"
+    ],
+    "correct": 3,
+    "explanation": "\"Patognomonik\" nuk është qëllim i anestezisë lokale."
+  },
+  {
+    "id": "stomatologji-kirurgji-095",
+    "question": "Kush nga anestetikët nuk bën pjesë në grupin amid:",
+    "answers": [
+      "Lidokaina",
+      "Tetrakaina",
+      "Bupivakaina",
+      "Mepivakaina"
+    ],
+    "correct": 1,
+    "explanation": "Tetrakaina është ester."
+  },
+  {
+    "id": "stomatologji-kirurgji-096",
+    "question": "Kush nga komplikacionet e anestezisë tuberale nuk qëndron:",
+    "answers": [
+      "Zonat iskiemike",
+      "Dëmtimi i bulbus okuli",
+      "Pareza e nervit facial",
+      "Infeksioni"
+    ],
+    "correct": 2,
+    "explanation": "Pareza faciale nuk është komplikacion i anestezisë tuberale."
+  },
+  {
+    "id": "stomatologji-kirurgji-097",
+    "question": "Kush nga fenomenet nuk merr pjesë në alergji:",
+    "answers": [
+      "Kutane",
+      "Nervore",
+      "Respiratore",
+      "Cirkulatore"
+    ],
+    "correct": 1,
+    "explanation": "Fenomenet nervore nuk janë pjesë e alergjisë."
+  },
+  {
+    "id": "stomatologji-kirurgji-098",
+    "question": "Kush është kriteri që përcakton heqjen e rrënjës së dhëmbëve me brozhdiker:",
+    "answers": [
+      "Niveli i thyerjes",
+      "Regjioni",
+      "Dhëmbi",
+      "Luksimi i rrënjës"
+    ],
+    "correct": 0,
+    "explanation": "Niveli i thyerjes përcakton heqjen e rrënjës me broshdiker."
+  },
+  {
+    "id": "stomatologji-kirurgji-099",
+    "question": "Kush nga komplikacionet e denticio-difficilis nuk ekziston:",
+    "answers": [
+      "Angina dentare",
+      "Afta recidivante",
+      "Ulceracion kronik",
+      "Stomatitis odontojazik"
+    ],
+    "correct": 1,
+    "explanation": "Aftat recidivante nuk janë komplikacion i dentitio difficilis."
+  },
+  {
+    "id": "stomatologji-kirurgji-100",
+    "question": "Guide surgery përdoret më shumë në:",
+    "answers": [
+      "Kirurgjinë O.M.F",
+      "Defektet e lindura buzë qiellzë",
+      "Onkologji",
+      "Implantologjinë orale"
+    ],
+    "correct": 3,
+    "explanation": "Kirurgjia e drejtuar (guided surgery) përdoret kryesisht në implantologji."
+  },
+  {
+    "id": "stomatologji-kirurgji-101",
+    "question": "Kush nga materialet e mëposhtme nuk përdoret në kirurgjinë rikonstruktive O.M.F:",
+    "answers": [
+      "Poliesteramidi",
+      "Kalciumfosfat cementi",
+      "Keramikat",
+      "Bonegrafti"
+    ],
+    "correct": 0,
+    "explanation": "Poliesteramidi nuk përdoret në kirurgjinë rikonstruktive OMF."
+  },
+  {
+    "id": "stomatologji-kirurgji-102",
+    "question": "Kush nga indet e mëposhtme nuk përfshihet në sindromin Romberg:",
+    "answers": [
+      "Lëkura",
+      "Kocka",
+      "Qimet",
+      "Muskujt"
+    ],
+    "correct": 2,
+    "explanation": "Sindroma Romberg prek lëkurën, dhjamin, muskujt dhe kockën; qimet preken më pak."
+  },
+  {
+    "id": "stomatologji-kirurgji-103",
+    "question": "Artroskopia nuk na ndihmon për:",
+    "answers": [
+      "Inspeksionin e strukturave të brëndshme të ATM",
+      "Për shintigrafi",
+      "Për procedurën kirurgjikale",
+      "Për biopsy"
+    ],
+    "correct": 1,
+    "explanation": "Artroskopia nuk përdoret për shintigrafi."
+  },
+  {
+    "id": "stomatologji-kirurgji-104",
+    "question": "Kush nga agjentët e mëposhtëm nuk është përgjegjës për reaksion alergjik në kirurgjinë O.M.F:",
+    "answers": [
+      "Produktet e gjakut",
+      "Adrenalina",
+      "Anestetiku lokal",
+      "Antibiotikët"
+    ],
+    "correct": 1,
+    "explanation": "Adrenalina nuk shkakton reaksion alergjik."
+  },
+  {
+    "id": "stomatologji-kirurgji-105",
+    "question": "Kush nga situatat e mëposhtme nuk luan rol në trajtimin e një të sëmuri me infeksion të regjionit oro-max-cerfiko-facial:",
+    "answers": [
+      "Vlerësimi ABC",
+      "Eleminimi i burimit të infeksionit",
+      "Vlerësimi ABCDE",
+      "Antibiotiko terapia"
+    ],
+    "correct": 2,
+    "explanation": "Vlerësimi ABC është mjaftueshëm; ABCDE i përket protokollit të traumës."
+  },
+  {
+    "id": "stomatologji-kirurgji-106",
+    "question": "Vidat kockore në regjionin O.M.F nuk përdoren në:",
+    "answers": [
+      "Ortodontci",
+      "Traumatologji",
+      "Onkologji",
+      "Terapi"
+    ],
+    "correct": 3,
+    "explanation": "Vidat kockore përdoren në ortodonci, traumatologji dhe onkologji."
+  },
+  {
+    "id": "stomatologji-kirurgji-107",
+    "question": "Kush nga teknikat e mëposhtme nuk përdoret në trajtimin e lezioneve të indeve të buta të kavitetit oral:",
+    "answers": [
+      "Elektrobisturia",
+      "Lazer kirurgjia",
+      "Piezokirurgjia",
+      "Azoti i lëngshëm"
+    ],
+    "correct": 2,
+    "explanation": "Piezokirurgjia përdoret për kockën, jo për indet e buta."
+  },
+  {
+    "id": "stomatologji-kirurgji-108",
+    "question": "Distraksion osteogjeneza në kirurgjinë kranio-maksilo-faciale për herë të parë e aplikoi:",
+    "answers": [
+      "Ilizarovi",
+      "Cadvilla",
+      "Tessier",
+      "Mc Cartny"
+    ],
+    "correct": 3,
+    "explanation": "Distraksion-osteogjenezën kraniofaciale e aplikoi i pari McCarthy."
+  },
+  {
+    "id": "stomatologji-kirurgji-109",
+    "question": "Cila nga vaksinat e mëposhtme duhet të bëhet kur bëjmë një reimplantim për arsye traumatike:",
+    "answers": [
+      "Vaksina antirakite",
+      "Vaksina e Hiv",
+      "Vaksina antitetanike",
+      "Vaksina e poliomelitit"
+    ],
+    "correct": 2,
+    "explanation": "Pas riimplantimit traumatik bëhet vaksina antitetanike."
+  },
+  {
+    "id": "stomatologji-kirurgji-110",
+    "question": "Kush nga teknikat e mëposhtme nuk bën pjesë në estetikën O.M.F:",
+    "answers": [
+      "Facelift",
+      "Zbardhja e dhëmbëve",
+      "Kirurgjia ortognatike",
+      "Kirurgjia dento alveolare"
+    ],
+    "correct": 3,
+    "explanation": "Kirurgjia dento-alveolare nuk është estetikë OMF."
+  },
+  {
+    "id": "stomatologji-kirurgji-111",
+    "question": "Odontoma nga ana histopatologjike është e përbërë nga:",
+    "answers": [
+      "Zmalt, dentinë, cement",
+      "Zmalt, dentinë, cement, ind fibroz",
+      "Zmalt, dentinë, cement, kockë",
+      "Zmalt, dentine"
+    ],
+    "correct": 0,
+    "explanation": "Odontoma përbëhet nga smalt, dentinë dhe cement."
+  },
+  {
+    "id": "stomatologji-kirurgji-112",
+    "question": "Në cilat nga anestezitë e mëposhtme mund të ndodhë parezë apo paralize faciale:",
+    "answers": [
+      "Anestezinë mentale",
+      "Anestezinë incizivale",
+      "Anestezinë tuberale",
+      "Anestezinë palatinale"
+    ],
+    "correct": 2,
+    "explanation": "Anestezia tuberale mund të japë parezë faciale nga difuzioni i anestetikut."
+  },
+  {
+    "id": "stomatologji-kirurgji-113",
+    "question": "Çrregullimet e tubit të Eustakut vijnë nga:",
+    "answers": [
+      "Anomalitë e gjuhës",
+      "Anomalitë e buzës",
+      "Anomalitë e syrit",
+      "Anomalitë e qiellzës"
+    ],
+    "correct": 3,
+    "explanation": "Anomalitë e qiellzës prishin funksionin e tubit të Eustakut."
+  },
+  {
+    "id": "stomatologji-kirurgji-114",
+    "question": "Anestezia gjenerale hypotensive në kirurgjinë ortognatike dëmton më shumë:",
+    "answers": [
+      "Stomakun",
+      "Veshkat",
+      "Mushkëritë",
+      "Kockën e nofullave"
+    ],
+    "correct": 1,
+    "explanation": "Anestezia hipotensive dëmton më shumë veshkat."
+  },
+  {
+    "id": "stomatologji-kirurgji-115",
+    "question": "Kush nga planet anatomike kokë qafë nuk egziston:",
+    "answers": [
+      "Plani oblik",
+      "Plani sagital",
+      "Plani median",
+      "Plani koronal"
+    ],
+    "correct": 0,
+    "explanation": "\"Plani oblik\" nuk është plan anatomik."
+  },
+  {
+    "id": "stomatologji-kirurgji-116",
+    "question": "Glabela ndodhet në:",
+    "answers": [
+      "Kockën parietale",
+      "Kockën oksipitale",
+      "Kockën temporale",
+      "Kockën frontale"
+    ],
+    "correct": 3,
+    "explanation": "Glabela ndodhet në kockën frontale."
+  },
+  {
+    "id": "stomatologji-kirurgji-117",
+    "question": "Procesi stiloid ndodhet në:",
+    "answers": [
+      "Kockën temporale",
+      "Kockën mastoide",
+      "Kockën oksipitale",
+      "Kockën sfenoidale"
+    ],
+    "correct": 0,
+    "explanation": "Procesi stiloid i përket kockës temporale."
+  },
+  {
+    "id": "stomatologji-kirurgji-118",
+    "question": "Muskuli pterigoid lateral përbëhet nga:",
+    "answers": [
+      "Një pjesë e vetme",
+      "Katër pjesë",
+      "Tre pjesë",
+      "Dy pjesë"
+    ],
+    "correct": 3,
+    "explanation": "Pterigoidi lateral ka dy koka."
+  },
+  {
+    "id": "stomatologji-kirurgji-119",
+    "question": "Kush nga proçeset e mëposhtme nuk është pjesë e maxillës:",
+    "answers": [
+      "Proçesi orbital",
+      "Proçesi palatinal",
+      "Proçesi zygomatikë",
+      "Proçesi frontal"
+    ],
+    "correct": 0,
+    "explanation": "Maksila nuk ka proces orbital (ka proces frontal, zigomatik, palatinal dhe alveolar)."
+  },
+  {
+    "id": "stomatologji-kirurgji-120",
+    "question": "Kush nga muskujt e mëposhtëm nuk fiksohet në mandibul:",
+    "answers": [
+      "Muskuli mental",
+      "Muskuli orbikularis oris",
+      "Muskuli depresor angulus oris",
+      "Muskuli platizma"
+    ],
+    "correct": 1,
+    "explanation": "Orbicularis oris nuk fiksohet në mandibulë."
+  },
+  {
+    "id": "stomatologji-kirurgji-121",
+    "question": "Kush nga strukturat e mëposhtme kockore nuk është pjesë e mandibulës:",
+    "answers": [
+      "Fosa sublinguale",
+      "Fosa digastrike",
+      "Fovea platizma",
+      "Fosa submandibulare"
+    ],
+    "correct": 2,
+    "explanation": "\"Fovea platizma\" nuk është strukturë e mandibulës."
+  },
+  {
+    "id": "stomatologji-kirurgji-122",
+    "question": "Arteria maksilare interna mund të dëmtohet më shumë:",
+    "answers": [
+      "Në trajtimin kirurgjikal të ankilozes së A.T.M",
+      "Ne radikalen e sinusit maxillar",
+      "Në heqjen e molarit të tretë poshtë",
+      "Në ostotomine Obëegeser-Dalpont"
+    ],
+    "correct": 0,
+    "explanation": "Arteria maksilare interna dëmtohet në operacionet e ankilozës së ATM."
+  },
+  {
+    "id": "stomatologji-kirurgji-123",
+    "question": "PET-skaneri jep të dhëna të mira:",
+    "answers": [
+      "Ne fushën e plastikës",
+      "Në fushën e onkologjisë",
+      "Në fushën e traumatologjisë",
+      "Në fushën dentare"
+    ],
+    "correct": 1,
+    "explanation": "PET jep të dhëna të mira në onkologji."
+  },
+  {
+    "id": "stomatologji-kirurgji-124",
+    "question": "Kush nga antikoagulantët e mëposhtëm nuk përdoret në të semurët me infarkt myokardi:",
+    "answers": [
+      "Sintrom",
+      "Coumadinë",
+      "Ventolin",
+      "Aspirinë"
+    ],
+    "correct": 2,
+    "explanation": "Ventolini është bronkodilatator."
+  },
+  {
+    "id": "stomatologji-kirurgji-125",
+    "question": "Kush nga preparatet e mëposhtme nuk bën pjesë në urgjencën mjeksore:",
+    "answers": [
+      "Aspirina",
+      "Diazepami",
+      "O2",
+      "Adrenalina"
+    ],
+    "correct": 0,
+    "explanation": "Aspirina nuk është bar i urgjencës së përgjithshme si diazepami, O₂ dhe adrenalina."
+  },
+  {
+    "id": "stomatologji-kirurgji-126",
+    "question": "Kush nga shenjat e mëposhtme nuk bën pjesë në sindromin Melkerson-Rosental:",
+    "answers": [
+      "Gjuhe e çarë",
+      "Edemë e buzëve",
+      "Paralize faciale unilaterale",
+      "Aftë recidivante"
+    ],
+    "correct": 3,
+    "explanation": "Melkersson-Rosenthal ka gjuhë të çarë, edemë buzësh dhe paralizë faciale, jo afte recidivante."
+  },
+  {
+    "id": "stomatologji-kirurgji-127",
+    "question": "Kush nga shenjat klinike te mëposhtme nuk është pjesë e shokut anafilaktik:",
+    "answers": [
+      "Kruarje",
+      "Cefale",
+      "Rinite",
+      "Sinuzite"
+    ],
+    "correct": 3,
+    "explanation": "Sinuziti nuk është shenjë e shokut anafilaktik."
+  },
+  {
+    "id": "stomatologji-kirurgji-128",
+    "question": "Kush nga shenjat e mëposhtme nuk është pjesë e intoksikacionit nga solucionet anafilaktike:",
+    "answers": [
+      "Konvulsione",
+      "Konfuzion",
+      "Diare",
+      "Aritmi"
+    ],
+    "correct": 2,
+    "explanation": "Diarreja nuk është shenjë e intoksikimit me anestetikë lokalë."
+  },
+  {
+    "id": "stomatologji-kirurgji-129",
+    "question": "Kush nga preparatet e mëposhtme nuk bën pjesë në lëndët anestetike inhalatore:",
+    "answers": [
+      "Desflurani",
+      "Izoflurani",
+      "Sevoflurani",
+      "Butoflurani"
+    ],
+    "correct": 3,
+    "explanation": "\"Butofluran\" nuk ekziston."
+  },
+  {
+    "id": "stomatologji-kirurgji-130",
+    "question": "Kush nga preparatet e mëposhtme nuk bën pjesë në lëndet anestetike intravenoze:",
+    "answers": [
+      "Ketamina",
+      "Propofoli",
+      "Fentanyli",
+      "Oksitamina"
+    ],
+    "correct": 3,
+    "explanation": "\"Oksitamina\" nuk është anestetik intravenoz."
+  },
+  {
+    "id": "stomatologji-kirurgji-131",
+    "question": "Kush nga sindromet e mëposhtme është ndërlikim i anestezisë së përgjithshme:",
+    "answers": [
+      "Sindromi Melkersonit",
+      "Sindromi Petersonit",
+      "Sindromi Mendelsonit",
+      "Sindromi Romansonit"
+    ],
+    "correct": 2,
+    "explanation": "Sindroma Mendelson është ndërlikim i anestezisë së përgjithshme."
+  },
+  {
+    "id": "stomatologji-kirurgji-132",
+    "question": "Kush nga shenjat e mëposhtme nuk është pjesë e hipertermisë malinje:",
+    "answers": [
+      "Spazma e muskulit mylohyoid",
+      "Acidoza",
+      "Spazma e muskulit maseter",
+      "Takikardia"
+    ],
+    "correct": 0,
+    "explanation": "Hipertermia malinje jep spazëm të maseterit, acidozë dhe takikardi, jo spazëm të milohioidit."
+  },
+  {
+    "id": "stomatologji-kirurgji-133",
+    "question": "Kush nga elevatoret e mëposhtëm nuk përdoret në heqjen e dhëmbëve:",
+    "answers": [
+      "Leckly",
+      "Trekëndësh",
+      "Elevator i drejtë",
+      "Michëll"
+    ],
+    "correct": 3,
+    "explanation": "Elevatori \"Michëll\" nuk përdoret në ekstraksion."
+  },
+  {
+    "id": "stomatologji-kirurgji-134",
+    "question": "Për reponimin e luksacionit të A.T.M përdoret:",
+    "answers": [
+      "Manovra Heimlich",
+      "Manovra Robinson",
+      "Manovra e Hipokratit",
+      "Manovra Simonson"
+    ],
+    "correct": 2,
+    "explanation": "Luksacioni i ATM reponohet me manovrën e Hipokratit."
+  },
+  {
+    "id": "stomatologji-kirurgji-135",
+    "question": "Kush nga egzaminimet e mëposhtme vendos për ti bërë transfuzion gjaku të sëmurit:",
+    "answers": [
+      "Anamneza",
+      "Hematokriti",
+      "Fytyra e zbehtë",
+      "Leukocitet"
+    ],
+    "correct": 1,
+    "explanation": "Hematokriti vendos për transfuzionin."
+  },
+  {
+    "id": "stomatologji-kirurgji-136",
+    "question": "Kush nga shkaktaret e mëposhtëm nuk mer pjesë në abcesin palatinal:",
+    "answers": [
+      "Anestezia incizivale",
+      "Premolarët dhe molarët maxillarë",
+      "Laterali maxillar",
+      "Anestezia tuberale"
+    ],
+    "correct": 3,
+    "explanation": "Anestezia tuberale nuk shkakton abces palatinal."
+  },
+  {
+    "id": "stomatologji-kirurgji-137",
+    "question": "Kush nga incizionet e mëposhtme për drenimin e abcesit te radiks lingue është i saktë:",
+    "answers": [
+      "Incizion ne pjesën laterale të gjuhës",
+      "Incizion intraoral në sulkusin mandibulo-lingual",
+      "Incizion ekstraoral në vijën mediane",
+      "Incizion në harkun palatoglos"
+    ],
+    "correct": 2,
+    "explanation": "Abcesi i rrënjës së gjuhës drenohet me incizion ekstraoral në vijën mediane."
+  },
+  {
+    "id": "stomatologji-kirurgji-138",
+    "question": "Pseudo parotiti është:",
+    "answers": [
+      "Infeksion i gjëndrës parotis",
+      "Infeksion i A.T.M",
+      "Infeksion i gjëndrës limfatike",
+      "Infeksion i veshti"
+    ],
+    "correct": 2,
+    "explanation": "Pseudoparotiti është infeksion i nyjeve limfatike intraparotide."
+  },
+  {
+    "id": "stomatologji-kirurgji-139",
+    "question": "Diagnoza e një limfadeniti tuberkular nuk vendost me:",
+    "answers": [
+      "Sialografi",
+      "Biopsi",
+      "Anamnezë",
+      "Provën Mantu"
+    ],
+    "correct": 0,
+    "explanation": "Sialografia nuk ndihmon në diagnozën e limfadenitit tuberkular."
+  },
+  {
+    "id": "stomatologji-kirurgji-140",
+    "question": "Osteomyeliti zhvillohet me shume ne:",
+    "answers": [
+      "Maxillë",
+      "Mandibul",
+      "Sinusin maxillar",
+      "Kockën zygomatike"
+    ],
+    "correct": 1,
+    "explanation": "Osteomieliti zhvillohet më shpesh në mandibulë."
+  },
+  {
+    "id": "stomatologji-kirurgji-141",
+    "question": "Drenazhi i sinusit maxillar bëhet në:",
+    "answers": [
+      "Meatus nazi inferior",
+      "Meatus nazi superior",
+      "Tubus faringeum",
+      "Meatus nazi media"
+    ],
+    "correct": 3,
+    "explanation": "Sinusi maksilar drenon në meatusin nazal të mesëm."
+  },
+  {
+    "id": "stomatologji-kirurgji-142",
+    "question": "Kush nga simptomat e mëposhtme nuk është pjesë e tumorit mikst të gjëndrës parotis:",
+    "answers": [
+      "Sipërfaqe lobulare",
+      "Ecuri e ngadaltë",
+      "Krepitacione",
+      "Simptomi vincenti"
+    ],
+    "correct": 2,
+    "explanation": "Tumori miks i parotidës nuk jep krepitacion."
+  },
+  {
+    "id": "stomatologji-kirurgji-143",
+    "question": "Ranula nuk zhvillohet:",
+    "answers": [
+      "Mbi muskulin platizma",
+      "Nën muskulin myulohyoid",
+      "Në të dy variantet e mësipërme",
+      "Mbi muskulin mylohyoid"
+    ],
+    "correct": 0,
+    "explanation": "Ranula nuk zhvillohet mbi platizmën."
+  },
+  {
+    "id": "stomatologji-kirurgji-144",
+    "question": "Kush nga simptomat e mëposhtme nuk është pjesë e sindromit Sjogren:",
+    "answers": [
+      "Kserostomi",
+      "Edemë e gjëndrave parotis",
+      "Kseroftalmi",
+      "Ksenofobi"
+    ],
+    "correct": 3,
+    "explanation": "Ksenofobia nuk lidhet me sindromën Sjögren."
+  },
+  {
+    "id": "stomatologji-kirurgji-145",
+    "question": "Kush nga shenjat e mëposhtme nuk është karakteristikë për patologjite e ATM:",
+    "answers": [
+      "Dhimbje në gjuhë",
+      "Çrregullime në shije dhe në nuhatje",
+      "Ndjesia e trupit të huaj",
+      "Dhimbje në farings"
+    ],
+    "correct": 1,
+    "explanation": "Çrregullimet e shijes dhe nuhatjes nuk janë karakteristike për ATM."
+  },
+  {
+    "id": "stomatologji-kirurgji-146",
+    "question": "Luksacioni recidivant nuk shkaktohet nga:",
+    "answers": [
+      "Epilepsia",
+      "Traumat",
+      "Dismorfozat e nofullave",
+      "Histeria"
+    ],
+    "correct": 1,
+    "explanation": "Luksacioni recidivant shkaktohet nga epilepsia, histeria dhe dismorfozat; trauma shkakton luksacion akut."
+  },
+  {
+    "id": "stomatologji-kirurgji-147",
+    "question": "Kush nga origjinat e mëposhtme të ankilozës nuk është e vërtetë:",
+    "answers": [
+      "Traumatike",
+      "Infeksioze",
+      "Gjenetike",
+      "Kongenitale"
+    ],
+    "correct": 2,
+    "explanation": "Ankiloza e ATM nuk ka origjinë gjenetike."
+  },
+  {
+    "id": "stomatologji-kirurgji-148",
+    "question": "Me cilat nga patologjitë e mëposhtme nuk bëhet diagnoza diferenciale e ankilozës së ATM:",
+    "answers": [
+      "Laterogenitë",
+      "Makroglosia",
+      "Hemiatrofitë faciale",
+      "Mikrogenitë"
+    ],
+    "correct": 1,
+    "explanation": "Makroglosia nuk hyn në diagnozën diferenciale të ankilozës së ATM."
+  },
+  {
+    "id": "stomatologji-kirurgji-149",
+    "question": "Kush nga kontrakturat e mëposhtme nuk është e vërtetë:",
+    "answers": [
+      "Desmogjene",
+      "Dermogjene",
+      "Mikste",
+      "Otogjene"
+    ],
+    "correct": 3,
+    "explanation": "Kontraktura \"otogjene\" nuk ekziston."
+  },
+  {
+    "id": "stomatologji-kirurgji-150",
+    "question": "Kush nga komponentët e mëposhtëm nuk merr pjesë në klasifikimin e dhimbjeve të kokës dhe të qafës:",
+    "answers": [
+      "Komponenti muskulo skeletik",
+      "Komponenti neurologjik",
+      "Komponenti sialogjen",
+      "Komponenti vaskular"
+    ],
+    "correct": 2,
+    "explanation": "Komponenti sialogjen nuk është pjesë e klasifikimit të dhimbjeve."
+  },
+  {
+    "id": "stomatologji-kirurgji-151",
+    "question": "Pacientët e prekur nga cila prej patologjive të mëposhtme, janë më të prirur për të zhvilluar osteomyelit të nofullave?",
+    "answers": [
+      "Infarkti akut i myokardit",
+      "Alzheimer",
+      "Diabeti",
+      "Glomerulonefriti akut"
+    ],
+    "correct": 2,
+    "explanation": "Diabeti predispozon për osteomielit."
+  },
+  {
+    "id": "stomatologji-kirurgji-152",
+    "question": "Trepanimi i dhëmbit shërben si rrugë e mirë drenimi në rastin e abscesit:",
+    "answers": [
+      "Paradental",
+      "Submukoz",
+      "Subperiostal",
+      "Apikal"
+    ],
+    "correct": 3,
+    "explanation": "Trepanimi drenon abcesin apikal."
+  },
+  {
+    "id": "stomatologji-kirurgji-153",
+    "question": "Cili nga dhëmbët e mëposhtëm jep më shpesh absces palatinal?",
+    "answers": [
+      "Incizivi lateral",
+      "Kanini",
+      "Incizivi central",
+      "Premolari i dytë"
+    ],
+    "correct": 0,
+    "explanation": "Incizivi lateral jep më shpesh abces palatinal."
+  },
+  {
+    "id": "stomatologji-kirurgji-154",
+    "question": "Cili nga infeksionet e mëposhtme ka simptomatologji më të shprehur?",
+    "answers": [
+      "Celuliti bukal",
+      "Parulis",
+      "Abscesi palatinal",
+      "Abscesi submukozal"
+    ],
+    "correct": 0,
+    "explanation": "Celuliti bukal ka simptomatologji më të shprehur."
+  },
+  {
+    "id": "stomatologji-kirurgji-155",
+    "question": "Cila nga patologjitë e mëposhtme të gjëndrave të pështymës ka më shpesh origjinë traumatike?",
+    "answers": [
+      "Mukocele",
+      "Sialolitiaza",
+      "Adenoma",
+      "Sialodohiti"
+    ],
+    "correct": 0,
+    "explanation": "Mukocelja ka më shpesh origjinë traumatike."
+  },
+  {
+    "id": "stomatologji-kirurgji-156",
+    "question": "Cilët nga solucionet e mëposhtme përdoret gjatë pregatitjes së kockës për vendosjen e implantit dentar.",
+    "answers": [
+      "Sol.ujë i distiluar",
+      "Sol. Peroksid hidrogjeni 3%",
+      "Sol. Salinë 0,90%",
+      "Sol.Salinë 0.70%"
+    ],
+    "correct": 2,
+    "explanation": "Kocka ujitet me solucion fiziologjik 0.9%."
+  },
+  {
+    "id": "stomatologji-kirurgji-157",
+    "question": "Angina Ludwig e qafës është një formë:",
+    "answers": [
+      "Abcesi",
+      "Sindromi",
+      "Malformacioni",
+      "Celuliti"
+    ],
+    "correct": 3,
+    "explanation": "Angina Ludwig është celulit."
+  },
+  {
+    "id": "stomatologji-kirurgji-158",
+    "question": "Menaxhimi i hemoragjisë pas ekstraksionit nuk arrihet me anë të:",
+    "answers": [
+      "Komprimimit",
+      "Suturimit",
+      "Adimistrimit të vitaminës K",
+      "Antibiotiko terapisë"
+    ],
+    "correct": 3,
+    "explanation": "Antibiotikët nuk ndalojnë hemorragjinë."
+  },
+  {
+    "id": "stomatologji-kirurgji-159",
+    "question": "Cilat nga materialet e mëposhtme është më efektive për mbushjen retrograde gjatë rezeksioneve apikale:",
+    "answers": [
+      "Cement glasionomerë",
+      "Amalgam",
+      "MTA",
+      "Kompozit"
+    ],
+    "correct": 2,
+    "explanation": "MTA është materiali më efektiv për mbushjen retrograde."
+  },
+  {
+    "id": "stomatologji-kirurgji-160",
+    "question": "Përdorimi i kortikosteroidëve perioperativë në kirurgjinë orale dhe maxillo faciale ndihmon në:",
+    "answers": [
+      "Reduktimin e dhimbjes",
+      "Reduktimin e edemës",
+      "Reduktimin e infeksionit",
+      "Reduktimin e hemoragjisë"
+    ],
+    "correct": 1,
+    "explanation": "Kortikosteroidet ulin edemën."
+  },
+  {
+    "id": "stomatologji-kirurgji-161",
+    "question": "Nëse dy prinderit janë normal dhe kanë një femijë me difekt të lindur te buzës cila është mundësia qe dhe fëmija tjetër pasardhës te ketë këtë defekt:",
+    "answers": [
+      "25%",
+      "4,5%",
+      "12,5%",
+      "50%"
+    ],
+    "correct": 1,
+    "explanation": "Rreziku për fëmijën tjetër është rreth 4–5%."
+  },
+  {
+    "id": "stomatologji-kirurgji-162",
+    "question": "Cila nga këto alternativa nuk është indikacion për heqjen e një dhëmbi të impaktuar:",
+    "answers": [
+      "Perikoronarit",
+      "Arsye ortodontike",
+      "Dëshira e pacientit",
+      "Kist folikularë"
+    ],
+    "correct": 2,
+    "explanation": "Dëshira e pacientit nuk është indikacion mjekësor."
+  },
+  {
+    "id": "stomatologji-kirurgji-163",
+    "question": "Simptomat si kserostomi,kseroftalmi dhe poliartrit janë manifestime të:",
+    "answers": [
+      "sindromit Eagle",
+      "sindromit Frey",
+      "sindromit Sjogren",
+      "sindromit Maffuci"
+    ],
+    "correct": 2,
+    "explanation": "Kserostomia, kseroftalmia dhe poliartriti janë shfaqje të sindromës Sjögren."
+  },
+  {
+    "id": "stomatologji-kirurgji-164",
+    "question": "Cila nga këto preparate nuk përdoret në menazhimin e reaksionit alergjik me shenja të menjëhershme :",
+    "answers": [
+      "Benadryl",
+      "Epinefrine",
+      "Baktrimë",
+      "Klorfeniralaminë"
+    ],
+    "correct": 2,
+    "explanation": "Biseptoli (Baktrim) nuk përdoret në reaksionin alergjik."
+  },
+  {
+    "id": "stomatologji-kirurgji-165",
+    "question": "Përcaktimi i dozes maksimale te anestetikut lokal që do ti jepet një pacienti varet nga:",
+    "answers": [
+      "Mosha",
+      "Seksi",
+      "Profesioni",
+      "Pesha Trupore"
+    ],
+    "correct": 3,
+    "explanation": "Doza maksimale varet nga pesha trupore."
+  },
+  {
+    "id": "stomatologji-kirurgji-166",
+    "question": "Diagnoza klinike për sialolitoazen nuk përcaktohet nga:",
+    "answers": [
+      "Sialoendoskopi",
+      "Biopsi Aspirative",
+      "Echo",
+      "Sialografi"
+    ],
+    "correct": 1,
+    "explanation": "Biopsia aspirative nuk përdoret për diagnozën e sialolitiazës."
+  },
+  {
+    "id": "stomatologji-kirurgji-167",
+    "question": "Mukocela është:",
+    "answers": [
+      "Kist i nofullave",
+      "Tumor",
+      "Kist i gjëndrave aksesore të pështymës",
+      "Malformacion"
+    ],
+    "correct": 2,
+    "explanation": "Mukocelja është kist i gjëndrave aksesore të pështymës."
+  },
+  {
+    "id": "stomatologji-kirurgji-168",
+    "question": "Cili nga tumoret e gjëndrave të pështymës është më malinj:",
+    "answers": [
+      "Tumori Warthin",
+      "Karcinoma adenoide kistike",
+      "Karcinoma epidermoide",
+      "Adenoma pleomorfe"
+    ],
+    "correct": 2,
+    "explanation": "Karcinoma epidermoide është më malinje."
+  },
+  {
+    "id": "stomatologji-kirurgji-169",
+    "question": "Ndërhyrja kirugjikale për korigjimin e paltumit në pacientet me defekte të qiellzës bëhet:",
+    "answers": [
+      "Menjëherë pas lindjes",
+      "12-18 muajsh",
+      "3-6 muajsh",
+      "3 muajsh"
+    ],
+    "correct": 1,
+    "explanation": "Qiellza korrigjohet zakonisht në 12–18 muaj."
+  },
+  {
+    "id": "stomatologji-kirurgji-170",
+    "question": "Histocitoza X njihet ndryshe si:",
+    "answers": [
+      "Lupus eritematoz",
+      "Kerubizm",
+      "Granuloma eozinofile",
+      "Herpes simpleks"
+    ],
+    "correct": 2,
+    "explanation": "Histiocitoza X përfshin granulomën eozinofile."
+  },
+  {
+    "id": "stomatologji-kirurgji-171",
+    "question": "Cila nga gjëndjet e mëposhtme është gjendje prekanceroze:",
+    "answers": [
+      "Limfangioma",
+      "Liken-ruber-planus",
+      "Fibroma",
+      "Teratoma"
+    ],
+    "correct": 1,
+    "explanation": "Lichen ruber planus është gjendje prekanceroze."
+  },
+  {
+    "id": "stomatologji-kirurgji-172",
+    "question": "Le Fort II përdoret për të klasifikuar një frakturë në:",
+    "answers": [
+      "Mandibulë",
+      "Katin e mesëm të fytyrës",
+      "Katin e poshtëm të fytyrës",
+      "Klavikul"
+    ],
+    "correct": 1,
+    "explanation": "Le Fort II klasifikon frakturat e katit të mesëm."
+  },
+  {
+    "id": "stomatologji-kirurgji-173",
+    "question": "Cila nga alternativat e mëposhteme është një komplikacion pas ekstraksionit:",
+    "answers": [
+      "Fraktura e tuberit maxillar",
+      "Futja e rrenjës në sinus",
+      "Emfizema subkutane ose submukozale",
+      "Ekimozis"
+    ],
+    "correct": 3,
+    "explanation": "Ekimoza është komplikacion i zakonshëm pas ekstraksionit."
+  },
+  {
+    "id": "stomatologji-kirurgji-174",
+    "question": "Cili nga këto lloj abcese mund te kompromentoj rrugët e frymëmarrjes:",
+    "answers": [
+      "I foses canine",
+      "Temporal",
+      "Bukal",
+      "Sublingual"
+    ],
+    "correct": 3,
+    "explanation": "Abcesi sublingual mund të komprometojë rrugët e frymëmarrjes."
+  },
+  {
+    "id": "stomatologji-kirurgji-175",
+    "question": "Në cilën nga llojet e anestezive të mëposhtme mund te demtohet bulbus oculi:",
+    "answers": [
+      "Anestezinë mandibulare",
+      "Anestezinë infraorbitale",
+      "Anestezinë tuberale",
+      "Anestezinë incizivale"
+    ],
+    "correct": 2,
+    "explanation": "Anestezia tuberale mund të dëmtojë bulbusin okular."
+  },
+  {
+    "id": "stomatologji-kirurgji-176",
+    "question": "Anestezia Bershe dhe Dubov është një teknikë:",
+    "answers": [
+      "Infiltrative",
+      "Intraorale",
+      "Ekstraorale",
+      "Intraligamentare"
+    ],
+    "correct": 2,
+    "explanation": "Anestezia Bercher-Dubov është ekstraorale."
+  },
+  {
+    "id": "stomatologji-kirurgji-177",
+    "question": "Cili nga këto nerva nuk anestezohet nëpermejt teknikes Goë-Gates:",
+    "answers": [
+      "Nervi alveolar superior",
+      "Nervi bukal",
+      "Nervi alveolar inferior",
+      "Nervi mylohyoid"
+    ],
+    "correct": 0,
+    "explanation": "Teknika Gow-Gates nuk anestezon nervin alveolar superior."
+  },
+  {
+    "id": "stomatologji-kirurgji-178",
+    "question": "Komplikacion hemodinamik i anestezisë lokale është:",
+    "answers": [
+      "Lipotimi dhe sinkop",
+      "Hipersensibiliteti nga anestetiku",
+      "Intoksikacion",
+      "Ankthi"
+    ],
+    "correct": 0,
+    "explanation": "Lipotimia dhe sinkopi janë komplikacione hemodinamike."
+  },
+  {
+    "id": "stomatologji-kirurgji-179",
+    "question": "Cili nga këto mikrobe është shkaktari kryesor i infeksioneve odontogjene:",
+    "answers": [
+      "Pneumokoku",
+      "Stafilokoku",
+      "Fusobakterium",
+      "Streptokoku"
+    ],
+    "correct": 3,
+    "explanation": "Streptokokët janë shkaktarët kryesorë të infeksioneve odontogjene."
+  },
+  {
+    "id": "stomatologji-kirurgji-180",
+    "question": "Abcesi zigomatik nuk shkaktohet nga:",
+    "answers": [
+      "infeksioni i molarëve maksilar",
+      "infeksioni i gjendrës sublinguale",
+      "trauma ne rregjionin zigomatik",
+      "osteomieliti i kockës zigomatike"
+    ],
+    "correct": 1,
+    "explanation": "Gjëndra sublinguale nuk shkakton abces zigomatik."
+  },
+  {
+    "id": "stomatologji-kirurgji-181",
+    "question": "Zona më e favorshme për vendosjen e implanteve dentare është:",
+    "answers": [
+      "zona midis dy forameneve mentale",
+      "zona posteriore e maxillës",
+      "zona e tuber maxille",
+      "zona distale e mandibulës pa dhëmbë"
+    ],
+    "correct": 0,
+    "explanation": "Zona mes foramenëve mentale është më e favorshme për implante."
+  },
+  {
+    "id": "stomatologji-kirurgji-182",
+    "question": "Cila nga fistulat e meposhtme quhet fistul jopatologjike:",
+    "answers": [
+      "fistula pas cheilo palatoplastikës",
+      "fistula pas ekstraksionit",
+      "fistula pas diseksionit të qafës",
+      "trakeostomia"
+    ],
+    "correct": 3,
+    "explanation": "Trakeostomia është fistul jopatologjike (e qëllimshme)."
+  },
+  {
+    "id": "stomatologji-kirurgji-183",
+    "question": "Infeksion nekrotiko purulent i shumë folikuj qimesh dhe gjendrave yndyrore quhet:",
+    "answers": [
+      "aktinomykoz",
+      "forunkuli",
+      "limfadentit",
+      "karbunkuli"
+    ],
+    "correct": 3,
+    "explanation": "Karbunkuli prek disa folikuj qimesh njëkohësisht."
+  },
+  {
+    "id": "stomatologji-kirurgji-184",
+    "question": "Cili nga densitetet e meposhtme kockore është më i favorshëm për vendosjen e implantit dentar:",
+    "answers": [
+      "D2",
+      "D1",
+      "D3",
+      "D4"
+    ],
+    "correct": 0,
+    "explanation": "Densiteti D2 është më i favorshmi për implante."
+  },
+  {
+    "id": "stomatologji-kirurgji-185",
+    "question": "Cila nga anestezitë e mëposhtme nuk është anestezi rregjionale:",
+    "answers": [
+      "anestezia palatinale",
+      "anestezia mandibulare",
+      "anestezia intraligamentare",
+      "anestezia tuberale"
+    ],
+    "correct": 2,
+    "explanation": "Anestezia intraligamentare është lokale, jo rajonale."
+  },
+  {
+    "id": "stomatologji-kirurgji-186",
+    "question": "Arsye për insuksesin e anestezisë lokale nuk është:",
+    "answers": [
+      "sol anestikë",
+      "pacienti",
+      "përqendrimi i adrenalines",
+      "teknika"
+    ],
+    "correct": 2,
+    "explanation": "Përqendrimi i adrenalinës nuk është arsye kryesore e dështimit."
+  },
+  {
+    "id": "stomatologji-kirurgji-187",
+    "question": "Shkaku kryesor i submaksilitit është:",
+    "answers": [
+      "periodontiti i molareve",
+      "kalkula salivare",
+      "perikoronariti",
+      "periodontiti i premolareve"
+    ],
+    "correct": 1,
+    "explanation": "Shkaku kryesor i submaksilitit është guri salivar."
+  },
+  {
+    "id": "stomatologji-kirurgji-188",
+    "question": "Ateroma është:",
+    "answers": [
+      "kist epidermal",
+      "kist i gjëndrrave sebace",
+      "kist dermoid",
+      "kist i xhepave brakial"
+    ],
+    "correct": 1,
+    "explanation": "Ateroma është kist i gjëndrave sebace."
+  },
+  {
+    "id": "stomatologji-kirurgji-189",
+    "question": "Cila nga këto gjendje prekanceroze paraqet rriskun më të lartë për malinjizim:",
+    "answers": [
+      "leukoplaki",
+      "liken-ruber-planus",
+      "kandidoze kronike hiperplazike",
+      "eritroplaki"
+    ],
+    "correct": 3,
+    "explanation": "Eritroplakia ka rrezikun më të lartë për malinjizim."
+  },
+  {
+    "id": "stomatologji-kirurgji-190",
+    "question": "Cila nga llojet e osteotomive të mëposhtme nuk ben modifikim te raporteve okluzale:",
+    "answers": [
+      "Le Fort I",
+      "Genioplastika",
+      "Le Fort III",
+      "Le Fort II"
+    ],
+    "correct": 1,
+    "explanation": "Gjenioplastika nuk ndryshon okluzionin."
+  },
+  {
+    "id": "stomatologji-kirurgji-191",
+    "question": "Cila nga anestzitë regjionale përdoret per ekstraksionin e premolarit te parë maksillarë të djathtë:",
+    "answers": [
+      "anestezia infraorbitale",
+      "anestezia incizivale",
+      "anestezia tuberale",
+      "anestezia mentale"
+    ],
+    "correct": 0,
+    "explanation": "Premolari i parë maksilar anestezohet me anestezi infraorbitale."
+  },
+  {
+    "id": "stomatologji-kirurgji-192",
+    "question": "Cila nga llojet e kirurgjive te meposhtme nuk ështe kirurgji preprotetike:",
+    "answers": [
+      "genioplastika",
+      "korigjimi i ekzostozave",
+      "korigjimi i toruseve",
+      "alveolo-plastika"
+    ],
+    "correct": 0,
+    "explanation": "Gjenioplastika nuk është kirurgji preprotetike."
+  },
+  {
+    "id": "stomatologji-kirurgji-193",
+    "question": "Liken -ruber- planus është:",
+    "answers": [
+      "malformacion vaskulare",
+      "gjendje prekanceroze",
+      "tumor kockor",
+      "anomali nofullash"
+    ],
+    "correct": 1,
+    "explanation": "Lichen ruber planus është gjendje prekanceroze."
+  },
+  {
+    "id": "stomatologji-kirurgji-194",
+    "question": "Kush nga neuralgjitë e mëposhtme nuk egziston:",
+    "answers": [
+      "Neuralgji post imazherike",
+      "Neuralgji post herpetike",
+      "Neuralgji trigeminale",
+      "Neuralgji post traumatike"
+    ],
+    "correct": 0,
+    "explanation": "Neuralgjia \"post-imazherike\" nuk ekziston."
+  },
+  {
+    "id": "stomatologji-kirurgji-195",
+    "question": "Kush nga emërtimet e mëposhtme nuk i takon neuralgjisë trigeminale:",
+    "answers": [
+      "Tiku doloroz",
+      "Semundja Karapanziç",
+      "Semundja e Trusosë",
+      "Neuralgji epileptiforme"
+    ],
+    "correct": 1,
+    "explanation": "\"Sëmundja Karapandzic\" nuk ekziston; Karapandzic është teknikë rikonstruksioni buze."
+  },
+  {
+    "id": "stomatologji-kirurgji-196",
+    "question": "Diagnoza diferenciale e neuralgjisë trigeminale nuk bëhet me:",
+    "answers": [
+      "Sindromin Mafuci",
+      "Sindromin Eagle",
+      "Sklerozën multiple",
+      "Sindromin Sllader"
+    ],
+    "correct": 0,
+    "explanation": "Sindroma Maffucci nuk hyn në diferencialin e neuralgjisë trigeminale."
+  },
+  {
+    "id": "stomatologji-kirurgji-197",
+    "question": "Neuralgjia e Hunterit ka origjinë nga:",
+    "answers": [
+      "Tumoret",
+      "Traumat",
+      "Herpes Zoster",
+      "Gjenetike"
+    ],
+    "correct": 2,
+    "explanation": "Neuralgjia Hunt ka origjinë nga herpes zoster."
+  },
+  {
+    "id": "stomatologji-kirurgji-198",
+    "question": "Klasifikimi i dëmtimeve nervore nga Sunderland jepet me:",
+    "answers": [
+      "Tre klasa",
+      "Pesë klasa",
+      "Katër klasa",
+      "Gjashtë klasa"
+    ],
+    "correct": 1,
+    "explanation": "Sunderland i klasifikon dëmtimet nervore në pesë klasa."
+  },
+  {
+    "id": "stomatologji-kirurgji-199",
+    "question": "Kush nga shkaqet e mëposhtme nuk egziston për paralizën faciale:",
+    "answers": [
+      "Shkaqet neurologjike",
+      "Shkaqet traumatike",
+      "Intoksikacioni nga striknina",
+      "Intoksikacionet nga plumbi"
+    ],
+    "correct": 2,
+    "explanation": "Strikinina shkakton spazma, jo paralizë faciale."
+  },
+  {
+    "id": "stomatologji-kirurgji-200",
+    "question": "Kush nga shenjat e mëposhtme nuk janë shoqëruese të paralizës faciale:",
+    "answers": [
+      "Dhimbje në fytyrë",
+      "Vështirësi në nuhatje",
+      "Çrregullime të shijes",
+      "Ndryshime të pamjes"
+    ],
+    "correct": 1,
+    "explanation": "Vështirësia në nuhatje nuk shoqëron paralizën faciale."
+  },
+  {
+    "id": "stomatologji-kirurgji-201",
+    "question": "Diagnoza diferenciale e paralizës faciale nuk bëhet me:",
+    "answers": [
+      "Infarktin e myokardit",
+      "Traumën e kockës temporale",
+      "Tetanozin",
+      "Hemoragjitë cerebrale"
+    ],
+    "correct": 0,
+    "explanation": "Infarkti i miokardit nuk hyn në diferencialin e paralizës faciale."
+  },
+  {
+    "id": "stomatologji-kirurgji-202",
+    "question": "Kush nga egzaminimet e mëposhtme nuk ndihmon për diagnozën e paralizës faciale:",
+    "answers": [
+      "Gjak komplet",
+      "Sialogramë",
+      "Audiogramë",
+      "Titri i Lyme"
+    ],
+    "correct": 1,
+    "explanation": "Sialograma nuk ndihmon në diagnozën e paralizës faciale."
+  },
+  {
+    "id": "stomatologji-kirurgji-203",
+    "question": "Gradat e paralizës së nervit facial janë përshkruar nga:",
+    "answers": [
+      "Schirmer",
+      "Frost",
+      "Lyme",
+      "House dhe Brackman"
+    ],
+    "correct": 3,
+    "explanation": "Gradimi i paralizës faciale është sipas House-Brackmann."
+  },
+  {
+    "id": "stomatologji-kirurgji-204",
+    "question": "Paraliza e Bellit është me origjinë:",
+    "answers": [
+      "Idioptike",
+      "Virusale",
+      "Vaskulare",
+      "Imunologjike"
+    ],
+    "correct": 0,
+    "explanation": "Paraliza Bell konsiderohet idiopatike."
+  },
+  {
+    "id": "stomatologji-kirurgji-205",
+    "question": "Acycloviri përdoret për trajtimin e:",
+    "answers": [
+      "Sëmundjen e Lymës",
+      "Paralizën e Bellit",
+      "Sindromin Melkerson-Rosendal",
+      "Sindromit Ramsay-Hunt"
+    ],
+    "correct": 3,
+    "explanation": "Aciklovirit përdoret për sindromën Ramsay-Hunt."
+  },
+  {
+    "id": "stomatologji-kirurgji-206",
+    "question": "Paraliza traumatike e nervit facial nuk shkaktohet nga:",
+    "answers": [
+      "Traumat e kockës temporale",
+      "Face liftin",
+      "Traumat e maxillës",
+      "Cistektominë brankiale"
+    ],
+    "correct": 2,
+    "explanation": "Traumat e maksilës nuk dëmtojnë nervin facial."
+  },
+  {
+    "id": "stomatologji-kirurgji-207",
+    "question": "Kush nga nervat e mëposhtëm përdoret si graft ndërmjetës për anastomozën e nervit facial:",
+    "answers": [
+      "Nervi vagus",
+      "Nervi aurikularis magnus",
+      "Nervi lingual",
+      "Nervi infratemporal"
+    ],
+    "correct": 1,
+    "explanation": "Nervi aurikular i madh përdoret si graft."
+  },
+  {
+    "id": "stomatologji-kirurgji-208",
+    "question": "Kush nga klasifikimet e mëposhtme të frakturave nuk egziston:",
+    "answers": [
+      "Normotensive",
+      "Infractio",
+      "Patologjike",
+      "Kominutive"
+    ],
+    "correct": 0,
+    "explanation": "Fraktura \"normotensive\" nuk ekziston."
+  },
+  {
+    "id": "stomatologji-kirurgji-209",
+    "question": "Kush nga traumat koronare nuk egziston:",
+    "answers": [
+      "Fisurë",
+      "Frakturë simplex",
+      "Frakturë komplikata",
+      "Frakturë genuine"
+    ],
+    "correct": 3,
+    "explanation": "Fraktura \"genuine\" e kurorës nuk ekziston."
+  },
+  {
+    "id": "stomatologji-kirurgji-210",
+    "question": "Kush nga frakturat radikulare të dhëmbit nuk egziston:",
+    "answers": [
+      "Guerin",
+      "Apikale",
+      "Oblike",
+      "Longitudinale"
+    ],
+    "correct": 0,
+    "explanation": "\"Guerin\" është frakturë e maksilës, jo e rrënjës."
+  },
+  {
+    "id": "stomatologji-kirurgji-211",
+    "question": "Kush nga traumat dento-alveolare nuk egziston:",
+    "answers": [
+      "Contuzio",
+      "Ektruzio",
+      "Intruzio",
+      "Continue"
+    ],
+    "correct": 3,
+    "explanation": "\"Continue\" nuk është traumë dento-alveolare."
+  },
+  {
+    "id": "stomatologji-kirurgji-212",
+    "question": "Kush nga traumat gingivo-mukoze nuk egziston:",
+    "answers": [
+      "Contusio",
+      "Laceracio",
+      "Vulnerabël",
+      "Abrasio"
+    ],
+    "correct": 2,
+    "explanation": "\"Vulnerabël\" nuk është traumë gingivo-mukoze."
+  },
+  {
+    "id": "stomatologji-kirurgji-213",
+    "question": "Kush nga traumat e dhëmbit trajtohet nga kirurgu O.M.F:",
+    "answers": [
+      "Traumat oblike të rrënjës",
+      "Traumat korono-radikulare",
+      "Traumat e kurorës",
+      "Traumat e koletit të dhëmbit"
+    ],
+    "correct": 1,
+    "explanation": "Frakturat korono-radikulare trajtohen nga kirurgu OMF."
+  },
+  {
+    "id": "stomatologji-kirurgji-214",
+    "question": "Kush nga thëniet e mëposhtme nuk është e vërtetë në frakturat në fëmijë:",
+    "answers": [
+      "Fraktura në dru jeshil",
+      "Përdoret më shumë mjekimi ortopedik",
+      "Dëmtim i zonave të rritjes",
+      "Kërkohet anestezi e përgjithshme"
+    ],
+    "correct": 3,
+    "explanation": "Te fëmijët nuk kërkohet gjithmonë anestezi e përgjithshme."
+  },
+  {
+    "id": "stomatologji-kirurgji-215",
+    "question": "Shkalla Glasgow përmban:",
+    "answers": [
+      "3-12 pikë",
+      "3-17 pikë",
+      "3-13 pikë",
+      "3-15 pikë"
+    ],
+    "correct": 3,
+    "explanation": "Shkalla Glasgow ka 3–15 pikë."
+  },
+  {
+    "id": "stomatologji-kirurgji-216",
+    "question": "Kush nga nderlikimet e vona të një të traumatizuari nuk është e saktë:",
+    "answers": [
+      "Malokluzion",
+      "Pseudoartroze",
+      "Pseudomembranozë",
+      "Cikatricë"
+    ],
+    "correct": 2,
+    "explanation": "Pseudomembranoza nuk është ndërlikim i vonë i traumës."
+  },
+  {
+    "id": "stomatologji-kirurgji-217",
+    "question": "Kush nga emërtimet e mëposhtme për mjekimin ortopedik të frakturave nuk është i vërtetë:",
+    "answers": [
+      "Ligatura Ivi",
+      "Ligatura e Heimlich",
+      "Shina Erich",
+      "Shina Winter"
+    ],
+    "correct": 1,
+    "explanation": "\"Ligatura Heimlich\" nuk ekziston."
+  },
+  {
+    "id": "stomatologji-kirurgji-218",
+    "question": "Kush nga klasifikimet e mëposhtme të plagëve nuk është i vërtetë:",
+    "answers": [
+      "Vulnus Schlopetarum",
+      "Vulnus tetani",
+      "Vulnus Morsum-Viperum",
+      "Vulnus perforatum"
+    ],
+    "correct": 1,
+    "explanation": "\"Vulnus tetani\" nuk është klasifikim plagësh."
+  },
+  {
+    "id": "stomatologji-kirurgji-219",
+    "question": "Kush nga faktorët e mëposhtm nuk ndikon në formimin e cikatricës:",
+    "answers": [
+      "Puberteti",
+      "Abrasio",
+      "Trauma",
+      "Grup gjaku A"
+    ],
+    "correct": 3,
+    "explanation": "Grupi i gjakut nuk ndikon në formimin e cikatricës."
+  },
+  {
+    "id": "stomatologji-kirurgji-220",
+    "question": "Kush nga veçoritë e mëposhtme nuk i përket tumoreve beninj:",
+    "answers": [
+      "Zhvillim ekspansiv",
+      "Nuk recidivojnë shpesh",
+      "Rriten shpejt",
+      "Nuk japin gjëndje kahektike"
+    ],
+    "correct": 2,
+    "explanation": "Tumoret beninje rriten ngadalë."
+  },
+  {
+    "id": "stomatologji-kirurgji-221",
+    "question": "Kush nga thëniet e mëposhtme nuk është e saktë për kistat radikular:",
+    "answers": [
+      "Takohen më shumë në dhëmbët frontal sipër",
+      "Takohen më shumë në moshat 20-40 vjeç",
+      "Zenë 20% të kistave të nofullave",
+      "Prekin si dhëmbët e qumështit dhe ato të përhershëm"
+    ],
+    "correct": 2,
+    "explanation": "Kistet radikulare përbëjnë rreth 50–60% të kisteve të nofullave, jo 20%."
+  },
+  {
+    "id": "stomatologji-kirurgji-222",
+    "question": "Kista e kanalit nazopalatin është:",
+    "answers": [
+      "Kistë radikular",
+      "Kistë folikular",
+      "Kist maksilar",
+      "Kistë epidermoid"
+    ],
+    "correct": 2,
+    "explanation": "Kisti i kanalit nazopalatin është kist maksilar jo-odontogjen."
+  },
+  {
+    "id": "stomatologji-kirurgji-223",
+    "question": "Kista globulo maksilar ka formë:",
+    "answers": [
+      "Dardhë me bisht nga poshtë",
+      "Zemre",
+      "Dardhë me bisht nga sipër",
+      "Formë qepe"
+    ],
+    "correct": 0,
+    "explanation": "Kisti globulo-maksilar ka formë dardhe të përmbysur (me bisht poshtë)."
+  },
+  {
+    "id": "stomatologji-kirurgji-224",
+    "question": "Kush nga përmbajtjet e mëposhtme të kistit traumatik nuk egziston:",
+    "answers": [
+      "Gjak",
+      "Lëng kistik (kristalet e kolesterinës)",
+      "Ajër",
+      "Bosh"
+    ],
+    "correct": 1,
+    "explanation": "Kisti traumatik nuk përmban lëng kistik me kolesterol."
+  },
+  {
+    "id": "stomatologji-kirurgji-225",
+    "question": "Kush nga simptomat e mëposhtme nuk është karakteristikë e kistave të nofullave:",
+    "answers": [
+      "Zhurmë në veshë",
+      "Krepitacioni",
+      "Malokuzioni",
+      "Fluktuacion"
+    ],
+    "correct": 0,
+    "explanation": "Zhurma në veshë nuk është karakteristike për kistet e nofullave."
+  },
+  {
+    "id": "stomatologji-kirurgji-226",
+    "question": "Kush nga kistat e mëposhtëm nuk zhvillohet në sinusin maksilar:",
+    "answers": [
+      "Pseudokistat",
+      "Mukocelet",
+      "Kista retencional",
+      "Kista brankial"
+    ],
+    "correct": 3,
+    "explanation": "Kisti brankial nuk zhvillohet në sinus."
+  },
+  {
+    "id": "stomatologji-kirurgji-227",
+    "question": "Kush nga kistat e mëposhtëm nuk bën pjesë në kistat e indeve të buta:",
+    "answers": [
+      "Kista epidermoid",
+      "Kista sebace",
+      "Kista parazitare",
+      "Kista epidermal"
+    ],
+    "correct": 2,
+    "explanation": "Kistet parazitare nuk klasifikohen si kiste të indeve të buta të lëkurës."
+  },
+  {
+    "id": "stomatologji-kirurgji-228",
+    "question": "Kur dhëmbët e përmbajtur nuk mund të trajtohen me:",
+    "answers": [
+      "Ekstraksion",
+      "Hetero-transplant",
+      "Autotransplant",
+      "Ortodonci"
+    ],
+    "correct": 1,
+    "explanation": "Heterotransplanti nuk përdoret për dhëmbët e përmbajtur."
+  },
+  {
+    "id": "stomatologji-kirurgji-229",
+    "question": "Kaninët e përmbajtur maksilarë janë më shumë të vendosur:",
+    "answers": [
+      "Nga ana vestibulare",
+      "Në pozicion vertikal",
+      "Në pozicion vestibulo-palatinal",
+      "Nga ana palatinale"
+    ],
+    "correct": 3,
+    "explanation": "Kaninët e përmbajtur maksilarë janë më shpesh palatinalisht."
+  },
+  {
+    "id": "stomatologji-kirurgji-230",
+    "question": "Këndi i Bevelit ka të bëjë me:",
+    "answers": [
+      "Kirurgjinë ortognatike",
+      "Rezeksionin apikal",
+      "Kirurgjinë estetike",
+      "Dhëmbët e përmbajtur"
+    ],
+    "correct": 1,
+    "explanation": "Këndi bevel lidhet me rezeksionin apikal."
+  },
+  {
+    "id": "stomatologji-kirurgji-231",
+    "question": "Çfarë është pa vlerë në repozicionimin kirurgjikal të dhëmbëve:",
+    "answers": [
+      "Regjioni",
+      "Hapësira e nevojshme",
+      "Të ketë inde të buta dhe të mjaftueshme",
+      "Rrënja e paformuar"
+    ],
+    "correct": 0,
+    "explanation": "Rajoni nuk ka vlerë vendimtare në ripozicionimin kirurgjikal."
+  },
+  {
+    "id": "stomatologji-kirurgji-232",
+    "question": "Rënia e rrënjës në sinus nuk vjen për arsye të:",
+    "answers": [
+      "Mjekut",
+      "Patologjisë",
+      "Anatomisë",
+      "Pacientit"
+    ],
+    "correct": 3,
+    "explanation": "Rënia e rrënjës në sinus nuk vjen nga pacienti."
+  },
+  {
+    "id": "stomatologji-kirurgji-233",
+    "question": "Kush nga format e hemoragjisë pas interventit nuk ekziston:",
+    "answers": [
+      "Intermediare",
+      "Reflektore",
+      "Primare",
+      "Sekondare"
+    ],
+    "correct": 1,
+    "explanation": "Hemorragjia \"reflektore\" nuk ekziston."
+  },
+  {
+    "id": "stomatologji-kirurgji-234",
+    "question": "Kush nga simptomat nuk është në klasen e IV të hemoragjisë:",
+    "answers": [
+      "Letargji",
+      "Epistotonus",
+      "Koma",
+      "Hypotension"
+    ],
+    "correct": 1,
+    "explanation": "Epistotonusi nuk është shenjë e hemorragjisë klasa IV."
+  },
+  {
+    "id": "stomatologji-kirurgji-235",
+    "question": "Kush nga komplikacionet nuk ndodh në kirurgjinë paradontale:",
+    "answers": [
+      "Emfizema subkutane",
+      "Recidiva",
+      "Problemi estetik",
+      "Infeksioni"
+    ],
+    "correct": 0,
+    "explanation": "Emfizema subkutane nuk ndodh në kirurgjinë paradontale."
+  },
+  {
+    "id": "stomatologji-kirurgji-236",
+    "question": "Kush nga procedurat nuk bën pjesë në kirurgjinë preprotetike:",
+    "answers": [
+      "G,B,R (rigjenerim kockor i drejtuar)",
+      "Face lift",
+      "Sinus lift",
+      "Distraksion osteogjeneza"
+    ],
+    "correct": 1,
+    "explanation": "Face lift nuk është kirurgji preprotetike."
+  },
+  {
+    "id": "stomatologji-kirurgji-237",
+    "question": "A është ndërhyrje në indet e buta:",
+    "answers": [
+      "Korrigjimi labium duplex",
+      "Korrigjimi i makroglosisë",
+      "Repozicionimi i nervit facial",
+      "Komisuro-plastika"
+    ],
+    "correct": 0,
+    "explanation": "Korrigjimi i labium duplex është ndërhyrje në indet e buta."
+  },
+  {
+    "id": "stomatologji-kirurgji-238",
+    "question": "Kush nga rrugët e përhapjes së infeksionit në regjionin O.M.F nuk ekziston:",
+    "answers": [
+      "Rruga transosea",
+      "Rruga central",
+      "Rruga limfatike",
+      "Rruga transmukoza"
+    ],
+    "correct": 1,
+    "explanation": "\"Rruga qendrore\" nuk është rrugë përhapjeje e infeksionit."
+  },
+  {
+    "id": "stomatologji-kirurgji-239",
+    "question": "Kush nga rregjionet nuk preket nga infeksionet përreth mandibulës:",
+    "answers": [
+      "Parafaringeal",
+      "Retrofaringeal",
+      "Intrakranial",
+      "Mediastini"
+    ],
+    "correct": 2,
+    "explanation": "Rajoni intrakranial nuk preket nga infeksionet perimandibulare."
+  },
+  {
+    "id": "stomatologji-kirurgji-240",
+    "question": "Graviteti i infeksionit sipas Flynn jepet në:",
+    "answers": [
+      "Tre shkallë",
+      "Dy shkallë",
+      "Katër shkallë",
+      "Pesë shkallë"
+    ],
+    "correct": 0,
+    "explanation": "Flynn e klasifikon gravitetin në tre shkallë."
+  },
+  {
+    "id": "stomatologji-kirurgji-241",
+    "question": "Kush nga komplikacionet lokal-regjionale të proceseve infeksioze nuk ekziston:",
+    "answers": [
+      "Trombozë e venës jugulare",
+      "Fistula intra dhe ekstraorale",
+      "Asfiksi",
+      "Septicemia"
+    ],
+    "correct": 3,
+    "explanation": "Septicemia është komplikacion sistemik, jo lokal-regjional."
+  },
+  {
+    "id": "stomatologji-kirurgji-242",
+    "question": "Kush nga mjekimet në absesin periapikal nuk ekziston:",
+    "answers": [
+      "Trepanim i dhëmbit",
+      "Antibiotiko-terapi",
+      "Incision+drenim ekstraoral",
+      "Ekstraksion"
+    ],
+    "correct": 2,
+    "explanation": "Abcesi periapikal nuk kërkon incizion ekstraoral."
+  },
+  {
+    "id": "stomatologji-kirurgji-243",
+    "question": "Parulisi është:",
+    "answers": [
+      "Abces submukoz",
+      "Abces periapikal",
+      "Abces subperiostal",
+      "Abces palatinal"
+    ],
+    "correct": 0,
+    "explanation": "Parulisi është abces submukoz."
+  },
+  {
+    "id": "stomatologji-kirurgji-244",
+    "question": "Abcesi bukal nuk vendoset:",
+    "answers": [
+      "Mbi muskulin bucinator",
+      "Mbi kockë",
+      "Nën lekurë",
+      "Nën muskulin bucinator"
+    ],
+    "correct": 3,
+    "explanation": "Abcesi bukal ndodhet jashtë bucinatorit, jo nën të."
+  },
+  {
+    "id": "stomatologji-kirurgji-245",
+    "question": "Kush nuk është shkaktar i abcesit palatinal:",
+    "answers": [
+      "Laterali i sipërm",
+      "Centrali i sipërm",
+      "Premolarët dhe molarët e sipërm",
+      "Osteomyeliti i procesit alveolar"
+    ],
+    "correct": 1,
+    "explanation": "Centrali i sipërm rrallë shkakton abces palatinal."
+  },
+  {
+    "id": "stomatologji-kirurgji-246",
+    "question": "Kush nga shkaktarët e infeksioneve periorbitale është më i rrallë:",
+    "answers": [
+      "Sinuziti",
+      "Osteomyeliti i orbitës",
+      "Dhëmbët",
+      "Traumat e këtij regjioni"
+    ],
+    "correct": 1,
+    "explanation": "Osteomieliti i orbitës është shkaku më i rrallë."
+  },
+  {
+    "id": "stomatologji-kirurgji-247",
+    "question": "Kush nga shkaktarët e trombozës së sinusit kavernoz nuk ekziston:",
+    "answers": [
+      "Vena meningea media",
+      "Vena angulare",
+      "Vena oftalmike",
+      "Pleksusi venoz pterygoid"
+    ],
+    "correct": 0,
+    "explanation": "Vena meningea media nuk lidhet me trombozën e sinusit kavernoz."
+  },
+  {
+    "id": "stomatologji-kirurgji-248",
+    "question": "Në një situatë septike gjendja më e rëndë është:",
+    "answers": [
+      "Sepsisi",
+      "Sindroma e disfunksionit organor të shumfishte",
+      "Septicemia",
+      "Shoku septik"
+    ],
+    "correct": 1,
+    "explanation": "Sindroma e disfunksionit multiorganor është gjendja më e rëndë."
+  },
+  {
+    "id": "stomatologji-kirurgji-249",
+    "question": "Nuk marrin pjesë në infeksionin e llozhës sublinguale:",
+    "answers": [
+      "Tonsiliti",
+      "Infeksionet e premolarëve dhe molarëve",
+      "Kalkulat salivare",
+      "Trupat e huaj"
+    ],
+    "correct": 0,
+    "explanation": "Tonsiliti nuk shkakton infeksion të llozhës sublinguale."
+  },
+  {
+    "id": "stomatologji-kirurgji-250",
+    "question": "Nuk është shkaktar i abcesit të gjuhës:",
+    "answers": [
+      "Traumat",
+      "Ankiloglosia",
+      "Tumoret",
+      "Trupat e huaj"
+    ],
+    "correct": 1,
+    "explanation": "Ankiloglosia nuk shkakton abces të gjuhës."
+  },
+  {
+    "id": "stomatologji-kirurgji-251",
+    "question": "Nuk marrin pjesë në shkaktimin e abcesit të llozhës submaseterike:",
+    "answers": [
+      "Traumat",
+      "Infeksionet e molarit të tretë",
+      "Tonsiliti",
+      "Osteomyeliti i këndit të nofullës"
+    ],
+    "correct": 2,
+    "explanation": "Tonsiliti nuk shkakton abces submaseterik."
+  },
+  {
+    "id": "stomatologji-kirurgji-252",
+    "question": "Kush nga thëniet e mëposhtme për fascitin nekrotizant të qafës është e vërtetë:",
+    "answers": [
+      "Tromboemboli e venave jugulare",
+      "Infeksion muskular",
+      "Osteomyelit i vertebrave cervikale",
+      "Infeksion i shpejtë subkutan"
+    ],
+    "correct": 3,
+    "explanation": "Fasciti nekrotizant përhapet shpejt në indet subkutane dhe fascia."
+  },
+  {
+    "id": "stomatologji-kirurgji-253",
+    "question": "Diagnoza diferenciale e osteomyelitit kronik nuk bëhet me:",
+    "answers": [
+      "Tumoret malinje të nofullave",
+      "Osteoradionekrozën",
+      "Osteomën e nofullave",
+      "Morbus Paget"
+    ],
+    "correct": 2,
+    "explanation": "Osteoma nuk hyn në diferencialin e osteomielitit kronik."
+  },
+  {
+    "id": "stomatologji-kirurgji-254",
+    "question": "Kush nga rrugët për shkaktimin e sinuzitit maksilar nuk është e vërtetë:",
+    "answers": [
+      "Rruga hematogjene",
+      "Rruga limfogjene",
+      "Rruga odontogjene",
+      "Rruga alergjike"
+    ],
+    "correct": 3,
+    "explanation": "Rruga alergjike nuk shkakton sinuzit maksilar odontogjen."
+  },
+  {
+    "id": "stomatologji-kirurgji-255",
+    "question": "Kush nga rrugët për rënien e trupave të huaj në sinus nuk është e vërtetë:",
+    "answers": [
+      "Rruga orale",
+      "Rruga nazale",
+      "Rruga traumatike",
+      "Rruga hypofaringeale"
+    ],
+    "correct": 3,
+    "explanation": "Rruga hipofaringeale nuk lejon rënien e trupave të huaj në sinus."
+  },
+  {
+    "id": "stomatologji-kirurgji-256",
+    "question": "F.E.S.S. është një metodë diagnostikuese dhe trajtuese për:",
+    "answers": [
+      "Sinusin maksilar",
+      "Kalkulat salivare",
+      "ATM",
+      "Traumat"
+    ],
+    "correct": 0,
+    "explanation": "FESS përdoret për sinusin maksilar."
+  },
+  {
+    "id": "stomatologji-kirurgji-257",
+    "question": "Kush nga metodat për trajtimin e kistave nuk përdoret:",
+    "answers": [
+      "Cistotomi",
+      "Dekoagulim",
+      "Dekonprimim",
+      "Cistektomi"
+    ],
+    "correct": 1,
+    "explanation": "\"Dekoagulimi\" nuk është metodë trajtimi i kisteve."
+  },
+  {
+    "id": "stomatologji-kirurgji-258",
+    "question": "Kush nga shkaktarët nuk akuzohet për recidivën e keratokistave:",
+    "answers": [
+      "Qelizat epiteliale",
+      "Kocka",
+      "Epiteli",
+      "Pareti i kistës"
+    ],
+    "correct": 1,
+    "explanation": "Kocka nuk akuzohet për recidivën e keratokisteve."
+  },
+  {
+    "id": "stomatologji-kirurgji-259",
+    "question": "Kush është shkaktar i kistës nazo-labiale:",
+    "answers": [
+      "Hunda",
+      "Sinusi maksilar",
+      "Centralët e sipërm",
+      "Kanali nazo-lakrimal"
+    ],
+    "correct": 3,
+    "explanation": "Kisti nazo-labial vjen nga mbetjet e kanalit nazo-lakrimal."
+  },
+  {
+    "id": "stomatologji-kirurgji-260",
+    "question": "Defektet osteoporotike te nofullave kanë nevojë për:",
+    "answers": [
+      "Rezeksion parcial",
+      "Asnjë lloj trajtimi",
+      "Kyretazh të kockës",
+      "Antibiotiko-terapi"
+    ],
+    "correct": 1,
+    "explanation": "Defektet osteoporotike nuk kërkojnë trajtim."
+  },
+  {
+    "id": "stomatologji-kirurgji-261",
+    "question": "Kush nga kistat nuk zhvillohet në qafë:",
+    "answers": [
+      "Kistat subepidermal",
+      "Kistat tireogloss",
+      "Kistat dermoid",
+      "Kistat brankial"
+    ],
+    "correct": 0,
+    "explanation": "Kistet subepidermale nuk janë kiste tipike të qafës."
+  },
+  {
+    "id": "stomatologji-kirurgji-262",
+    "question": "Kush është shkaktar i osteodistrofisë fibroze:",
+    "answers": [
+      "Çrregullimi i gjendrës tiroide",
+      "Gjendra mbiveshkore",
+      "Çrregullimi i hipofizës",
+      "Çrregullimi i gjendrës paratiroide"
+    ],
+    "correct": 3,
+    "explanation": "Osteodistrofia fibroze vjen nga çrregullimi i paratiroideve."
+  },
+  {
+    "id": "stomatologji-kirurgji-263",
+    "question": "Kerrubizmi është:",
+    "answers": [
+      "Sëmundje inflamatore",
+      "Sëmundje reumatizmale",
+      "Sëmundje gjenetike",
+      "Sëmundje endokrine"
+    ],
+    "correct": 2,
+    "explanation": "Kerubizmi është sëmundje gjenetike."
+  },
+  {
+    "id": "stomatologji-kirurgji-264",
+    "question": "Hemangioma intrakockore nuk trajtohet me:",
+    "answers": [
+      "Ro-terapi",
+      "Alkolizim",
+      "Embolizim",
+      "Rezeksion në bllok"
+    ],
+    "correct": 0,
+    "explanation": "Radioterapia nuk përdoret për hemangiomën intrakockore."
+  },
+  {
+    "id": "stomatologji-kirurgji-265",
+    "question": "Kush nga format e granulomës euzinofile nuk ekziston:",
+    "answers": [
+      "E lokalizuar",
+      "Difuze",
+      "Profunde",
+      "E gjeneralizuar"
+    ],
+    "correct": 2,
+    "explanation": "\"Profunde\" nuk është formë e granulomës eozinofile."
+  },
+  {
+    "id": "stomatologji-kirurgji-266",
+    "question": "Kush nga sindromat e patologjive vaskulare nuk ekziston:",
+    "answers": [
+      "Sturge-Ëeber",
+      "Kasabach-Merrit",
+      "Pierre-Robin",
+      "Hippel-Lindau"
+    ],
+    "correct": 2,
+    "explanation": "Pierre-Robin nuk është sindromë vaskulare."
+  },
+  {
+    "id": "stomatologji-kirurgji-267",
+    "question": "Kush nga gjendjet prekanceroze nuk ekziston:",
+    "answers": [
+      "Leukoplakia",
+      "Linea-alba",
+      "Eritroplazia",
+      "Lichen Rubber Planus"
+    ],
+    "correct": 1,
+    "explanation": "Linea alba nuk është prekanceroze."
+  },
+  {
+    "id": "stomatologji-kirurgji-268",
+    "question": "Kush nga format klinike të kancerit oral nuk ekziston:",
+    "answers": [
+      "Forma ulcerative",
+      "Forma nodular",
+      "Forma proliferative",
+      "Forma limfoide"
+    ],
+    "correct": 3,
+    "explanation": "\"Forma limfoide\" nuk është formë klinike e kancerit oral."
+  },
+  {
+    "id": "stomatologji-kirurgji-269",
+    "question": "Limfonoduli Sentinel përcaktohet me:",
+    "answers": [
+      "Punksion biopsi",
+      "Imunohistiokimi",
+      "Citologji eksfoliative",
+      "Brush biopsy"
+    ],
+    "correct": 1,
+    "explanation": "Nyja sentinel konfirmohet me imunohistokimi."
+  },
+  {
+    "id": "stomatologji-kirurgji-270",
+    "question": "Kush nga teknikat nuk përdoret për korrigjimin e defekteve të fituara të buzës së poshtme:",
+    "answers": [
+      "Millard",
+      "Fujimori",
+      "Gillies",
+      "Karapandzic"
+    ],
+    "correct": 0,
+    "explanation": "Teknika Millard përdoret për buzën e çarë, jo për defektet e fituara të buzës së poshtme."
+  },
+  {
+    "id": "stomatologji-kirurgji-271",
+    "question": "Kush nga patologjitë nuk zhvillohet në qafë:",
+    "answers": [
+      "Disfunksioni i Eustakut",
+      "Laringocelat",
+      "Traumat",
+      "Tumoret neurale të kreshtës"
+    ],
+    "correct": 0,
+    "explanation": "Disfunksioni i Eustakut nuk zhvillohet në qafë."
+  },
+  {
+    "id": "stomatologji-kirurgji-272",
+    "question": "Kush nga komplikacionet e diseksionit të qafës nuk qëndron:",
+    "answers": [
+      "Rënia e shpatullës",
+      "Verbim",
+      "Shurdhimi",
+      "Nekrozë e karotisit"
+    ],
+    "correct": 1,
+    "explanation": "Verbimi nuk është komplikacion i diseksionit të qafës."
+  },
+  {
+    "id": "stomatologji-kirurgji-273",
+    "question": "Klasifikimi sipas Clark është për:",
+    "answers": [
+      "Melanoma malinje",
+      "Ca kutis",
+      "Sarkomën e nofullave",
+      "Karcinomën e nofullave"
+    ],
+    "correct": 0,
+    "explanation": "Klasifikimi Clark është për melanomën malinje."
+  },
+  {
+    "id": "stomatologji-kirurgji-274",
+    "question": "Skip metastaza është:",
+    "answers": [
+      "Në nivelin e parë",
+      "Në mushkëri",
+      "Në nivelin e dytë ose të tretë",
+      "Në mëlçi"
+    ],
+    "correct": 2,
+    "explanation": "Metastaza \"skip\" kapërcen nivelin e parë dhe shfaqet në nivelin II–III."
+  },
+  {
+    "id": "stomatologji-kirurgji-275",
+    "question": "Kush nga transplantet kutane nuk ekziston:",
+    "answers": [
+      "Ollier-Thiersch",
+      "Bechet",
+      "Wolfe-Krause",
+      "Blair-Brown"
+    ],
+    "correct": 1,
+    "explanation": "\"Bechet\" nuk është transplant kutan."
+  },
+  {
+    "id": "stomatologji-kirurgji-276",
+    "question": "Kush nga lembot nuk ekziston:",
+    "answers": [
+      "Lembo bilobare",
+      "Lembo yll",
+      "Z-platik",
+      "Lembo romboide"
+    ],
+    "correct": 1,
+    "explanation": "\"Lembo yll\" nuk ekziston."
+  },
+  {
+    "id": "stomatologji-kirurgji-277",
+    "question": "Kush nga lembot nuk ekziston:",
+    "answers": [
+      "Avancuese",
+      "Rrotulluese",
+      "Transpozuese",
+      "Përputhese"
+    ],
+    "correct": 3,
+    "explanation": "\"Lembo përputhëse\" nuk ekziston."
+  },
+  {
+    "id": "stomatologji-kirurgji-278",
+    "question": "Kush nga shkaqet e mëposhtme nuk akuzohet për makroglosinë:",
+    "answers": [
+      "Neurofibromatoza",
+      "Duktus tyreoglos",
+      "Akromegalia",
+      "Ulçera dekubitale"
+    ],
+    "correct": 3,
+    "explanation": "Ulçera dekubitale nuk shkakton makroglosi."
+  },
+  {
+    "id": "stomatologji-kirurgji-279",
+    "question": "Kush nga teknikat e mëposhtme nuk përdoret në zëvëndesimin e defekteve të krijuara pas maksilektomisë totale:",
+    "answers": [
+      "Grafti Olier-Tiersh",
+      "Flapi osteo-facial temporo parietal",
+      "Flapi rrotullues cerviko-pektoral",
+      "Flapi temporal myo-facial"
+    ],
+    "correct": 0,
+    "explanation": "Grafti Ollier-Thiersch nuk mjafton për defektet pas maksilektomisë totale."
+  },
+  {
+    "id": "stomatologji-kirurgji-280",
+    "question": "Kush nga simptomat e mëposhtme nuk është karakteristikë e defekteve të lindura të qiellzës:",
+    "answers": [
+      "Hiponazaliteti",
+      "Hipernazaliteti",
+      "Çrregullimet fizike dhe mentale",
+      "Disfunksioni i tubit të Eustatkut"
+    ],
+    "correct": 0,
+    "explanation": "Defektet e qiellzës japin hipernazalitet, jo hiponazalitet."
+  },
+  {
+    "id": "stomatologji-kirurgji-281",
+    "question": "Kush nga specilistët e mëposhtme ka më pak mundësi për shkaktimin e sinuzitit maksilar odontogjen:",
+    "answers": [
+      "Terapefti stomatolog",
+      "Ortopedi",
+      "Ortodonti",
+      "Paradontologu"
+    ],
+    "correct": 1,
+    "explanation": "Ortopedi nuk shkakton sinuzit maksilar odontogjen."
+  },
+  {
+    "id": "stomatologji-kirurgji-282",
+    "question": "Cili nga veprimet e mëposhtme nuk është pjesë e ndikimit biologjik të rrezeve lazer në O.M.F:",
+    "answers": [
+      "Ngadalëson qarkullimin e gjakut në gjëndrat e pështymës apo ATM",
+      "Veprim antiinflamator",
+      "Stimulon sistemin imun",
+      "Stimulon rigjenerimin dhe epitelizimin"
+    ],
+    "correct": 0,
+    "explanation": "Lazeri nuk ngadalëson qarkullimin."
+  },
+  {
+    "id": "stomatologji-kirurgji-283",
+    "question": "Të sëmurët me keilo-gnato-palato skize futen në grupin e sensivitetive me paaftësi:",
+    "answers": [
+      "Të rëndë",
+      "Gjysëm të lehtë",
+      "Të lehtë",
+      "Gjysëm të rëndë"
+    ],
+    "correct": 3,
+    "explanation": "Pacientët me keilo-gnato-palatoskizë futen në paaftësi gjysmë të rëndë."
+  },
+  {
+    "id": "stomatologji-kirurgji-284",
+    "question": "Kush nga variantet e mëposhtme nuk ka vlerë për kirurgun kur aplikon një rezeksion apikal apo cistektomi:",
+    "answers": [
+      "Mbushja si në gjërësi dhe në gjatësi e rrënjës së dhëmbit",
+      "Mbushja korrekte e kurorës së dhëmbit fqinj",
+      "Vitaliteti i dhëmbëve fqinj",
+      "Mbushja e dhëmbit 1mm nën apeksin radiologjik"
+    ],
+    "correct": 1,
+    "explanation": "Mbushja e dhëmbit fqinj nuk ka vlerë për rezeksionin apikal."
+  },
+  {
+    "id": "stomatologji-kirurgji-285",
+    "question": "Kush nga arsyet e mëposhtme nuk ndikon për dështimin e rezeksionit apikal:",
+    "answers": [
+      "Prania e infeksionit në kanalin e rrënjës së amputuar",
+      "Afërsia me kavitetet natyrale",
+      "Dhëmbët fqinj",
+      "Imunodefiçienca"
+    ],
+    "correct": 2,
+    "explanation": "Dhëmbët fqinj nuk ndikojnë në dështimin e rezeksionit apikal."
+  },
+  {
+    "id": "stomatologji-kirurgji-286",
+    "question": "Në frakturat subkondilare të mandibulës mjekimi kirurgjikal nuk realizohet me:",
+    "answers": [
+      "1 pllakë të vetme me 4 vrima",
+      "2 pllaka me 4 vrima",
+      "Pllakë në formë trapezi",
+      "Pllakë katërkëndëshe"
+    ],
+    "correct": 0,
+    "explanation": "Në frakturat subkondilare preferohen dy pllaka ose pllaka trapezoidale; një pllakë e vetme me 4 vrima nuk mjafton për stabilitet."
+  },
+  {
+    "id": "stomatologji-kirurgji-287",
+    "question": "Përcaktimi i moshës biologjike për të vlerësuar drejt maturitetin dentar dhe skeletik nuk bëhet me anë të:",
+    "answers": [
+      "Osifikimi skeletal",
+      "Përcaktimi i shënjave seksuale sekondare",
+      "Zhvillini dentar në bazë të kalçifikimit të dhëmbëve permanentë",
+      "Moshës kronologjike"
+    ],
+    "correct": 3,
+    "explanation": "Mosha kronologjike nuk përcakton maturitetin biologjik."
+  },
+  {
+    "id": "stomatologji-kirurgji-288",
+    "question": "Sindromat malformative shoqëruese të skizave nuk hasen më shumë në:",
+    "answers": [
+      "Defektet e buzës dhe qiellzës",
+      "Defektet e buzës",
+      "Defektet e palatumit",
+      "Defektet bilaterale buzë dhe qiellzë"
+    ],
+    "correct": 1,
+    "explanation": "Sindromat shoqëruese hasen më rrallë në defektet vetëm të buzës."
+  },
+  {
+    "id": "stomatologji-kirurgji-289",
+    "question": "Kush nga komplikacionet e mëposhtme nuk ndodh në trajtimin kirurgjikal të frakturës së procesit kondilar:",
+    "answers": [
+      "Dëmtimi i arteries temporale",
+      "Dëmtimi i arteries maksilare interna",
+      "Dëmtimi i veshit të mesëm",
+      "Dëmtimi i nervit facial"
+    ],
+    "correct": 2,
+    "explanation": "Veshi i mesëm nuk dëmtohet në kirurgjinë e kondilit."
+  },
+  {
+    "id": "stomatologji-kirurgji-290",
+    "question": "PET positron emision tomografi nuk ka vlera për:",
+    "answers": [
+      "Përcaktimin e heqjes së masës tumorale në kufij onkologjik",
+      "Në rritjen e mbijetesës së pacientit",
+      "Vlerësimin e recidivës post operatore",
+      "Në vlerësimin e limfonodulave metastatike"
+    ],
+    "correct": 1,
+    "explanation": "PET nuk rrit vetë mbijetesën."
+  },
+  {
+    "id": "stomatologji-kirurgji-291",
+    "question": "Cila nga mënyrat e mëposhtme nuk përdoret në trajtimin e lezioneve vaskulare:",
+    "answers": [
+      "Terapi me steroid",
+      "Ultrasound terapia",
+      "Elektrokirurgjia",
+      "Nd:YAG lazeri"
+    ],
+    "correct": 1,
+    "explanation": "Ultratingujt nuk përdoren për lezionet vaskulare."
+  },
+  {
+    "id": "stomatologji-kirurgji-292",
+    "question": "Në cilat nga osteotomitë që përdoren në kirurgjinë ortognatike mund të merret më shumë bonegraft:",
+    "answers": [
+      "Le Fort 1 osteotomi",
+      "Obëegeser -Dal Pon me tërheqje përpara",
+      "Obëegeser -Dal Pon me shtytje prapa",
+      "Le Fort 2 osteotomia"
+    ],
+    "correct": 1,
+    "explanation": "Te Obwegeser-Dal Pont me avancim nevojitet më shumë graft kockor."
+  },
+  {
+    "id": "stomatologji-kirurgji-293",
+    "question": "Kush nga faktorët e mëposhtëm ndikon më shumë në suksesin e implantit:",
+    "answers": [
+      "Biokompatibiliteti",
+      "Veshja e implantit",
+      "Cilësia e metalit",
+      "Mosha e pacientit"
+    ],
+    "correct": 0,
+    "explanation": "Biokompatibiliteti është faktori kryesor i suksesit të implantit."
+  },
+  {
+    "id": "stomatologji-kirurgji-294",
+    "question": "Cili nga kufijtë e gjëndrës parotis nuk është i saktë:",
+    "answers": [
+      "Nga përpara ramus ascendant mandibule dhe muskuli maseter",
+      "Nga brënda lidhet me llozhën pterigomandibulare",
+      "Nga prapa veshi, mastoid dhe muskuli SCM",
+      "Nga poshtë lëkura"
+    ],
+    "correct": 3,
+    "explanation": "Poshtë parotida kufizohet nga muskujt dhe enët, jo vetëm nga lëkura."
+  },
+  {
+    "id": "stomatologji-kirurgji-295",
+    "question": "Në një traumë faciale kush nga simptomat e mëposhtme duhet vlerësuar më shumë:",
+    "answers": [
+      "Hematoma masive e fytyrës",
+      "Vështirësia në gëlltitje",
+      "Frakturat multiple",
+      "Të vjellat"
+    ],
+    "correct": 1,
+    "explanation": "Vështirësia në gëlltitje sinjalizon rrezik për rrugët e frymëmarrjes."
+  },
+  {
+    "id": "stomatologji-kirurgji-296",
+    "question": "Kush nga materialet e mëposhtme nuk përdoret për ngritjen e dyshemesë së sinusit maksilar:",
+    "answers": [
+      "Materialet alogjenike",
+      "Grafti kutan",
+      "Materialet ksenogjenik",
+      "Materialet aloplastike"
+    ],
+    "correct": 1,
+    "explanation": "Grafti kutan nuk përdoret për ngritjen e sinusit."
+  },
+  {
+    "id": "stomatologji-kirurgji-297",
+    "question": "Cila nga unazat muskulare të mëposhtme nuk luan rol në riparimin e defekteve të buzëve dhe qellzës:",
+    "answers": [
+      "Unaza perinazale",
+      "Unaza periglosale",
+      "Unaza periorale",
+      "Unaza velofaringeale"
+    ],
+    "correct": 1,
+    "explanation": "Unaza periglosale nuk luan rol në riparimin e buzës e qiellzës."
+  },
+  {
+    "id": "stomatologji-kirurgji-298",
+    "question": "Kush nga trekëndëshat e mëposhtëm nuk bën pjesë në trekëndëshin anterior të qafës:",
+    "answers": [
+      "Submandibular",
+      "Omohyoid",
+      "Muskular",
+      "Karotid"
+    ],
+    "correct": 1,
+    "explanation": "Trekëndëshi omohioid i përket trekëndëshit posterior."
+  },
+  {
+    "id": "stomatologji-kirurgji-299",
+    "question": "Kush nga formacionet nuk ndodhet në trekëndëshin submandibular:",
+    "answers": [
+      "Glandula submandibulare",
+      "Arteria dhe vena faciale",
+      "Nervi recurresns",
+      "Nervi hypoglos"
+    ],
+    "correct": 2,
+    "explanation": "Nervi rekurent nuk ndodhet në trekëndëshin submandibular."
+  },
+  {
+    "id": "stomatologji-kirurgji-300",
+    "question": "Kush nga variantet e mëposhtme është i vërtetë. Duktusi Stenoni vendoset:",
+    "answers": [
+      "Nën muskulin maseter",
+      "Mbi muskulin maseter",
+      "Mbi muskulin bukal",
+      "Afër venës aurikulare posterior"
+    ],
+    "correct": 1,
+    "explanation": "Duktusi Stenon kalon mbi muskulin maseter."
+  },
+  {
+    "id": "stomatologji-kirurgji-301",
+    "question": "Kush nga incizionet nuk përdoret në vijën mediane të qafës për:",
+    "answers": [
+      "Drenimin e abceseve submentale",
+      "Ekscizionin e kistave tyreoglos",
+      "Ekspozimi i pleksusit brakial",
+      "Krikotirotominë"
+    ],
+    "correct": 2,
+    "explanation": "Pleksusi brakial nuk ekspozohet nga vija mediane."
+  },
+  {
+    "id": "stomatologji-kirurgji-302",
+    "question": "Dëmtimi bilateral i nervit hypoglos shkakton veshtirësi në:",
+    "answers": [
+      "Në shikim",
+      "Në ushqyerje",
+      "Në dëgjim",
+      "Në lëvizjen e qafës"
+    ],
+    "correct": 1,
+    "explanation": "Dëmtimi bilateral i hipoglosit pengon ushqyerjen."
+  },
+  {
+    "id": "stomatologji-kirurgji-303",
+    "question": "Incizion biopsia duhet të merret në thellësi të lezionit deri në:",
+    "answers": [
+      "Kufirin midis indit normal dhe tumoral",
+      "Ind normal",
+      "Në mesin e lezionit",
+      "Në sipërfaqe të lezionit"
+    ],
+    "correct": 0,
+    "explanation": "Biopsia merret deri në kufirin mes indit normal dhe tumoral."
+  },
+  {
+    "id": "stomatologji-kirurgji-304",
+    "question": "Cili variant nuk ka vlerë gjatë interventeve me dializë:",
+    "answers": [
+      "Shmangia e medikamenteve që metabolizohen dhe eleminohen nga veshkat",
+      "Monitorohet frymëmarrja",
+      "Aplikohet antibiotiko profilaksia",
+      "Shtyhet interventi një ditë pas dializës"
+    ],
+    "correct": 1,
+    "explanation": "Monitorimi i frymëmarrjes nuk është masë specifike për pacientin në dializë."
+  },
+  {
+    "id": "stomatologji-kirurgji-305",
+    "question": "Cila nga fazat nuk merr pjesë në shërimin e plagës:",
+    "answers": [
+      "Faza imflamatore",
+      "Faza e imbibimit",
+      "Faza proliferative",
+      "Faza e rimodelimit"
+    ],
+    "correct": 1,
+    "explanation": "\"Faza e imbibimit\" nuk është fazë e shërimit të plagës."
+  },
+  {
+    "id": "stomatologji-kirurgji-306",
+    "question": "Cila nga fazat klinike të anestezisë së përgjithshme nuk është e vërtetë:",
+    "answers": [
+      "Analgjezia",
+      "Terapeutike",
+      "Kirurgjikale",
+      "Eksitimi"
+    ],
+    "correct": 1,
+    "explanation": "\"Terapeutike\" nuk është fazë klinike e anestezisë."
+  },
+  {
+    "id": "stomatologji-kirurgji-307",
+    "question": "Cili nga qëllimet e anestezisë lokale nuk është i saktë:",
+    "answers": [
+      "Diagnostik",
+      "Psikologjik",
+      "Terapeutik",
+      "Anestetik"
+    ],
+    "correct": 1,
+    "explanation": "\"Psikologjik\" nuk është qëllim i anestezisë lokale."
+  },
+  {
+    "id": "stomatologji-kirurgji-308",
+    "question": "Kush nga komplikacionet e autoplastikës nuk ekziston:",
+    "answers": [
+      "Përthithja",
+      "Mosndjeshmëria",
+      "Flakia",
+      "Infeksioni"
+    ],
+    "correct": 2,
+    "explanation": "Flakja nuk ndodh në autoplastikë."
+  },
+  {
+    "id": "stomatologji-kirurgji-309",
+    "question": "Ekspanderet indore nuk përmbajnë:",
+    "answers": [
+      "Elastinë",
+      "Kolagjen",
+      "Kalcium",
+      "Hyaluronat"
+    ],
+    "correct": 2,
+    "explanation": "Ekspanderët indorë nuk përmbajnë kalcium."
+  },
+  {
+    "id": "stomatologji-kirurgji-310",
+    "question": "Kush është shkaktari i vërtetëi shytave:",
+    "answers": [
+      "Virusi Epstein Bar",
+      "Paramiksovirusi",
+      "Virusi Hiv-Aids",
+      "Virusi Hepatit B"
+    ],
+    "correct": 1,
+    "explanation": "Shytat shkaktohen nga paramiksovirusi."
+  },
+  {
+    "id": "stomatologji-kirurgji-311",
+    "question": "Për tumorin Warthin akuzohet më shumë:",
+    "answers": [
+      "Alkoli",
+      "Rrezatimi diellor",
+      "Malnutricioni",
+      "Duhani"
+    ],
+    "correct": 3,
+    "explanation": "Duhani lidhet më shumë me tumorin Warthin."
+  },
+  {
+    "id": "stomatologji-kirurgji-312",
+    "question": "Cilndroma nuk zhvillohet në:",
+    "answers": [
+      "Gjendren parotis",
+      "Vesh",
+      "Hunde",
+      "Sinusin maxillar"
+    ],
+    "correct": 1,
+    "explanation": "Cilindroma nuk zhvillohet në vesh."
+  },
+  {
+    "id": "stomatologji-kirurgji-313",
+    "question": "Sindromi Sjogren është përshkruar nga një:",
+    "answers": [
+      "Okulist",
+      "ORL",
+      "Stomatolog",
+      "Neurolog"
+    ],
+    "correct": 0,
+    "explanation": "Sindroma Sjögren u përshkrua nga një okulist."
+  },
+  {
+    "id": "stomatologji-kirurgji-314",
+    "question": "Në disfunksionin diskal te ATM, disku zhvendoset më shumë:",
+    "answers": [
+      "Mbrapa kondilit",
+      "Nga brenda kondilit",
+      "Para kondilit",
+      "Nga jashtë kondilit"
+    ],
+    "correct": 2,
+    "explanation": "Disku zhvendoset më shpesh përpara kondilit."
+  },
+  {
+    "id": "stomatologji-kirurgji-315",
+    "question": "Trizmusi central akut nuk shkaktohet nga:",
+    "answers": [
+      "Tetanozi",
+      "Infarkti i myokardit",
+      "Infarkti i trurit",
+      "Hiperterminja malinje"
+    ],
+    "correct": 1,
+    "explanation": "Infarkti i miokardit nuk shkakton trizmus."
+  },
+  {
+    "id": "stomatologji-kirurgji-316",
+    "question": "Kush nga medikamentet nuk përdoret në trajtimin e neuralgjisë trigeminale:",
+    "answers": [
+      "Topiramat",
+      "Clonazepam",
+      "Fentanyl",
+      "Amitriptilin"
+    ],
+    "correct": 2,
+    "explanation": "Fentanili nuk përdoret për neuralgjinë trigeminale."
+  },
+  {
+    "id": "stomatologji-kirurgji-317",
+    "question": "Dhimbja e kokes Cluster është:",
+    "answers": [
+      "Sindrom hepatik",
+      "Sindrom kockor",
+      "Sindrom vaskular",
+      "Sindrom kutan"
+    ],
+    "correct": 2,
+    "explanation": "Cluster headache është sindromë vaskulare."
+  },
+  {
+    "id": "stomatologji-kirurgji-318",
+    "question": "Rehabilitimi i nervit facial nuk realizohet me:",
+    "answers": [
+      "Face lift",
+      "Kapsulorafi",
+      "Tarsorafi",
+      "Transpozicion të muskulit temporal"
+    ],
+    "correct": 1,
+    "explanation": "Kapsulorafia nuk përdoret për rehabilitimin e nervit facial."
+  },
+  {
+    "id": "stomatologji-kirurgji-319",
+    "question": "Kush nga vijat e frakturave sipas Le Fort nuk ekziston:",
+    "answers": [
+      "Frakturë paramediane",
+      "Frakturë inferiore",
+      "Frakturë piramidale",
+      "Frakurë superior"
+    ],
+    "correct": 0,
+    "explanation": "\"Frakturë paramediane\" nuk është vijë Le Fort."
+  },
+  {
+    "id": "stomatologji-kirurgji-320",
+    "question": "Kush nga akseset nuk ekziston për trajtimin e traumave të regjionit O.M.F:",
+    "answers": [
+      "Bikoronal",
+      "Preaurikular",
+      "Mandibulo-lingual",
+      "Degllaving"
+    ],
+    "correct": 2,
+    "explanation": "Qasja \"mandibulo-linguale\" nuk ekziston."
+  },
+  {
+    "id": "stomatologji-kirurgji-321",
+    "question": "Në sensiviteti urgjence kur humbja e hemoragjisë është e klasës së katërt dhe grupi i gjakut nuk dihet jepet:",
+    "answers": [
+      "Gjak grup A",
+      "Gjak grup AB",
+      "Gjak grup 0 Rh pozitiv",
+      "Gjak grup 0 Rh negative"
+    ],
+    "correct": 3,
+    "explanation": "Kur grupi nuk dihet jepet gjak 0 Rh negativ."
+  },
+  {
+    "id": "stomatologji-kirurgji-322",
+    "question": "Kush nga shprehjet nuk është e vërtetë për ruajtjen e mbijetesës së periodontit në një dhëmb që ka rënë nga goja dhe mund të reimplantohet:",
+    "answers": [
+      "Ruajtja e tij në solucion fiziologjik 6-7 orë",
+      "Ruajtja e tij në të thatë 1,5-2 orë",
+      "Ruajtja e tij në kloreksidine për 24 orë",
+      "Ruajtja e tij në qumësht për 12 orë"
+    ],
+    "correct": 2,
+    "explanation": "Klorheksidina nuk ruan periodontin për 24 orë."
+  },
+  {
+    "id": "stomatologji-kirurgji-323",
+    "question": "Kush nga % e frakturave të mandibulës ne nofulla me dhëmbë është më e madhe:",
+    "answers": [
+      "Procesit artikular",
+      "Procesit alveolar",
+      "Trupit të nofullës",
+      "Procesit koronar"
+    ],
+    "correct": 0,
+    "explanation": "Te nofullat me dhëmbë frakturat kondilare janë më të shpeshtat."
+  },
+  {
+    "id": "stomatologji-kirurgji-324",
+    "question": "Kush nga metodat për trajtimin e frakturave të sinusit frontal nuk ekziston:",
+    "answers": [
+      "Osteosinteza me tel",
+      "Osteosinteza me minipllaka",
+      "Kantoplastika",
+      "Një ballon qe fryhet nga hunda nëpërmjet kanalit nazo-lakrimal"
+    ],
+    "correct": 2,
+    "explanation": "Kantoplastika nuk përdoret për frakturat e sinusit frontal."
+  },
+  {
+    "id": "stomatologji-kirurgji-325",
+    "question": "Kush nga manovrat nuk bën pjesë në trajtimin e frakturave ë kockave nazale:",
+    "answers": [
+      "Reponimi manual",
+      "Manovra e hipokratit",
+      "Tamponada anteriore",
+      "Spekulumi i hundës"
+    ],
+    "correct": 1,
+    "explanation": "Manovra e Hipokratit nuk përdoret për frakturat nazale."
+  },
+  {
+    "id": "stomatologji-kirurgji-326",
+    "question": "Kush nga shprehjet nuk është e vërtetë në trajtimin kirurgjikal të frakturave të palatumit:",
+    "answers": [
+      "Vendosja e minipllakës në anën vestibulare",
+      "Vendosja e minipllakës në anën nazale",
+      "Vendosja e minipllakës në të dyja anët",
+      "Vendosja e minipllakës në anën palatinale"
+    ],
+    "correct": 1,
+    "explanation": "Minipllaka në anën nazale nuk vendoset te frakturat e qiellzës."
+  },
+  {
+    "id": "stomatologji-kirurgji-327",
+    "question": "Kush nga mjekimet nuk është i vërtetë në trajtimin e frakturave tëharkut zygomatik:",
+    "answers": [
+      "Shinë unimaxillare me grepa",
+      "Reponim transoral",
+      "Osteosintezë me tel",
+      "Osteosintezë me minipllakë"
+    ],
+    "correct": 0,
+    "explanation": "Shina unimaksilare me grepa nuk trajton harkun zigomatik."
+  },
+  {
+    "id": "stomatologji-kirurgji-328",
+    "question": "Kush nga flora mikrobike nuk ka rëndësi primare në trajtimin e plagëve të regjionit O.M.F:",
+    "answers": [
+      "Kandida albikans",
+      "Terbimi",
+      "Tetanozi",
+      "Antraksi"
+    ],
+    "correct": 0,
+    "explanation": "Candida albicans nuk ka rëndësi primare në plagët OMF."
+  },
+  {
+    "id": "stomatologji-kirurgji-329",
+    "question": "Kush nga personat nuk është i predispozuar për cikatrice:",
+    "answers": [
+      "Rraca e bardhë",
+      "Persona me lekurë të yndyrshme",
+      "Persona me predispozitë gjenetike",
+      "Gratë shtatzanë"
+    ],
+    "correct": 0,
+    "explanation": "Raca e bardhë ka më pak predispozitë për cikatrice hipertrofike/keloide."
+  },
+  {
+    "id": "stomatologji-kirurgji-330",
+    "question": "Kush nga shprehjet nuk është e vërtetë në traumat pediatrike:",
+    "answers": [
+      "Konsolidim patologjik i shpeshtë",
+      "Dëmtimet e shpeshta të trurit",
+      "Frakturat nën 5 vjeç takohen rrallë",
+      "Çngjyrosje dhe hypoplazi e dhëmbëve permanentë"
+    ],
+    "correct": 0,
+    "explanation": "Te fëmijët konsolidimi patologjik nuk është i shpeshtë."
+  },
+  {
+    "id": "stomatologji-kirurgji-331",
+    "question": "Kush nga shprehjet nuk është e vërtetë në traumat në moshat e treta:",
+    "answers": [
+      "Kërkojnë fiksim bimaxillar për një kohë më të gjatë",
+      "Shërohen me vonesë",
+      "Kanë dislokim të madh të fragmenteve",
+      "Përdoret kryesisht mjekimi kirurgjikal"
+    ],
+    "correct": 0,
+    "explanation": "Te të moshuarit shmanget fiksimi bimaksilar i zgjatur."
+  },
+  {
+    "id": "stomatologji-kirurgji-332",
+    "question": "Labium duplex takohet më shumë:",
+    "answers": [
+      "Në buzën e poshtme",
+      "Në këndin e buzës",
+      "Në buzën e sipërme ana e brendshme",
+      "Në pjesën e jashtme të buzës së sipërme"
+    ],
+    "correct": 2,
+    "explanation": "Labium duplex takohet më shpesh në buzën e sipërme, nga brenda."
+  },
+  {
+    "id": "stomatologji-kirurgji-333",
+    "question": "Kush nga skizat e nuk qëndron:",
+    "answers": [
+      "Skiza faciale mediane",
+      "Skiza e Sinomartit",
+      "Makrostomia",
+      "Melioskizis"
+    ],
+    "correct": 1,
+    "explanation": "\"Skiza e Sinomartit\" nuk ekziston."
+  },
+  {
+    "id": "stomatologji-kirurgji-334",
+    "question": "Kush nga klasifikimet për skizat labio-palatine nuk ekziston:",
+    "answers": [
+      "Klasifikimi sipas Davis",
+      "Klasifikimi sipas Veau",
+      "Klasifikimi sipas Fogh",
+      "Klasifikimi sipas Tenyson"
+    ],
+    "correct": 3,
+    "explanation": "Tennison është teknikë kirurgjikale, jo klasifikim."
+  },
+  {
+    "id": "stomatologji-kirurgji-335",
+    "question": "Faringoplastika për korrigjimin e inkontinencës velo-faringeale përdoret në moshën:",
+    "answers": [
+      "9-10 vjeç",
+      "5-7 vjeç",
+      "2-3 vjeç",
+      "12-13 vjeç"
+    ],
+    "correct": 1,
+    "explanation": "Faringoplastika bëhet rreth 5–7 vjeç."
+  },
+  {
+    "id": "stomatologji-kirurgji-336",
+    "question": "Kush nga shprehjet nuk është e vërtetë:",
+    "answers": [
+      "Teknika Tenyson përdoret në korrigjimin e defekteve unilaterale të buzës",
+      "Teknika Killner përdoret në defektet e pjesshme bilaterael të buzës",
+      "Teknika Veau dhe Black përdoret në korrigjimin e defekteve bilaterale të buzës",
+      "Teknika Millard përdoret në korrigjimin e defekteve unilaterale të buzës"
+    ],
+    "correct": 1,
+    "explanation": "Teknika Kilner nuk përdoret për defektet e pjesshme bilaterale të buzës."
+  },
+  {
+    "id": "stomatologji-kirurgji-337",
+    "question": "Kush nga shprehjet është e vërtetë për përdorimin e grafteve kockore alveolar pas defekteve të lindura të buzës dhe qiellzës:",
+    "answers": [
+      "Përdorimi i grafteve në moshën 5-7 vjeç",
+      "Përdorimi i tyre 9-11 vjeç",
+      "Përdorimi i tyre 3-5 vjeç",
+      "Përdorimi i tyre 17-20 vjeç"
+    ],
+    "correct": 1,
+    "explanation": "Grafti alveolar vendoset rreth 9–11 vjeç, para daljes së kaninit."
+  },
+  {
+    "id": "stomatologji-kirurgji-338",
+    "question": "Kush nga shprehjet nuk është e vërtetë në lidhje me fistulat palatine:",
+    "answers": [
+      "Këto takohen në pjesët laterale të qiellzës",
+      "Janë bilaterale",
+      "Takohen në vijën mediane të qiellzës",
+      "Janë unilaterale"
+    ],
+    "correct": 0,
+    "explanation": "Fistulat palatine nuk takohen anash qiellzës; janë zakonisht në vijën mediane."
+  },
+  {
+    "id": "stomatologji-kirurgji-339",
+    "question": "Grafti kockor për riparimin e defekteve alveolare pas korrigjimit të defekteve të lindura të buzës dhe të qiellzës nuk ka si qëllim:",
+    "answers": [
+      "Përmirësimin e formës së procesit alveolar",
+      "Mbylljen e fistulës oro-sinuzale",
+      "Krijimin e bazës për vënie implantesh",
+      "Mbështetje të naresit dhe të hundës"
+    ],
+    "correct": 1,
+    "explanation": "Grafti alveolar mbyll fistulën oro-nazale, jo oro-sinusale."
+  },
+  {
+    "id": "stomatologji-kirurgji-340",
+    "question": "Kush nga shkaqet nuk merr pjesë në anomalitë e nofullave:",
+    "answers": [
+      "Hydrocefalia",
+      "Heqja e veshit",
+      "Heqja e syrit",
+      "Tortikoli"
+    ],
+    "correct": 2,
+    "explanation": "Heqja e syrit nuk ndikon në anomalitë e nofullave."
+  },
+  {
+    "id": "stomatologji-kirurgji-341",
+    "question": "Kush nga shprehjet nuk qëndron në një të semurë që operohet me kirurgji ortognatike gjatë operacionit:",
+    "answers": [
+      "Pozicioni me kokën më lart se trupi",
+      "Problemet psiqike të të sëmurit",
+      "Kateter urinar kur operacioni zgjat mbi katër orë",
+      "Akcesi vaskular"
+    ],
+    "correct": 1,
+    "explanation": "Problemet psikike nuk ndikojnë në menaxhimin gjatë operacionit."
+  },
+  {
+    "id": "stomatologji-kirurgji-342",
+    "question": "Kush nga llojet e overjetit nuk ekziston:",
+    "answers": [
+      "Minimal",
+      "Ideal",
+      "I rritur",
+      "I kundërt"
+    ],
+    "correct": 0,
+    "explanation": "Overjet \"minimal\" nuk është kategori."
+  },
+  {
+    "id": "stomatologji-kirurgji-343",
+    "question": "Kush nga llojet e overbite nuk ekziston:",
+    "answers": [
+      "Anormal",
+      "I thellë",
+      "I hapur",
+      "Ideal"
+    ],
+    "correct": 0,
+    "explanation": "Overbite \"anormal\" nuk është kategori."
+  },
+  {
+    "id": "stomatologji-kirurgji-344",
+    "question": "Kush nga autorët nuk ka lidhje me kirugjinë ortognatike:",
+    "answers": [
+      "Lehman",
+      "Obwegeser",
+      "Epker",
+      "Wasmund"
+    ],
+    "correct": 0,
+    "explanation": "Lehman nuk lidhet me kirurgjinë ortognatike."
+  },
+  {
+    "id": "stomatologji-kirurgji-345",
+    "question": "Kush nga komplikacionet e osteotomive mksillare nuk ekziston:",
+    "answers": [
+      "Dëmtim i duktusit lakrimal",
+      "Rezorbim i procesit artikular të ATM",
+      "Devitalizim i dhëmbëve",
+      "Insuficencë velofaringeale"
+    ],
+    "correct": 1,
+    "explanation": "Rezorbimi i kondilit nuk është komplikacion i osteotomive maksilare."
+  },
+  {
+    "id": "stomatologji-kirurgji-346",
+    "question": "Kirurgjia ortognatike bimaksilare nuk përdoret në:",
+    "answers": [
+      "Hiperplazi kondiliene",
+      "Hypoplazi maksilare",
+      "Genioplastike",
+      "Progeni"
+    ],
+    "correct": 2,
+    "explanation": "Gjenioplastika nuk është kirurgji bimaksilare."
+  },
+  {
+    "id": "stomatologji-kirurgji-347",
+    "question": "Kush nga shprehjet flet per makroglosi:",
+    "answers": [
+      "Nofulla me përmasa të vogla",
+      "Tonsile hipertrofike",
+      "Diastemë në mandibul dhe në maksilë",
+      "Palatum i sheshtë"
+    ],
+    "correct": 2,
+    "explanation": "Makroglosia jep diastema në të dy nofullat."
+  },
+  {
+    "id": "stomatologji-kirurgji-348",
+    "question": "Kush nuk futet në kirurgjinë faciale estetike:",
+    "answers": [
+      "Dukto plastika e duktus stenoni",
+      "Keiloplastika",
+      "Rinoplastika",
+      "Osteotomitë e nofullave"
+    ],
+    "correct": 0,
+    "explanation": "Duktoplastika e Stenonit nuk është kirurgji estetike."
+  },
+  {
+    "id": "stomatologji-kirurgji-349",
+    "question": "Ngërdheshja e fytyrës është e:",
+    "answers": [
+      "Tetanozit",
+      "Nomes",
+      "Antraksit",
+      "Granulomes Wegenerit"
+    ],
+    "correct": 0,
+    "explanation": "Ngërdheshja (risus sardonicus) është e tetanozit."
+  },
+  {
+    "id": "stomatologji-kirurgji-350",
+    "question": "Kush nga shenjat nuk është karakteristike e sindromit Apert:",
+    "answers": [
+      "Syndaktilia",
+      "Alopecia",
+      "Kardiopati kongenitale",
+      "Ren polikistik"
+    ],
+    "correct": 1,
+    "explanation": "Alopecia nuk është tipike e sindromës Apert."
+  },
+  {
+    "id": "stomatologji-kirurgji-351",
+    "question": "Kush nga shenjat nuk është karakteristike e sindromit Melkersson-Rosenthal:",
+    "answers": [
+      "Edemë recidivante e fytyrës",
+      "Paralizë faciale periodike",
+      "Ankiloglosi",
+      "Lingua plikata"
+    ],
+    "correct": 2,
+    "explanation": "Ankiloglosia nuk është pjesë e sindromës Melkersson-Rosenthal."
+  },
+  {
+    "id": "stomatologji-kirurgji-352",
+    "question": "Kush nga shenjat nuk është karakteristike e sindromit Pierre Robin:",
+    "answers": [
+      "Mikrognati",
+      "Glosoptozë",
+      "Kista multiple në nofulla",
+      "Defekt palatumi"
+    ],
+    "correct": 2,
+    "explanation": "Kistet multiple në nofulla nuk janë pjesë e Pierre-Robin."
+  },
+  {
+    "id": "stomatologji-kirurgji-353",
+    "question": "Kush nga ekzaminimet nuk ka vlerë për të përcaktuar diagnozën e anomalive të nofullave:",
+    "answers": [
+      "IRM",
+      "R0-grafi te ndryshme",
+      "Analiza cefalometrike",
+      "Skaneri"
+    ],
+    "correct": 0,
+    "explanation": "IRM nuk është ekzaminimi bazë për anomalitë e nofullave."
+  },
+  {
+    "id": "stomatologji-kirurgji-354",
+    "question": "Kush është më e saktë për përcaktimin e diagnosës së tumoreve beninje të nofullave:",
+    "answers": [
+      "Biopsia",
+      "Skaneri",
+      "IRM",
+      "Panoramexi"
+    ],
+    "correct": 0,
+    "explanation": "Biopsia është më e saktë për diagnozën e tumoreve."
+  },
+  {
+    "id": "stomatologji-kirurgji-355",
+    "question": "Ndjekja post operatore e të sëmurëve të operuar me kancer nuk ka si qëllim:",
+    "answers": [
+      "Vënien e diagnosës se recidivës",
+      "Estetikën e pacientit",
+      "Trajtimin e komplikacioneve në stadet e hershme",
+      "Trajtimin e recidivës"
+    ],
+    "correct": 1,
+    "explanation": "Estetika nuk është qëllim i ndjekjes onkologjike."
+  },
+  {
+    "id": "stomatologji-kirurgji-356",
+    "question": "Kush nga shprehjet nuk ka vlerë për rënien e % së osteomyelitit në kohën e sotme:",
+    "answers": [
+      "Rritja e nivelit të ushqyerjes",
+      "Aktiviteti fizik",
+      "Kujdesi për gojën dhe dhëmbët",
+      "Rritja e nivelit të edukatës shëndetësore"
+    ],
+    "correct": 1,
+    "explanation": "Aktiviteti fizik nuk ka ulur osteomielitin."
+  },
+  {
+    "id": "stomatologji-kirurgji-357",
+    "question": "Kush nga ekzaminimet nuk ka vlerë në përcaktimin e diagnozës së osteomielitit:",
+    "answers": [
+      "Imazhi radionuklear",
+      "Jod radioaktiv skaneri",
+      "Technetium skaneri",
+      "Gallium skaneri"
+    ],
+    "correct": 1,
+    "explanation": "Skaneri me jod radioaktiv nuk diagnostikon osteomielitin."
+  },
+  {
+    "id": "stomatologji-kirurgji-358",
+    "question": "Kush nga vecoritë e mëposhtme nuk i përket ameloblastomës:",
+    "answers": [
+      "Recidivon",
+      "Frakturë patologjike",
+      "Ngjan me një dhëmb të përmbajtur në Ro'grafi",
+      "Mund të malinjizojë"
+    ],
+    "correct": 2,
+    "explanation": "Ameloblastoma nuk ngjan me dhëmb të përmbajtur në radiografi."
+  },
+  {
+    "id": "stomatologji-kirurgji-359",
+    "question": "Dignoza diferenciale e ameloblastomës nuk bëhet me:",
+    "answers": [
+      "Osteoblastoklastomën",
+      "Tumoret malinj të nofullës",
+      "Osteomën",
+      "Fibromën intrakockore"
+    ],
+    "correct": 2,
+    "explanation": "Osteoma nuk hyn në diferencialin e ameloblastomës."
+  },
+  {
+    "id": "stomatologji-kirurgji-360",
+    "question": "Kush nga klasifikimet e mëposhtme nuk është i saktë për epulidet:",
+    "answers": [
+      "Fibromatoz",
+      "Angiosarkomatoz",
+      "Angiomatoz",
+      "Gjigandocelular"
+    ],
+    "correct": 1,
+    "explanation": "\"Angiosarkomatoz\" nuk është klasifikim i epulideve."
+  },
+  {
+    "id": "stomatologji-kirurgji-361",
+    "question": "Kush nga tumoret e mëposhtme joodontogjen të nofullave nuk është i saktë:",
+    "answers": [
+      "Tumori i murmë",
+      "Kerubizmi",
+      "Tumori i bardhë",
+      "Fibroma intrakockore"
+    ],
+    "correct": 2,
+    "explanation": "\"Tumori i bardhë\" nuk është tumor jo-odontogjen."
+  },
+  {
+    "id": "stomatologji-kirurgji-362",
+    "question": "Kush nga format klinike të granulomës euzinofile nuk është e saktë:",
+    "answers": [
+      "Forma kominutive",
+      "Forma e gjeneralizuar",
+      "Forma e lokalizuar",
+      "Forma difuze"
+    ],
+    "correct": 0,
+    "explanation": "Forma \"kominutive\" nuk ekziston."
+  },
+  {
+    "id": "stomatologji-kirurgji-363",
+    "question": "Kush nga sindromat e mëposhtme nuk është vaskular:",
+    "answers": [
+      "Pilsner",
+      "Kassabah-Merit",
+      "Rendu-Osler",
+      "Sturge-Weber"
+    ],
+    "correct": 0,
+    "explanation": "\"Pilsner\" nuk është sindromë vaskulare."
+  },
+  {
+    "id": "stomatologji-kirurgji-364",
+    "question": "Kush nga gjendjet e mëposhtëm nuk është lezion prekanceroze:",
+    "answers": [
+      "Leukoedema",
+      "Leukoplakia",
+      "Eritroplakia",
+      "Lichen planus"
+    ],
+    "correct": 0,
+    "explanation": "Leukoedema nuk është prekanceroze."
+  },
+  {
+    "id": "stomatologji-kirurgji-365",
+    "question": "Kornum kutaneum mund te cojë në:",
+    "answers": [
+      "Ca spinocelulare",
+      "Ca bazocelulare",
+      "Melanomë",
+      "Sarkome"
+    ],
+    "correct": 0,
+    "explanation": "Cornu cutaneum mund të çojë në karcinomë spinocelulare."
+  },
+  {
+    "id": "stomatologji-kirurgji-366",
+    "question": "Kush nga format e mëposhtme nuk i takon aftës recidivante:",
+    "answers": [
+      "Kuneiforme",
+      "Minore",
+      "Majore",
+      "Herpetiforme"
+    ],
+    "correct": 0,
+    "explanation": "Afta \"kuneiforme\" nuk ekziston."
+  },
+  {
+    "id": "stomatologji-kirurgji-367",
+    "question": "Kush nga ulçerat e mëposhtme nuk takohet në gojë:",
+    "answers": [
+      "Otogjene",
+      "Jatrogjene",
+      "Neoplazike",
+      "Gastrointenstinale"
+    ],
+    "correct": 0,
+    "explanation": "Ulçera \"otogjene\" nuk takohet në gojë."
+  },
+  {
+    "id": "stomatologji-kirurgji-368",
+    "question": "Kush nga format klinike të kancerit oral nuk egziston:",
+    "answers": [
+      "Forma ulcerative",
+      "Forma nodulare",
+      "Forma miksomatoze",
+      "Forma vegjetative"
+    ],
+    "correct": 2,
+    "explanation": "Forma \"miksomatoze\" nuk ekziston."
+  },
+  {
+    "id": "stomatologji-kirurgji-369",
+    "question": "Kush nga preparatet e mëposhtme nuk përdoret në kimioterapi:",
+    "answers": [
+      "Vinkristina",
+      "Metotreksati",
+      "Fluoracili",
+      "Fosforamidi"
+    ],
+    "correct": 3,
+    "explanation": "\"Fosforamidi\" nuk është kimioterapeutik."
+  },
+  {
+    "id": "stomatologji-kirurgji-370",
+    "question": "Diagnoza diferenciale e ulçerës karcinomatoze nuk bëhet me:",
+    "answers": [
+      "Ulçerën nga antraksi",
+      "Ulçerën dekubitale",
+      "Ulcerën tuberkulare",
+      "Ulçerën sifilitike"
+    ],
+    "correct": 0,
+    "explanation": "Ulçera nga antraksi nuk hyn në diferencialin e ulçerës karcinomatoze orale."
+  },
+  {
+    "id": "stomatologji-kirurgji-371",
+    "question": "Kanceri i lëkurës së fytyrës nuk shkaktohet nga :",
+    "answers": [
+      "Përdorimi i duhanit",
+      "Dermatozat kronike",
+      "Rrezatimi djellor",
+      "Gjëndjet prekanceroze"
+    ],
+    "correct": 0,
+    "explanation": "Duhani nuk shkakton kancerin e lëkurës së fytyrës."
+  },
+  {
+    "id": "stomatologji-kirurgji-372",
+    "question": "Kush nga shenjat e mëposhtme nuk është karakteristikë për tumoret malinj të nofullave:",
+    "answers": [
+      "Luksim i dhëmbëve",
+      "Otorhea",
+      "Simptoma Vincenti",
+      "Foetor ex-oris"
+    ],
+    "correct": 1,
+    "explanation": "Otorrea nuk është shenjë e tumoreve të nofullave."
+  },
+  {
+    "id": "stomatologji-kirurgji-373",
+    "question": "Kush nga simptomat e mëposhtme nuk është karakteristikë për kancerin e maksilës:",
+    "answers": [
+      "Dhimbje të tipit neuralgjik",
+      "Enoftalmus",
+      "Egzoftalmus",
+      "Rinoragji"
+    ],
+    "correct": 1,
+    "explanation": "Enoftalmusi nuk është tipik i kancerit të maksilës."
+  },
+  {
+    "id": "stomatologji-kirurgji-374",
+    "question": "Kush nga patologjitë e mëposhtme nuk bën pjesë në malformacionet e rralla:",
+    "answers": [
+      "Makrostomia",
+      "Labium duplex",
+      "Fistulat labiale",
+      "Keiloskizis simplex"
+    ],
+    "correct": 3,
+    "explanation": "Keiloskiza e thjeshtë nuk është malformacion i rrallë."
+  },
+  {
+    "id": "stomatologji-kirurgji-375",
+    "question": "Kush nga sindromet e mëposhtme nuk shoqërohet me skiza:",
+    "answers": [
+      "Piere-Robin",
+      "Meckel",
+      "Franchesketi",
+      "Melkerson-Rosendal"
+    ],
+    "correct": 3,
+    "explanation": "Melkersson-Rosenthal nuk shoqërohet me skiza."
+  },
+  {
+    "id": "stomatologji-kirurgji-376",
+    "question": "Kush nga teknikat e mëposhtme nuk përdoret në trajtimin e defekteve të lindura të buzes:",
+    "answers": [
+      "Veau",
+      "Tenyson",
+      "Millard",
+      "ABBE"
+    ],
+    "correct": 3,
+    "explanation": "Abbe nuk përdoret për korrigjimin primar të buzës së çarë."
+  },
+  {
+    "id": "stomatologji-kirurgji-377",
+    "question": "Kush nga teknikat e mëposhtme nuk përdoret për korigjimin e palatoskizis:",
+    "answers": [
+      "Langenbeck",
+      "Karapanziç",
+      "Furlow",
+      "Vardil-Killner"
+    ],
+    "correct": 1,
+    "explanation": "Karapandzic nuk përdoret për palatoskizën."
+  },
+  {
+    "id": "stomatologji-kirurgji-378",
+    "question": "Kush nga anomalitë e mëposhtme nuk bën pjesë në ato të sensit vertikal:",
+    "answers": [
+      "Mordex aperta",
+      "Intruzio dentis",
+      "Mordex profundum",
+      "Mordex mixt"
+    ],
+    "correct": 3,
+    "explanation": "\"Mordex mixt\" nuk është anomali vertikale."
+  },
+  {
+    "id": "stomatologji-kirurgji-379",
+    "question": "Kush nga osteotomitë e mëposhtme nuk përdoret ne Mandibul:",
+    "answers": [
+      "Osteotomi në formë drejtkëndëshi në ramus horizontalis mandibule",
+      "Osteotomi në formën e \"Z\" në ramus horizontalis mandibule",
+      "Osteotomi në formën e \"L\" në ramus horizontalis mandibule",
+      "Osteotomi oblike ramus ascendant"
+    ],
+    "correct": 0,
+    "explanation": "Osteotomia drejtkëndëshe në trupin e mandibulës nuk përdoret."
+  },
+  {
+    "id": "stomatologji-kirurgji-380",
+    "question": "Kush nga osteotomitë nuk përdoret në nofullën e sipërme:",
+    "answers": [
+      "Kole",
+      "Le Fort II",
+      "Wasmund",
+      "Le Fort I"
+    ],
+    "correct": 0,
+    "explanation": "Osteotomia Köle përdoret në mandibulë, jo në maksilë."
+  },
+  {
+    "id": "stomatologji-kirurgji-381",
+    "question": "Kush nga lembot e mëposhtme nuk egziston:",
+    "answers": [
+      "Le Fort",
+      "Mc Gregor",
+      "Random",
+      "Bakamian"
+    ],
+    "correct": 0,
+    "explanation": "\"Lembo Le Fort\" nuk ekziston."
+  },
+  {
+    "id": "stomatologji-kirurgji-382",
+    "question": "Kush nga plastikat e mëposhtme nuk egziston:",
+    "answers": [
+      "Homoplastikë",
+      "Heteroplastikë",
+      "Sklopoplastike",
+      "Aloplastikë"
+    ],
+    "correct": 2,
+    "explanation": "\"Sklopoplastika\" nuk ekziston."
+  },
+  {
+    "id": "stomatologji-kirurgji-383",
+    "question": "Skin grafti nuk përdoret për zëvëndësimin e:",
+    "answers": [
+      "Gjuhës",
+      "Lëkurës",
+      "Mukozës",
+      "Indit kockor"
+    ],
+    "correct": 3,
+    "explanation": "Grafti i lëkurës nuk zëvendëson kockën."
+  },
+  {
+    "id": "stomatologji-kirurgji-384",
+    "question": "Kush nga shenjat e mëposhtme nuk është karakteristikë e sindromit Apert:",
+    "answers": [
+      "Hypoplazi maksilare",
+      "Skizë palatinale",
+      "Alopeci",
+      "Syndaktili"
+    ],
+    "correct": 2,
+    "explanation": "Alopecia nuk është shenjë e sindromës Apert."
+  },
+  {
+    "id": "stomatologji-kirurgji-385",
+    "question": "Kush nga shenjat e mëposhtme është karakteristikë e sindromet Frey:",
+    "answers": [
+      "Otoragji",
+      "Dhimbje koke",
+      "Të vjella",
+      "Bula djerse"
+    ],
+    "correct": 3,
+    "explanation": "Sindroma Frey jep djersitje gustative."
+  },
+  {
+    "id": "stomatologji-kirurgji-386",
+    "question": "Kush nga shenjat e mëposhtme nuk është karakteristikë e sindromit Maffuci:",
+    "answers": [
+      "Flebolite",
+      "Endokondroma",
+      "Hemangioma",
+      "Skize palatine"
+    ],
+    "correct": 3,
+    "explanation": "Skiza palatine nuk është shenjë e sindromës Maffucci."
+  },
+  {
+    "id": "stomatologji-kirurgji-387",
+    "question": "Kush nga shenjat e mëposhtme nuk është karakteristikë e sindromit Piere-Robin:",
+    "answers": [
+      "Mikrognati",
+      "Hemangioma multiple",
+      "Defekt qiellze",
+      "Glosoptozë"
+    ],
+    "correct": 1,
+    "explanation": "Hemangiomat multiple nuk janë shenjë e Pierre-Robin."
+  },
+  {
+    "id": "stomatologji-kirurgji-388",
+    "question": "Kush nga shenjat e mëposhtme nuk është karakteristikë e sindromit Francesketi:",
+    "answers": [
+      "Anomali në gishta",
+      "Anomali nofullash",
+      "Difekt qiellze",
+      "Anomali në veshë"
+    ],
+    "correct": 0,
+    "explanation": "Anomalitë e gishtave nuk janë shenjë e sindromës Franceschetti."
+  },
+  {
+    "id": "stomatologji-kirurgji-389",
+    "question": "Kush nuk është karakteristikë e sindromi Treacher-Collins:",
+    "answers": [
+      "Hypoplazi mandibulare",
+      "Glosoptozë",
+      "Ren polikistik",
+      "Defekt në sy"
+    ],
+    "correct": 2,
+    "explanation": "Veshka polikistike nuk është shenjë e Treacher-Collins."
+  },
+  {
+    "id": "stomatologji-kirurgji-390",
+    "question": "Kush nga veçoritë e mëposhtme nuk është karakteristikë për osteomyelitin në fëmijë:",
+    "answers": [
+      "Shfaqet ne 9 mujorin e parë të lindjes",
+      "Prek kryesisht maksilën",
+      "Diagnoza e hershme është e rëndësishme për të evituar komplikacionet dhe mortalitetin",
+      "Prek kryesisht mandibulën"
+    ],
+    "correct": 3,
+    "explanation": "Osteomieliti infantil prek kryesisht maksilën, jo mandibulën."
+  },
+  {
+    "id": "stomatologji-kirurgji-391",
+    "question": "Kush nga shkaktarët e mëposhtëm nuk akuzohet për osteomyelitin në fëmijë:",
+    "answers": [
+      "Mastiti",
+      "Rruga hematogjene",
+      "Sakusi lakrimal i infektuar",
+      "Dhëmbët"
+    ],
+    "correct": 3,
+    "explanation": "Te foshnjat dhëmbët nuk janë shkak i osteomielitit."
+  },
+  {
+    "id": "stomatologji-kirurgji-392",
+    "question": "Kush nga shenjat e mëposhtme nuk është karakteristikë për osteomyelitin në fëmijë:",
+    "answers": [
+      "Otalgji",
+      "Debulesë",
+      "Të vjella",
+      "Epilepsi"
+    ],
+    "correct": 3,
+    "explanation": "Epilepsia nuk është shenjë e osteomielitit infantil."
+  },
+  {
+    "id": "stomatologji-kirurgji-393",
+    "question": "Kush nga shenjat e mëposhtme lokale nuk është karakteristikë në osteomyelitin në fëmijë:",
+    "answers": [
+      "Poliperiodontit",
+      "Celulit periorbital",
+      "Edemë faciale",
+      "Rrjedhje pusi ne vestibulum ose palatum"
+    ],
+    "correct": 0,
+    "explanation": "Poliperiodontiti nuk është shenjë lokale e osteomielitit infantil."
+  },
+  {
+    "id": "stomatologji-kirurgji-394",
+    "question": "Kush nga komplikacionet e osteomyelitit infantil nuk egziston:",
+    "answers": [
+      "Otiti",
+      "Meningiti",
+      "Verbimi",
+      "Abcesi cerebral"
+    ],
+    "correct": 0,
+    "explanation": "Otiti nuk është komplikacion tipik i osteomielitit infantil."
+  },
+  {
+    "id": "stomatologji-kirurgji-395",
+    "question": "Radioterapia nuk jep:",
+    "answers": [
+      "Hypovaskularizim të indeve",
+      "Hiperaktivitet",
+      "Hypoksi",
+      "Hypocelularitet"
+    ],
+    "correct": 1,
+    "explanation": "Radioterapia nuk shkakton hiperaktivitet."
+  },
+  {
+    "id": "stomatologji-kirurgji-396",
+    "question": "Më shpesh nga osteoradionekroza preket:",
+    "answers": [
+      "Mandibula",
+      "Maksila",
+      "Kocka hyoide",
+      "Klavikula"
+    ],
+    "correct": 0,
+    "explanation": "Osteoradionekroza prek më shpesh mandibulën."
+  },
+  {
+    "id": "stomatologji-kirurgji-397",
+    "question": "Arsyet e osteoradionekrozës nuk janë:",
+    "answers": [
+      "Ekstraksione para radiacionit",
+      "Higjena e keqe",
+      "Doza e madhe",
+      "Ekstraksione pas radiacionit"
+    ],
+    "correct": 0,
+    "explanation": "Ekstraksionet para rrezatimit e parandalojnë osteoradionekrozën."
+  },
+  {
+    "id": "stomatologji-kirurgji-398",
+    "question": "Kush nga deformimet e mëposhtme nuk është kongenital:",
+    "answers": [
+      "Fascia adenoide",
+      "Disostozat kraniofaciale",
+      "Defektete e buzës dhe të qiellzës",
+      "Mikrosomia hemifaciale"
+    ],
+    "correct": 0,
+    "explanation": "Facia adenoide është e fituar."
+  },
+  {
+    "id": "stomatologji-kirurgji-399",
+    "question": "Kush nga deformimet e mëposhtme nuk lidhet me zhvillimin:",
+    "answers": [
+      "Disostozat kraniofaciale",
+      "Osteomyeliti",
+      "Malnutricioni",
+      "Traumat"
+    ],
+    "correct": 0,
+    "explanation": "Disostozat kraniofaciale janë kongjenitale, jo zhvillimore."
+  },
+  {
+    "id": "stomatologji-kirurgji-400",
+    "question": "Kush nga të sëmurët e mëposhtëm nuk përbën faktor rrisku mjeksor. I sëmurë me:",
+    "answers": [
+      "Defektet kongenital të zemrës",
+      "Anomali dentare",
+      "Deformime te shtyllës",
+      "Asthma"
+    ],
+    "correct": 1,
+    "explanation": "Anomalitë dentare nuk përbëjnë rrezik mjekësor."
+  },
+  {
+    "id": "stomatologji-kirurgji-401",
+    "question": "Kush nga shenjat e mëposhtme nuk është përcaktuese për disfunksionin e A.T.M:",
+    "answers": [
+      "Marrje mendësh",
+      "Dhimbje koke persistente",
+      "Spazma muskulare",
+      "Të vjella"
+    ],
+    "correct": 3,
+    "explanation": "Të vjellat nuk janë shenjë e disfunksionit të ATM."
+  },
+  {
+    "id": "stomatologji-kirurgji-402",
+    "question": "Kush nga zonat topografike të faqes nuk egziston:",
+    "answers": [
+      "Zona submandibulare",
+      "Zona preaurikulare",
+      "Zona suborbitale",
+      "Zona orale dhe buko-mandibulare"
+    ],
+    "correct": 0,
+    "explanation": "Zona submandibulare nuk është zonë topografike e faqes."
+  },
+  {
+    "id": "stomatologji-kirurgji-403",
+    "question": "Kush nga etiologjite e mëposhtme nuk është e saktë për malokluzionin:",
+    "answers": [
+      "Etiologjia hematogjene",
+      "Etiologjia skeletike",
+      "Etiologjia sindromike",
+      "Etiologjia dentare"
+    ],
+    "correct": 0,
+    "explanation": "Etiologjia \"hematogjene\" nuk shpjegon malokluzionin."
+  },
+  {
+    "id": "stomatologji-kirurgji-404",
+    "question": "Një shkatërrim të madh dhe të menjëhershëm emocional pacientit i sjellin:",
+    "answers": [
+      "Defektet jatrogjene",
+      "Defektet e lindura",
+      "Defektet sindromike",
+      "Defektet traumatike"
+    ],
+    "correct": 3,
+    "explanation": "Defektet traumatike sjellin shkatërrim emocional të menjëhershëm."
+  },
+  {
+    "id": "stomatologji-kirurgji-405",
+    "question": "Traumat dento-maxillo-faciale takohen më shumë:",
+    "answers": [
+      "Në fëmijë",
+      "Në të rritur",
+      "Në meshkujt e ri",
+      "Në të moshuar"
+    ],
+    "correct": 2,
+    "explanation": "Traumat janë më të shpeshta te meshkujt e rinj."
+  },
+  {
+    "id": "stomatologji-kirurgji-406",
+    "question": "Kush nga funksionet e mëposhtme nuk i takon hundës:",
+    "answers": [
+      "Funksioni estetik",
+      "Të folurit",
+      "Filtrimi i ajrit",
+      "Lëngështim dhe ngrohje e ajrit"
+    ],
+    "correct": 1,
+    "explanation": "Të folurit nuk është funksion primar i hundës."
+  },
+  {
+    "id": "stomatologji-kirurgji-407",
+    "question": "Kush nga ndërhyrjet e mëposhtme nuk shkakton deformim të hundës:",
+    "answers": [
+      "Kirurgjia ortognatike",
+      "Rinoplastika",
+      "Septorinoplastika",
+      "Operacioni Caldweluck"
+    ],
+    "correct": 3,
+    "explanation": "Operacioni Caldwell-Luc nuk deformon hundën."
+  },
+  {
+    "id": "stomatologji-kirurgji-408",
+    "question": "Kush nga donorët kartilagjenoz të mëposhtëm nuk egziston:",
+    "answers": [
+      "Kosto-kondral",
+      "Septum nazal",
+      "Kreshta iliake",
+      "Konka aurikulare"
+    ],
+    "correct": 2,
+    "explanation": "Kreshta iliake është donor kockor, jo kërcor."
+  },
+  {
+    "id": "stomatologji-kirurgji-409",
+    "question": "Kush nga problemet e mëposhtme ne materialet alo-plastike nuk egziston :",
+    "answers": [
+      "Flakja",
+      "Migracioni",
+      "Infeksioni",
+      "Vaskularizimi"
+    ],
+    "correct": 3,
+    "explanation": "Vaskularizimi nuk është problem i materialeve aloplastike."
+  },
+  {
+    "id": "stomatologji-kirurgji-410",
+    "question": "Kush nga problemet e mëposhtme në graftet kockore nuk egziston:",
+    "answers": [
+      "Flakja",
+      "Vaskularizimi",
+      "Migracioni",
+      "Infeksioni"
+    ],
+    "correct": 2,
+    "explanation": "Migracioni nuk është problem i grafteve kockore."
+  },
+  {
+    "id": "stomatologji-kirurgji-411",
+    "question": "Kush nga specialistët e mëposhtëm nuk luan rol të madh në vënien e diagnozës për tumoret beninj apo malinj të regjionit O.M.F:",
+    "answers": [
+      "Anestezist-reaminatori",
+      "Imazheristi",
+      "Anatomo-patologu",
+      "Kirurgu O.M.F"
+    ],
+    "correct": 0,
+    "explanation": "Anestezisti nuk vendos diagnozën e tumoreve."
+  },
+  {
+    "id": "stomatologji-kirurgji-412",
+    "question": "Ameloblastoma takohet më shumë në:",
+    "answers": [
+      "Maxillë",
+      "Kockat zygomatike",
+      "Mandibul",
+      "Kockat orbitale"
+    ],
+    "correct": 2,
+    "explanation": "Ameloblastoma takohet më shpesh në mandibulë."
+  },
+  {
+    "id": "stomatologji-kirurgji-413",
+    "question": "Kush është faktori kryesor i kancerit oral:",
+    "answers": [
+      "Alkoli",
+      "Droga",
+      "Duhani",
+      "Faktorët ambjental"
+    ],
+    "correct": 2,
+    "explanation": "Duhani është faktori kryesor i kancerit oral."
+  },
+  {
+    "id": "stomatologji-kirurgji-414",
+    "question": "Nje ulcer në gojë që nuk mund të shërohet nuk duhet ndjekur me:",
+    "answers": [
+      "Egzaminim objektiv intra dhe ekstraoral",
+      "Gargara dezinfektante",
+      "Follow-up",
+      "Biopsi"
+    ],
+    "correct": 1,
+    "explanation": "Ulçeri që nuk shërohet nuk ndiqet me gargara, por me biopsi."
+  },
+  {
+    "id": "stomatologji-kirurgji-415",
+    "question": "Kush nga fenomenet e mëposhtme flet për prognozë të keqe të kancerit oral:",
+    "answers": [
+      "Gjakosja e ulcerës",
+      "Forma e ulcerës",
+      "Ngjyra e ulcerës",
+      "Limfonoduli metastatic"
+    ],
+    "correct": 3,
+    "explanation": "Nyja limfatike metastatike tregon prognozë të keqe."
+  },
+  {
+    "id": "stomatologji-kirurgji-416",
+    "question": "Në trajtimin kirurgjikal të kancerit oral më shumë rëndësi ka:",
+    "answers": [
+      "Heqja në kufij të shëndoshë",
+      "Heqja në thellësi",
+      "Verifikimi i margove kirurgjikale të ekscizionit",
+      "Heqja në gjërësi"
+    ],
+    "correct": 2,
+    "explanation": "Verifikimi i margove kirurgjikale ka rëndësinë më të madhe."
+  },
+  {
+    "id": "stomatologji-kirurgji-417",
+    "question": "Kush nga origjinat e mëposhtme akuzohet më rrallë për metastazat mandibulare:",
+    "answers": [
+      "Truri",
+      "Prostata",
+      "Ca e veshkave",
+      "Gjoksi"
+    ],
+    "correct": 0,
+    "explanation": "Truri rrallë metastazon në mandibulë."
+  },
+  {
+    "id": "stomatologji-kirurgji-418",
+    "question": "Kush nga teknikat e mëposhtme nuk përdoret për trajtimin kirurgjikal të mandibulës së përfshirë nga kanceri:",
+    "answers": [
+      "Simfizektomi radikale",
+      "Lingulektomi",
+      "Mandibulektomi pa exartikulim",
+      "Rezeksioni parcial"
+    ],
+    "correct": 1,
+    "explanation": "Lingulektomia nuk është rezeksion i mandibulës."
+  },
+  {
+    "id": "stomatologji-kirurgji-419",
+    "question": "Kush nga funksionet e mëposhtme nuk i takon mandibulës:",
+    "answers": [
+      "Gëlltitja",
+      "Përtypja",
+      "Njomja e ushqimit",
+      "Të folurit"
+    ],
+    "correct": 2,
+    "explanation": "Njomja e ushqimit nuk është funksion i mandibulës."
+  },
+  {
+    "id": "stomatologji-kirurgji-420",
+    "question": "Kush nga funksionet e mëposhtme nuk i takon mandibulës:",
+    "answers": [
+      "Estetik",
+      "Personalitet",
+      "Ngrohja e ajrit",
+      "Ana psiko-sociale"
+    ],
+    "correct": 2,
+    "explanation": "Ngrohja e ajrit nuk është funksion i mandibulës."
+  },
+  {
+    "id": "stomatologji-kirurgji-421",
+    "question": "Kush nga qëllimet e mëposhtme nuk përfshihet ne follow-up:",
+    "answers": [
+      "Vënia e diagnoses (recidiva)",
+      "Aktiviteti fizik i të sëmurit",
+      "Trajtimi i recidivës",
+      "Trajtimi i komplikacioneve"
+    ],
+    "correct": 1,
+    "explanation": "Aktiviteti fizik nuk është qëllim i ndjekjes."
+  },
+  {
+    "id": "stomatologji-kirurgji-422",
+    "question": "Kush nga faktoret e mëposhtëm nuk luan rol në uljen e përqindjes së ostomyelitit :",
+    "answers": [
+      "Rritja e nivelit të edukates shëndetësore",
+      "Rritja e nivelit të ushqyerjes",
+      "Kujdesi i mire për gojën dhe dhëmbët",
+      "Nekrektomia"
+    ],
+    "correct": 3,
+    "explanation": "Nekrektomia trajton osteomielitin, nuk e parandalon."
+  },
+  {
+    "id": "stomatologji-kirurgji-423",
+    "question": "Në diferencimin e një osteomyeliti me një tumor malinj, kush është më e rëndësishme:",
+    "answers": [
+      "Klinika",
+      "Ro'grafia",
+      "Anamneza",
+      "Tërheqja e procesit pas antibiotiko-terapisë"
+    ],
+    "correct": 3,
+    "explanation": "Tërheqja e procesit pas antibiotikëve dallon osteomielitin nga tumori."
+  },
+  {
+    "id": "stomatologji-kirurgji-424",
+    "question": "Kush nga arsyet e mëposhtme nuk qëndron për prekjen më të rrallë të maxillës nga ostomyeliti:",
+    "answers": [
+      "Vaskularizimi më i mire",
+      "Ka një kockë kortikale më të hollë",
+      "Infeksioni shpërndahet në kavitetet fqinje",
+      "Prania e dhëmbëve sinuzal"
+    ],
+    "correct": 3,
+    "explanation": "Dhëmbët sinusalë nuk janë arsye për prekjen më të rrallë të maksilës."
+  },
+  {
+    "id": "stomatologji-kirurgji-425",
+    "question": "Kush nga egzaminimet e mëposhtme nuk ka vlere ne përcaktimin e osteomyelitit:",
+    "answers": [
+      "Ro'grafi me lëndë kontsensiviteti",
+      "IRM",
+      "Technecium-Skaneri",
+      "CT"
+    ],
+    "correct": 0,
+    "explanation": "Radiografia me lëndë kontrasti nuk ka vlerë në osteomielit."
+  },
+  {
+    "id": "stomatologji-kirurgji-426",
+    "question": "Kush nga thëniet e mëposhtme nuk është karakteristikë e osteomyelitit kronik :",
+    "answers": [
+      "Frakturë patologjike",
+      "Fistula",
+      "Trizmusi",
+      "Temperatura ondulante"
+    ],
+    "correct": 3,
+    "explanation": "Temperatura ondulante nuk është tipike e osteomielitit kronik."
+  }
+]

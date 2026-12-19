@@ -1,0 +1,542 @@
+[
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-001",
+    "question": "Në cilin moment të nekropsisë bëhet studimi i organeve të aparatit tretës?",
+    "answers": [
+      "Gjatë ekzaminimit të jashtëm",
+      "Sapo është bërë hapja e kadavrës",
+      "Në fund të nekropsisë",
+      "Menjëherë pas ekzaminimit të kavitetit torakal"
+    ],
+    "correct": 2,
+    "explanation": "Organet e tretjes studiohen të fundit, sepse hapja e tyre ndot fushën e nekropsisë."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-002",
+    "question": "Në opsionet e listuara, cili konsiderohet abuzim me kafshët?",
+    "answers": [
+      "Trajtimi i gabuar veterinar",
+      "Lënia e kafshës pa trajtim veterinar",
+      "Helmimi i brejtësve në një mjedis të caktuar",
+      "Therja e kafshëve bujqësore në një thertore të palicensuar"
+    ],
+    "correct": 1,
+    "explanation": "Mohimi i trajtimit veterinar të nevojshëm është formë abuzimi me anë të neglizhencës."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-003",
+    "question": "Cili konsiderohet ndriçimi më i mirë gjatë kryerjes së një nekropsie?",
+    "answers": [
+      "Me anë të llampave neon",
+      "Me anë të llampave urtra violet",
+      "Me anë të lampave infra të kuqe",
+      "Natyral"
+    ],
+    "correct": 3,
+    "explanation": "Drita natyrale nuk i shtrembëron ngjyrat e indeve."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-004",
+    "question": "Abuzimi me kafshët në fëmijëri konsiderohet si?",
+    "answers": [
+      "Veprim naiv fëminor",
+      "Kërkon të tërheqë vëmendjen",
+      "Çrregullim i sjelljes",
+      "Kuriozitet"
+    ],
+    "correct": 2,
+    "explanation": "Abuzimi me kafshët në fëmijëri konsiderohet çrregullim i sjelljes."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-005",
+    "question": "Vdekja klinike ndodh atëhere kur?",
+    "answers": [
+      "Ndalon puna e zemrës dhe frymëmarrjes",
+      "Aktiviteti i trurit është zero, por zemra dhe frymëmarrja funksionojnë",
+      "Ka kolaps vaskular",
+      "Vërehet rigor mortis"
+    ],
+    "correct": 0,
+    "explanation": "Vdekja klinike është ndalimi i punës së zemrës dhe i frymëmarrjes."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-006",
+    "question": "Në cilin rast duhet të ngremë dyshimin për abuzim me kafshët ?",
+    "answers": [
+      "Një anamnezë të pandryshuar sa herë që pyetet",
+      "Anamnezë e paqëndrueshme sa herë që pyetet",
+      "Anamneza dhe gjetjet ofrojnë aksident automobilistik",
+      "Pronari nuk ofron fare anamnezë"
+    ],
+    "correct": 1,
+    "explanation": "Anamneza që ndryshon sa herë pyetet ngre dyshimin për abuzim."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-007",
+    "question": "Gjatë rigor mortis ndodh shkurtimi i:",
+    "answers": [
+      "Enëve të gjakut",
+      "Nervave",
+      "Fijeve muskulare",
+      "Epitelit të lëkurës"
+    ],
+    "correct": 2,
+    "explanation": "Rigor mortis vjen nga shkurtimi i fijeve muskulare."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-008",
+    "question": "Cili nga dëmtimet ka më shumë gjasa të jetë abuzim fizik në një kafshë?",
+    "answers": [
+      "Frakturë e shtyllës kurrizore",
+      "Fraktura të shumëfishta në stade të ndryshme shërimi",
+      "Hemoragji nga hunda",
+      "Kollë e fortë"
+    ],
+    "correct": 1,
+    "explanation": "Fraktura të shumëfishta në stade të ndryshme shërimi tregojnë traumë të përsëritur."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-009",
+    "question": "Si duhet të kryhet ruajtja dhe transporti i mostrës për ekzaminim histopatologjik?",
+    "answers": [
+      "Në kontakt me akull të thatë",
+      "E vendosim në ngrirje, pastaj e transportojmë",
+      "Në terren me glicerinë",
+      "Në solucion 10% formaline"
+    ],
+    "correct": 3,
+    "explanation": "Mostrat histopatologjike fiksohen në formalinë 10%."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-010",
+    "question": "Në rastin e abuzimit me Sindromin Münchausen me prokurë, kafsha ndjehet mirë kur?",
+    "answers": [
+      "Trajtohet me transfuzion gjaku",
+      "Gjatë trajtimit pronari qëndron i pandarë nga kafsha",
+      "Kafsha hospitalizohet dhe largohet nga pronari",
+      "Kafshës i ndryshohet dieta"
+    ],
+    "correct": 2,
+    "explanation": "Te sindroma Münchausen me prokurë kafsha përmirësohet kur ndahet nga pronari."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-011",
+    "question": "Të dhënat e mjekësisë ligjore referohen tek:",
+    "answers": [
+      "Pronari i kafshës",
+      "Shërbimi veterinar shtetëror",
+      "Pronari i fermës ose stabilimentit",
+      "Gjykata"
+    ],
+    "correct": 3,
+    "explanation": "Gjetjet e mjekësisë ligjore i raportohen gjykatës."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-012",
+    "question": "Gjatë zbehjes së kadavrës ndodh:",
+    "answers": [
+      "Tkurrja e muskujve të lëmuar të arterieve periferike",
+      "Largimi i gjakut në pjesët e poshtëme të trupit",
+      "Hemoragji para vdekjes",
+      "Dekompozim i kadavrës"
+    ],
+    "correct": 1,
+    "explanation": "Zbehja vjen nga zhvendosja e gjakut nga veprimi i rëndesës drejt pjesëve të poshtme."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-013",
+    "question": "Cila nga sëmundjet e mëposhtme natyrale mund të ngatërrohet si abuzim fizik?",
+    "answers": [
+      "Anemia",
+      "Ruptura e stomakut",
+      "Osteogjeneza imperfecta",
+      "Dermatitet ulcerative"
+    ],
+    "correct": 2,
+    "explanation": "Osteogjeneza imperfecta jep fraktura spontane që ngjajnë me abuzim."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-014",
+    "question": "Ritmi i rënies së temperaturës në një kadavër normalisht ndodh me:",
+    "answers": [
+      "0.5 gradë celcius në orë",
+      "1.5 gradë celcius në orë",
+      "2 gradë celcius në orë",
+      "E pamundur të përcaktohet"
+    ],
+    "correct": 0,
+    "explanation": "Temperatura e kadavrës bie rreth 0.5 °C në orë."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-015",
+    "question": "Gjatë një aksidenti automobilistik në qen, cila pjesë e trupit ka më shumë gjasa të dëmtohet?",
+    "answers": [
+      "Gjysma e trupit kaudalisht brinjës së fundit",
+      "Pjesa dorzale e trupit",
+      "Koka dhe pjesa torakale",
+      "Ekstremitetet"
+    ],
+    "correct": 2,
+    "explanation": "Në përplasje me automjet preken më shpesh koka dhe toraksi."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-016",
+    "question": "Cila është temperatura që fillon rigor mortis pas një vdekje në kushte normale?",
+    "answers": [
+      "3-4°C",
+      "8-12°C",
+      "22-24°C",
+      "32-36°C"
+    ],
+    "correct": 3,
+    "explanation": "Rigor mortis nis ndërsa trupi është ende i ngrohtë, rreth 32–36 °C."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-017",
+    "question": "Trombet e gjetura gjatë ekzaminimit nekroptik janë:",
+    "answers": [
+      "Të lëmuar dhe të shndritshëm",
+      "Me ngjyrë të kuqe të theksuar",
+      "Të ngjitur me murin e enës gjakore",
+      "Të pangjitur me murin e enës gjakore"
+    ],
+    "correct": 2,
+    "explanation": "Trombet e vërteta janë të ngjitur me murin e enës; koagulat post mortem jo."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-018",
+    "question": "Pas fillimit të dekompozimit të kadavrës, cili element ndihmon në përcaktimin e kohës së vdekjes?",
+    "answers": [
+      "Mbetjet skeletore",
+      "Insektet që invadojnë kadavrën",
+      "Temperatura e mjedisit ku gjendet kadavra",
+      "Indet e putrifikuara"
+    ],
+    "correct": 1,
+    "explanation": "Entomologjia mjeko-ligjore përdor insektet që kolonizojnë kadavrën."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-019",
+    "question": "Cila është gjetja më karakteristike gjatë nekropsisë për kafshët e shoqërimit në gjendje urie abuzive?",
+    "answers": [
+      "Aromë e rëndë e aparatit tretës",
+      "Torsione të zorrëve",
+      "Mungesë arome e aparatit tretës",
+      "Masa fekale me ngjyrë të zbehtë"
+    ],
+    "correct": 2,
+    "explanation": "Në uri të zgjatur zorra është bosh dhe pa aromën e zakonshme të tretjes."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-020",
+    "question": "Pse duhet t’i njohim mirë ndryshimet morfologjike post mortem dhe jo lezionet?",
+    "answers": [
+      "Që të na ndihmojnë në vendosjen e diagnozës anatomopatologjike",
+      "Për t’i njohur dhe eleminuar nga lista e vendosjes së diagnozës",
+      "Na tregojnë për sëmundjet e zhvilluara gjatë jetës",
+      "Janë ato që kanë shkaktuar vdekjen e kafshës"
+    ],
+    "correct": 1,
+    "explanation": "Ndryshimet post mortem njihen për t'u përjashtuar nga lezionet e vërteta."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-021",
+    "question": "Cili opsion është karakteristike morfologjike për privim abuziv të ushqimit?",
+    "answers": [
+      "Hipoplazi e gjendrave tiroide",
+      "Hipertrofi e shpretkës",
+      "Atrofi e mëlçisë",
+      "Fibroza pulmonare"
+    ],
+    "correct": 2,
+    "explanation": "Privimi i ushqimit jep atrofi të mëlçisë dhe të rezervave dhjamore."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-022",
+    "question": "Melanozat janë?",
+    "answers": [
+      "Tumore",
+      "Infeksione parazitare",
+      "Infeksione bakteriale",
+      "Pigmentime normale të indeve"
+    ],
+    "correct": 3,
+    "explanation": "Melanozat janë depozitime normale pigmenti, pa rëndësi patologjike."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-023",
+    "question": "Grumbulluesit e kafshëve (pa zbatuar standardet ligjore ) janë:",
+    "answers": [
+      "Persona me empati të lartë ndaj kafshëve",
+      "Pronarë kafshësh",
+      "Kujdestarë normalë kafshësh",
+      "Abuzues"
+    ],
+    "correct": 3,
+    "explanation": "Grumbullimi i kafshëve pa kushte është formë abuzimi."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-024",
+    "question": "Mukusi në pelvisin renal në derra dhe kuaj konsiderohet si:",
+    "answers": [
+      "Sëmundje neoplastike të veshkave",
+      "Ndryshim morfologjik pa rëndësi diagnostike",
+      "Pielonefrit",
+      "Pamjaftueshmëri kronike e veshkave"
+    ],
+    "correct": 1,
+    "explanation": "Mukusi në pelvisin renal te derrat dhe kuajt është gjetje normale."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-025",
+    "question": "Dërrmishjet (gërvishtjet) janë:",
+    "answers": [
+      "Dëmtime të thella të nënlëkurës",
+      "Dëmtim i enëve gjakore",
+      "Plagë sipërfaqësore të lëkurës",
+      "Dëmtime nga mjetet e mprehta"
+    ],
+    "correct": 2,
+    "explanation": "Gërvishtjet janë plagë sipërfaqësore të lëkurës."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-026",
+    "question": "Ndër aromat që ndeshim në nekropsi në ripërtypës, aroma e hudhrës orienton për:",
+    "answers": [
+      "Infeksion salmonelar",
+      "Helmim nga arseniku",
+      "Helmim nga urea",
+      "Helmim nga fosfororganikët"
+    ],
+    "correct": 1,
+    "explanation": "Aroma e hudhrës orienton për helmim me arsenik (dhe fosfor)."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-027",
+    "question": "Mbretjet janë:",
+    "answers": [
+      "Dëmtime nga një mjet i topitur pa prishje të lëkurës",
+      "Çarje të thella nga mjetet prerëse",
+      "Dëmtim i organeve të brendshme nga mjete shpuese",
+      "Gërvishje të lëkurës"
+    ],
+    "correct": 0,
+    "explanation": "Mbretjet vijnë nga mjete të topitura, pa prishje të vazhdueshmërisë së lëkurës."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-028",
+    "question": "Edema që vërehet në rastet e nefriteve, vjen si rezultat i:",
+    "answers": [
+      "Stazave venoze",
+      "Inflamacionit",
+      "Hipoproteinemisë",
+      "Formimit të trombeve"
+    ],
+    "correct": 2,
+    "explanation": "Në nefrite humbasin proteinat dhe edema vjen nga hipoproteinemia."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-029",
+    "question": "Në dëmtimet me mjete shpuese, kanali i plagës është zakonisht:",
+    "answers": [
+      "Më i shkurtër se gjatësia e mjetit shpues",
+      "Sa gjatësia e mjetit shpues",
+      "Më i gjatë se gjatësia e mjetit shpues",
+      "E vështirë të përcaktohet"
+    ],
+    "correct": 2,
+    "explanation": "Kanali i plagës mund të jetë më i gjatë se mjeti, sepse indet shtypen gjatë goditjes."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-030",
+    "question": "Në cilat sëmundje gjejmë lëng seroz në abdomen?",
+    "answers": [
+      "Edemë pulmonare",
+      "Vese të zemrës",
+      "Ulçera të stomakut",
+      "Peritonit"
+    ],
+    "correct": 3,
+    "explanation": "Lëngu seroz në abdomen grumbullohet në peritonit."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-031",
+    "question": "Nëse një kafshë është djegur pasi është vrarë më parë, ka si karakteristikë gjetjen e:",
+    "answers": [
+      "Blozës në aparatin respirator",
+      "Mungesën e blozës në aparatin respirator",
+      "Hemoragjisë në aparatin respirator",
+      "Likideve me shumicë në aparatin respirator"
+    ],
+    "correct": 1,
+    "explanation": "Mungesa e blozës në rrugët e frymëmarrjes tregon se kafsha nuk ka marrë frymë gjatë zjarrit."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-032",
+    "question": "Cilat janë tipare të qëndrueshme patologjike të mbytjes?",
+    "answers": [
+      "Hiperemi dhe konxhestion i aparati tretës me shtim likidesh",
+      "Hiperplazi e dukshme e mëlçisë dhe çarje e kapsulës së saj",
+      "Përdredhje të zorrëve dhe grumbullim likidesh transparente",
+      "Konxhestioni i pulmoneve me shkumë rozë në bronke dhe trake"
+    ],
+    "correct": 3,
+    "explanation": "Mbytja jep konxhestion pulmonar me shkumë rozë në trake dhe bronke."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-033",
+    "question": "Në cilën sëmundje të shoqëruar me dëmtim masiv të eritrociteve gjejmë ikter?",
+    "answers": [
+      "Hemoragji masive traumatike",
+      "Mos funksionim i indit hemopoetik",
+      "Anemi hemolitike infektive",
+      "Insuficience kronike e veshkave në mace"
+    ],
+    "correct": 2,
+    "explanation": "Anemia hemolitike infektive çliron bilirubinë dhe jep ikter."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-034",
+    "question": "Në cilin lloj abuzimi në mace ose fëmijë vërejmë në ekstremitete të ashtuquajturën “çorape” ose “dorezë”?",
+    "answers": [
+      "Lënien në temperatura nën zero për një kohë të gjatë",
+      "Zhytjen me forcë të gjymtyrëve në ujë të nxehtë",
+      "Futjen e gjymtyrëve në acide të forta",
+      "Vendosjen e përcjellësve elektrikë mbi gjymtyrë"
+    ],
+    "correct": 1,
+    "explanation": "Zhytja me forcë në ujë të nxehtë lë djegie me kufi të qartë në formë çorape ose dorezë."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-035",
+    "question": "Në cilën sëmundje gjatë nekropsisë vërejmë formim të shtuar fibrine?",
+    "answers": [
+      "Leishmanioza e qenit",
+      "Nefrit akut në qen",
+      "Peritoniti infektiv i maces",
+      "Panleukopenia e maces"
+    ],
+    "correct": 2,
+    "explanation": "Peritoniti infektiv i maces karakterizohet nga eksudat i pasur me fibrinë."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-036",
+    "question": "Cili është një nga ekzaminimet më të rëndësishme në dëmtimet me armë zjarri?",
+    "answers": [
+      "Histopatologjik",
+      "Mikrobiologjik",
+      "Me sy të lirë",
+      "Radiografik"
+    ],
+    "correct": 3,
+    "explanation": "Radiografia lokalizon predhat dhe fragmentet metalike."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-037",
+    "question": "Në një fetus viçi të ngordhur gjatë lindjes, cila është gjetja më karakteristike që tregon jetësinë?",
+    "answers": [
+      "Autoliza e avancuar e fetusit",
+      "Mungesa e një koagule në kordonin umbelikal",
+      "Ngjyrimi mekonial i karkasës",
+      "Qumësht në stomak"
+    ],
+    "correct": 3,
+    "explanation": "Qumështi në stomak dëshmon se viçi ka jetuar dhe ka pirë pas lindjes."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-038",
+    "question": "Cili është shkaku i largët dhe më i mundshmi i vdekjes së një kali me kasheksi?",
+    "answers": [
+      "Stomatiti ulçeroz nga ngrënja jo e rregullt e dhëmbëve",
+      "Atrofi e muskulaturës dhe mëlçisë",
+      "Katar kronik i stomakut dhe i zorrëve",
+      "Atrofi seroze e dhjamit të epikardit"
+    ],
+    "correct": 0,
+    "explanation": "Konsumimi jo i rregullt i dhëmbëve dëmton përtypjen dhe çon gradualisht në kasheksi."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-039",
+    "question": "Asfiksia nga traumat gjatë transportit të kafshëve bujqësore i referohet:",
+    "answers": [
+      "Pakësimit të oksigjenit në kabinën e transportit",
+      "Goditjes nga të nxehtit",
+      "Kufizimit të lëvizjeve të toraksit nga pesha e trupave të tjerë",
+      "Gazeve helmuese të prodhuara nga automjeti"
+    ],
+    "correct": 2,
+    "explanation": "Pesha e kafshëve të tjera e kufizon zgjerimin e kafazit të kraharorit."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-040",
+    "question": "Një qen i lënë gabimisht me dritaret mbyllur në një makinë pëson goditje nga të nxehtit si rezultat i:",
+    "answers": [
+      "Krijimit të gazrave toksike brënda makinës",
+      "Rritjes së lagështirës si shkak i dihatjes",
+      "Mos pranisë të të zotëve",
+      "Hipotensionit arterial"
+    ],
+    "correct": 1,
+    "explanation": "Dihatja rrit lagështinë dhe e bllokon shkëmbimin termik në mjedisin e mbyllur."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-041",
+    "question": "Cili nga lezionet e mëposhtëm është tipik për goditjet nga rrufeja?",
+    "answers": [
+      "Djegje në formë rrethi të lëkurës",
+      "Ngurtësim i skajshëm i kadavrës",
+      "Hemoragji nga hunda dhe goja",
+      "Djegje në formën e degëve të pemës mbi lëkurë"
+    ],
+    "correct": 3,
+    "explanation": "Rrufeja lë figura djegieje në formë dege peme (figurat e Lichtenbergut)."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-042",
+    "question": "Pse vrima dalëse është më e madhe se vrima hyrëse në një plagë penetruese nga armë zjarri?",
+    "answers": [
+      "Sepse predha merr inde të buta me vete",
+      "Për shkak të shtrëmbërimit të këndit të predhës kur ajo del",
+      "Tendosjes së lëkurës në dalje të predhës",
+      "Nxehtësisë së që fiton predha pas qitjes"
+    ],
+    "correct": 0,
+    "explanation": "Predha mbart me vete inde dhe fragmente, prandaj vrima dalëse është më e madhe."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-043",
+    "question": "Pse duhet treguar kujdes për të mos i dëmtuar predhat kur ato nxirren nga trupi i kafshës?",
+    "answers": [
+      "Për të përcaktuar saktë kanalin e penetrimit",
+      "Për të kuptuar më mirë krijimin e vrimës hyrëse",
+      "Për të mos dëmtuar indet gjatë largimit të predhës",
+      "Për të mundësuar zbulimin e autorit"
+    ],
+    "correct": 3,
+    "explanation": "Shenjat mbi predhë lejojnë identifikimin e armës dhe të autorit."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-044",
+    "question": "Si e bëjmë diferencimin e rupturës gastrike ante-mortem nga ajo post-mortem?",
+    "answers": [
+      "Duke analizuar përmbajtjen gastrike",
+      "Nga prania ose jo e gazrave",
+      "Prania ose jo e ndryshimeve inflamative në sipërfaqet peritoneale",
+      "Dëmtimi ose jo i mureve abdominale"
+    ],
+    "correct": 2,
+    "explanation": "Ruptura ante mortem shoqërohet me reaksion inflamator në peritoneum."
+  },
+  {
+    "id": "veterineri-mjekesi-ligjore-nekropsi-045",
+    "question": "Pse është shumë i rëndësishëm përcaktimi i kohës kur ka ndodhur vdekja?",
+    "answers": [
+      "Mundëson lidhjen e viktimës me abuzuesin",
+      "Për të saktësuar fillimin e dekompozimit",
+      "Për të studiuar më pas organet",
+      "Është një e dhënë rutinë që e kërkon gjykata"
+    ],
+    "correct": 0,
+    "explanation": "Koha e vdekjes lejon lidhjen e ngjarjes me praninë e abuzuesit."
+  }
+]

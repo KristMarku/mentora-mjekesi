@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "stomatologji-protetika-fikse-001",
+    "question": "Në bazë të kujt klasifikohet skema okluzale në modelimin me dyll:",
+    "answers": [
+      "Nga kontakti i kuspideve vestibulare mbi kreshtat marginale në pozicionin e interkuspidimit maksimal",
+      "Nga lokalizimi i kontakteve okluzale që realizohen nga kuspidet funksionale mbi dhëmbët antagonistë në pozicionin e relacionit qëndror",
+      "Nga vendosja e kuspidit lingual në pozicionin mezio-distal të sipërfaqes okluzale",
+      "Nga vendosja e kuspidit mezio-vestibular në pozicionin e relacionit qëndror"
+    ],
+    "correct": 1,
+    "explanation": "Skema okluzale klasifikohet sipas vendndodhjes së kontakteve të kuspideve funksionale mbi antagonistët në relacion qendror."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-002",
+    "question": "Si duhet të jetë intermedieri në urat fikse:",
+    "answers": [
+      "Sa më i kurbuar",
+      "Sa më i përkulur për estetikë",
+      "Sa më i gjerë",
+      "Paralel me dhëmbët e tjerë"
+    ],
+    "correct": 3,
+    "explanation": "Intermedieri duhet të jetë në linjë dhe paralel me dhëmbët e tjerë të harkut."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-003",
+    "question": "Cili është funksioni i antasialogogeve:",
+    "answers": [
+      "Mungesa e ndryshimeve të pakthyeshme e gingivës",
+      "Ndikojnë në shtimin e pështymës",
+      "Ndikojnë në tharjen e hemoragjisë",
+      "Ndikojnë ne tharjen e pështymës"
+    ],
+    "correct": 3,
+    "explanation": "Antisialogogët ulin sekretimin e pështymës dhe e thajnë fushën."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-004",
+    "question": "Cila është teknika e ekspozimit të linjës së mbylljes:",
+    "answers": [
+      "Teknika e kyretazit instrumentar",
+      "Teknika mekanike",
+      "Teknika e preparimit të linjes së mbylljes shpatulla",
+      "Teknika e preparimit të linjës së mbylljes chamfer"
+    ],
+    "correct": 1,
+    "explanation": "Linja e mbylljes ekspozohet me tërheqje mekanike të gingivës (fije retraksioni)."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-005",
+    "question": "Konektori jo rigid ka për qëllim:",
+    "answers": [
+      "Pozicion më posterior në vend të një pozicioni fiziologjik",
+      "Rrugë drejtuese për mandibulën",
+      "Konektori jo rigid është e mjaftueshme për të parandaluar transformimin e forcave nga pjesa që ngarkohet në pjesën tjetër të urës fikse",
+      "Tërë forcat që shpërndahen në gjithë artikulacionin"
+    ],
+    "correct": 2,
+    "explanation": "Konektori jo-rigjid parandalon transmetimin e forcave nga njëra pjesë e urës te tjetra."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-006",
+    "question": "Kurorat metal qeramik kanë një gjerësi mesatare vestibulare linguale për kurorat e floririt:",
+    "answers": [
+      "0.71mm",
+      "0.60mm",
+      "0.30mm",
+      "0.35mm"
+    ],
+    "correct": 0,
+    "explanation": "Kurorat metal-qeramike kanë gjerësi mesatare vestibulo-linguale rreth 0.71 mm më shumë se ato metalike."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-007",
+    "question": "Në lëvizjet laterale të përsëritura sa është deviacioni mesatar në relacionin qendror:",
+    "answers": [
+      "0.8mm",
+      "0.3mm",
+      "0.4mm",
+      "0.2mm"
+    ],
+    "correct": 3,
+    "explanation": "Në lëvizjet laterale të përsëritura devijimi mesatar në relacion qendror është rreth 0.2 mm."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-008",
+    "question": "Për kurorat tërësisht qeramike përdoret:",
+    "answers": [
+      "Linja në formë shpatulle me kënd 90 gradë",
+      "Linja teh thike",
+      "Shpatull me bizotim",
+      "Linja në formë shpatulle"
+    ],
+    "correct": 3,
+    "explanation": "Kurorat tërësisht qeramike kërkojnë linjë mbylljeje në formë shpatulle."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-009",
+    "question": "Në rrugë kirurgjikale zgjatja e kurorës arrin:",
+    "answers": [
+      "0.3 - 1mm",
+      "2.5 mm",
+      "1.5 mm",
+      "3.0 mm"
+    ],
+    "correct": 3,
+    "explanation": "Zgjatja kirurgjikale e kurorës arrin rreth 3 mm."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-010",
+    "question": "Sa është reduktimi okluzal për kuspidet jo funksionale për kurorat metal-porcelan:",
+    "answers": [
+      "0.5-1.0mm",
+      "2.0mm",
+      "1.5-2.0mm",
+      "1.0-1.5mm"
+    ],
+    "correct": 2,
+    "explanation": "Kuspidet jofunksionale reduktohen 1.5–2 mm për kurorat metal-porcelan."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-011",
+    "question": "Në mekanizmin e formimit të zhurmës (klikut në ATM) luan rol:",
+    "answers": [
+      "Aksi sagital i lëvizjes së mandibulës",
+      "Aksi horizontal i lëvizjes së mandibulës",
+      "Pozicioni më posterior i kondilit në vend të një pozicioni fiziologjik",
+      "Aksi vertikal i lëvizjes së mandibulës"
+    ],
+    "correct": 2,
+    "explanation": "Kliku i ATM lidhet me pozicionin më posterior të kondilit në vend të atij fiziologjik."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-012",
+    "question": "Gropa e Tomasit zbatohet në pjesën:",
+    "answers": [
+      "Distale të molarit të parë mandibular",
+      "Meziale të molarit të dytë mandibular",
+      "Meziale të premolarit të dytë mandibular",
+      "Distale të premolarit të parë mandibular"
+    ],
+    "correct": 0,
+    "explanation": "Gropa e Tomas-it vendoset distalisht te molari i parë mandibular."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-013",
+    "question": "Çfarë lloj okluzioni zbatohet gjatë modelimit me dyll sipas raportit kuspid-fossë:",
+    "answers": [
+      "Okluzioni majë më majë",
+      "Okluzioni një dhëmb me dy dhembë antagonistë",
+      "Okluzioni një dhëmb me një dhëmb",
+      "Okluzion i kryqëzuar"
+    ],
+    "correct": 1,
+    "explanation": "Raporti kuspid–fosë i modelimit është një dhëmb me dy antagonistë."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-014",
+    "question": "Nga se kushtëzohet vendosja e linjës së mbylljes:",
+    "answers": [
+      "Nga shtrirja e restaurimeve të mëparshme",
+      "Të riprodhohet nga materiali i masës",
+      "Të përpunohen lehtë nga dentisti",
+      "Nga zgjatja e kurorës"
+    ],
+    "correct": 0,
+    "explanation": "Linja e mbylljes kushtëzohet nga shtrirja e restaurimeve të mëparshme."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-015",
+    "question": "Pse për kurorat tërësisht qeramike realizohet linja e mbylljes shpatull dhe jo chamfer:",
+    "answers": [
+      "Siguron estetikën",
+      "Paraqesin fuqi më të madhe",
+      "Mënjanon kariesin",
+      "Lehtësi manipulimi"
+    ],
+    "correct": 1,
+    "explanation": "Shpatulla jep trashësi të mjaftueshme qeramike, pra rezistencë më të madhe ndaj frakturës."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-016",
+    "question": "Urat e cementuara me rezine kundërindikohen:",
+    "answers": [
+      "Dhëmb shtyllë jo të kariuar",
+      "Si shina paradontale",
+      "Kafshim i thellë",
+      "Alergji ndaj floririt"
+    ],
+    "correct": 2,
+    "explanation": "Urat me rezinë kundërindikohen në kafshim të thellë, ku forcat i shkëpusin."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-017",
+    "question": "Mungesa e pragjeve eleminohet me një konicitet minimal:",
+    "answers": [
+      "22 gradë",
+      "6 gradë",
+      "12 gradë",
+      "2.5 gradë"
+    ],
+    "correct": 1,
+    "explanation": "Konvergjenca minimale prej rreth 6° eliminon zonat retentive."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-018",
+    "question": "Kriteret e përgatitjes së ulluqeve në dhëmbë shumë të dëmtuar:",
+    "answers": [
+      "Të shmanget perforimi i membranës periodontale",
+      "Nuk duhet të kalojë në pulpë",
+      "Nuk duhet të reduktohet asnjë mur dentine",
+      "Të jenë sa më të gjata me qëllim që të përmirësohet rezistenca"
+    ],
+    "correct": 1,
+    "explanation": "Ulluqet në dhëmbë të dëmtuar nuk duhet të cenojnë pulpën."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-019",
+    "question": "Çfarë vlere ka inklinimi incizal protruziv:",
+    "answers": [
+      "30.4 gradë",
+      "50-70 gradë",
+      "33 gradë",
+      "60 gradë"
+    ],
+    "correct": 1,
+    "explanation": "Inklinimi incizal protruziv është rreth 50–70°."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-020",
+    "question": "Çfarë vlere ka inklinimi i rrugës kondilare:",
+    "answers": [
+      "30.4 gradë",
+      "50 - 70 gradë",
+      "33 gradë",
+      "55 gradë"
+    ],
+    "correct": 0,
+    "explanation": "Inklinimi i rrugës kondilare është mesatarisht rreth 30.4°."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-021",
+    "question": "Si paraqiten kuspidet kur mbulimi vertikal incizal është i madh:",
+    "answers": [
+      "Të shkurtra",
+      "Mesatare",
+      "Të sheshta",
+      "Të gjata"
+    ],
+    "correct": 3,
+    "explanation": "Mbulimi vertikal i madh lejon kuspide të gjata."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-022",
+    "question": "Si paraqiten kuspidet kur mbulimi vertikal incizal është i vogël:",
+    "answers": [
+      "Të vogla",
+      "Mesatare",
+      "Të sheshta",
+      "Të gjata"
+    ],
+    "correct": 0,
+    "explanation": "Mbulimi vertikal i vogël kërkon kuspide të vogla."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-023",
+    "question": "Si paraqiten kuspidet kur mbulimi incizal horizontal është i madh:",
+    "answers": [
+      "Të mëdha",
+      "Të vogla",
+      "Mesatare",
+      "Të sheshta"
+    ],
+    "correct": 1,
+    "explanation": "Mbulimi horizontal i madh kërkon kuspide të vogla."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-024",
+    "question": "Si paraqiten kuspidet kur mbulimi horizontal incizal është i vogël:",
+    "answers": [
+      "Të mëdha",
+      "Të vogla",
+      "Mesatare",
+      "Të sheshta"
+    ],
+    "correct": 0,
+    "explanation": "Mbulimi horizontal i vogël lejon kuspide të mëdha."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-025",
+    "question": "Çfarë quhet lëvizje kufi:",
+    "answers": [
+      "Lëvizje tridimensionale",
+      "Limitet e jashtme të të gjitha lëvizjeve të realizuara nga mandibular",
+      "Lëvizje protruzive",
+      "Lëvizje laterale"
+    ],
+    "correct": 1,
+    "explanation": "Lëvizjet kufi janë limitet e jashtme të të gjitha lëvizjeve të mandibulës."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-026",
+    "question": "Çfarë riprodhon inklinimi i rrugës kondilare:",
+    "answers": [
+      "Një vije zikzake",
+      "Një gjysëm rrethi",
+      "Një vije të lakuar",
+      "Një elips"
+    ],
+    "correct": 2,
+    "explanation": "Inklinimi i rrugës kondilare riprodhon një vijë të lakuar."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-027",
+    "question": "Si riprodhohet inklinimi i rrugës kondilare në një artikulator:",
+    "answers": [
+      "E lakuar",
+      "Si një vijë e drejtë",
+      "Një gjysëm rrethi",
+      "Gjysëm elipsi"
+    ],
+    "correct": 1,
+    "explanation": "Në artikulator rruga kondilare riprodhohet si vijë e drejtë."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-028",
+    "question": "Çfarë metode përdoret për regjistrimet interokluzale:",
+    "answers": [
+      "Me shabllone",
+      "Me pantograf",
+      "Metoda bilaterale",
+      "Me harkun e fytyrës"
+    ],
+    "correct": 2,
+    "explanation": "Regjistrimet interokluzale mund të bëhen me metodën bilaterale (manipulim bimanual)."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-029",
+    "question": "Çfarë metode përdoret për regjistrimet interokluzale:",
+    "answers": [
+      "Me pantograf",
+      "Me shabllone",
+      "Me harkun e fytyrës",
+      "Metoda bilaterale"
+    ],
+    "correct": 3,
+    "explanation": "Metoda bilaterale është një nga metodat e regjistrimit interokluzal."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-030",
+    "question": "Çfarë metode përdoret për regjistrimet interokluzale:",
+    "answers": [
+      "Me pantograf",
+      "Me shabllone",
+      "Pa guidë",
+      "Me harkun e fytyrës"
+    ],
+    "correct": 2,
+    "explanation": "Regjistrimi interokluzal mund të bëhet edhe pa guidë (pacienti mbyll vetë)."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-031",
+    "question": "Në çfarë këndi rregullohet guida kondilare gjatë montimit të modelit maksilar:",
+    "answers": [
+      "50-70 gradë",
+      "Në 30 gradë",
+      "45 gradë",
+      "30.4 gradë"
+    ],
+    "correct": 1,
+    "explanation": "Guida kondilare rregullohet zakonisht në 30°."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-032",
+    "question": "Çfarë kontrollojmë gjatë montimit mandibular:",
+    "answers": [
+      "Nëse vija mediane është në mes të modelit",
+      "Nëse modeli përshatet me artikulatorin",
+      "Nëse modeli është i lagur mirë",
+      "Nëse elementët kondilarë të secilës janë në muret posteriore dhe superior të guidës kondilare"
+    ],
+    "correct": 3,
+    "explanation": "Kontrollohet që elementet kondilare të jenë te muret posteriore dhe superiore të guidës."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-033",
+    "question": "Çfarë sigurojnë kurorat e plota:",
+    "answers": [
+      "Ruajtje të strukturës dentare",
+      "Retension",
+      "Konsiderata financiare",
+      "Një restaurim jo të mirë"
+    ],
+    "correct": 1,
+    "explanation": "Kurorat e plota japin retencion maksimal."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-034",
+    "question": "Amalgami kompleks çfarë lloj restaurimi është:",
+    "answers": [
+      "Ekstrakoronal",
+      "Intrakoronal",
+      "Radikular",
+      "Koronal"
+    ],
+    "correct": 1,
+    "explanation": "Amalgami kompleks është restaurim intrakoronal i mbajtur me kunja."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-035",
+    "question": "Çfarë lloj restaurimi është Glasionomeret:",
+    "answers": [
+      "Koronal",
+      "Intrakoronal",
+      "Radikular",
+      "Extrakoronal"
+    ],
+    "correct": 1,
+    "explanation": "Glasjonomerët janë restaurime intrakoronale."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-036",
+    "question": "Çfarë lloj restaurimi janë inlayet:",
+    "answers": [
+      "Extrakoronal",
+      "Radikular",
+      "Koronal",
+      "Intrakoronal"
+    ],
+    "correct": 3,
+    "explanation": "Inlay-t janë restaurime intrakoronale."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-037",
+    "question": "Çfarë lloj restaurimi është kurora tërësisht qeramike:",
+    "answers": [
+      "Intrakoronale",
+      "Koronale",
+      "Radikulare",
+      "Extrakoronale"
+    ],
+    "correct": 3,
+    "explanation": "Kurora qeramike është restaurim ekstrakoronal."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-038",
+    "question": "Çfarë lloj restaurimi është Faseta Vener:",
+    "answers": [
+      "Intrakoronale",
+      "Extrakoronale",
+      "Radikulare",
+      "Koronale"
+    ],
+    "correct": 1,
+    "explanation": "Faseta vener është restaurim ekstrakoronal."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-039",
+    "question": "Çfarë restaurimi është kurora Metal-Qeramikë:",
+    "answers": [
+      "Intrakoronale",
+      "Koronale",
+      "Extrakoronale",
+      "Radikulare"
+    ],
+    "correct": 2,
+    "explanation": "Kurora metal-qeramike është restaurim ekstrakoronal."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-040",
+    "question": "Çfarë është e rëndësishme në vlerësimin e një dhëmbi:",
+    "answers": [
+      "Ngjyra e dhëmbit",
+      "Raporti i dhëmbit me punimin protetik",
+      "Raporti i dhëmbit me okluzionin",
+      "Konfiguracioni i rrënjës"
+    ],
+    "correct": 3,
+    "explanation": "Konfigurimi i rrënjës është i rëndësishëm për vlerësimin e dhëmbit si shtyllë."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-041",
+    "question": "Çfarë është e rëndësishme në vlerësimin e një dhëmbi:",
+    "answers": [
+      "Shtrirja e ligamentit periodontal",
+      "Raporti i dhëmbit me kurorën artificiale",
+      "Raporti i rrënjës me okluzionin",
+      "Ngjyra e dhëmbit"
+    ],
+    "correct": 0,
+    "explanation": "Shtrirja e ligamentit periodontal tregon mbështetjen e dhëmbit."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-042",
+    "question": "Çfarë forcash të dëmshme shkaktohen nga ngarkesat jo normale mbi dhëmbë:",
+    "answers": [
+      "Levë të harkut",
+      "Vertikale",
+      "Rrëshqitëse",
+      "Horizontale"
+    ],
+    "correct": 3,
+    "explanation": "Forcat horizontale janë më të dëmshmet për periodontin."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-043",
+    "question": "Çfarë forme ka korrektori rigid:",
+    "answers": [
+      "Formë ovale",
+      "Formë T",
+      "Formë cilindrike",
+      "Formë të sheshtë"
+    ],
+    "correct": 0,
+    "explanation": "Konektori rigjid ka formë ovale."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-044",
+    "question": "Çfarë forme ka korrektori që vendoset brenda ankoruesit:",
+    "answers": [
+      "Formë ovale",
+      "Formë të sheshtë",
+      "Formë bishtdallëndyshe",
+      "Formë katrore"
+    ],
+    "correct": 2,
+    "explanation": "Konektori jo-rigjid ka formë bishtdallëndyshe brenda ankoruesit."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-045",
+    "question": "Çfarë ankoruesish vendosen në molarë shtyllë të inklinuar:",
+    "answers": [
+      "Kurorë teleskopike",
+      "Dhëmbë me vidë",
+      "Protezë parciale",
+      "Kurorë xhaket"
+    ],
+    "correct": 0,
+    "explanation": "Te molarët e pjerrët përdoren kurora teleskopike për paralelizëm."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-046",
+    "question": "Çfarë vlere ka sipërfaqja e rrënjës së Molarit të parë maxilarë:",
+    "answers": [
+      "1.2",
+      "2.8",
+      "2.4",
+      "1.3"
+    ],
+    "correct": 1,
+    "explanation": "Molari i parë maksilar ka sipërfaqe rrënjore të madhe (rreth 2.8 sipas raportit relativ)."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-047",
+    "question": "Çfarë vlere ka sipërfaqja e rrënjës së kaninit mandibular:",
+    "answers": [
+      "2.8",
+      "1.5",
+      "1.3",
+      "1.7"
+    ],
+    "correct": 3,
+    "explanation": "Kanini mandibular ka sipërfaqe rrënjore relative rreth 1.7."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-048",
+    "question": "Çfarë vlere ka sipërfaqja e rrënjës së Molarit të parë mandibular:",
+    "answers": [
+      "2.8",
+      "2.4",
+      "1.7",
+      "1.8"
+    ],
+    "correct": 0,
+    "explanation": "Molari i parë mandibular ka sipërfaqe rrënjore relative rreth 2.8."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-049",
+    "question": "Çfarë drejtimi ka rruga punuese dhe jo punuese:",
+    "answers": [
+      "Bukal",
+      "Mezial",
+      "Lingual e distobukal",
+      "Buko-mezial"
+    ],
+    "correct": 2,
+    "explanation": "Rrugët punuese dhe jopunuese kanë drejtim lingual dhe disto-bukal."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-050",
+    "question": "Cila është përgjigja e saktë se si duhet të jetë profili i emergjencës:",
+    "answers": [
+      "Konvekse",
+      "Konkav",
+      "I kombinuar konkav-konveks",
+      "I drejtë"
+    ],
+    "correct": 3,
+    "explanation": "Profili i emergjencës duhet të jetë i drejtë/i sheshtë, pa mbikontur."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-051",
+    "question": "Sa është ekspansioni higroskopik i rivestimentit:",
+    "answers": [
+      "0.4%",
+      "0.8%",
+      "2.3-2.4%",
+      "1.2-2.2%"
+    ],
+    "correct": 3,
+    "explanation": "Ekspansioni higroskopik i rivestimentit është rreth 1.2–2.2%."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-052",
+    "question": "Stresi i cementit midis dhëmbit dhe restaurimit rritet me shpejtësi në:",
+    "answers": [
+      "20 gradë",
+      "3 gradë-5.6 gradë",
+      "10 gradë-14 gradë",
+      "2.5 gradë-6.5 gradë"
+    ],
+    "correct": 2,
+    "explanation": "Stresi i cementit rritet shpejt kur konvergjenca kalon 10–14°."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-053",
+    "question": "Lëvizja mandibulare në aksin vertikal ndodh:",
+    "answers": [
+      "Në planin horizontal kur mandibula lëviz lateralisht",
+      "Në planin sagital kur mandibula lëviz përpara",
+      "Në planin sagital kur mandibula lëviz prapa",
+      "Në planin sagital kur mandibula bën lëvizje hapje-mbyllje"
+    ],
+    "correct": 0,
+    "explanation": "Rrotullimi rreth boshtit vertikal ndodh në planin horizontal gjatë lëvizjeve laterale."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-054",
+    "question": "Inklinimi mezio-distal i rrugës së inserimit të kurorës artificiale duhet të jetë paralel me:",
+    "answers": [
+      "Murin vestibular të dhëmbit",
+      "Murin lingual të dhëmbit",
+      "Pikat e kontaktit të dhëmbëve fqinjë",
+      "Margon incizale të dhëmbit"
+    ],
+    "correct": 2,
+    "explanation": "Rruga e futjes duhet të jetë paralele me pikat e kontaktit të fqinjëve."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-055",
+    "question": "Përcaktuesit e lëvizjes mandibulare janë:",
+    "answers": [
+      "Muskujt përtypës",
+      "Muskujt rezorius",
+      "ATM në të dy anët",
+      "Muskujt e faqes"
+    ],
+    "correct": 2,
+    "explanation": "Përcaktuesit e lëvizjes janë dy ATM-të (posterior) dhe dhëmbët (anterior)."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-056",
+    "question": "Në sa plane reduktohet sipërfaqja vestibulare për kurorën metal-porcelan:",
+    "answers": [
+      "Në një plan",
+      "Në dy plane",
+      "Në tre plane",
+      "Në katër plane"
+    ],
+    "correct": 1,
+    "explanation": "Sipërfaqja vestibulare reduktohet në dy plane."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-057",
+    "question": "Vendosja e modeleve në artikulator për diangostikim bëhet me kondilet në:",
+    "answers": [
+      "Pozicionin e interkuspidimit maksimal",
+      "Okluzion qendror",
+      "Pozicionin e relacionit qëndror",
+      "Pozicionin majë më majë"
+    ],
+    "correct": 2,
+    "explanation": "Modelet montohen në relacion qendror për diagnostikim."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-058",
+    "question": "Për krijimin e linjës së mbylljes chamfer në kurorat e plota metalike përdoret guri i diamantit:",
+    "answers": [
+      "Gurë torpedo",
+      "Guri me fund të sheshtë",
+      "Cilindriko-konik",
+      "Gurë me majë të hollë"
+    ],
+    "correct": 0,
+    "explanation": "Chamfer-i krijohet me gur diamanti torpedo."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-059",
+    "question": "Trashësia e kapuçit metalik në kurorat metal-porcelan për metalet e zakonshme është:",
+    "answers": [
+      "0.7mm",
+      "0.5-0.6mm",
+      "0.2-0.3mm",
+      "0.4mm"
+    ],
+    "correct": 2,
+    "explanation": "Kapuçi metalik nga metale jofisnike është rreth 0.2–0.3 mm."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-060",
+    "question": "Nëpërmjet kujt elementeve porcelani fiton opacitetin:",
+    "answers": [
+      "Oksid Hekurit",
+      "Oksid Titaniumit",
+      "Oksid Aluminit",
+      "Oksid Plumbit"
+    ],
+    "correct": 1,
+    "explanation": "Oksidi i titanit i jep porcelanit opacitet."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-061",
+    "question": "Çfarë shkakton mungesa e bizotimit të kuspidit funksional:",
+    "answers": [
+      "Rritjen e estetikës",
+      "Një hapësirë të mjaftueshme për materialin",
+      "Rritjen e retensionit",
+      "Një zonë me trashësi të vogël"
+    ],
+    "correct": 3,
+    "explanation": "Pa bizotim të kuspidit funksional mbetet zonë me trashësi të pamjaftueshme materiali."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-062",
+    "question": "Varësia e inklinimit të rrugës kondilare në lëvizjen protruzive me lartësinë e kuspideve:",
+    "answers": [
+      "Inklinim i vogël, lartësia e kuspideve e madhe",
+      "Inklinim i theksuar, lartësia e kuspideve e vogël",
+      "Inklinim i theksuar, lartësia e kuspideve e madhe",
+      "Inklinim i theksuar, lartësia e kuspideve mesatare"
+    ],
+    "correct": 2,
+    "explanation": "Inklinim kondilar i theksuar lejon kuspide të larta."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-063",
+    "question": "Sa është këndi i inklinimit inciziv protruziv:",
+    "answers": [
+      "50 gradë-70 gradë",
+      "30 gradë",
+      "38 gradë",
+      "22 gradë"
+    ],
+    "correct": 0,
+    "explanation": "Inklinimi incizal protruziv është 50–70°."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-064",
+    "question": "Kërkesat për një kapuç të saktë në punimet metal-porcelan është:",
+    "answers": [
+      "Formimi i oksideve të shumta",
+      "Sigurimi i estetikës",
+      "Aftësia e metalit për lustrim",
+      "Vendi ku bashkohet metali me porcelanin duhet të ketë një kënd 90 gradë"
+    ],
+    "correct": 3,
+    "explanation": "Bashkimi metal-porcelan duhet të ketë kënd 90°."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-065",
+    "question": "Gjërësia mesatare vestibulo-linguale e kurorës metal qeramike është:",
+    "answers": [
+      "0.71mm",
+      "0.36mm",
+      "0.75mm",
+      "0.83mm"
+    ],
+    "correct": 0,
+    "explanation": "Gjerësia mesatare shtesë vestibulo-linguale e kurorës metal-qeramike është rreth 0.71 mm."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-066",
+    "question": "Modifikimi i dhëmbëve të dëmtuar shumë bëhet:",
+    "answers": [
+      "Vlerësimi i fortësisë së mureve të mbetura",
+      "Finalizimi i preparimit",
+      "Kunjat parapulpare",
+      "Preparimi i strukturës dentare të mbetur"
+    ],
+    "correct": 0,
+    "explanation": "Fillimisht vlerësohet fortësia e mureve të mbetura."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-067",
+    "question": "Në cilin lloj punimi indikohet sistemi Ips-empress:",
+    "answers": [
+      "Urat metal-porcelan",
+      "Urat e merylandit",
+      "Urat krejt metal",
+      "Onlay"
+    ],
+    "correct": 3,
+    "explanation": "IPS Empress përdoret për onlay dhe restaurime qeramike pa metal."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-068",
+    "question": "Çfarë vlere ka sipërfaqja e rrënjës së premolarit të parë maxilar:",
+    "answers": [
+      "1.2",
+      "1.3",
+      "1.5",
+      "1.1"
+    ],
+    "correct": 2,
+    "explanation": "Premolari i parë maksilar ka sipërfaqe rrënjore relative rreth 1.5."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-069",
+    "question": "Çfarë vlere ka translacioni lateral progresiv:",
+    "answers": [
+      "1.5mm",
+      "2.6mm",
+      "2.0mm",
+      "0.4mm"
+    ],
+    "correct": 0,
+    "explanation": "Translacioni lateral progresiv është rreth 1.5 mm."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-070",
+    "question": "Çfarë shënje karakteristike përcakton disfunksionin e ATM:",
+    "answers": [
+      "Prishja e planit të okluzionit",
+      "Dukuria e godon popovit",
+      "Gojë e vogël",
+      "Vështirësi në hapjen e gojës"
+    ],
+    "correct": 3,
+    "explanation": "Vështirësia në hapjen e gojës është shenjë karakteristike e disfunksionit të ATM."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-071",
+    "question": "Çfarë vlerësohet nëpërmjet modeleve diagnostikuese:",
+    "answers": [
+      "Lëvizshmëria e dhëmbit",
+      "Stabiliteti i dhëmbit në alveolë",
+      "Diskrepancat okluzale",
+      "Raporti kurorë-rrënjë"
+    ],
+    "correct": 2,
+    "explanation": "Modelet diagnostike vlerësojnë diskrepancat okluzale."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-072",
+    "question": "Në sa akse lëviz mandibula:",
+    "answers": [
+      "Në dy akse",
+      "Në tre akse",
+      "Në aksin transversal sagital",
+      "Në katër akse"
+    ],
+    "correct": 1,
+    "explanation": "Mandibula lëviz rreth tre boshteve."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-073",
+    "question": "Cilët janë përcaktuesit e lëvizjes mandibulare:",
+    "answers": [
+      "Muskujt përtypës",
+      "Muskujt e qafës",
+      "Muskujt rezorius",
+      "Dhëmbët"
+    ],
+    "correct": 3,
+    "explanation": "Dhëmbët janë përcaktuesi anterior i lëvizjes mandibulare."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-074",
+    "question": "Çfarë lloj interferencash ekzistojnë:",
+    "answers": [
+      "Tre lloj",
+      "Dy lloj",
+      "Katër lloj",
+      "Pesë lloj"
+    ],
+    "correct": 2,
+    "explanation": "Ekzistojnë 4 lloje interferencash: centrike, punuese, jopunuese dhe protruzive."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-075",
+    "question": "Çfarë është interference jo punuese:",
+    "answers": [
+      "Kur dhëmbët janë në pozicion protruziv",
+      "Është një kontakt i dhëmbëve kur kondilet janë në fossë",
+      "Është një kontakt okluzal midis dhëmbëve maksilarë dhe mandibularë në anën e kundërt të lëvizjes laterale të mandibulës",
+      "Kur dhëmbët janë në pozicionin e kontaktit maksimal"
+    ],
+    "correct": 2,
+    "explanation": "Interferenca jopunuese është kontakt në anën e kundërt të lëvizjes laterale."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-076",
+    "question": "Çfarë e karakterizon një okluzion optimal:",
+    "answers": [
+      "Dhëmbët janë në pozicion protruziv",
+      "Dhëmbët janë në pozicion lateral",
+      "Dhëmbët janë në pozicion retruziv",
+      "Forcat okluzale janë sipas aksit të madh të dhëmbëve"
+    ],
+    "correct": 3,
+    "explanation": "Në okluzionin optimal forcat drejtohen sipas boshtit të gjatë të dhëmbëve."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-077",
+    "question": "Okluzioni i Balancuar Bilateral përdoret:",
+    "answers": [
+      "Në përgatitjen e urave fikse",
+      "Në përgatitjen e dhëmbit me vidë",
+      "Në përgatitjen e koronës xhaket",
+      "Në përgatitjen e protezës totale"
+    ],
+    "correct": 3,
+    "explanation": "Okluzioni i balancuar bilateral përdoret te protezat totale."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-078",
+    "question": "Çfarë ndodh me dhëmbët posterior në qëndrimin vertikal:",
+    "answers": [
+      "Nuk kontaktojnë",
+      "Kontaktojnë pjesërisht",
+      "Kontaktojnë më fortë se sa anteriorët",
+      "Kontaktojnë lateralisht"
+    ],
+    "correct": 2,
+    "explanation": "Në qëndrim vertikal dhëmbët posteriorë kontaktojnë më fort se anteriorët."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-079",
+    "question": "Sa është deviacioni mesatar në relacionin qëndror në lëvizjet laterale të mandibulës:",
+    "answers": [
+      "0.7mm",
+      "0.3mm",
+      "0.2mm",
+      "0.8mm"
+    ],
+    "correct": 2,
+    "explanation": "Devijimi mesatar në relacion qendror është rreth 0.2 mm."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-080",
+    "question": "Çfarë përmasa ka deviacionin mesatar në anën punuese në lëvizjet laterale të mandibulës:",
+    "answers": [
+      "0.3mm",
+      "0.2mm",
+      "0.7mm",
+      "0.8mm"
+    ],
+    "correct": 0,
+    "explanation": "Devijimi mesatar në anën punuese është rreth 0.3 mm."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-081",
+    "question": "Çfarë përmasa ka deviacioni mesatar në anën jo punuese në lëvizjet laterale të mandibulës:",
+    "answers": [
+      "0.8mm",
+      "0.3mm",
+      "0.2mm",
+      "0.7mm"
+    ],
+    "correct": 3,
+    "explanation": "Devijimi mesatar në anën jopunuese është rreth 0.7 mm."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-082",
+    "question": "Çfarë hapësire krijohet nga matjet e disokluzioneve nga majat e kuspidit mezio- bukal të molarit të parë mandibular në lëvizjet jo punuese:",
+    "answers": [
+      "0.7mm",
+      "0.5mm",
+      "1.0mm",
+      "1.1mm"
+    ],
+    "correct": 1,
+    "explanation": "Disokluzioni jopunues i kuspidit mezio-bukal është rreth 0.5 mm."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-083",
+    "question": "Çfarë hapësire krijohet nga matjet e disokluzioneve nga majat e kuspidit mezio- bukale të molarit të parë mandibular në lëvizjet protruzive:",
+    "answers": [
+      "0.5mm",
+      "1.0 mm",
+      "0.8mm",
+      "1.1mm"
+    ],
+    "correct": 0,
+    "explanation": "Disokluzioni protruziv është rreth 0.5 mm."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-084",
+    "question": "Si paraqiten kuspidet kur translacioni lateral është i madh:",
+    "answers": [
+      "Të shkurtra",
+      "Mesatare",
+      "Të larta",
+      "Të sheshta"
+    ],
+    "correct": 0,
+    "explanation": "Translacion lateral i madh kërkon kuspide të shkurtra."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-085",
+    "question": "Si paraqiten kuspidet kur translacioni lateral është i vogël:",
+    "answers": [
+      "Të shkurtra",
+      "Të sheshta",
+      "Të larta",
+      "Mesatare"
+    ],
+    "correct": 2,
+    "explanation": "Translacion lateral i vogël lejon kuspide të larta."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-086",
+    "question": "Në modelimin me dyll të koronës full metal, sa janë përmasat e kuspidit lingual të premolarit të parë në krahasim me kuspidin vestibular të premolarit të dytë mandibular:",
+    "answers": [
+      "3.3mm",
+      "2.6mm",
+      "2.8mm",
+      "2.0mm"
+    ],
+    "correct": 1,
+    "explanation": "Dimensioni i kërkuar është rreth 2.6 mm."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-087",
+    "question": "Me çfarë lloj punimi zëvendësohet defekti kur mungojnë nga 5 dhëmbë:",
+    "answers": [
+      "Me protezë parciale",
+      "Me urë me korona xhaket",
+      "Me protezë totale",
+      "Me urë me metal+porcelan"
+    ],
+    "correct": 0,
+    "explanation": "Mungesa e 5 dhëmbëve zëvendësohet me protezë parciale."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-088",
+    "question": "Si duhet të pozicionohet linja e mbylljes:",
+    "answers": [
+      "Linja e mbylljes duhet të vendoset në dentinë",
+      "Linja e mbylljes duhet të vendoset në zmalt",
+      "Linja e mbylljes duhet të vendoset në cement",
+      "Linja e mbylljes duhet të vendoset në gingivë"
+    ],
+    "correct": 1,
+    "explanation": "Linja e mbylljes vendoset mundësisht në smalt."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-089",
+    "question": "Si duhet të pozicionohet linja e mbylljes:",
+    "answers": [
+      "Të sigurohet okluzioni",
+      "Të sigurohet estetika",
+      "Të pozicionohet në mënyrë të tillë që të përpunohet nga dentisti",
+      "Të sigurohet kontakti me dhëmbët fqinjë"
+    ],
+    "correct": 2,
+    "explanation": "Linja e mbylljes duhet të jetë e arritshme për përpunim nga dentisti."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-090",
+    "question": "Nga çfarë kushtëzohet vendosja e linjës së mbylljes:",
+    "answers": [
+      "Nga gjatësia e rrënjës",
+      "Nga shtrirja e restaurimeve të mëparshme",
+      "Nga gjerësia e qafës së dhëmbit",
+      "Nga gjerësia e rrënjës"
+    ],
+    "correct": 1,
+    "explanation": "Vendosja kushtëzohet nga shtrirja e restaurimeve të mëparshme."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-091",
+    "question": "Çfarë gurë diamante përdoret për preparimin e kurorës së plotë metalike:",
+    "answers": [
+      "Gurë diamante me fund të sheshtë",
+      "Cilindriko-konik me fund të sheshtë",
+      "Cilindriko-konik me fund të rrumbullakët",
+      "Frezë Nr.170 L"
+    ],
+    "correct": 2,
+    "explanation": "Përdoret diamant cilindriko-konik me fund të rrumbullakët."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-092",
+    "question": "Çfarë përmase ka gutaperka që mbetet pas vendosjes së dhëmbit me vidë:",
+    "answers": [
+      "2.0mm",
+      "1.5mm",
+      "4.0mm",
+      "7mm"
+    ],
+    "correct": 2,
+    "explanation": "Pas vendosjes së kunjit mbeten rreth 4–5 mm gutaperkë apikalisht."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-093",
+    "question": "Çfarë vlere ka sipërfaqja e Atakut të rrënjës meziale të Molarit të parë mandibular:",
+    "answers": [
+      "37%",
+      "32%",
+      "24%",
+      "31%"
+    ],
+    "correct": 3,
+    "explanation": "Rrënja meziale e molarit të parë mandibular përbën rreth 31% të sipërfaqes së atakut."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-094",
+    "question": "Vlera mesatare e translacionit lateral të menjëhershëm është:",
+    "answers": [
+      "2.6mm",
+      "1.5mm",
+      "2.0mm",
+      "0.4mm"
+    ],
+    "correct": 3,
+    "explanation": "Translacioni lateral i menjëhershëm është mesatarisht rreth 0.4 mm."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-095",
+    "question": "Faktori që vlerëson dhëmbin është raporti:",
+    "answers": [
+      "I kurorës me procesin karioz",
+      "I rrënjës me alveolën",
+      "I kurorës me buzën",
+      "Kurorë-rrënjë"
+    ],
+    "correct": 3,
+    "explanation": "Raporti kurorë–rrënjë është faktor kyç në vlerësimin e dhëmbit."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-096",
+    "question": "Shkaku pse dhëmbët anteriorë janë të përshtatshëm për drejtimin e mandibulës:",
+    "answers": [
+      "Pragu propioceptiv dhe reflekset shoqëruese zvogëlojnë forcat",
+      "Dhëmbët anteriorë kanë kurorë të madhe",
+      "Dhëmbët anteriorë sigurojne estetikë",
+      "Dhëmbët anteriorë kariohen më pak"
+    ],
+    "correct": 0,
+    "explanation": "Pragu proprioceptiv i anteriorëve dhe reflekset ulin forcat, prandaj ata drejtojnë mandibulën."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-097",
+    "question": "Kunjat parapulpare përdoren në:",
+    "answers": [
+      "Pesë mënyra",
+      "Katër mënyra",
+      "Tre mënyra",
+      "Dy mënyra"
+    ],
+    "correct": 2,
+    "explanation": "Kunjat parapulpare përdoren në tre mënyra (të cimentuara, me fërkim, me vidë)."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-098",
+    "question": "Nga se varet zgjedhja e aliazhit për një kurorë të plotë metalike:",
+    "answers": [
+      "Përkulshmëria e tij",
+      "Zvogëlimi i oksideve",
+      "Kuspidet mezio-disto-bukale",
+      "Derdhshmëria"
+    ],
+    "correct": 3,
+    "explanation": "Zgjedhja e aliazhit varet nga derdhshmëria."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-099",
+    "question": "Kush nga kuspidet e molarëve të poshtëm do të jenë më të shkurtër:",
+    "answers": [
+      "Kuspidet linguale",
+      "Kuspidi disto-bukal",
+      "Kuspidet bukale",
+      "Kuspidet mezio-disto-bukale"
+    ],
+    "correct": 2,
+    "explanation": "Kuspidet bukale të molarëve të poshtëm (funksionale) janë më të shkurtra."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-100",
+    "question": "Grada optimale për konicitetin e preparimit të molarit të dytë maksilar është :",
+    "answers": [
+      "14 gradë",
+      "28 gradë",
+      "24 gradë",
+      "21 gradë"
+    ],
+    "correct": 3,
+    "explanation": "Konvergjenca optimale për molarin e dytë maksilar është rreth 21°."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-101",
+    "question": "Çfarë bën përqëndrimi i madh i Aluminit në porcelan:",
+    "answers": [
+      "Formohen kristale që parandalojnë frakturat",
+      "Formohen kristale që janë rregulluese",
+      "Formohen kristale që sigurojnë estetikën",
+      "Formohen kristale që parandalojnë ngjitjen"
+    ],
+    "correct": 0,
+    "explanation": "Alumina formon kristale që parandalojnë përhapjen e frakturave."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-102",
+    "question": "Gjatë preparimit të një dhëmbi për kurora metal-porcelan, si duhet të jenë dy muret e kundërta të jashtme:",
+    "answers": [
+      "Duhet të divergojnë",
+      "Duhet të konvergojnë",
+      "Duhet të jenë paralele",
+      "Duhet të jenë të shpërndara"
+    ],
+    "correct": 1,
+    "explanation": "Muret e kundërta duhet të konvergojnë lehtë okluzalisht."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-103",
+    "question": "Kërkesa më e rëndësishme për kurorat provizore është:",
+    "answers": [
+      "Mbrojtja e pulpës",
+      "Përdorimi i plastmasës bis-gma",
+      "Përgatitja e lehtë",
+      "Përgatitja direkt në zgavrën e gojës"
+    ],
+    "correct": 0,
+    "explanation": "Kurora provizore duhet të mbrojë pulpën."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-104",
+    "question": "Përdorimi i Aliazheve të Arit të tipit të parë është për:",
+    "answers": [
+      "Urat fiske",
+      "Inley të vogla",
+      "Shinat në paradontologji",
+      "Protezat parciale të skeletuara"
+    ],
+    "correct": 1,
+    "explanation": "Aliazhet e arit tip I përdoren për inlay të vogla."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-105",
+    "question": "Linja e mbylljes për kurorën metal porcelan për dhëmbët distalë është:",
+    "answers": [
+      "Shpatull",
+      "chamfer",
+      "Teh thike",
+      "Shpatull e rrumbullakosur"
+    ],
+    "correct": 1,
+    "explanation": "Te dhëmbët distalë përdoret chamfer."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-106",
+    "question": "Trashësia e porcelanit në kurorat metal porcelan është:",
+    "answers": [
+      "2-2.7mm",
+      "1.0-1.5mm",
+      "1.5-2mm",
+      "0.7-1mm"
+    ],
+    "correct": 1,
+    "explanation": "Porcelani në kurorat metal-porcelan është 1.0–1.5 mm."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-107",
+    "question": "Faseta Vener përdoret në dhëmbët:",
+    "answers": [
+      "Me pozicion të theksuar vestibular",
+      "E dekoloruar",
+      "Me pozicion të theksuar lingual",
+      "Me rrotacion të theksuar"
+    ],
+    "correct": 1,
+    "explanation": "Faseta përdoret te dhëmbët e dekoloruar."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-108",
+    "question": "Kurora metalike përdoret:",
+    "answers": [
+      "Për mjekimin protetik të paradontozës",
+      "Për sigurimin e estetikës",
+      "Për mjekimin e mikrodoncisë",
+      "Në dhëmbët me hipoplazi"
+    ],
+    "correct": 0,
+    "explanation": "Kurora metalike përdoret në mjekimin protetik të paradontozës (shina)."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-109",
+    "question": "Ulluku horizontal në kurorat 3/4 anteriore bëhet:",
+    "answers": [
+      "Në mesin e faqes linguale",
+      "Në 1/3 cervikale të faqes linguale",
+      "Paralel me faqet proksimale",
+      "Direkt nën margon incizale të faqes linguale"
+    ],
+    "correct": 3,
+    "explanation": "Ulluku horizontal bëhet menjëherë nën margon incizale lingualisht."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-110",
+    "question": "Ana negative e intermedierit higjenik:",
+    "answers": [
+      "Nuk siguron estetikën",
+      "Nuk takon gingivën",
+      "Nuk dëmtohen indet e buta",
+      "Lehtësi për pastrimin e ushqimit"
+    ],
+    "correct": 0,
+    "explanation": "Intermedieri higjienik nuk siguron estetikë."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-111",
+    "question": "Kur metali është i gatshëm të derdhet në cilindrin e skuqur:",
+    "answers": [
+      "Kur metali i shkrirë është me ngjyrë tekuqe",
+      "Kur metali ka ngjyrë të bardhë pa shkëlqim",
+      "Kur metali ka ngjyrë portokalli",
+      "Kur metali i shkrirë ka ngjyrë të bardhë si pasqyrë"
+    ],
+    "correct": 3,
+    "explanation": "Metali është gati kur ka ngjyrë të bardhë si pasqyrë."
+  },
+  {
+    "id": "stomatologji-protetika-fikse-112",
+    "question": "Kush janë kufijtë vestibularë më të përdorshëm në kurorën metal-porcelan:",
+    "answers": [
+      "Vilar metalik",
+      "Porcelan që mbulon vilarin",
+      "Kufiri metal-porcelan",
+      "Kufi krejt porcelani"
+    ],
+    "correct": 2,
+    "explanation": "Më i përdorur është kufiri metal-porcelan."
+  }
+]

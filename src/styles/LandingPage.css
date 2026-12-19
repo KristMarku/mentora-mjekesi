@@ -6,10 +6,7 @@
   display: flex;
   flex-direction: column;
   color: var(--ink);
-  background:
-    radial-gradient(ellipse at 12% 8%, rgba(93, 133, 195, .16), transparent 38%),
-    radial-gradient(ellipse at 88% 82%, rgba(118, 186, 224, .12), transparent 36%),
-    linear-gradient(135deg, var(--page-bg), var(--surface));
+  background: var(--page-gradient);
   font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
@@ -22,8 +19,10 @@
 .landingUserControls .landingSignInButton { position:static; }
 .landingContent { width: min(100%, 1050px); margin: auto; padding: 48px 0; text-align: center; }
 .landingContent h1 { margin: 0 0 34px; color: var(--ink); font-size: clamp(25px, 3vw, 34px); font-weight: 700; letter-spacing: -.8px; }
-.landingFields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-.landingField { min-height: 142px; padding: 20px; border: 1px solid var(--border); border-radius: 14px; color: var(--ink); background: var(--surface); box-shadow: 0 5px 20px rgba(35, 42, 76, .04); cursor: pointer; font: 650 17px/1.3 ui-rounded, "Nunito", "Trebuchet MS", var(--sans); transition: transform .18s, border-color .18s, box-shadow .18s; }
+.landingFieldGroup + .landingFieldGroup { margin-top: 32px; }
+.landingFieldGroup h2 { margin: 0 0 18px; color: var(--accent); font-size: 20px; font-weight: 750; letter-spacing: .01em; }
+.landingFields { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; }
+.landingField { min-height: 122px; padding: 16px; border: 1px solid var(--border); border-radius: 14px; color: var(--ink); background: var(--surface); box-shadow: 0 5px 20px rgba(35, 42, 76, .04); cursor: pointer; font: 650 15px/1.3 ui-rounded, "Nunito", "Trebuchet MS", var(--sans); transition: transform .18s, border-color .18s, box-shadow .18s; }
 .landingField:hover, .landingField:focus-visible { transform: translateY(-3px); border-color: var(--accent); box-shadow: var(--shadow); outline: none; }
 .landingField:disabled { opacity: .62; cursor: not-allowed; }
 .landingField:disabled:hover { transform: none; border-color: var(--border); box-shadow: 0 5px 20px rgba(35, 42, 76, .04); }
@@ -37,10 +36,7 @@
 .landingPackageButton { text-decoration: none; }
 
 .appShell[data-theme="dark"] .landingPage {
-  background:
-    radial-gradient(ellipse at 12% 8%, rgba(66, 110, 177, .24), transparent 40%),
-    radial-gradient(ellipse at 88% 82%, rgba(48, 98, 151, .2), transparent 38%),
-    linear-gradient(135deg, var(--page-bg), var(--surface));
+  background: var(--page-gradient);
 }
 .appShell[data-theme="dark"] .landingPackageButton { box-shadow: 0 7px 18px rgba(0, 0, 0, .25); }
 
@@ -55,7 +51,8 @@
   .landingContent { padding: 24px 0; }
   .landingContent h1 { margin-bottom: 20px; font-size: 22px; }
   .landingFields { grid-template-columns: 1fr; gap: 10px; }
-  .landingField { min-height: 54px; padding: 12px 16px; border-radius: 10px; font-size: 15px; }
+  .landingFieldGroup h2 { margin-bottom: 14px; font-size: 18px; }
+  .landingField { min-height: 50px; padding: 10px 14px; border-radius: 10px; font-size: 14px; }
   .landingPackageButton { margin-top: 52px; padding: 15px 20px; font-size: 14px; }
 }
 
